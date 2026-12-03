@@ -1,0 +1,529 @@
+{
+  "version": 1,
+  "assets": {
+    "mgo:630:0": {
+      "image": "actors/stage1-palace-candidate/mgo-630-0-v1.png",
+      "sourceRect": [
+        81,
+        19,
+        563,
+        481
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        15,
+        0,
+        139,
+        113
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:630:1": {
+      "image": "actors/stage1-palace-candidate/mgo-630-0-v1.png",
+      "sourceRect": [
+        797,
+        19,
+        564,
+        481
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        15,
+        0,
+        139,
+        113
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:630:2": {
+      "image": "actors/stage1-palace-candidate/mgo-630-0-v1.png",
+      "sourceRect": [
+        81,
+        625,
+        559,
+        425
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        15,
+        13,
+        135,
+        100
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:630:3": {
+      "image": "actors/stage1-palace-candidate/mgo-630-0-v1.png",
+      "sourceRect": [
+        797,
+        625,
+        558,
+        425
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        15,
+        13,
+        135,
+        100
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:631:0": {
+      "image": "actors/stage1-palace-candidate/mgo-631-0-v1.png",
+      "sourceRect": [
+        100,
+        77,
+        520,
+        429
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        15,
+        14,
+        134,
+        99
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:631:1": {
+      "image": "actors/stage1-palace-candidate/mgo-631-0-v1.png",
+      "sourceRect": [
+        818,
+        78,
+        521,
+        428
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        15,
+        14,
+        134,
+        99
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:631:2": {
+      "image": "actors/stage1-palace-candidate/mgo-631-0-v1.png",
+      "sourceRect": [
+        100,
+        624,
+        521,
+        428
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        15,
+        14,
+        134,
+        98
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:631:3": {
+      "image": "actors/stage1-palace-candidate/mgo-631-0-v1.png",
+      "sourceRect": [
+        829,
+        623,
+        511,
+        432
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        22,
+        10,
+        127,
+        103
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:631:4": {
+      "image": "actors/stage1-palace-candidate/mgo-631-4-v1.png",
+      "sourceRect": [
+        119,
+        69,
+        524,
+        458
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        22,
+        10,
+        127,
+        105
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:631:5": {
+      "image": "actors/stage1-palace-candidate/mgo-631-4-v1.png",
+      "sourceRect": [
+        866,
+        69,
+        506,
+        462
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        30,
+        10,
+        119,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:631:6": {
+      "image": "actors/stage1-palace-candidate/mgo-631-4-v1.png",
+      "sourceRect": [
+        140,
+        607,
+        502,
+        446
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        36,
+        10,
+        113,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:632:0": {
+      "image": "actors/stage1-palace-candidate/mgo-632-0-v1.png",
+      "sourceRect": [
+        196,
+        67,
+        446,
+        464
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        43,
+        10,
+        106,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:632:1": {
+      "image": "actors/stage1-palace-candidate/mgo-632-0-v1.png",
+      "sourceRect": [
+        935,
+        67,
+        423,
+        464
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        48,
+        10,
+        101,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:632:2": {
+      "image": "actors/stage1-palace-candidate/mgo-632-0-v1.png",
+      "sourceRect": [
+        194,
+        607,
+        448,
+        465
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        41,
+        10,
+        108,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:632:3": {
+      "image": "actors/stage1-palace-candidate/mgo-632-0-v1.png",
+      "sourceRect": [
+        841,
+        607,
+        517,
+        465
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        31,
+        10,
+        118,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:632:4": {
+      "image": "actors/stage1-palace-candidate/mgo-632-4-v1.png",
+      "sourceRect": [
+        128,
+        57,
+        455,
+        424
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        28,
+        10,
+        121,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:632:5": {
+      "image": "actors/stage1-palace-candidate/mgo-632-4-v1.png",
+      "sourceRect": [
+        914,
+        57,
+        460,
+        424
+      ],
+      "logicalSize": [
+        160,
+        119
+      ],
+      "spriteBounds": [
+        25,
+        10,
+        124,
+        109
+      ],
+      "anchor": [
+        80,
+        119
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:632:6": {
+      "image": "actors/stage1-palace-candidate/mgo-632-4-v1.png",
+      "sourceRect": [
+        191,
+        499,
+        582,
+        477
+      ],
+      "logicalSize": [
+        198,
+        119
+      ],
+      "spriteBounds": [
+        44,
+        1,
+        154,
+        118
+      ],
+      "anchor": [
+        99,
+        119
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "actors/stage1-palace-candidate/mgo-630-0-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "2320e5204d47fc07605b15dc9b9f1225507eb17aca52690083dc2edbf1b5526d",
+      "size": [
+        1432,
+        1098
+      ],
+      "reference": "mgo/0630.png",
+      "sourceChunkSHA256": "62ea8749e521f466da1bc1bc23b92e1b9484ee98a148262e7aeba1e5f5651a84",
+      "alphaCoverage": 0.14185326800378545,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Faithfully remaster Image 1, a PAL98 isometric cutscene composite sprite sheet, exact 2 columns x 2 rows. It is NOT a scene illustration. Use the original pixel template as a literal coordinate stencil for EVERY figure, action, gaze, staff angle, shadow or prop. Keep space between all four figures and compare their top, waist, feet to existing positions in the first input. Empty spaces are intentionally large. Image 2 is identity-only reference for Li Xiaoyao, Anu, royal Zhao Ling'er and Baiyue. Keep Li's narrow young head and white cloth tie, Anu rounded red-white hat and short green outfit, Ling'er blue hair ribbons, red warm cloak over blue-and-white costume. Human Baiyue dresses in his original untransformed costume: middle-aged human black shoulder-length hair, dark short beard, simple ankle-length black coat with narrow gold front trims, red sash and dark red boots, subtle violet hem, no horned helmet and no armor. Exact recognizability and four-head proportions, same scale across siblings, polished hand-painted game style. Transparent through all original empty areas. No text, gridlines, environment, fog, color field, flames or accessories beyond source. ALL FOUR panels: Anu stands in the same left-bottom quadrant, lifted small fork-tip brown wooden staff, red-white rounded cap and green clothes. Li stands fixed below center, dark topknot, tan scarf, white sleeves & trousers, facing lower left. Ling'er is fixed upper-right of Li, narrow blue-white tunic, red cape with golden edge and blue ribbon, tall vertical olive jade-tipped staff to screen-left. FIRST and SECOND panels Baiyue remains behind and 1.15 headwidths to her right with arms lowered and fixed feet. THIRD he steps 8 native pixels left and 12 down, reaching to his left as source. FOURTH same stance with his near arm raised and extended toward her shoulder. Keep all four characters fixed like copied sprite instances except exact Baiyue motion in source.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-palace-candidate/mgo-631-0-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "1b53b85c071bdd3dc28a8d9ce32956447a68c67b6aea5fcab4af4f65d359e4e4",
+      "size": [
+        1432,
+        1098
+      ],
+      "reference": "mgo/0631.png",
+      "sourceChunkSHA256": "fd7f4c239b5a2d8e05b8f91fdfc2e498aae392cf97402b92a7303631ca27d084",
+      "alphaCoverage": 0.13460990526197963,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Faithfully remaster Image 1, a PAL98 isometric cutscene composite sprite sheet, exact 2 columns x 2 rows. It is NOT a scene illustration. Use the original pixel template as a literal coordinate stencil for EVERY figure, action, gaze, staff angle, shadow or prop. Keep space between all four figures and compare their top, waist, feet to existing positions in the first input. Empty spaces are intentionally large. Image 2 is identity-only reference for Li Xiaoyao, Anu, royal Zhao Ling'er and Baiyue. Keep Li's narrow young head and white cloth tie, Anu rounded red-white hat and short green outfit, Ling'er blue hair ribbons, red warm cloak over blue-and-white costume. Human Baiyue dresses in his original untransformed costume: middle-aged human black shoulder-length hair, dark short beard, simple ankle-length black coat with narrow gold front trims, red sash and dark red boots, subtle violet hem, no horned helmet and no armor. Exact recognizability and four-head proportions, same scale across siblings, polished hand-painted game style. Transparent through all original empty areas. No text, gridlines, environment, fog, color field, flames or accessories beyond source. Anu stays on left side holding short dark wooden stick, Li starts centered low and facing forward-left then turns his back to viewer and aims up-right. Old Baiyue in upper-right holds position, moves only his near hand as shown. Top left Ling'er stands at his near left with her cape hanging and jade-topped tall wooden shaft almost vertical. Top right Ling'er starts flying toward lower-left, inclined midair, cape behind her right and boots angled down-right, staff inclines diagonally bottom-right following source. Bottom left more horizontal, staff left of her slants downward to right, her body remains above Li. Bottom right Ling'er crosses closer to Li, head forward lower-left, red cloth floats behind head to right, bright white leggings visible. Li reaches both hands toward her only fourth panel. Anu is physically clear of airborne Ling'er. Separate EACH green-jade staff exact original x-y position and angle in corresponding panel.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-palace-candidate/mgo-631-4-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "07b52ca58bca97a9a0aed634e1eb2e75e9f3b6beb84afefd5b868cffd1697f7c",
+      "size": [
+        1432,
+        1098
+      ],
+      "reference": "mgo/0631.png",
+      "sourceChunkSHA256": "fd7f4c239b5a2d8e05b8f91fdfc2e498aae392cf97402b92a7303631ca27d084",
+      "alphaCoverage": 0.08954065797641217,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Faithfully remaster Image 1, a PAL98 isometric cutscene composite sprite sheet, exact 2 columns x 2 rows. It is NOT a scene illustration. Use the original pixel template as a literal coordinate stencil for EVERY figure, action, gaze, staff angle, shadow or prop. Keep space between all four figures and compare their top, waist, feet to existing positions in the first input. Empty spaces are intentionally large. Image 2 is identity-only reference for Li Xiaoyao, Anu, royal Zhao Ling'er and Baiyue. Keep Li's narrow young head and white cloth tie, Anu rounded red-white hat and short green outfit, Ling'er blue hair ribbons, red warm cloak over blue-and-white costume. Human Baiyue dresses in his original untransformed costume: middle-aged human black shoulder-length hair, dark short beard, simple ankle-length black coat with narrow gold front trims, red sash and dark red boots, subtle violet hem, no horned helmet and no armor. Exact recognizability and four-head proportions, same scale across siblings, polished hand-painted game style. Transparent through all original empty areas. No text, gridlines, environment, fog, color field, flames or accessories beyond source. THREE populated panels only, lower-right is truly transparent like source. Anu remains left, Baiyue remains upper-right in same position and same reaching hand. Ling'er's wooden jade-end staff is visibly detached, high center-left to center, diagonally slanting down-right in each, never attached to a hand. Top-left Li standing with back to viewer, hands ready, falling Ling'er above him mostly wrapped in red cloak, her head low left edge of cape; arms and boots as source, moving steeply down. Top-right he staggers under Ling'er, cape falls diagonally onto his raised arms, his knees bend, her white boot cuffs top-right of the cape. Bottom-left he ends kneeling down, head turned away, holds Ling'er's slumped body close to ground (red/white fabric and boots pooled to the right, blue ribbon at left), Anu still separate at left. Do not depict extra body, extend cape unrealistically or drop staff.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-palace-candidate/mgo-632-0-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "f3bb28fac54546fde5a80fb755dd446bb0eb69a5d20aa7c373166c3b4f8e61ba",
+      "size": [
+        1432,
+        1098
+      ],
+      "reference": "mgo/0632.png",
+      "sourceChunkSHA256": "b7c393ab64ead51a848e5652214328c811c4ad898e512a88665f6d2aec83f042",
+      "alphaCoverage": 0.11641023292731324,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Faithfully remaster Image 1, a PAL98 isometric cutscene composite sprite sheet, exact 2 columns x 2 rows. It is NOT a scene illustration. Use the original pixel template as a literal coordinate stencil for EVERY figure, action, gaze, staff angle, shadow or prop. Keep space between all four figures and compare their top, waist, feet to existing positions in the first input. Empty spaces are intentionally large. Image 2 is identity-only reference for Li Xiaoyao, Anu, royal Zhao Ling'er and Baiyue. Keep Li's narrow young head and white cloth tie, Anu rounded red-white hat and short green outfit, Ling'er blue hair ribbons, red warm cloak over blue-and-white costume. Human Baiyue dresses in his original untransformed costume: middle-aged human black shoulder-length hair, dark short beard, simple ankle-length black coat with narrow gold front trims, red sash and dark red boots, subtle violet hem, no horned helmet and no armor. Exact recognizability and four-head proportions, same scale across siblings, polished hand-painted game style. Transparent through all original empty areas. No text, gridlines, environment, fog, color field, flames or accessories beyond source. ALL FOUR panels Baiyue remains fixed in upper-right in the same orientation, black full-length robe and gold lines, red-blue hem, no horns. His loose arm is angled diagonally down-left. Ling'er's separate airborne diagonal jade-tipped staff remains at same upper area (tip upper-left, shaft points lower-right), never touches a character. Li is kneeling low below center, back of tan scarf toward camera, both arms tending to slumped Ling'er in exact overlapping cluster, red and white cloak pooled to his RIGHT and blue ribbon at left. Anu approaches him from left: first stands well left, secondly takes one short down-right step, third she kneels close to his left and drops small plain brown forked wand at an angle, fourth kneels nearly hidden behind his far shoulder and little brown wand lies diagonally down-right on floor at bottom left. Do not reposition Li or staff.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-palace-candidate/mgo-632-4-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "204bce343576edd07af2666ea591e8ec1726db40e7d7f93b13f9e49f4c134b8b",
+      "size": [
+        1579,
+        996
+      ],
+      "reference": "mgo/0632.png",
+      "sourceChunkSHA256": "b7c393ab64ead51a848e5652214328c811c4ad898e512a88665f6d2aec83f042",
+      "alphaCoverage": 0.09317701458144166,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Faithfully remaster Image 1, a PAL98 isometric cutscene composite sprite sheet, exact 2 columns x 2 rows. It is NOT a scene illustration. Use the original pixel template as a literal coordinate stencil for EVERY figure, action, gaze, staff angle, shadow or prop. Keep space between all four figures and compare their top, waist, feet to existing positions in the first input. Empty spaces are intentionally large. Image 2 is identity-only reference for Li Xiaoyao, Anu, royal Zhao Ling'er and Baiyue. Keep Li's narrow young head and white cloth tie, Anu rounded red-white hat and short green outfit, Ling'er blue hair ribbons, red warm cloak over blue-and-white costume. Human Baiyue dresses in his original untransformed costume: middle-aged human black shoulder-length hair, dark short beard, simple ankle-length black coat with narrow gold front trims, red sash and dark red boots, subtle violet hem, no horned helmet and no armor. Exact recognizability and four-head proportions, same scale across siblings, polished hand-painted game style. Transparent through all original empty areas. No text, gridlines, environment, fog, color field, flames or accessories beyond source. THREE populated panels only, lower-right stays transparent. In all 3, Li kneels below center supporting slumped cloaked Ling’er, red-white cape at his screen-right, Anu kneels next to him at his left behind shoulder with white and red hat. Brown forked small wand lies near bottom-left at exact diagonal. Separate jade green tipped staff suspended mid-left angled down-right at same original place. In TOP LEFT and TOP RIGHT only, standing human Baiyue is at upper right in black full robe with gold trim and dark beard. BOTTOM LEFT original frame6 is wider than first two. Upper-right human man is fully REPLACED by a fantastical tree-root beast, long wooden dragon head bends down-left toward separate suspended jade staff, mouth open with dark red stylized jaw, branching tangled bare wooden horns and roots spread to top-right. Preserve original vague organic silhouette, no bright effects, no gore, fantasy beast itself only. Li and female characters retain unchanged local positions relative to staff and each other, despite larger bottom-left cell extent. Keep the empty lower-right panel.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

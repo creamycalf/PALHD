@@ -1,0 +1,32 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "f/0018.png",
+  "sourceChunkSHA256": "0e33dc1478685851f0bf1049bbd2b65f9fd94e39458d2527fced481b54ba5cf3",
+  "size": [
+    102,
+    146
+  ],
+  "columns": 1,
+  "rows": 1,
+  "cellSize": [
+    102,
+    146
+  ],
+  "frames": [
+    {
+      "id": "f:18:1",
+      "rect": [
+        8,
+        8,
+        86,
+        130
+      ],
+      "anchor": [
+        51,
+        138
+      ],
+      "rgbaSHA256": "b8489847ef53745d4621cc98185f42ef7a3cdc398e8f291fe3cc180e03b35512"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "chunks": [
+    363,
+    365,
+    240,
+    459,
+    194,
+    229,
+    417
+  ],
+  "frames": 56,
+  "counts": {
+    "194": 3,
+    "229": 7,
+    "240": 12,
+    "363": 11,
+    "365": 14,
+    "417": 8,
+    "459": 1
+  },
+  "identityEvidence": {
+    "363": "Original blue-white Zhao with blue hair ribbons;11levitation frames, rising hair then landing.",
+    "365": "First12 original frames exactly RGBA/size match MGO3. Script4337赵灵儿,4338gives紫金丹. Added2blushing front poses.",
+    "194": "Scripts5639Li askswhy beating people,5643林月如,5644two servants;3back-right whip poses.",
+    "229": "Scripts5981/5998赵 calls逍遥;6002林月如你怎么不闪呀.7Lin sword/restraint/kneeling frames,frame5includes2adult male servants.",
+    "240": "Original same Lin purple/gold/ivory/short shoulder caps and redscabbard;12 sword-combat frames including high straight-leg kick.",
+    "459": "One sword-ready pose matches240frame0; reuses real generated frame with459source geometry.",
+    "417": "Original Li white/black/tan kneels behind supine purple-clothed Lin,8medicine frames. Final3female-onlypalette transition;maleunchanged."
+  },
+  "excluded": {
+    "457": "Scripts19982/19987 explicitly床上躺著尚书夫人，而刘晋元却不见了;19991-92Lin calls云姨. Not Lin.6NPCframes left original."
+  },
+  "accepted": "All7actual Canvas qa/atlas-mgo-N.png.365first12reuse3v2 exact source duplicate;459uses240frame0. Full provenance in manifest.",
+  "rejected": [
+    "363v2 filled glowing discs; replacedv3 thinwindrings",
+    "240v2 frame3overheadarm and11bentknee; replaced separatev3",
+    "229v2 first4wrongdirection; replacedstartv3 plusnonuniformsourceRect; frame5missing sword replacedv3",
+    "417v2 longwoman sleeves;417v3 bottom4background haze and male faded; replacedendv4 female-onlypalette changes. Onlyv3first4active."
+  ],
+  "geometryPolicy": "Original frame counts/order/logicalSize/spriteBounds/anchors preserved. Generated PNG copied unchanged; no algorithmic enlargement or generated-pixel editing."
+}

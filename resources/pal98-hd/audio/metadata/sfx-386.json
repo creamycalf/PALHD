@@ -1,0 +1,28 @@
+{
+  "id": 386,
+  "processingVersion": 2,
+  "sourceSha256": "1c94a3279aead14a102562b6ae109cf8a10b831b59fb2b4ceeaa60b71203990a",
+  "original": "original-sfx/386.wav",
+  "file": "sfx/386.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 12530,
+  "durationSeconds": 0.5682539682539682,
+  "peak": 1.0,
+  "rms": 0.21778016448255605,
+  "dc": -0.0019746699717552874,
+  "clippedSamples": 18,
+  "gainDb": -3.0980391997148637,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7070580720901489,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.09804dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "34bb58c1ae4363f2cf71246334e8235f568b61dc920dbe2db139b9bca21f068f",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

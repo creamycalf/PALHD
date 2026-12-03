@@ -1,0 +1,1 @@
+Edit image1 only bottom-left cell (row4 column1, original frame9): restore the short pale silver sword blade extending diagonally upper-left from his outstretched hand, matching image2 bottom-left. It is the first short-blade stage before longer blade in next cell. Keep all other 11 cells unchanged, same face costume poses transparency layout. True transparent RGBA background.

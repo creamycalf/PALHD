@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "assets": {
+    "mgo:2:3": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        371,
+        23,
+        231,
+        672
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        18,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:4": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        927,
+        23,
+        293,
+        682
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        1,
+        2,
+        21,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:5": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        1517,
+        23,
+        285,
+        672
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        2,
+        20,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:6": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        144,
+        79,
+        279,
+        842
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        3,
+        1,
+        19,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:7": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        596,
+        78,
+        390,
+        857
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        2,
+        19,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:8": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        1138,
+        79,
+        347,
+        848
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        0,
+        2,
+        20,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:9": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        318,
+        24,
+        261,
+        685
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        1,
+        0,
+        19,
+        48
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:10": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        875,
+        23,
+        359,
+        691
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        49
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:2:11": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        1510,
+        23,
+        340,
+        684
+      ],
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        19,
+        46
+      ],
+      "anchor": [
+        11,
+        50
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "actors/stage1-walk-remaining/walk-rear-left-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0002.png",
+      "sourceChunkSHA256": "ab47c0b658a07f51a5b7b0a68b74abc2cdfc83ffb519f25b75366f77588668d1",
+      "alphaCoverage": 0.19863048543491754,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Draw the three isometric rear-left walking poses shown in input image 1 as a single horizontal transparent sprite atlas. Pixel art image 1 is the absolute reference for angle and sides. All three are facing away from the observer toward SCREEN LEFT. The gaze, nose tip, visible tiny cheek edge, and all boot toes point LEFT. The tied bun sits toward the UPPER RIGHT of the head, only the player's right ear is visible on the LEFT edge of the head. The back of his sand-beige triangular scarf fills most of the torso and the scarf tip hangs down toward the viewer's RIGHT. Do not copy direction from the second image. Image 2 is Li Xiaoyao character identity and materials only: young adult rounded compact dark high bun with ivory band, off-white sleeves and trousers, dark teal-black tunic, cream sash, brown soft boots, same model proportions. All three show his back and only a sliver of the side of the face at the left. Pose order exact from image 1: first still with adjacent feet, second passing step with legs close and slight arm swing, third with the leftward boot advanced on screen left and rear foot on screen right. Maintain a grounded calm gait, soles near same plane with very low lift and soles not flashing toward viewer. Three figures same size. Transparent padding between cells, no backdrop, no labels.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-walk-remaining/walk-rear-right-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "size": [
+        1605,
+        980
+      ],
+      "reference": "mgo/0002.png",
+      "sourceChunkSHA256": "ab47c0b658a07f51a5b7b0a68b74abc2cdfc83ffb519f25b75366f77588668d1",
+      "alphaCoverage": 0.2836582109479306,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: identity-preserve. Produce a production 2D sprite strip with exactly three full-body Li Xiaoyao figures in one horizontal row on real transparency. Image 1 supplies the authoritative original PAL98 poses for frames 6, 7, 8, in exact left-to-right order. Image 2 is the already-in-game character and material reference ONLY; rotate that SAME young man, with same proportions, palette and camera angle, to the facing and poses of Image 1. Facing: rear three-quarter facing screen upper-right. Show the back of his head and cape, tiny edge of cheek/nose at the RIGHT only. Both head and torso face away to the upper right, not toward the audience. In the third frame the front boot is on the screen RIGHT pointing upper right and the other boot behind on the LEFT. Character identity: compact rounded high dark brown-black hair bun with one cream-white cloth band, parted small loose front strands, youthful narrow face, short jaw, dark teal-black subtly woven tunic, plain cream sash, lightweight sandy beige triangular shoulder scarf extending to hips, off-white puffed sleeves and trousers, brown low boots. No long ponytail. Preserve a compact sprite with the SAME head size and body build in every panel; matching painted finish of Image 2. Maintain distinct steps and copy arm swing, torso attitude and leg relative positions from Image 1 for each figure. Panel 1 stands naturally with boots close together. Panel 2 shows near legs crossing with one boot mostly occluded and sleeves swung slightly out. Panel 3 spreads the two low feet along the diagonal in the other step phase. It is a slow grounded walk. Keep the trailing boot down near ground on every frame; boot soles viewed edge-on in the same perspective as Image 1, never kicking up toward the calf, never a lifted sole facing viewer. Trousers and boots remain visible below the cape. Put each sprite in one equal-width cell with plenty of transparent padding between limbs of neighboring sprites, comparable height and body baseline. Match crisp subdued painterly rendering, avoid graphic black outlines. Exactly three sprites, no floor, props, lighting effects, shadows, border, labels, or text. No clipping of hair, hands, or boots.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-walk-remaining/walk-front-right-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0002.png",
+      "sourceChunkSHA256": "ab47c0b658a07f51a5b7b0a68b74abc2cdfc83ffb519f25b75366f77588668d1",
+      "alphaCoverage": 0.2138149527385204,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: identity-preserve. Produce a production 2D sprite strip with exactly three full-body Li Xiaoyao figures in one horizontal row on real transparency. Image 1 supplies the authoritative original PAL98 poses for frames 9, 10, 11, in exact left-to-right order. Image 2 is the already-in-game character and material reference ONLY; rotate that SAME young man, with same proportions, palette and camera angle, to the facing and poses of Image 1. Facing: front three-quarter facing diagonally screen lower-right. The nose, gaze and both toes point to screen RIGHT, opposite the facing in Image 2. Show his face and chest with the scarf trailing screen left. In third frame front boot is screen RIGHT and rear boot screen LEFT; both low. His near arm, on screen LEFT, swings visibly out for the middle phase, and relaxes near his hip in the last phase like Image 1. Character identity: compact rounded high dark brown-black hair bun with one cream-white cloth band, parted small loose front strands, youthful narrow face, short jaw, dark teal-black subtly woven tunic, plain cream sash, lightweight sandy beige triangular shoulder scarf extending to hips, off-white puffed sleeves and trousers, brown low boots. No long ponytail. Preserve a compact sprite with the SAME head size and body build in every panel; matching painted finish of Image 2. Maintain distinct steps and copy arm swing, torso attitude and leg relative positions from Image 1 for each figure. Panel 1 stands naturally with boots close together. Panel 2 shows near legs crossing with one boot mostly occluded and sleeves swung slightly out. Panel 3 spreads the two low feet along the diagonal in the other step phase. It is a slow grounded walk. Keep the trailing boot down near ground on every frame; boot soles viewed edge-on in the same perspective as Image 1, never kicking up toward the calf, never a lifted sole facing viewer. Trousers and boots remain visible below the cape. Put each sprite in one equal-width cell with plenty of transparent padding between limbs of neighboring sprites, comparable height and body baseline. Match crisp subdued painterly rendering, avoid graphic black outlines. Exactly three sprites, no floor, props, lighting effects, shadows, border, labels, or text. No clipping of hair, hands, or boots.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

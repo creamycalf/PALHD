@@ -1,0 +1,7960 @@
+{
+  "source": "Original SSS2 OBJECT, DATA1 ENEMY, DATA2 ENEMYTEAM, WORD.DAT; read only",
+  "sha256": {
+    "sss.mkf": "518648a24eacc00223345599c2742da2391577f36fce546443be417e67992b5c",
+    "data.mkf": "c0bc968e5322b06fe669dd6e34483dd1f12dd223ac25b03b6dc74d3742635c1b",
+    "word.dat": "4b195f8651f43ffac61e665f90a7c6b7bdf81eb32792fcf51bf44442254a3f62"
+  },
+  "enemies": [
+    {
+      "abc": 1,
+      "objects": [
+        {
+          "id": 398,
+          "name": "史莱姆"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 0,
+          "objects": [
+            398,
+            398,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 2,
+      "objects": [
+        {
+          "id": 399,
+          "name": "灯笼"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 1,
+          "objects": [
+            399,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 2,
+          "objects": [
+            399,
+            399,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 3,
+          "objects": [
+            399,
+            399,
+            399,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 10,
+          "objects": [
+            415,
+            399,
+            415,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 59,
+          "objects": [
+            399,
+            419,
+            419,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 62,
+          "objects": [
+            407,
+            399,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 81,
+          "objects": [
+            452,
+            452,
+            399,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 3,
+      "objects": [
+        {
+          "id": 400,
+          "name": "黑毛球"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 4,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 11,
+          "objects": [
+            400,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 12,
+          "objects": [
+            400,
+            400,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 13,
+          "objects": [
+            400,
+            423,
+            401,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 14,
+          "objects": [
+            400,
+            400,
+            400,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 4,
+      "objects": [
+        {
+          "id": 401,
+          "name": "烂香菇"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 13,
+          "objects": [
+            400,
+            423,
+            401,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 20,
+          "objects": [
+            401,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 213,
+          "objects": [
+            469,
+            401,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 216,
+          "objects": [
+            401,
+            401,
+            401,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 5,
+      "objects": [
+        {
+          "id": 402,
+          "name": "凤梨小妖"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 46,
+          "objects": [
+            402,
+            0,
+            402,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 217,
+          "objects": [
+            402,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 376,
+          "objects": [
+            402,
+            0,
+            470,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 379,
+          "objects": [
+            402,
+            402,
+            402,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 6,
+      "objects": [
+        {
+          "id": 403,
+          "name": "蜜蜂"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 1,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 4,
+          "objects": [
+            403,
+            403,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 5,
+          "objects": [
+            403,
+            404,
+            403,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 6,
+          "objects": [
+            403,
+            403,
+            403,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 7,
+          "objects": [
+            404,
+            403,
+            404,
+            403,
+            403
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 7,
+      "objects": [
+        {
+          "id": 404,
+          "name": "蛹"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 5,
+          "objects": [
+            403,
+            404,
+            403,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 7,
+          "objects": [
+            404,
+            403,
+            404,
+            403,
+            403
+          ]
+        },
+        {
+          "team": 51,
+          "objects": [
+            488,
+            404,
+            488,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 8,
+      "objects": [
+        {
+          "id": 405,
+          "name": "小鱼"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 244,
+          "objects": [
+            405,
+            405,
+            405,
+            405,
+            405
+          ]
+        },
+        {
+          "team": 245,
+          "objects": [
+            405,
+            431,
+            405,
+            405,
+            65535
+          ]
+        },
+        {
+          "team": 246,
+          "objects": [
+            405,
+            432,
+            405,
+            405,
+            65535
+          ]
+        },
+        {
+          "team": 250,
+          "objects": [
+            405,
+            429,
+            405,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 256,
+          "objects": [
+            405,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 9,
+      "objects": [
+        {
+          "id": 406,
+          "name": "血口虫"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 115,
+          "objects": [
+            406,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 116,
+          "objects": [
+            406,
+            406,
+            406,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 117,
+          "objects": [
+            406,
+            426,
+            406,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 118,
+          "objects": [
+            406,
+            537,
+            406,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 10,
+      "objects": [
+        {
+          "id": 407,
+          "name": "开膛鬼"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 6,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 61,
+          "objects": [
+            407,
+            419,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 62,
+          "objects": [
+            407,
+            399,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 65,
+          "objects": [
+            409,
+            407,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 66,
+          "objects": [
+            407,
+            409,
+            407,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 67,
+          "objects": [
+            407,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 11,
+      "objects": [
+        {
+          "id": 408,
+          "name": "半截僵尸"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 68,
+          "objects": [
+            408,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 12,
+      "objects": [
+        {
+          "id": 409,
+          "name": "菜刀婆婆"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 64,
+          "objects": [
+            0,
+            409,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 65,
+          "objects": [
+            409,
+            407,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 66,
+          "objects": [
+            407,
+            409,
+            407,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 13,
+      "objects": [
+        {
+          "id": 410,
+          "name": "小土鬼"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 95,
+          "objects": [
+            410,
+            410,
+            410,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 96,
+          "objects": [
+            410,
+            410,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 97,
+          "objects": [
+            410,
+            537,
+            410,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 98,
+          "objects": [
+            410,
+            410,
+            491,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 266,
+          "objects": [
+            410,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 14,
+      "objects": [
+        {
+          "id": 411,
+          "name": "跳蚤"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 139,
+          "objects": [
+            411,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 141,
+          "objects": [
+            411,
+            411,
+            411,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 15,
+      "objects": [
+        {
+          "id": 412,
+          "name": "小蜘蛛"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 140,
+          "objects": [
+            412,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 142,
+          "objects": [
+            412,
+            412,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 146,
+          "objects": [
+            412,
+            514,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 148,
+          "objects": [
+            412,
+            508,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 332,
+          "objects": [
+            498,
+            0,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 333,
+          "objects": [
+            536,
+            0,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 334,
+          "objects": [
+            412,
+            498,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 355,
+          "objects": [
+            412,
+            536,
+            412,
+            0,
+            514
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 16,
+      "objects": [
+        {
+          "id": 413,
+          "name": "石鬼头"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 202,
+          "objects": [
+            413,
+            413,
+            413,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 212,
+          "objects": [
+            413,
+            413,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 17,
+      "objects": [
+        {
+          "id": 414,
+          "name": "镰刀鼬"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 294,
+          "objects": [
+            414,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 18,
+      "objects": [
+        {
+          "id": 415,
+          "name": "酒瓮"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 8,
+          "objects": [
+            415,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 9,
+          "objects": [
+            415,
+            415,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 10,
+          "objects": [
+            415,
+            399,
+            415,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 19,
+      "objects": [
+        {
+          "id": 416,
+          "name": "芒刺鬼"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 187,
+          "objects": [
+            416,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 20,
+      "objects": [
+        {
+          "id": 417,
+          "name": "猪头人"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 183,
+          "objects": [
+            417,
+            434,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 185,
+          "objects": [
+            417,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 21,
+      "objects": [
+        {
+          "id": 418,
+          "name": "小雷公"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 4,
+      "catalogFrames": 6,
+      "teams": [
+        {
+          "team": 156,
+          "objects": [
+            418,
+            418,
+            418,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 160,
+          "objects": [
+            446,
+            418,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 186,
+          "objects": [
+            418,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 22,
+      "objects": [
+        {
+          "id": 419,
+          "name": "僵尸"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 58,
+          "objects": [
+            419,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 59,
+          "objects": [
+            399,
+            419,
+            419,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 60,
+          "objects": [
+            419,
+            419,
+            419,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 61,
+          "objects": [
+            407,
+            419,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 23,
+      "objects": [
+        {
+          "id": 420,
+          "name": "跳跳蛙"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 295,
+          "objects": [
+            0,
+            420,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 24,
+      "objects": [
+        {
+          "id": 421,
+          "name": "大手"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 174,
+          "objects": [
+            441,
+            0,
+            421,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 175,
+          "objects": [
+            0,
+            0,
+            421,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 25,
+      "objects": [
+        {
+          "id": 422,
+          "name": "怪老子"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 4,
+      "idleSpeed": 99,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 168,
+          "objects": [
+            428,
+            422,
+            428,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 169,
+          "objects": [
+            422,
+            428,
+            422,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 170,
+          "objects": [
+            422,
+            422,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 176,
+          "objects": [
+            422,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 26,
+      "objects": [
+        {
+          "id": 423,
+          "name": "树根"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 5,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 13,
+          "objects": [
+            400,
+            423,
+            401,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 228,
+          "objects": [
+            424,
+            518,
+            423,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 231,
+          "objects": [
+            423,
+            423,
+            423,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 232,
+          "objects": [
+            423,
+            423,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 233,
+          "objects": [
+            423,
+            518,
+            423,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 27,
+      "objects": [
+        {
+          "id": 424,
+          "name": "小独角"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 227,
+          "objects": [
+            424,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 228,
+          "objects": [
+            424,
+            518,
+            423,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 229,
+          "objects": [
+            424,
+            424,
+            424,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 230,
+          "objects": [
+            424,
+            424,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 28,
+      "objects": [
+        {
+          "id": 425,
+          "name": "青鬼"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 85,
+          "objects": [
+            425,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 88,
+          "objects": [
+            427,
+            425,
+            427,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 91,
+          "objects": [
+            425,
+            425,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 92,
+          "objects": [
+            425,
+            427,
+            439,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 29,
+      "objects": [
+        {
+          "id": 426,
+          "name": "蜥蜴"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 55,
+          "objects": [
+            488,
+            426,
+            487,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 56,
+          "objects": [
+            426,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 100,
+          "objects": [
+            426,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 101,
+          "objects": [
+            426,
+            537,
+            426,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 117,
+          "objects": [
+            406,
+            426,
+            406,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 30,
+      "objects": [
+        {
+          "id": 427,
+          "name": "红鬼"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 86,
+          "objects": [
+            427,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 87,
+          "objects": [
+            0,
+            445,
+            427,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 88,
+          "objects": [
+            427,
+            425,
+            427,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 92,
+          "objects": [
+            425,
+            427,
+            439,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 31,
+      "objects": [
+        {
+          "id": 428,
+          "name": "公背婆"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 168,
+          "objects": [
+            428,
+            422,
+            428,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 169,
+          "objects": [
+            422,
+            428,
+            422,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 171,
+          "objects": [
+            428,
+            428,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 172,
+          "objects": [
+            428,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 32,
+      "objects": [
+        {
+          "id": 429,
+          "name": "傻仔龟"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 6,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 249,
+          "objects": [
+            429,
+            430,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 250,
+          "objects": [
+            405,
+            429,
+            405,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 255,
+          "objects": [
+            429,
+            429,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 257,
+          "objects": [
+            429,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 33,
+      "objects": [
+        {
+          "id": 430,
+          "name": "短腿章鱼"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 7,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 249,
+          "objects": [
+            429,
+            430,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 254,
+          "objects": [
+            430,
+            430,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 258,
+          "objects": [
+            430,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 34,
+      "objects": [
+        {
+          "id": 431,
+          "name": "大蝌蚪"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 3,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 245,
+          "objects": [
+            405,
+            431,
+            405,
+            405,
+            65535
+          ]
+        },
+        {
+          "team": 248,
+          "objects": [
+            437,
+            431,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 251,
+          "objects": [
+            431,
+            431,
+            431,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 252,
+          "objects": [
+            431,
+            431,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 259,
+          "objects": [
+            431,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 35,
+      "objects": [
+        {
+          "id": 432,
+          "name": "蚌壳"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 6,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 246,
+          "objects": [
+            405,
+            432,
+            405,
+            405,
+            65535
+          ]
+        },
+        {
+          "team": 253,
+          "objects": [
+            432,
+            432,
+            432,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 260,
+          "objects": [
+            432,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 36,
+      "objects": [
+        {
+          "id": 433,
+          "name": "飞头"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 3,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 72,
+          "objects": [
+            433,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 73,
+          "objects": [
+            433,
+            433,
+            433,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 37,
+      "objects": [
+        {
+          "id": 434,
+          "name": "肥肥"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 3,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 183,
+          "objects": [
+            417,
+            434,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 184,
+          "objects": [
+            434,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 38,
+      "objects": [
+        {
+          "id": 435,
+          "name": "六脚蜘蛛"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 42,
+          "objects": [
+            435,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 39,
+      "objects": [
+        {
+          "id": 436,
+          "name": "伏地罗汉"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 82,
+          "objects": [
+            436,
+            436,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 83,
+          "objects": [
+            436,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 40,
+      "objects": [
+        {
+          "id": 437,
+          "name": "海螺女"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 7,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 247,
+          "objects": [
+            437,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 248,
+          "objects": [
+            437,
+            431,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 41,
+      "objects": [
+        {
+          "id": 438,
+          "name": "魔兽武士"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 285,
+          "objects": [
+            438,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 314,
+          "objects": [
+            438,
+            440,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 42,
+      "objects": [
+        {
+          "id": 439,
+          "name": "连体妖"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 4,
+      "catalogFrames": 6,
+      "teams": [
+        {
+          "team": 89,
+          "objects": [
+            439,
+            439,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 90,
+          "objects": [
+            439,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 92,
+          "objects": [
+            425,
+            427,
+            439,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 304,
+          "objects": [
+            439,
+            0,
+            445,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 43,
+      "objects": [
+        {
+          "id": 440,
+          "name": "刑天"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 4,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 165,
+          "objects": [
+            440,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 166,
+          "objects": [
+            440,
+            440,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 167,
+          "objects": [
+            469,
+            440,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 178,
+          "objects": [
+            535,
+            440,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 181,
+          "objects": [
+            452,
+            440,
+            455,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 314,
+          "objects": [
+            438,
+            440,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 44,
+      "objects": [
+        {
+          "id": 441,
+          "name": "扫把"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 3,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 7,
+      "teams": [
+        {
+          "team": 63,
+          "objects": [
+            441,
+            441,
+            441,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 173,
+          "objects": [
+            441,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 174,
+          "objects": [
+            441,
+            0,
+            421,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 45,
+      "objects": [],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": []
+    },
+    {
+      "abc": 46,
+      "objects": [
+        {
+          "id": 443,
+          "name": "罗汉腿"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 22,
+          "objects": [
+            454,
+            443,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 105,
+          "objects": [
+            477,
+            454,
+            443,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 106,
+          "objects": [
+            443,
+            443,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 47,
+      "objects": [
+        {
+          "id": 444,
+          "name": "醉罗汉"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 149,
+          "objects": [
+            444,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 157,
+          "objects": [
+            444,
+            444,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 48,
+      "objects": [
+        {
+          "id": 445,
+          "name": "血云雾"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 84,
+          "objects": [
+            0,
+            445,
+            0,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 87,
+          "objects": [
+            0,
+            445,
+            427,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 303,
+          "objects": [
+            445,
+            445,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 304,
+          "objects": [
+            439,
+            0,
+            445,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 49,
+      "objects": [
+        {
+          "id": 446,
+          "name": "哈将"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 7,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 150,
+          "objects": [
+            446,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 155,
+          "objects": [
+            446,
+            446,
+            446,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 160,
+          "objects": [
+            446,
+            418,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 50,
+      "objects": [
+        {
+          "id": 447,
+          "name": "金锤武士"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 151,
+          "objects": [
+            447,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 154,
+          "objects": [
+            448,
+            447,
+            449,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 159,
+          "objects": [
+            447,
+            447,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 162,
+          "objects": [
+            448,
+            447,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 51,
+      "objects": [
+        {
+          "id": 448,
+          "name": "巨斧武士"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 152,
+          "objects": [
+            448,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 154,
+          "objects": [
+            448,
+            447,
+            449,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 161,
+          "objects": [
+            448,
+            448,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 162,
+          "objects": [
+            448,
+            447,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 52,
+      "objects": [
+        {
+          "id": 449,
+          "name": "角力士"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 153,
+          "objects": [
+            449,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 154,
+          "objects": [
+            448,
+            447,
+            449,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 158,
+          "objects": [
+            449,
+            449,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 53,
+      "objects": [
+        {
+          "id": 450,
+          "name": "枪卒"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 108,
+          "objects": [
+            450,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 109,
+          "objects": [
+            450,
+            450,
+            450,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 112,
+          "objects": [
+            477,
+            450,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 54,
+      "objects": [
+        {
+          "id": 451,
+          "name": "红衣喇嘛"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 28,
+          "objects": [
+            451,
+            482,
+            453,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 55,
+      "objects": [
+        {
+          "id": 452,
+          "name": "白无常"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 78,
+          "objects": [
+            452,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 79,
+          "objects": [
+            452,
+            452,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 80,
+          "objects": [
+            452,
+            504,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 81,
+          "objects": [
+            452,
+            452,
+            399,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 181,
+          "objects": [
+            452,
+            440,
+            455,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 56,
+      "objects": [
+        {
+          "id": 453,
+          "name": "灰衣喇嘛"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 28,
+          "objects": [
+            451,
+            482,
+            453,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 57,
+      "objects": [
+        {
+          "id": 454,
+          "name": "刀手"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 22,
+          "objects": [
+            454,
+            443,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 33,
+          "objects": [
+            527,
+            454,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 103,
+          "objects": [
+            454,
+            454,
+            454,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 105,
+          "objects": [
+            477,
+            454,
+            443,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 111,
+          "objects": [
+            454,
+            481,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 58,
+      "objects": [
+        {
+          "id": 455,
+          "name": "铁叉牛头"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 179,
+          "objects": [
+            455,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 180,
+          "objects": [
+            455,
+            455,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 181,
+          "objects": [
+            452,
+            440,
+            455,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 182,
+          "objects": [
+            535,
+            455,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 59,
+      "objects": [
+        {
+          "id": 456,
+          "name": "猩猩"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 192,
+          "objects": [
+            456,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 194,
+          "objects": [
+            456,
+            456,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 196,
+          "objects": [
+            513,
+            456,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 60,
+      "objects": [
+        {
+          "id": 457,
+          "name": "双节棍苗"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 2,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 240,
+          "objects": [
+            457,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 261,
+          "objects": [
+            458,
+            457,
+            458,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 262,
+          "objects": [
+            457,
+            457,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 263,
+          "objects": [
+            457,
+            460,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 264,
+          "objects": [
+            549,
+            457,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 265,
+          "objects": [
+            457,
+            459,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 61,
+      "objects": [
+        {
+          "id": 458,
+          "name": "小苗女"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 235,
+          "objects": [
+            458,
+            458,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 238,
+          "objects": [
+            458,
+            485,
+            458,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 241,
+          "objects": [
+            458,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 261,
+          "objects": [
+            458,
+            457,
+            458,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 271,
+          "objects": [
+            458,
+            459,
+            458,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 62,
+      "objects": [
+        {
+          "id": 459,
+          "name": "小巫师"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 242,
+          "objects": [
+            459,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 265,
+          "objects": [
+            457,
+            459,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 269,
+          "objects": [
+            459,
+            459,
+            459,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 270,
+          "objects": [
+            459,
+            459,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 271,
+          "objects": [
+            458,
+            459,
+            458,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 272,
+          "objects": [
+            460,
+            459,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 63,
+      "objects": [
+        {
+          "id": 460,
+          "name": "长鞭苗女"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 236,
+          "objects": [
+            460,
+            460,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 237,
+          "objects": [
+            485,
+            460,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 239,
+          "objects": [
+            549,
+            460,
+            549,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 243,
+          "objects": [
+            460,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 263,
+          "objects": [
+            457,
+            460,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 272,
+          "objects": [
+            460,
+            459,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 64,
+      "objects": [
+        {
+          "id": 461,
+          "name": "蛟龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 274,
+          "objects": [
+            461,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 65,
+      "objects": [
+        {
+          "id": 462,
+          "name": "树妖"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 222,
+          "objects": [
+            462,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 66,
+      "objects": [
+        {
+          "id": 463,
+          "name": "麒麟"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 224,
+          "objects": [
+            463,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 67,
+      "objects": [
+        {
+          "id": 464,
+          "name": "凤凰"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 3,
+      "idleSpeed": 3,
+      "catalogFrames": 7,
+      "teams": [
+        {
+          "team": 203,
+          "objects": [
+            464,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 68,
+      "objects": [
+        {
+          "id": 465,
+          "name": "金蟾"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 36,
+          "objects": [
+            500,
+            465,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 324,
+          "objects": [
+            465,
+            0,
+            492,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 325,
+          "objects": [
+            465,
+            0,
+            490,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 326,
+          "objects": [
+            490,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 327,
+          "objects": [
+            492,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 337,
+          "objects": [
+            465,
+            0,
+            536,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 342,
+          "objects": [
+            518,
+            0,
+            465,
+            518,
+            65535
+          ]
+        },
+        {
+          "team": 343,
+          "objects": [
+            518,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 344,
+          "objects": [
+            538,
+            0,
+            465,
+            537,
+            65535
+          ]
+        },
+        {
+          "team": 345,
+          "objects": [
+            537,
+            0,
+            465,
+            537,
+            65535
+          ]
+        },
+        {
+          "team": 346,
+          "objects": [
+            538,
+            0,
+            465,
+            538,
+            65535
+          ]
+        },
+        {
+          "team": 347,
+          "objects": [
+            465,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 361,
+          "objects": [
+            465,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 362,
+          "objects": [
+            550,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 367,
+          "objects": [
+            490,
+            0,
+            465,
+            490,
+            65535
+          ]
+        },
+        {
+          "team": 368,
+          "objects": [
+            492,
+            0,
+            465,
+            492,
+            65535
+          ]
+        },
+        {
+          "team": 378,
+          "objects": [
+            465,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 69,
+      "objects": [
+        {
+          "id": 466,
+          "name": "牛鬼"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 287,
+          "objects": [
+            466,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 70,
+      "objects": [
+        {
+          "id": 467,
+          "name": "瘟神"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 1,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 286,
+          "objects": [
+            467,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 71,
+      "objects": [
+        {
+          "id": 468,
+          "name": "蝶精彩依"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 4,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 39,
+          "objects": [
+            468,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 72,
+      "objects": [
+        {
+          "id": 469,
+          "name": "狐狸精"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 44,
+          "objects": [
+            0,
+            469,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 167,
+          "objects": [
+            469,
+            440,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 213,
+          "objects": [
+            469,
+            401,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 214,
+          "objects": [
+            469,
+            508,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 215,
+          "objects": [
+            469,
+            469,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 377,
+          "objects": [
+            469,
+            0,
+            470,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 73,
+      "objects": [
+        {
+          "id": 470,
+          "name": "牡丹精"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 374,
+          "objects": [
+            514,
+            470,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 375,
+          "objects": [
+            514,
+            0,
+            470,
+            514,
+            65535
+          ]
+        },
+        {
+          "team": 376,
+          "objects": [
+            402,
+            0,
+            470,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 377,
+          "objects": [
+            469,
+            0,
+            470,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 74,
+      "objects": [
+        {
+          "id": 471,
+          "name": "玩蛇女"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 288,
+          "objects": [
+            471,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 75,
+      "objects": [
+        {
+          "id": 472,
+          "name": "僵尸王"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 8,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 26,
+          "objects": [
+            472,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 76,
+      "objects": [
+        {
+          "id": 473,
+          "name": "赤鬼王"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 27,
+          "objects": [
+            0,
+            473,
+            0,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 77,
+      "objects": [
+        {
+          "id": 474,
+          "name": "木灵道士"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 221,
+          "objects": [
+            0,
+            474,
+            0,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 78,
+      "objects": [
+        {
+          "id": 475,
+          "name": "剑护院"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 5,
+      "idleSpeed": 99,
+      "catalogFrames": 7,
+      "teams": [
+        {
+          "team": 104,
+          "objects": [
+            475,
+            476,
+            481,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 107,
+          "objects": [
+            475,
+            475,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 296,
+          "objects": [
+            475,
+            476,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 79,
+      "objects": [
+        {
+          "id": 476,
+          "name": "锤护院"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 2,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 23,
+          "objects": [
+            477,
+            476,
+            481,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 104,
+          "objects": [
+            475,
+            476,
+            481,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 110,
+          "objects": [
+            476,
+            481,
+            476,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 296,
+          "objects": [
+            475,
+            476,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 297,
+          "objects": [
+            476,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 80,
+      "objects": [
+        {
+          "id": 477,
+          "name": "小双钩"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 4,
+      "idleSpeed": 99,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 23,
+          "objects": [
+            477,
+            476,
+            481,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 105,
+          "objects": [
+            477,
+            454,
+            443,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 112,
+          "objects": [
+            477,
+            450,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 298,
+          "objects": [
+            477,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 81,
+      "objects": [
+        {
+          "id": 478,
+          "name": "女飞贼"
+        },
+        {
+          "id": 479,
+          "name": "女飞贼1"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 5,
+      "idleSpeed": 2,
+      "catalogFrames": 9,
+      "teams": [
+        {
+          "team": 29,
+          "objects": [
+            478,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 30,
+          "objects": [
+            526,
+            479,
+            526,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 82,
+      "objects": [
+        {
+          "id": 480,
+          "name": "林月如一"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 4,
+      "idleSpeed": 99,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 21,
+          "objects": [
+            480,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 83,
+      "objects": [
+        {
+          "id": 481,
+          "name": "暗器手"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 4,
+      "idleSpeed": 99,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 23,
+          "objects": [
+            477,
+            476,
+            481,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 104,
+          "objects": [
+            475,
+            476,
+            481,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 110,
+          "objects": [
+            476,
+            481,
+            476,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 111,
+          "objects": [
+            454,
+            481,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 299,
+          "objects": [
+            481,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 84,
+      "objects": [
+        {
+          "id": 482,
+          "name": "智杖和尚"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 6,
+      "idleSpeed": 99,
+      "catalogFrames": 8,
+      "teams": [
+        {
+          "team": 28,
+          "objects": [
+            451,
+            482,
+            453,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 85,
+      "objects": [
+        {
+          "id": 483,
+          "name": "林月如二"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 2,
+      "attackFrames": 4,
+      "idleSpeed": 2,
+      "catalogFrames": 10,
+      "teams": [
+        {
+          "team": 24,
+          "objects": [
+            483,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 86,
+      "objects": [
+        {
+          "id": 484,
+          "name": "食人兽"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 3,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 279,
+          "objects": [
+            484,
+            484,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 280,
+          "objects": [
+            484,
+            493,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 281,
+          "objects": [
+            484,
+            484,
+            484,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 87,
+      "objects": [
+        {
+          "id": 485,
+          "name": "胖苗"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 19,
+          "objects": [
+            495,
+            485,
+            495,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 102,
+          "objects": [
+            485,
+            485,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 114,
+          "objects": [
+            485,
+            527,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 237,
+          "objects": [
+            485,
+            460,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 238,
+          "objects": [
+            458,
+            485,
+            458,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 317,
+          "objects": [
+            548,
+            485,
+            548,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 319,
+          "objects": [
+            485,
+            549,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 88,
+      "objects": [
+        {
+          "id": 486,
+          "name": "半人蛇"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 45,
+          "objects": [
+            486,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 89,
+      "objects": [
+        {
+          "id": 487,
+          "name": "赤色小蛇"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 48,
+          "objects": [
+            487,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 49,
+          "objects": [
+            488,
+            487,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 53,
+          "objects": [
+            487,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 55,
+          "objects": [
+            488,
+            426,
+            487,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 234,
+          "objects": [
+            488,
+            487,
+            488,
+            488,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 90,
+      "objects": [
+        {
+          "id": 488,
+          "name": "绿色小蛇"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 49,
+          "objects": [
+            488,
+            487,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 51,
+          "objects": [
+            488,
+            404,
+            488,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 52,
+          "objects": [
+            534,
+            488,
+            534,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 54,
+          "objects": [
+            488,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 55,
+          "objects": [
+            488,
+            426,
+            487,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 124,
+          "objects": [
+            488,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 234,
+          "objects": [
+            488,
+            487,
+            488,
+            488,
+            65535
+          ]
+        },
+        {
+          "team": 301,
+          "objects": [
+            488,
+            488,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 302,
+          "objects": [
+            488,
+            488,
+            488,
+            488,
+            488
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 91,
+      "objects": [
+        {
+          "id": 489,
+          "name": "老虎"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 300,
+          "objects": [
+            489,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 92,
+      "objects": [
+        {
+          "id": 490,
+          "name": "五毒巨蝎"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 3,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 223,
+          "objects": [
+            501,
+            490,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 284,
+          "objects": [
+            490,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 321,
+          "objects": [
+            490,
+            0,
+            490,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 322,
+          "objects": [
+            492,
+            0,
+            490,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 323,
+          "objects": [
+            490,
+            0,
+            516,
+            0,
+            492
+          ]
+        },
+        {
+          "team": 325,
+          "objects": [
+            465,
+            0,
+            490,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 326,
+          "objects": [
+            490,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 328,
+          "objects": [
+            516,
+            490,
+            516,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 329,
+          "objects": [
+            517,
+            490,
+            517,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 338,
+          "objects": [
+            536,
+            0,
+            490,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 352,
+          "objects": [
+            516,
+            516,
+            516,
+            0,
+            490
+          ]
+        },
+        {
+          "team": 356,
+          "objects": [
+            516,
+            490,
+            516,
+            0,
+            516
+          ]
+        },
+        {
+          "team": 359,
+          "objects": [
+            490,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 365,
+          "objects": [
+            490,
+            0,
+            490,
+            490,
+            65535
+          ]
+        },
+        {
+          "team": 366,
+          "objects": [
+            490,
+            0,
+            490,
+            0,
+            492
+          ]
+        },
+        {
+          "team": 367,
+          "objects": [
+            490,
+            0,
+            465,
+            490,
+            65535
+          ]
+        },
+        {
+          "team": 369,
+          "objects": [
+            490,
+            0,
+            536,
+            492,
+            65535
+          ]
+        },
+        {
+          "team": 370,
+          "objects": [
+            490,
+            0,
+            492,
+            520,
+            65535
+          ]
+        },
+        {
+          "team": 371,
+          "objects": [
+            490,
+            0,
+            492,
+            550,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 93,
+      "objects": [
+        {
+          "id": 491,
+          "name": "五毒巨蛇"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 53,
+          "objects": [
+            487,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 54,
+          "objects": [
+            488,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 56,
+          "objects": [
+            426,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 98,
+          "objects": [
+            410,
+            410,
+            491,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 99,
+          "objects": [
+            537,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 119,
+          "objects": [
+            491,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 340,
+          "objects": [
+            491,
+            0,
+            520,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 341,
+          "objects": [
+            491,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 94,
+      "objects": [
+        {
+          "id": 492,
+          "name": "五毒蜈蚣"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 283,
+          "objects": [
+            492,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 320,
+          "objects": [
+            492,
+            0,
+            492,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 322,
+          "objects": [
+            492,
+            0,
+            490,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 323,
+          "objects": [
+            490,
+            0,
+            516,
+            0,
+            492
+          ]
+        },
+        {
+          "team": 324,
+          "objects": [
+            465,
+            0,
+            492,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 327,
+          "objects": [
+            492,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 339,
+          "objects": [
+            492,
+            0,
+            536,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 351,
+          "objects": [
+            492,
+            492,
+            492,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 360,
+          "objects": [
+            492,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 363,
+          "objects": [
+            517,
+            492,
+            517,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 364,
+          "objects": [
+            516,
+            492,
+            516,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 366,
+          "objects": [
+            490,
+            0,
+            490,
+            0,
+            492
+          ]
+        },
+        {
+          "team": 368,
+          "objects": [
+            492,
+            0,
+            465,
+            492,
+            65535
+          ]
+        },
+        {
+          "team": 369,
+          "objects": [
+            490,
+            0,
+            536,
+            492,
+            65535
+          ]
+        },
+        {
+          "team": 370,
+          "objects": [
+            490,
+            0,
+            492,
+            520,
+            65535
+          ]
+        },
+        {
+          "team": 371,
+          "objects": [
+            490,
+            0,
+            492,
+            550,
+            65535
+          ]
+        },
+        {
+          "team": 372,
+          "objects": [
+            536,
+            0,
+            536,
+            0,
+            492
+          ]
+        },
+        {
+          "team": 373,
+          "objects": [
+            492,
+            0,
+            550,
+            536,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 95,
+      "objects": [
+        {
+          "id": 493,
+          "name": "青兽人"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 278,
+          "objects": [
+            493,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 280,
+          "objects": [
+            484,
+            493,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 282,
+          "objects": [
+            493,
+            493,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 96,
+      "objects": [
+        {
+          "id": 494,
+          "name": "剑老头"
+        }
+      ],
+      "idleFrames": 3,
+      "magicFrames": 2,
+      "attackFrames": 1,
+      "idleSpeed": 3,
+      "catalogFrames": 6,
+      "teams": [
+        {
+          "team": 163,
+          "objects": [
+            494,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 97,
+      "objects": [
+        {
+          "id": 495,
+          "name": "苗人拳"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 18,
+          "objects": [
+            495,
+            495,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 19,
+          "objects": [
+            495,
+            485,
+            495,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 98,
+      "objects": [],
+      "idleFrames": 2,
+      "magicFrames": 11,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 15,
+      "teams": []
+    },
+    {
+      "abc": 99,
+      "objects": [
+        {
+          "id": 498,
+          "name": "黑蜘蛛精"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 43,
+          "objects": [
+            498,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 330,
+          "objects": [
+            498,
+            0,
+            514,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 332,
+          "objects": [
+            498,
+            0,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 334,
+          "objects": [
+            412,
+            498,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 335,
+          "objects": [
+            498,
+            0,
+            498,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 336,
+          "objects": [
+            498,
+            0,
+            536,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 353,
+          "objects": [
+            514,
+            498,
+            514,
+            514,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 100,
+      "objects": [
+        {
+          "id": 499,
+          "name": "绿叶小妖"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 7,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 11,
+      "teams": [
+        {
+          "team": 15,
+          "objects": [
+            499,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 16,
+          "objects": [
+            499,
+            499,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 17,
+          "objects": [
+            499,
+            530,
+            499,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 40,
+          "objects": [
+            499,
+            530,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 101,
+      "objects": [
+        {
+          "id": 500,
+          "name": "金蟾鬼母"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 3,
+      "idleSpeed": 99,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 36,
+          "objects": [
+            500,
+            465,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 127,
+          "objects": [
+            500,
+            538,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 128,
+          "objects": [
+            537,
+            500,
+            537,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 138,
+          "objects": [
+            500,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 102,
+      "objects": [
+        {
+          "id": 501,
+          "name": "盖罗娇1"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 3,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 223,
+          "objects": [
+            501,
+            490,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 103,
+      "objects": [
+        {
+          "id": 502,
+          "name": "蛇女灵儿"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 25,
+          "objects": [
+            502,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 104,
+      "objects": [
+        {
+          "id": 503,
+          "name": "鸟人"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 3,
+      "catalogFrames": 6,
+      "teams": [
+        {
+          "team": 190,
+          "objects": [
+            503,
+            503,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 191,
+          "objects": [
+            514,
+            503,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 197,
+          "objects": [
+            503,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 198,
+          "objects": [
+            515,
+            503,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 105,
+      "objects": [
+        {
+          "id": 504,
+          "name": "僵尸兵A"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 69,
+          "objects": [
+            504,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 74,
+          "objects": [
+            504,
+            505,
+            506,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 75,
+          "objects": [
+            504,
+            505,
+            504,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 80,
+          "objects": [
+            452,
+            504,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 106,
+      "objects": [
+        {
+          "id": 505,
+          "name": "僵尸兵B"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 70,
+          "objects": [
+            505,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 74,
+          "objects": [
+            504,
+            505,
+            506,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 75,
+          "objects": [
+            504,
+            505,
+            504,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 76,
+          "objects": [
+            505,
+            505,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 107,
+      "objects": [
+        {
+          "id": 506,
+          "name": "僵尸兵C"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 2,
+      "attackFrames": 4,
+      "idleSpeed": 99,
+      "catalogFrames": 7,
+      "teams": [
+        {
+          "team": 71,
+          "objects": [
+            506,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 74,
+          "objects": [
+            504,
+            505,
+            506,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 77,
+          "objects": [
+            506,
+            506,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 108,
+      "objects": [
+        {
+          "id": 507,
+          "name": "半人树妖"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 204,
+          "objects": [
+            507,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 207,
+          "objects": [
+            508,
+            507,
+            509,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 211,
+          "objects": [
+            507,
+            509,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 109,
+      "objects": [
+        {
+          "id": 508,
+          "name": "小树妖"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 143,
+          "objects": [
+            508,
+            508,
+            508,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 147,
+          "objects": [
+            508,
+            514,
+            508,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 148,
+          "objects": [
+            412,
+            508,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 205,
+          "objects": [
+            508,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 207,
+          "objects": [
+            508,
+            507,
+            509,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 208,
+          "objects": [
+            509,
+            508,
+            509,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 214,
+          "objects": [
+            469,
+            508,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 110,
+      "objects": [
+        {
+          "id": 509,
+          "name": "尖头树妖"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 206,
+          "objects": [
+            509,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 207,
+          "objects": [
+            508,
+            507,
+            509,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 208,
+          "objects": [
+            509,
+            508,
+            509,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 209,
+          "objects": [
+            537,
+            509,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 210,
+          "objects": [
+            509,
+            537,
+            509,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 211,
+          "objects": [
+            507,
+            509,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 111,
+      "objects": [
+        {
+          "id": 510,
+          "name": "尖嘴魔兵"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 275,
+          "objects": [
+            510,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 276,
+          "objects": [
+            510,
+            511,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 112,
+      "objects": [
+        {
+          "id": 511,
+          "name": "铁棍魔兵"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 276,
+          "objects": [
+            510,
+            511,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 277,
+          "objects": [
+            511,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 113,
+      "objects": [
+        {
+          "id": 512,
+          "name": "黑衣道众"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 8,
+      "attackFrames": 1,
+      "idleSpeed": 88,
+      "catalogFrames": 10,
+      "teams": [
+        {
+          "team": 218,
+          "objects": [
+            512,
+            512,
+            512,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 219,
+          "objects": [
+            512,
+            512,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 220,
+          "objects": [
+            512,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 114,
+      "objects": [
+        {
+          "id": 513,
+          "name": "狒狒"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 3,
+      "idleSpeed": 4,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 193,
+          "objects": [
+            513,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 195,
+          "objects": [
+            513,
+            513,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 196,
+          "objects": [
+            513,
+            456,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 115,
+      "objects": [
+        {
+          "id": 514,
+          "name": "五彩蜘蛛"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 9,
+      "attackFrames": 5,
+      "idleSpeed": 4,
+      "catalogFrames": 16,
+      "teams": [
+        {
+          "team": 144,
+          "objects": [
+            514,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 145,
+          "objects": [
+            514,
+            514,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 146,
+          "objects": [
+            412,
+            514,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 147,
+          "objects": [
+            508,
+            514,
+            508,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 191,
+          "objects": [
+            514,
+            503,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 200,
+          "objects": [
+            515,
+            514,
+            515,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 330,
+          "objects": [
+            498,
+            0,
+            514,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 331,
+          "objects": [
+            536,
+            0,
+            514,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 353,
+          "objects": [
+            514,
+            498,
+            514,
+            514,
+            65535
+          ]
+        },
+        {
+          "team": 354,
+          "objects": [
+            514,
+            536,
+            514,
+            514,
+            65535
+          ]
+        },
+        {
+          "team": 355,
+          "objects": [
+            412,
+            536,
+            412,
+            0,
+            514
+          ]
+        },
+        {
+          "team": 374,
+          "objects": [
+            514,
+            470,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 375,
+          "objects": [
+            514,
+            0,
+            470,
+            514,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 116,
+      "objects": [
+        {
+          "id": 515,
+          "name": "紫凤鸟"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 3,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 198,
+          "objects": [
+            515,
+            503,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 199,
+          "objects": [
+            515,
+            515,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 200,
+          "objects": [
+            515,
+            514,
+            515,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 201,
+          "objects": [
+            515,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 117,
+      "objects": [
+        {
+          "id": 516,
+          "name": "小毒蝎"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 5,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 131,
+          "objects": [
+            516,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 133,
+          "objects": [
+            516,
+            516,
+            516,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 134,
+          "objects": [
+            516,
+            516,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 137,
+          "objects": [
+            517,
+            516,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 323,
+          "objects": [
+            490,
+            0,
+            516,
+            0,
+            492
+          ]
+        },
+        {
+          "team": 328,
+          "objects": [
+            516,
+            490,
+            516,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 352,
+          "objects": [
+            516,
+            516,
+            516,
+            0,
+            490
+          ]
+        },
+        {
+          "team": 356,
+          "objects": [
+            516,
+            490,
+            516,
+            0,
+            516
+          ]
+        },
+        {
+          "team": 364,
+          "objects": [
+            516,
+            492,
+            516,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 118,
+      "objects": [
+        {
+          "id": 517,
+          "name": "赤蜈蚣"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 2,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 132,
+          "objects": [
+            517,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 135,
+          "objects": [
+            517,
+            517,
+            517,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 136,
+          "objects": [
+            517,
+            517,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 137,
+          "objects": [
+            517,
+            516,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 329,
+          "objects": [
+            517,
+            490,
+            517,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 363,
+          "objects": [
+            517,
+            492,
+            517,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 119,
+      "objects": [
+        {
+          "id": 496,
+          "name": "石长老"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 6,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 9,
+      "teams": [
+        {
+          "team": 34,
+          "objects": [
+            527,
+            496,
+            527,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 37,
+          "objects": [
+            496,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 120,
+      "objects": [
+        {
+          "id": 518,
+          "name": "食火蟾"
+        }
+      ],
+      "idleFrames": 5,
+      "magicFrames": 3,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 9,
+      "teams": [
+        {
+          "team": 122,
+          "objects": [
+            518,
+            537,
+            538,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 125,
+          "objects": [
+            518,
+            518,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 129,
+          "objects": [
+            518,
+            537,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 130,
+          "objects": [
+            518,
+            538,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 228,
+          "objects": [
+            424,
+            518,
+            423,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 233,
+          "objects": [
+            423,
+            518,
+            423,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 342,
+          "objects": [
+            518,
+            0,
+            465,
+            518,
+            65535
+          ]
+        },
+        {
+          "team": 343,
+          "objects": [
+            518,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 121,
+      "objects": [
+        {
+          "id": 519,
+          "name": "明王"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 2,
+      "attackFrames": 1,
+      "idleSpeed": 10,
+      "catalogFrames": 5,
+      "teams": [
+        {
+          "team": 188,
+          "objects": [
+            0,
+            519,
+            0,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 122,
+      "objects": [
+        {
+          "id": 520,
+          "name": "九头蛇"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 4,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 57,
+          "objects": [
+            520,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 340,
+          "objects": [
+            491,
+            0,
+            520,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 349,
+          "objects": [
+            520,
+            0,
+            520,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 357,
+          "objects": [
+            520,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 370,
+          "objects": [
+            490,
+            0,
+            492,
+            520,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 123,
+      "objects": [
+        {
+          "id": 521,
+          "name": "雷龙"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 5,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 226,
+          "objects": [
+            521,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 124,
+      "objects": [
+        {
+          "id": 522,
+          "name": "黑巫师"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 6,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 267,
+          "objects": [
+            0,
+            522,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "team": 290,
+          "objects": [
+            522,
+            0,
+            0,
+            0,
+            522
+          ]
+        },
+        {
+          "team": 291,
+          "objects": [
+            522,
+            528,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 125,
+      "objects": [
+        {
+          "id": 523,
+          "name": "黑苗祭司"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 268,
+          "objects": [
+            0,
+            0,
+            523,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 126,
+      "objects": [
+        {
+          "id": 524,
+          "name": "智修大师"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 8,
+      "idleSpeed": 99,
+      "catalogFrames": 9,
+      "teams": [
+        {
+          "team": 35,
+          "objects": [
+            0,
+            524,
+            0,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 127,
+      "objects": [
+        {
+          "id": 525,
+          "name": "林天南"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 3,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 7,
+      "teams": [
+        {
+          "team": 38,
+          "objects": [
+            525,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 128,
+      "objects": [
+        {
+          "id": 526,
+          "name": "黑衣女贼"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 30,
+          "objects": [
+            526,
+            479,
+            526,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 31,
+          "objects": [
+            526,
+            526,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 32,
+          "objects": [
+            526,
+            526,
+            526,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 129,
+      "objects": [
+        {
+          "id": 527,
+          "name": "苗枪卒"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 33,
+          "objects": [
+            527,
+            454,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 34,
+          "objects": [
+            527,
+            496,
+            527,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 113,
+          "objects": [
+            527,
+            527,
+            527,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 114,
+          "objects": [
+            485,
+            527,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 130,
+      "objects": [
+        {
+          "id": 528,
+          "name": "巫王侍卫"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 6,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 8,
+      "teams": [
+        {
+          "team": 289,
+          "objects": [
+            528,
+            528,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 291,
+          "objects": [
+            522,
+            528,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 292,
+          "objects": [
+            528,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 131,
+      "objects": [
+        {
+          "id": 529,
+          "name": "天鬼皇"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 2,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 293,
+          "objects": [
+            529,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 132,
+      "objects": [
+        {
+          "id": 530,
+          "name": "绿叶妖精"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 12,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 16,
+      "teams": [
+        {
+          "team": 17,
+          "objects": [
+            499,
+            530,
+            499,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 40,
+          "objects": [
+            499,
+            530,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 41,
+          "objects": [
+            530,
+            530,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 133,
+      "objects": [
+        {
+          "id": 531,
+          "name": "火蛟龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 225,
+          "objects": [
+            531,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 134,
+      "objects": [
+        {
+          "id": 532,
+          "name": "土蛟龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 164,
+          "objects": [
+            532,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 135,
+      "objects": [
+        {
+          "id": 533,
+          "name": "黑凤凰"
+        }
+      ],
+      "idleFrames": 4,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 3,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 189,
+          "objects": [
+            533,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 136,
+      "objects": [
+        {
+          "id": 534,
+          "name": "红史莱姆"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 2,
+      "idleSpeed": 5,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 47,
+          "objects": [
+            534,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 50,
+          "objects": [
+            534,
+            534,
+            534,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 52,
+          "objects": [
+            534,
+            488,
+            534,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 123,
+          "objects": [
+            534,
+            534,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 137,
+      "objects": [
+        {
+          "id": 535,
+          "name": "紫兽人"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 4,
+      "teams": [
+        {
+          "team": 177,
+          "objects": [
+            535,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 178,
+          "objects": [
+            535,
+            440,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 182,
+          "objects": [
+            535,
+            455,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 138,
+      "objects": [
+        {
+          "id": 536,
+          "name": "土蜘蛛"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 5,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 273,
+          "objects": [
+            536,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 331,
+          "objects": [
+            536,
+            0,
+            514,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 333,
+          "objects": [
+            536,
+            0,
+            412,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 336,
+          "objects": [
+            498,
+            0,
+            536,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 337,
+          "objects": [
+            465,
+            0,
+            536,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 338,
+          "objects": [
+            536,
+            0,
+            490,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 339,
+          "objects": [
+            492,
+            0,
+            536,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 354,
+          "objects": [
+            514,
+            536,
+            514,
+            514,
+            65535
+          ]
+        },
+        {
+          "team": 355,
+          "objects": [
+            412,
+            536,
+            412,
+            0,
+            514
+          ]
+        },
+        {
+          "team": 358,
+          "objects": [
+            536,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 369,
+          "objects": [
+            490,
+            0,
+            536,
+            492,
+            65535
+          ]
+        },
+        {
+          "team": 372,
+          "objects": [
+            536,
+            0,
+            536,
+            0,
+            492
+          ]
+        },
+        {
+          "team": 373,
+          "objects": [
+            492,
+            0,
+            550,
+            536,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 139,
+      "objects": [
+        {
+          "id": 537,
+          "name": "绿食火蟾"
+        }
+      ],
+      "idleFrames": 5,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 6,
+      "teams": [
+        {
+          "team": 93,
+          "objects": [
+            537,
+            537,
+            537,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 94,
+          "objects": [
+            537,
+            537,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 97,
+          "objects": [
+            410,
+            537,
+            410,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 99,
+          "objects": [
+            537,
+            491,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 101,
+          "objects": [
+            426,
+            537,
+            426,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 118,
+          "objects": [
+            406,
+            537,
+            406,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 120,
+          "objects": [
+            537,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 122,
+          "objects": [
+            518,
+            537,
+            538,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 128,
+          "objects": [
+            537,
+            500,
+            537,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 129,
+          "objects": [
+            518,
+            537,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 209,
+          "objects": [
+            537,
+            509,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 210,
+          "objects": [
+            509,
+            537,
+            509,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 344,
+          "objects": [
+            538,
+            0,
+            465,
+            537,
+            65535
+          ]
+        },
+        {
+          "team": 345,
+          "objects": [
+            537,
+            0,
+            465,
+            537,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 140,
+      "objects": [
+        {
+          "id": 538,
+          "name": "蓝食火蟾"
+        }
+      ],
+      "idleFrames": 5,
+      "magicFrames": 3,
+      "attackFrames": 1,
+      "idleSpeed": 4,
+      "catalogFrames": 9,
+      "teams": [
+        {
+          "team": 121,
+          "objects": [
+            538,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 122,
+          "objects": [
+            518,
+            537,
+            538,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 126,
+          "objects": [
+            538,
+            538,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 127,
+          "objects": [
+            500,
+            538,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 130,
+          "objects": [
+            518,
+            538,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 344,
+          "objects": [
+            538,
+            0,
+            465,
+            537,
+            65535
+          ]
+        },
+        {
+          "team": 346,
+          "objects": [
+            538,
+            0,
+            465,
+            538,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 141,
+      "objects": [
+        {
+          "id": 539,
+          "name": "毒神龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 305,
+          "objects": [
+            539,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 142,
+      "objects": [
+        {
+          "id": 540,
+          "name": "金神龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 306,
+          "objects": [
+            540,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 143,
+      "objects": [
+        {
+          "id": 541,
+          "name": "土神龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 307,
+          "objects": [
+            541,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 144,
+      "objects": [
+        {
+          "id": 542,
+          "name": "火神龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 308,
+          "objects": [
+            542,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 145,
+      "objects": [
+        {
+          "id": 543,
+          "name": "冰神龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 309,
+          "objects": [
+            543,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 146,
+      "objects": [
+        {
+          "id": 544,
+          "name": "风神龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 310,
+          "objects": [
+            544,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 147,
+      "objects": [
+        {
+          "id": 545,
+          "name": "雷神龙"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 99,
+      "catalogFrames": 1,
+      "teams": [
+        {
+          "team": 311,
+          "objects": [
+            545,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 148,
+      "objects": [
+        {
+          "id": 497,
+          "name": "石长老1"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 6,
+      "attackFrames": 2,
+      "idleSpeed": 99,
+      "catalogFrames": 9,
+      "teams": [
+        {
+          "team": 312,
+          "objects": [
+            497,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 149,
+      "objects": [
+        {
+          "id": 546,
+          "name": "拜月教主"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 5,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 7,
+      "teams": [
+        {
+          "team": 313,
+          "objects": [
+            0,
+            546,
+            0,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 150,
+      "objects": [
+        {
+          "id": 547,
+          "name": "八头蛇"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 0,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 315,
+          "objects": [
+            547,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 151,
+      "objects": [
+        {
+          "id": 548,
+          "name": "苗人拳1"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 316,
+          "objects": [
+            548,
+            548,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 317,
+          "objects": [
+            548,
+            485,
+            548,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 152,
+      "objects": [
+        {
+          "id": 549,
+          "name": "苗枪卒1"
+        }
+      ],
+      "idleFrames": 1,
+      "magicFrames": 1,
+      "attackFrames": 1,
+      "idleSpeed": 99,
+      "catalogFrames": 3,
+      "teams": [
+        {
+          "team": 239,
+          "objects": [
+            549,
+            460,
+            549,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 264,
+          "objects": [
+            549,
+            457,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 318,
+          "objects": [
+            549,
+            549,
+            549,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 319,
+          "objects": [
+            485,
+            549,
+            65535,
+            65535,
+            65535
+          ]
+        }
+      ]
+    },
+    {
+      "abc": 153,
+      "objects": [
+        {
+          "id": 550,
+          "name": "紫九头蛇"
+        }
+      ],
+      "idleFrames": 2,
+      "magicFrames": 0,
+      "attackFrames": 0,
+      "idleSpeed": 4,
+      "catalogFrames": 2,
+      "teams": [
+        {
+          "team": 341,
+          "objects": [
+            491,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 348,
+          "objects": [
+            550,
+            65535,
+            65535,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 350,
+          "objects": [
+            550,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 357,
+          "objects": [
+            520,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 358,
+          "objects": [
+            536,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 359,
+          "objects": [
+            490,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 360,
+          "objects": [
+            492,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 361,
+          "objects": [
+            465,
+            0,
+            550,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 362,
+          "objects": [
+            550,
+            0,
+            465,
+            65535,
+            65535
+          ]
+        },
+        {
+          "team": 371,
+          "objects": [
+            490,
+            0,
+            492,
+            550,
+            65535
+          ]
+        },
+        {
+          "team": 373,
+          "objects": [
+            492,
+            0,
+            550,
+            536,
+            65535
+          ]
+        }
+      ]
+    }
+  ]
+}

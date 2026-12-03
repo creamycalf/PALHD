@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "assets": {
+    "abc:79:0": {
+      "image": "enemy-battle/candidates-next/abc-0079-v1.png",
+      "sourceRect": [
+        116,
+        132,
+        377,
+        455
+      ],
+      "logicalSize": [
+        115,
+        101
+      ],
+      "spriteBounds": [
+        24,
+        0,
+        91,
+        101
+      ],
+      "anchor": [
+        57,
+        101
+      ],
+      "review": "pending-in-engine"
+    },
+    "abc:79:1": {
+      "image": "enemy-battle/candidates-next/abc-0079-v1.png",
+      "sourceRect": [
+        553,
+        250,
+        479,
+        337
+      ],
+      "logicalSize": [
+        115,
+        101
+      ],
+      "spriteBounds": [
+        0,
+        26,
+        115,
+        75
+      ],
+      "anchor": [
+        57,
+        101
+      ],
+      "review": "pending-in-engine"
+    },
+    "abc:79:2": {
+      "image": "enemy-battle/candidates-next/abc-0079-v1.png",
+      "sourceRect": [
+        1134,
+        258,
+        461,
+        297
+      ],
+      "logicalSize": [
+        115,
+        101
+      ],
+      "spriteBounds": [
+        5,
+        28,
+        108,
+        65
+      ],
+      "anchor": [
+        57,
+        101
+      ],
+      "review": "pending-in-engine"
+    },
+    "abc:79:3": {
+      "image": "enemy-battle/candidates-next/abc-0079-v1.png",
+      "sourceRect": [
+        1676,
+        258,
+        461,
+        296
+      ],
+      "logicalSize": [
+        115,
+        101
+      ],
+      "spriteBounds": [
+        12,
+        28,
+        101,
+        65
+      ],
+      "anchor": [
+        57,
+        101
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "enemy-battle/candidates-next/abc-0079-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "becd57e80b20fef6c67b1431c4031dd153b44fc273e6ab56ee51f81979f93984",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "abc/0079.png",
+      "sourceChunkSHA256": "eee3182e15a909c5be7aa807309ec767bc6412d3d500cd4ca1155a13fbe7d0e5",
+      "alphaCoverage": 0.10318735183093719,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 4,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: stylized-concept. Create a faithful HD reconstruction of the attached original PAL98 ABC79 锤护院 battle sprite atlas. Reference is authoritative for identity, four separate exact poses, weapon, direction, proportions and colors. Four complete poses arranged left to right in four equal-width cells on true transparent RGBA, generously separated, no text/grid/background. Same adult Chinese estate guard in all four: short black hair/topknot with small gold tie, stern adult face, dark olive-brown vest with gold V-neck piping and gold belt, pale gray long sleeves and baggy trousers, dark boots. Athletic ordinary adult proportions, no oversized head, no armor redesign. Weapon is the original slender straight silver metal-handled mace with a SMALL round metal head, not a giant fantasy hammer. Oblique battle camera exactly matching reference, facing diagonally down-right. Pose0 wide low stance, right arm extended upward-left holding handle with tip pointing upper-right, left palm outward at right. Pose1 same stance but mace tip rotated down-left below raised hand. Pose2 low rightward lunge, front leg right, rear leg stretched left, striking hand extended across chest to right; mace diagonal downward-right and a thin curved silver sweep trail around its tip, left palm raised behind head. Pose3 same finishing lunge with long diagonal downward-right mace and small head at far right, WITHOUT the curved trail. Preserve distinct 0/1 wrist angles and 2/3 motion trail difference, head orientation, feet and silhouette. Retain subtle semitransparent olive ground shadows extending to right, no floor. Refined hand-painted Chinese wuxia game art with crisp edges, detailed cloth and restrained shading. Keep whole weapon tips and all feet inside each cell with ample transparent margins; no pose may intrude into another cell. Output wide landscape sheet.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

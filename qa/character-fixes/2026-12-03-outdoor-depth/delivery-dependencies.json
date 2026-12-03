@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-03",
+  "entry": "app/experiments/yuhang-outdoor-depth/index.html",
+  "urlPath": "/app/experiments/yuhang-outdoor-depth/index.html",
+  "scope": "Exact mandatory files for current runtime including all HDAssets.load startup packs/warm textures; no QA assets requested at runtime",
+  "requiresHTTPRoot": "PAL/package root, absolute /app/ and /resources/ URLs; file:// unsupported",
+  "requiresInternet": false,
+  "requiresWebGL": true,
+  "rendererRequirements": [
+    "WebGL1",
+    "Canvas2D",
+    "createImageBitmap",
+    "ResizeObserver",
+    "ES modules",
+    "fetch"
+  ],
+  "files": [
+    {
+      "path": "app/experiments/yuhang-outdoor-depth/config.mjs",
+      "reason": "scene geometry configuration",
+      "exists": true,
+      "bytes": 1893,
+      "sha256": "d868d52fcc29a89f4b470ed8698bb728d0e5abdf8e93aa3317b6b94f6dddcf61"
+    },
+    {
+      "path": "app/experiments/yuhang-outdoor-depth/index.html",
+      "reason": "entry HTML",
+      "exists": true,
+      "bytes": 3384,
+      "sha256": "228527d3d150b28c20093c1d2b02892e722af027a85a9eb8dfd2fe58511910af"
+    },
+    {
+      "path": "app/experiments/yuhang-outdoor-depth/outdoor.mjs",
+      "reason": "WebGL runtime",
+      "exists": true,
+      "bytes": 12337,
+      "sha256": "434341f41f8af4cc34f8bc2505ff51e43ed8b340c0d1747a8b394ccac375c434"
+    },
+    {
+      "path": "app/hd-assets.mjs",
+      "reason": "shared actor image loader",
+      "exists": true,
+      "bytes": 10282,
+      "sha256": "3adbc033765a32acd9c9e97a54f3288d90d32f03918bc1d67bbba773b7e1aff3"
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/manifest.json",
+      "reason": "HDAssets.load pack registry",
+      "exists": true,
+      "bytes": 3247297,
+      "sha256": "ea155ee44a03d025348c9f8bdecb6435c1c47bb56c92a08253370180bd657e44"
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/yuhang2/aunt628-q-v2.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:628",
+      "exists": true,
+      "bytes": 572757,
+      "sha256": "c4dd98f72845b66031d0bcd08be75480c0bcfd1fe609d63b3a152a18da192ca4"
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/yuhang2/heroes-left-facing-v1.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:2",
+      "exists": true,
+      "bytes": 1946274,
+      "sha256": "5ada4d1d172ebf173cf6725887a1bf802df10fe570576f0b9de30ca6d5b28079"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-a.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:193",
+      "exists": true,
+      "bytes": 494284,
+      "sha256": "f9f7cd61578ea1d06c09df65d2dc1bf31393d214c495cd35d513ca45a90fc224"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-b.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:193",
+      "exists": true,
+      "bytes": 589986,
+      "sha256": "f59efb441afc922248c20476a57b910ecbf81ca8efe2f0c7a3b634b7a647319e"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-c.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:193",
+      "exists": true,
+      "bytes": 600101,
+      "sha256": "f05f18a7e73b2f29e2de1fe6cf4d5108294e5f3af23bcb30a1eb7b39bf3043e9"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-continuity-v1.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:193",
+      "exists": true,
+      "bytes": 995881,
+      "sha256": "d2ef3a6d9700db74388739d3a4d45c3afd9652f82fb5523d7d06205bce7c08f3"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-627-continuity-v1.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:627",
+      "exists": true,
+      "bytes": 920362,
+      "sha256": "684f60101f1ef4c2657202d428e72f312944fcb50db61e42df413f34739eb8d3"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-wake-candidate/mgo-193-2-9-v1.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:193",
+      "exists": true,
+      "bytes": 969458,
+      "sha256": "e9866c1346298626d34c52cdd887fabdd41cdaa10e424238954f7d95b8fd8a74"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1/xiaoyao-sleep-v4.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:193",
+      "exists": true,
+      "bytes": 1357051,
+      "sha256": "8b467447d46b0de2f58e745e08f3a623acee4be91e90bc1ff02f7a9ba0493f1b"
+    },
+    {
+      "path": "resources/pal98-hd/actors/xiaoyao-walk-compact-v2.png",
+      "reason": "actor draw or shared-loader startup warm chunk mgo:2",
+      "exists": true,
+      "bytes": 1191805,
+      "sha256": "4851053dfc3cdc4439f32ca8e7338281d164350b10bfb086ddc3919cac0543c6"
+    },
+    {
+      "path": "resources/pal98-hd/battle-party/manifest.json",
+      "reason": "HDAssets.load pack registry",
+      "exists": true,
+      "bytes": 199490,
+      "sha256": "11d96620025a1ca2278684cfc1dad6e33c9ca1c9d698b8e080eadd526bb2d52f"
+    },
+    {
+      "path": "resources/pal98-hd/battle/manifest.json",
+      "reason": "HDAssets.load pack registry",
+      "exists": true,
+      "bytes": 454900,
+      "sha256": "4907dff59dc2911608b92fb808103088c936cd04be003629136c6dfcc597504b"
+    },
+    {
+      "path": "resources/pal98-hd/enemy-battle/manifest.json",
+      "reason": "HDAssets.load pack registry",
+      "exists": true,
+      "bytes": 504965,
+      "sha256": "bdc0533d240e52f1a844e28c1c0e3dc8b374a2f993c4365bd4965123158f3ff2"
+    },
+    {
+      "path": "resources/pal98-hd/items/manifest.json",
+      "reason": "HDAssets.load pack registry",
+      "exists": true,
+      "bytes": 469532,
+      "sha256": "b2c47fda324fa30fb55c214e958496dde4faf632c8c4d37a686cacd9d5bc7b49"
+    },
+    {
+      "path": "resources/pal98-hd/manifest.json",
+      "reason": "HD base registry",
+      "exists": true,
+      "bytes": 683282,
+      "sha256": "681d27969a5438dcf47e066803e4488fe514beb26b600e78006f6c5664f9d5e8"
+    },
+    {
+      "path": "resources/pal98-hd/portraits/manifest.json",
+      "reason": "HDAssets.load pack registry",
+      "exists": true,
+      "bytes": 207696,
+      "sha256": "0342ff4a6527160c3245e5825fd7a3f38bff42b90f46ab059dcb4873a085b398"
+    },
+    {
+      "path": "resources/pal98-hd/portraits/rgm-0055-v1.png",
+      "reason": "actor draw or shared-loader startup warm chunk rgm:55",
+      "exists": true,
+      "bytes": 1932724,
+      "sha256": "86d5fbec5f1c319b8a6655b1971e191cc15dc6d1f53a2e9c1a58eaf364516a09"
+    },
+    {
+      "path": "resources/pal98-hd/portraits/xiaoyao-01-v1.png",
+      "reason": "actor draw or shared-loader startup warm chunk rgm:1",
+      "exists": true,
+      "bytes": 1878348,
+      "sha256": "6004fa943a481c167c868eb534ba5d72a4ed088e2a308be4c657a63e375458cb"
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-shilipo-se-v4.png",
+      "reason": "scene texture",
+      "exists": true,
+      "bytes": 3264306,
+      "sha256": "5a8bd77516d22966b2393915644f6a15c3c28b4d983a56cf4add5d9a35785764"
+    },
+    {
+      "path": "resources/pal98-hd/scenes/scene1-yuhang-inn-door-v3.png",
+      "reason": "scene texture",
+      "exists": true,
+      "bytes": 3076309,
+      "sha256": "127b8bb9bde6610591cc4ebd503390697b09f36bd3420378a1133be1c8c6cc5b"
+    },
+    {
+      "path": "resources/pal98-reference/map-1-collision.json",
+      "reason": "original MAP collision grid; required outside ordinary runtime_files",
+      "exists": true,
+      "bytes": 49664,
+      "sha256": "e140b6d8031c809af035225b4e9f6980df166e2216f68fb8fe16eedc10dd58ad"
+    },
+    {
+      "path": "resources/pal98-reference/map-4-collision.json",
+      "reason": "original MAP collision grid; required outside ordinary runtime_files",
+      "exists": true,
+      "bytes": 49664,
+      "sha256": "775ac05966db49dfa5e96a1d6a742b9f6e40867bb1bdce5ad04001b6f6844299"
+    }
+  ],
+  "optionalFiles": [
+    "app/experiments/yuhang-outdoor-depth/README.md"
+  ],
+  "totalBytes": 25684032,
+  "runtimeQAResources": [],
+  "packagingNote": "Formal runtime_files may omit resources/pal98-reference. Include the two listed collision JSON explicitly and the complete list below. QA screenshots, prompts and check scripts are evidence only, not runtime dependencies. Shared loader also warms unrelated story actors/portraits by design; all warm textures are listed for zero missing requests.",
+  "deliveryVerification": "qa/character-fixes/2026-12-03-outdoor-depth/delivery-check.json"
+}

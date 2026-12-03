@@ -1,0 +1,28 @@
+{
+  "id": 64,
+  "processingVersion": 2,
+  "sourceSha256": "e3cd49429179396e25c417cdbd9b7f30df0c2090a67978ea4aa8898839b2a4a8",
+  "original": "original-sfx/064.wav",
+  "file": "sfx/064.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 92880,
+  "durationSeconds": 4.2122448979591836,
+  "peak": 0.1019287109375,
+  "rms": 0.012388618935636631,
+  "dc": -0.0005286069700781587,
+  "clippedSamples": 0,
+  "gainDb": 3,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.148679718375206,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=3.00000dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "e71d23e77c1e73351b1bc5bb62b4c2230ff69844a29f9591175eb14717de224b",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

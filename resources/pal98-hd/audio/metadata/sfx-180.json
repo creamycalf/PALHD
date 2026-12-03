@@ -1,0 +1,28 @@
+{
+  "id": 180,
+  "processingVersion": 2,
+  "sourceSha256": "5b8fe6e4289cf29d1c1f777a018919f89d448acbb9d58bbb43f49a2b44a62fda",
+  "original": "original-sfx/180.wav",
+  "file": "sfx/180.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 41336,
+  "durationSeconds": 1.8746485260770975,
+  "peak": 1.0,
+  "rms": 0.38115869604448516,
+  "dc": -0.0005515740691565766,
+  "clippedSamples": 40,
+  "gainDb": -3.0980391997148637,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7369803786277771,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.09804dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "b277d1145011f376acb96e17bb4529196d2fd4981809ced44a4a4ecc8ad6848e",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

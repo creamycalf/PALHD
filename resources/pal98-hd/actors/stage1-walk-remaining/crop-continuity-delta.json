@@ -1,0 +1,398 @@
+{
+  "date": "2026-11-17",
+  "purpose": "metadata-only crop padding to mitigate head size variation, grouped by view angle",
+  "assets": {
+    "mgo:2:0": {
+      "previousSourceRect": [
+        128,
+        72,
+        324,
+        873
+      ],
+      "sourceRect": [
+        98,
+        72,
+        381,
+        873
+      ],
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "pngSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        0,
+        20,
+        48
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:1": {
+      "previousSourceRect": [
+        599,
+        79,
+        383,
+        874
+      ],
+      "sourceRect": [
+        585,
+        79,
+        397,
+        874
+      ],
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "pngSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        21,
+        49
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:2": {
+      "previousSourceRect": [
+        1119,
+        79,
+        375,
+        862
+      ],
+      "sourceRect": [
+        1119,
+        79,
+        379,
+        862
+      ],
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "pngSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        20,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:3": {
+      "previousSourceRect": [
+        371,
+        23,
+        231,
+        672
+      ],
+      "sourceRect": [
+        360,
+        23,
+        268,
+        672
+      ],
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "pngSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        18,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:4": {
+      "previousSourceRect": [
+        927,
+        23,
+        293,
+        682
+      ],
+      "sourceRect": [
+        921,
+        23,
+        311,
+        682
+      ],
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "pngSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        1,
+        2,
+        21,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:5": {
+      "previousSourceRect": [
+        1517,
+        23,
+        285,
+        672
+      ],
+      "sourceRect": [
+        1517,
+        23,
+        298,
+        672
+      ],
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "pngSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        2,
+        2,
+        20,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:6": {
+      "previousSourceRect": [
+        144,
+        79,
+        279,
+        842
+      ],
+      "sourceRect": [
+        142,
+        79,
+        354,
+        842
+      ],
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "pngSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        3,
+        1,
+        19,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:8": {
+      "previousSourceRect": [
+        1138,
+        79,
+        347,
+        848
+      ],
+      "sourceRect": [
+        1129,
+        79,
+        383,
+        848
+      ],
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "pngSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        0,
+        2,
+        20,
+        47
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    },
+    "mgo:2:9": {
+      "previousSourceRect": [
+        318,
+        24,
+        261,
+        685
+      ],
+      "sourceRect": [
+        303,
+        24,
+        323,
+        685
+      ],
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "pngSHA256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "logicalSize": [
+        22,
+        50
+      ],
+      "spriteBounds": [
+        1,
+        0,
+        19,
+        48
+      ],
+      "anchor": [
+        11,
+        50
+      ]
+    }
+  },
+  "measurements": {
+    "mgo:2:0": {
+      "registeredHeadWidth": 14.444,
+      "candidateHeadWidth": 12.283,
+      "registeredHeadX": 9.963,
+      "candidateHeadX": 10.346,
+      "nativeHeadX": 10.5,
+      "registeredBootX": 10.21,
+      "candidateBootX": 10.556,
+      "bootY": 48
+    },
+    "mgo:2:1": {
+      "registeredHeadWidth": 12.721,
+      "candidateHeadWidth": 12.272,
+      "registeredHeadX": 10.376,
+      "candidateHeadX": 10.786,
+      "nativeHeadX": 11.0,
+      "registeredBootX": 10.54,
+      "candidateBootX": 10.945,
+      "bootY": 50
+    },
+    "mgo:2:2": {
+      "registeredHeadWidth": 12.427,
+      "candidateHeadWidth": 12.296,
+      "registeredHeadX": 11.2,
+      "candidateHeadX": 11.103,
+      "nativeHeadX": 10.5,
+      "registeredBootX": 11.067,
+      "candidateBootX": 10.971,
+      "bootY": 48
+    },
+    "mgo:2:3": {
+      "registeredHeadWidth": 15.506,
+      "candidateHeadWidth": 13.366,
+      "registeredHeadX": 11.312,
+      "candidateHeadX": 10.765,
+      "nativeHeadX": 10.5,
+      "registeredBootX": 10.494,
+      "candidateBootX": 10.06,
+      "bootY": 48
+    },
+    "mgo:2:4": {
+      "registeredHeadWidth": 14.191,
+      "candidateHeadWidth": 13.37,
+      "registeredHeadX": 11.823,
+      "candidateHeadX": 11.601,
+      "nativeHeadX": 11.5,
+      "registeredBootX": 12.503,
+      "candidateBootX": 12.243,
+      "bootY": 49
+    },
+    "mgo:2:5": {
+      "registeredHeadWidth": 13.965,
+      "candidateHeadWidth": 13.356,
+      "registeredHeadX": 12.491,
+      "candidateHeadX": 12.034,
+      "nativeHeadX": 11.0,
+      "registeredBootX": 12.0,
+      "candidateBootX": 11.564,
+      "bootY": 49
+    },
+    "mgo:2:6": {
+      "registeredHeadWidth": 15.118,
+      "candidateHeadWidth": 11.915,
+      "registeredHeadX": 13.692,
+      "candidateHeadX": 11.534,
+      "nativeHeadX": 10.5,
+      "registeredBootX": 13.181,
+      "candidateBootX": 11.131,
+      "bootY": 48
+    },
+    "mgo:2:7": {
+      "registeredHeadWidth": 10.767,
+      "candidateHeadWidth": 10.767,
+      "registeredHeadX": 12.06,
+      "candidateHeadX": 12.06,
+      "nativeHeadX": 10.0,
+      "registeredBootX": 10.282,
+      "candidateBootX": 10.282,
+      "bootY": 49
+    },
+    "mgo:2:8": {
+      "registeredHeadWidth": 12.795,
+      "candidateHeadWidth": 11.593,
+      "registeredHeadX": 10.202,
+      "candidateHeadX": 9.713,
+      "nativeHeadX": 9.5,
+      "registeredBootX": 9.914,
+      "candidateBootX": 9.452,
+      "bootY": 49
+    },
+    "mgo:2:9": {
+      "registeredHeadWidth": 14.559,
+      "candidateHeadWidth": 11.765,
+      "registeredHeadX": 12.502,
+      "candidateHeadX": 11.176,
+      "nativeHeadX": 10.5,
+      "registeredBootX": 11.992,
+      "candidateBootX": 10.765,
+      "bootY": 48
+    },
+    "mgo:2:10": {
+      "registeredHeadWidth": 11.699,
+      "candidateHeadWidth": 11.699,
+      "registeredHeadX": 11.875,
+      "candidateHeadX": 11.875,
+      "nativeHeadX": 10.0,
+      "registeredBootX": 12.518,
+      "candidateBootX": 12.518,
+      "bootY": 50
+    },
+    "mgo:2:11": {
+      "registeredHeadWidth": 11.176,
+      "candidateHeadWidth": 11.176,
+      "registeredHeadX": 11.053,
+      "candidateHeadX": 11.053,
+      "nativeHeadX": 10.5,
+      "registeredBootX": 11.891,
+      "candidateBootX": 11.891,
+      "bootY": 47
+    }
+  }
+}

@@ -1,0 +1,7194 @@
+[
+  {
+    "id": "C2-mgo2",
+    "order": 0,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 2,
+      "chapters": [
+        1,
+        7,
+        8,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-2.json",
+      "pal-25d/data/sprites/mgo-2.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 3,
+        "height": 7
+      },
+      "sheet": "pal-25d/data/sprites/mgo-2.jpg"
+    },
+    "notes": "李逍遥 mgo:2 第 3–11 帧比 0–2 帧矮约 18%，两套来源图混用；等金样确认后处理。帧3:height；帧4:height；帧5:height；帧7:height；帧8:height；帧10:height；帧11:height"
+  },
+  {
+    "id": "C2-mgo1",
+    "order": 10,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 1,
+      "chapters": [
+        1,
+        2,
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-1.json",
+      "pal-25d/data/sprites/mgo-1.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 13,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 10,
+        "foot": 10
+      },
+      "sheet": "pal-25d/data/sprites/mgo-1.jpg"
+    },
+    "notes": "帧1:height/foot；帧4:height/foot；帧5:height/foot；帧6:height/foot；帧7:height/foot；帧8:height/foot；帧9:height/foot；帧10:height/foot；帧11:height/foot；帧13:height/foot"
+  },
+  {
+    "id": "C2-mgo5",
+    "order": 50,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 5,
+      "chapters": [
+        7,
+        8,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-5.json",
+      "pal-25d/data/sprites/mgo-5.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "jitter": 2,
+        "facing": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-5.jpg"
+    },
+    "notes": "帧3:height；帧5:height"
+  },
+  {
+    "id": "C2-mgo11",
+    "order": 110,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 11,
+      "chapters": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-11.json",
+      "pal-25d/data/sprites/mgo-11.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 11,
+        "foot": 11
+      },
+      "sheet": "pal-25d/data/sprites/mgo-11.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot；帧2:height/foot；帧3:height/foot；帧4:height/foot；帧5:height/foot；帧6:height/foot；帧7:height/foot；帧8:height/foot；帧9:height/foot；帧10:height/foot"
+  },
+  {
+    "id": "C2-mgo13",
+    "order": 130,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 13,
+      "chapters": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-13.json",
+      "pal-25d/data/sprites/mgo-13.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-13.jpg"
+    },
+    "notes": "帧11:foot"
+  },
+  {
+    "id": "C2-mgo16",
+    "order": 160,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 16,
+      "chapters": [
+        1,
+        5,
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-16.json",
+      "pal-25d/data/sprites/mgo-16.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-16.jpg"
+    },
+    "notes": "帧7:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo19",
+    "order": 190,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 19,
+      "chapters": [
+        4,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-19.json",
+      "pal-25d/data/sprites/mgo-19.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 6,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "color": 1,
+        "height": 1,
+        "jitter": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-19.jpg"
+    },
+    "notes": "帧6:height"
+  },
+  {
+    "id": "C2-mgo21",
+    "order": 210,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 21,
+      "chapters": [
+        1,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-21.json",
+      "pal-25d/data/sprites/mgo-21.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-21.jpg"
+    },
+    "notes": "帧2:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo35",
+    "order": 350,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 35,
+      "chapters": [
+        1,
+        3,
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-35.json",
+      "pal-25d/data/sprites/mgo-35.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-35.jpg"
+    },
+    "notes": "帧1:height/foot；帧2:foot"
+  },
+  {
+    "id": "C2-mgo43",
+    "order": 430,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 43,
+      "chapters": [
+        1
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-43.json",
+      "pal-25d/data/sprites/mgo-43.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-43.jpg"
+    },
+    "notes": "帧5:height；帧7:height"
+  },
+  {
+    "id": "C2-mgo47",
+    "order": 470,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 47,
+      "chapters": [
+        1,
+        3,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-47.json",
+      "pal-25d/data/sprites/mgo-47.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 15,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 17,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-47.jpg"
+    },
+    "notes": "帧15:height；帧17:height"
+  },
+  {
+    "id": "C2-mgo52",
+    "order": 520,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 52,
+      "chapters": [
+        1,
+        2,
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-52.json",
+      "pal-25d/data/sprites/mgo-52.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 12,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 13,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 14,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 15,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 16,
+        "foot": 12
+      },
+      "sheet": "pal-25d/data/sprites/mgo-52.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height；帧2:height/foot；帧3:height/foot；帧4:height/foot；帧5:height；帧6:height/foot；帧7:height/foot；帧8:height/foot；帧9:height；帧10:height/foot；帧11:height/foot；帧12:height/foot；帧13:height；帧14:height/foot；帧15:height/foot"
+  },
+  {
+    "id": "C2-mgo59",
+    "order": 590,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 59,
+      "chapters": [
+        3,
+        4,
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-59.json",
+      "pal-25d/data/sprites/mgo-59.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-59.jpg"
+    },
+    "notes": "帧2:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo69",
+    "order": 690,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 69,
+      "chapters": [
+        1,
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-69.json",
+      "pal-25d/data/sprites/mgo-69.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-69.jpg"
+    },
+    "notes": "帧0:height"
+  },
+  {
+    "id": "C2-mgo79",
+    "order": 790,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 79,
+      "chapters": [
+        2,
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-79.json",
+      "pal-25d/data/sprites/mgo-79.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-79.jpg"
+    },
+    "notes": "帧6:foot；帧10:foot"
+  },
+  {
+    "id": "C2-mgo88",
+    "order": 880,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 88,
+      "chapters": [
+        1
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-88.json",
+      "pal-25d/data/sprites/mgo-88.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-88.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo99",
+    "order": 990,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 99,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-99.json",
+      "pal-25d/data/sprites/mgo-99.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "facing": 1,
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-99.jpg"
+    },
+    "notes": "帧3:foot；帧5:foot"
+  },
+  {
+    "id": "C2-mgo100",
+    "order": 1000,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 100,
+      "chapters": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-100.json",
+      "pal-25d/data/sprites/mgo-100.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-100.jpg"
+    },
+    "notes": "帧1:foot"
+  },
+  {
+    "id": "C2-mgo103",
+    "order": 1030,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 103,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-103.json",
+      "pal-25d/data/sprites/mgo-103.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2,
+        "facing": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-103.jpg"
+    },
+    "notes": "帧3:foot；帧5:foot"
+  },
+  {
+    "id": "C2-mgo104",
+    "order": 1040,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 104,
+      "chapters": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-104.json",
+      "pal-25d/data/sprites/mgo-104.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-104.jpg"
+    },
+    "notes": "帧1:foot"
+  },
+  {
+    "id": "C2-mgo112",
+    "order": 1120,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 112,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-112.json",
+      "pal-25d/data/sprites/mgo-112.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 6
+      },
+      "sheet": "pal-25d/data/sprites/mgo-112.jpg"
+    },
+    "notes": "帧1:foot；帧2:foot；帧3:foot；帧6:foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo113",
+    "order": 1130,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 113,
+      "chapters": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-113.json",
+      "pal-25d/data/sprites/mgo-113.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2,
+        "facing": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-113.jpg"
+    },
+    "notes": "帧1:foot；帧2:foot"
+  },
+  {
+    "id": "C2-mgo119",
+    "order": 1190,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 119,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-119.json",
+      "pal-25d/data/sprites/mgo-119.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-119.jpg"
+    },
+    "notes": "帧0:height"
+  },
+  {
+    "id": "C2-mgo120",
+    "order": 1200,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 120,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-120.json",
+      "pal-25d/data/sprites/mgo-120.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-120.jpg"
+    },
+    "notes": "帧7:foot"
+  },
+  {
+    "id": "C2-mgo130",
+    "order": 1300,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 130,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-130.json",
+      "pal-25d/data/sprites/mgo-130.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 5,
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-130.jpg"
+    },
+    "notes": "帧2:foot；帧5:height/foot；帧8:height/foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo134",
+    "order": 1340,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 134,
+      "chapters": [
+        4,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-134.json",
+      "pal-25d/data/sprites/mgo-134.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-134.jpg"
+    },
+    "notes": "帧2:height"
+  },
+  {
+    "id": "C2-mgo135",
+    "order": 1350,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 135,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-135.json",
+      "pal-25d/data/sprites/mgo-135.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-135.jpg"
+    },
+    "notes": "帧1:height；帧2:height；帧3:height"
+  },
+  {
+    "id": "C2-mgo146",
+    "order": 1460,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 146,
+      "chapters": [
+        2,
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-146.json",
+      "pal-25d/data/sprites/mgo-146.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-146.jpg"
+    },
+    "notes": "帧4:foot；帧5:foot；帧7:foot；帧8:foot"
+  },
+  {
+    "id": "C2-mgo177",
+    "order": 1770,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 177,
+      "chapters": [
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-177.json",
+      "pal-25d/data/sprites/mgo-177.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-177.jpg"
+    },
+    "notes": "帧0:height/foot"
+  },
+  {
+    "id": "C2-mgo178",
+    "order": 1780,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 178,
+      "chapters": [
+        2,
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-178.json",
+      "pal-25d/data/sprites/mgo-178.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-178.jpg"
+    },
+    "notes": "帧0:height/foot"
+  },
+  {
+    "id": "C2-mgo193",
+    "order": 1930,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 193,
+      "chapters": [
+        1,
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-193.json",
+      "pal-25d/data/sprites/mgo-193.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "foot": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-193.jpg"
+    },
+    "notes": "帧1:height；帧4:foot；帧5:foot；帧6:foot"
+  },
+  {
+    "id": "C2-mgo196",
+    "order": 1960,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 196,
+      "chapters": [
+        1,
+        5,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-196.json",
+      "pal-25d/data/sprites/mgo-196.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-196.jpg"
+    },
+    "notes": "帧1:foot"
+  },
+  {
+    "id": "C2-mgo197",
+    "order": 1970,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 197,
+      "chapters": [
+        1,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-197.json",
+      "pal-25d/data/sprites/mgo-197.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-197.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot"
+  },
+  {
+    "id": "C2-mgo202",
+    "order": 2020,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 202,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-202.json",
+      "pal-25d/data/sprites/mgo-202.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 12
+      },
+      "sheet": "pal-25d/data/sprites/mgo-202.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧4:foot；帧5:foot；帧6:foot；帧7:foot；帧8:foot；帧9:foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo203",
+    "order": 2030,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 203,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-203.json",
+      "pal-25d/data/sprites/mgo-203.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 12
+      },
+      "sheet": "pal-25d/data/sprites/mgo-203.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧4:foot；帧5:foot；帧6:foot；帧7:foot；帧8:foot；帧9:foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo204",
+    "order": 2040,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 204,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-204.json",
+      "pal-25d/data/sprites/mgo-204.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 12,
+        "jitter": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-204.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧4:foot；帧5:foot；帧6:foot；帧7:foot；帧8:foot；帧9:foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo207",
+    "order": 2070,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 207,
+      "chapters": [
+        1
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-207.json",
+      "pal-25d/data/sprites/mgo-207.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 10
+      },
+      "sheet": "pal-25d/data/sprites/mgo-207.jpg"
+    },
+    "notes": "帧0:height；帧1:foot；帧2:foot；帧3:foot；帧4:foot；帧5:foot；帧6:foot；帧7:foot；帧8:foot；帧9:height；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo214",
+    "order": 2140,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 214,
+      "chapters": [
+        1,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-214.json",
+      "pal-25d/data/sprites/mgo-214.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-214.jpg"
+    },
+    "notes": "帧0:height；帧1:foot；帧2:height"
+  },
+  {
+    "id": "C2-mgo218",
+    "order": 2180,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 218,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-218.json",
+      "pal-25d/data/sprites/mgo-218.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 3,
+        "facing": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-218.jpg"
+    },
+    "notes": "帧0:foot；帧9:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo222",
+    "order": 2220,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 222,
+      "chapters": [
+        1,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-222.json",
+      "pal-25d/data/sprites/mgo-222.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-222.jpg"
+    },
+    "notes": "帧0:height；帧1:height"
+  },
+  {
+    "id": "C2-mgo231",
+    "order": 2310,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 231,
+      "chapters": [
+        1,
+        2,
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-231.json",
+      "pal-25d/data/sprites/mgo-231.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-231.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo234",
+    "order": 2340,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 234,
+      "chapters": [
+        2
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-234.json",
+      "pal-25d/data/sprites/mgo-234.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-234.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot"
+  },
+  {
+    "id": "C2-mgo240",
+    "order": 2400,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 240,
+      "chapters": [
+        2
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-240.json",
+      "pal-25d/data/sprites/mgo-240.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 5,
+        "jitter": 2,
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-240.jpg"
+    },
+    "notes": "帧4:foot；帧5:foot；帧7:foot；帧8:foot；帧9:foot；帧10:height"
+  },
+  {
+    "id": "C2-mgo242",
+    "order": 2420,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 242,
+      "chapters": [
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-242.json",
+      "pal-25d/data/sprites/mgo-242.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-242.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo245",
+    "order": 2450,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 245,
+      "chapters": [
+        2,
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-245.json",
+      "pal-25d/data/sprites/mgo-245.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 12,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 5,
+        "facing": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-245.jpg"
+    },
+    "notes": "帧7:height；帧8:height；帧9:height；帧11:height；帧12:height"
+  },
+  {
+    "id": "C2-mgo254",
+    "order": 2540,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 254,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-254.json",
+      "pal-25d/data/sprites/mgo-254.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-254.jpg"
+    },
+    "notes": "帧3:height"
+  },
+  {
+    "id": "C2-mgo255",
+    "order": 2550,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 255,
+      "chapters": [
+        2
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-255.json",
+      "pal-25d/data/sprites/mgo-255.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-255.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot"
+  },
+  {
+    "id": "C2-mgo257",
+    "order": 2570,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 257,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-257.json",
+      "pal-25d/data/sprites/mgo-257.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-257.jpg"
+    },
+    "notes": "帧4:height"
+  },
+  {
+    "id": "C2-mgo262",
+    "order": 2620,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 262,
+      "chapters": [
+        2
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-262.json",
+      "pal-25d/data/sprites/mgo-262.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-262.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot；帧2:foot；帧3:foot"
+  },
+  {
+    "id": "C2-mgo263",
+    "order": 2630,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 263,
+      "chapters": [
+        2
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-263.json",
+      "pal-25d/data/sprites/mgo-263.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-263.jpg"
+    },
+    "notes": "帧0:foot；帧2:foot；帧3:foot"
+  },
+  {
+    "id": "C2-mgo266",
+    "order": 2660,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 266,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-266.json",
+      "pal-25d/data/sprites/mgo-266.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 13,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 14,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 15,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 8,
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-266.jpg"
+    },
+    "notes": "帧2:foot；帧6:height/foot；帧7:foot；帧10:foot；帧11:foot；帧13:foot；帧14:height/foot；帧15:foot"
+  },
+  {
+    "id": "C2-mgo300",
+    "order": 3000,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 300,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-300.json",
+      "pal-25d/data/sprites/mgo-300.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 5
+      },
+      "sheet": "pal-25d/data/sprites/mgo-300.jpg"
+    },
+    "notes": "帧0:height；帧1:height；帧2:height；帧3:height；帧4:height"
+  },
+  {
+    "id": "C2-mgo304",
+    "order": 3040,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 304,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-304.json",
+      "pal-25d/data/sprites/mgo-304.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-304.jpg"
+    },
+    "notes": "帧0:height；帧1:height"
+  },
+  {
+    "id": "C2-mgo305",
+    "order": 3050,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 305,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-305.json",
+      "pal-25d/data/sprites/mgo-305.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-305.jpg"
+    },
+    "notes": "帧1:height"
+  },
+  {
+    "id": "C2-mgo314",
+    "order": 3140,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 314,
+      "chapters": [
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-314.json",
+      "pal-25d/data/sprites/mgo-314.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "jitter": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-314.jpg"
+    },
+    "notes": "帧8:height"
+  },
+  {
+    "id": "C2-mgo315",
+    "order": 3150,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 315,
+      "chapters": [
+        2,
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-315.json",
+      "pal-25d/data/sprites/mgo-315.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-315.jpg"
+    },
+    "notes": "帧0:height；帧1:height；帧2:height"
+  },
+  {
+    "id": "C2-mgo316",
+    "order": 3160,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 316,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-316.json",
+      "pal-25d/data/sprites/mgo-316.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "jitter": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-316.jpg"
+    },
+    "notes": "帧4:height"
+  },
+  {
+    "id": "C2-mgo317",
+    "order": 3170,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 317,
+      "chapters": [
+        1,
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-317.json",
+      "pal-25d/data/sprites/mgo-317.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-317.jpg"
+    },
+    "notes": "帧0:height；帧1:height；帧2:height；帧3:height"
+  },
+  {
+    "id": "C2-mgo339",
+    "order": 3390,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 339,
+      "chapters": [
+        1,
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-339.json",
+      "pal-25d/data/sprites/mgo-339.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 9
+      },
+      "sheet": "pal-25d/data/sprites/mgo-339.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧4:foot；帧5:foot；帧6:foot；帧7:foot；帧8:foot"
+  },
+  {
+    "id": "C2-mgo344",
+    "order": 3440,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 344,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-344.json",
+      "pal-25d/data/sprites/mgo-344.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-344.jpg"
+    },
+    "notes": "帧0:height；帧1:height；帧3:height"
+  },
+  {
+    "id": "C2-mgo347",
+    "order": 3470,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 347,
+      "chapters": [
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-347.json",
+      "pal-25d/data/sprites/mgo-347.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 10
+      },
+      "sheet": "pal-25d/data/sprites/mgo-347.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧5:foot；帧6:foot；帧8:foot；帧9:foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo349",
+    "order": 3490,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 349,
+      "chapters": [
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-349.json",
+      "pal-25d/data/sprites/mgo-349.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-349.jpg"
+    },
+    "notes": "帧8:foot"
+  },
+  {
+    "id": "C2-mgo350",
+    "order": 3500,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 350,
+      "chapters": [
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-350.json",
+      "pal-25d/data/sprites/mgo-350.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 10,
+        "facing": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-350.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧5:foot；帧6:foot；帧8:foot；帧9:foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo351",
+    "order": 3510,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 351,
+      "chapters": [
+        3,
+        4,
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-351.json",
+      "pal-25d/data/sprites/mgo-351.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 11,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "facing": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-351.jpg"
+    },
+    "notes": "帧11:height"
+  },
+  {
+    "id": "C2-mgo356",
+    "order": 3560,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 356,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-356.json",
+      "pal-25d/data/sprites/mgo-356.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 3,
+        "jitter": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-356.jpg"
+    },
+    "notes": "帧2:height；帧7:height；帧8:height"
+  },
+  {
+    "id": "C2-mgo357",
+    "order": 3570,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 357,
+      "chapters": [
+        3
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-357.json",
+      "pal-25d/data/sprites/mgo-357.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-357.jpg"
+    },
+    "notes": "帧4:height；帧10:height；帧11:height"
+  },
+  {
+    "id": "C2-mgo363",
+    "order": 3630,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 363,
+      "chapters": [
+        1
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-363.json",
+      "pal-25d/data/sprites/mgo-363.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 8,
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-363.jpg"
+    },
+    "notes": "帧0:height；帧1:height；帧2:height；帧3:height；帧4:height；帧5:height；帧6:height/foot；帧7:height"
+  },
+  {
+    "id": "C2-mgo369",
+    "order": 3690,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 369,
+      "chapters": [
+        4,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-369.json",
+      "pal-25d/data/sprites/mgo-369.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 12,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 13,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 14,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 15,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 16,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 17,
+        "foot": 17
+      },
+      "sheet": "pal-25d/data/sprites/mgo-369.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot；帧2:height/foot；帧3:height/foot；帧4:height/foot；帧5:height/foot；帧6:height/foot；帧7:height/foot；帧8:height/foot；帧9:height/foot；帧10:height/foot；帧11:height/foot；帧12:height/foot；帧13:height/foot；帧14:height/foot；帧15:height/foot；帧16:height/foot"
+  },
+  {
+    "id": "C2-mgo370",
+    "order": 3700,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 370,
+      "chapters": [
+        4,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-370.json",
+      "pal-25d/data/sprites/mgo-370.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 7,
+        "foot": 11
+      },
+      "sheet": "pal-25d/data/sprites/mgo-370.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot；帧2:height/foot；帧3:height/foot；帧4:height/foot；帧5:height/foot；帧6:height/foot；帧7:foot；帧8:foot；帧9:foot；帧10:foot"
+  },
+  {
+    "id": "C2-mgo386",
+    "order": 3860,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 386,
+      "chapters": [
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-386.json",
+      "pal-25d/data/sprites/mgo-386.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-386.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo399",
+    "order": 3990,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 399,
+      "chapters": [
+        7,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-399.json",
+      "pal-25d/data/sprites/mgo-399.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-399.jpg"
+    },
+    "notes": "帧1:height"
+  },
+  {
+    "id": "C2-mgo401",
+    "order": 4010,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 401,
+      "chapters": [
+        4,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-401.json",
+      "pal-25d/data/sprites/mgo-401.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 4,
+        "jitter": 4,
+        "color": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-401.jpg"
+    },
+    "notes": "帧7:height；帧8:height；帧9:height；帧10:height"
+  },
+  {
+    "id": "C2-mgo403",
+    "order": 4030,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 403,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-403.json",
+      "pal-25d/data/sprites/mgo-403.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 3,
+        "height": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-403.jpg"
+    },
+    "notes": "帧4:height；帧7:height；帧9:height；帧10:height"
+  },
+  {
+    "id": "C2-mgo407",
+    "order": 4070,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 407,
+      "chapters": [
+        2,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-407.json",
+      "pal-25d/data/sprites/mgo-407.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-407.jpg"
+    },
+    "notes": "帧3:height"
+  },
+  {
+    "id": "C2-mgo410",
+    "order": 4100,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 410,
+      "chapters": [
+        2,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-410.json",
+      "pal-25d/data/sprites/mgo-410.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 3,
+        "jitter": 3,
+        "facing": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-410.jpg"
+    },
+    "notes": "帧3:height；帧4:height；帧5:height"
+  },
+  {
+    "id": "C2-mgo414",
+    "order": 4140,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 414,
+      "chapters": [
+        4
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-414.json",
+      "pal-25d/data/sprites/mgo-414.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-414.jpg"
+    },
+    "notes": "帧3:foot；帧6:foot"
+  },
+  {
+    "id": "C2-mgo442",
+    "order": 4420,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 442,
+      "chapters": [
+        2,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-442.json",
+      "pal-25d/data/sprites/mgo-442.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-442.jpg"
+    },
+    "notes": "帧2:foot"
+  },
+  {
+    "id": "C2-mgo445",
+    "order": 4450,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 445,
+      "chapters": [
+        4,
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-445.json",
+      "pal-25d/data/sprites/mgo-445.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-445.jpg"
+    },
+    "notes": "帧3:height"
+  },
+  {
+    "id": "C2-mgo452",
+    "order": 4520,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 452,
+      "chapters": [
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-452.json",
+      "pal-25d/data/sprites/mgo-452.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 28,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2,
+        "facing": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-452.jpg"
+    },
+    "notes": "帧5:foot；帧28:foot"
+  },
+  {
+    "id": "C2-mgo453",
+    "order": 4530,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 453,
+      "chapters": [
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-453.json",
+      "pal-25d/data/sprites/mgo-453.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-453.jpg"
+    },
+    "notes": "帧1:foot；帧3:foot"
+  },
+  {
+    "id": "C2-mgo460",
+    "order": 4600,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 460,
+      "chapters": [
+        6,
+        8,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 6,
+    "refs": [
+      "pal-25d/data/sprites/mgo-460.json",
+      "pal-25d/data/sprites/mgo-460.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-460.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot"
+  },
+  {
+    "id": "C2-mgo462",
+    "order": 4620,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 462,
+      "chapters": [
+        1,
+        7,
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-462.json",
+      "pal-25d/data/sprites/mgo-462.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-462.jpg"
+    },
+    "notes": "帧1:foot"
+  },
+  {
+    "id": "C2-mgo463",
+    "order": 4630,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 463,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-463.json",
+      "pal-25d/data/sprites/mgo-463.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2,
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-463.jpg"
+    },
+    "notes": "帧0:foot；帧1:height/foot"
+  },
+  {
+    "id": "C2-mgo466",
+    "order": 4660,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 466,
+      "chapters": [
+        1,
+        6,
+        7,
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-466.json",
+      "pal-25d/data/sprites/mgo-466.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-466.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot"
+  },
+  {
+    "id": "C2-mgo468",
+    "order": 4680,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 468,
+      "chapters": [
+        1,
+        3,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-468.json",
+      "pal-25d/data/sprites/mgo-468.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-468.jpg"
+    },
+    "notes": "帧0:height；帧1:height/foot"
+  },
+  {
+    "id": "C2-mgo469",
+    "order": 4690,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 469,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-469.json",
+      "pal-25d/data/sprites/mgo-469.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2,
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-469.jpg"
+    },
+    "notes": "帧0:foot；帧1:height/foot"
+  },
+  {
+    "id": "C2-mgo470",
+    "order": 4700,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 470,
+      "chapters": [
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 6,
+    "refs": [
+      "pal-25d/data/sprites/mgo-470.json",
+      "pal-25d/data/sprites/mgo-470.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 14,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 4,
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-470.jpg"
+    },
+    "notes": "帧2:height/foot；帧6:height/foot；帧10:height/foot；帧14:height/foot"
+  },
+  {
+    "id": "C2-mgo472",
+    "order": 4720,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 472,
+      "chapters": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 2,
+    "refs": [
+      "pal-25d/data/sprites/mgo-472.json",
+      "pal-25d/data/sprites/mgo-472.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2,
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-472.jpg"
+    },
+    "notes": "帧0:height/foot；帧6:height/foot"
+  },
+  {
+    "id": "C2-mgo473",
+    "order": 4730,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 473,
+      "chapters": [
+        1,
+        2,
+        3,
+        7,
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 1,
+    "refs": [
+      "pal-25d/data/sprites/mgo-473.json",
+      "pal-25d/data/sprites/mgo-473.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 8,
+        "foot": 8
+      },
+      "sheet": "pal-25d/data/sprites/mgo-473.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot；帧2:height/foot；帧3:height/foot；帧4:height/foot；帧5:height/foot；帧6:height/foot；帧7:height/foot"
+  },
+  {
+    "id": "C2-mgo474",
+    "order": 4740,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 474,
+      "chapters": [
+        3,
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-474.json",
+      "pal-25d/data/sprites/mgo-474.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 13,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 14,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 4,
+        "foot": 6
+      },
+      "sheet": "pal-25d/data/sprites/mgo-474.jpg"
+    },
+    "notes": "帧5:foot；帧6:foot；帧9:foot；帧10:foot；帧13:foot；帧14:foot"
+  },
+  {
+    "id": "C2-mgo475",
+    "order": 4750,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 475,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-475.json",
+      "pal-25d/data/sprites/mgo-475.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-475.jpg"
+    },
+    "notes": "帧4:height/foot；帧5:foot；帧9:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo481",
+    "order": 4810,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 481,
+      "chapters": [
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-481.json",
+      "pal-25d/data/sprites/mgo-481.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-481.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo482",
+    "order": 4820,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 482,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-482.json",
+      "pal-25d/data/sprites/mgo-482.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-482.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo483",
+    "order": 4830,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 483,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-483.json",
+      "pal-25d/data/sprites/mgo-483.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-483.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot"
+  },
+  {
+    "id": "C2-mgo486",
+    "order": 4860,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 486,
+      "chapters": [
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-486.json",
+      "pal-25d/data/sprites/mgo-486.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-486.jpg"
+    },
+    "notes": "帧0:height/foot"
+  },
+  {
+    "id": "C2-mgo489",
+    "order": 4890,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 489,
+      "chapters": [
+        5
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-489.json",
+      "pal-25d/data/sprites/mgo-489.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-489.jpg"
+    },
+    "notes": "帧7:height"
+  },
+  {
+    "id": "C2-mgo491",
+    "order": 4910,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 491,
+      "chapters": [
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 6,
+    "refs": [
+      "pal-25d/data/sprites/mgo-491.json",
+      "pal-25d/data/sprites/mgo-491.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-491.jpg"
+    },
+    "notes": "帧6:foot"
+  },
+  {
+    "id": "C2-mgo492",
+    "order": 4920,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 492,
+      "chapters": [
+        4,
+        6,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 4,
+    "refs": [
+      "pal-25d/data/sprites/mgo-492.json",
+      "pal-25d/data/sprites/mgo-492.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-492.jpg"
+    },
+    "notes": "帧5:foot；帧8:foot"
+  },
+  {
+    "id": "C2-mgo493",
+    "order": 4930,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 493,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-493.json",
+      "pal-25d/data/sprites/mgo-493.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 4,
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-493.jpg"
+    },
+    "notes": "帧2:height/foot；帧5:height/foot；帧8:height/foot；帧11:height/foot"
+  },
+  {
+    "id": "C2-mgo500",
+    "order": 5000,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 500,
+      "chapters": [
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 6,
+    "refs": [
+      "pal-25d/data/sprites/mgo-500.json",
+      "pal-25d/data/sprites/mgo-500.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-500.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo501",
+    "order": 5010,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 501,
+      "chapters": [
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-501.json",
+      "pal-25d/data/sprites/mgo-501.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-501.jpg"
+    },
+    "notes": "帧1:foot"
+  },
+  {
+    "id": "C2-mgo514",
+    "order": 5140,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 514,
+      "chapters": [
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-514.json",
+      "pal-25d/data/sprites/mgo-514.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-514.jpg"
+    },
+    "notes": "帧6:foot"
+  },
+  {
+    "id": "C2-mgo516",
+    "order": 5160,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 516,
+      "chapters": [
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-516.json",
+      "pal-25d/data/sprites/mgo-516.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 25,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 26,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 27,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 28,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 29,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 30,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 31,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 32,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 33,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 34,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 35,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 36,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 37,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 9,
+        "foot": 13
+      },
+      "sheet": "pal-25d/data/sprites/mgo-516.jpg"
+    },
+    "notes": "帧0:height；帧1:height；帧3:height；帧4:height；帧25:foot；帧26:foot；帧27:foot；帧28:foot；帧29:foot；帧30:foot；帧31:foot；帧32:foot；帧33:height/foot；帧34:height/foot；帧35:height/foot；帧36:height/foot；帧37:height/foot"
+  },
+  {
+    "id": "C2-mgo526",
+    "order": 5260,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 526,
+      "chapters": [
+        9,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-526.json",
+      "pal-25d/data/sprites/mgo-526.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-526.jpg"
+    },
+    "notes": "帧1:height；帧4:height"
+  },
+  {
+    "id": "C2-mgo527",
+    "order": 5270,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 527,
+      "chapters": [
+        9,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-527.json",
+      "pal-25d/data/sprites/mgo-527.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "color": 12,
+        "height": 4,
+        "jitter": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-527.jpg"
+    },
+    "notes": "帧7:height；帧8:height；帧9:height；帧10:height"
+  },
+  {
+    "id": "C2-mgo529",
+    "order": 5290,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 529,
+      "chapters": [
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-529.json",
+      "pal-25d/data/sprites/mgo-529.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 12,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 14,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 15,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 6,
+        "color": 11,
+        "foot": 3,
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-529.jpg"
+    },
+    "notes": "帧12:foot；帧14:height/foot；帧15:height/foot"
+  },
+  {
+    "id": "C2-mgo531",
+    "order": 5310,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 531,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-531.json",
+      "pal-25d/data/sprites/mgo-531.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 3,
+        "height": 7
+      },
+      "sheet": "pal-25d/data/sprites/mgo-531.jpg"
+    },
+    "notes": "帧3:height；帧4:height；帧5:height；帧7:height；帧8:height；帧10:height；帧11:height"
+  },
+  {
+    "id": "C2-mgo532",
+    "order": 5320,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 532,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-532.json",
+      "pal-25d/data/sprites/mgo-532.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 3,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 3,
+        "height": 7
+      },
+      "sheet": "pal-25d/data/sprites/mgo-532.jpg"
+    },
+    "notes": "帧3:height；帧4:height；帧5:height；帧7:height；帧8:height；帧10:height；帧11:height"
+  },
+  {
+    "id": "C2-mgo536",
+    "order": 5360,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 536,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-536.json",
+      "pal-25d/data/sprites/mgo-536.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 9,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 1,
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-536.jpg"
+    },
+    "notes": "帧9:height"
+  },
+  {
+    "id": "C2-mgo545",
+    "order": 5450,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 545,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-545.json",
+      "pal-25d/data/sprites/mgo-545.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 12,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 13
+      },
+      "sheet": "pal-25d/data/sprites/mgo-545.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧4:foot；帧5:foot；帧6:foot；帧7:foot；帧8:foot；帧9:foot；帧10:foot；帧11:foot；帧12:foot"
+  },
+  {
+    "id": "C2-mgo549",
+    "order": 5490,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 549,
+      "chapters": [
+        3,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 3,
+    "refs": [
+      "pal-25d/data/sprites/mgo-549.json",
+      "pal-25d/data/sprites/mgo-549.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 12
+      },
+      "sheet": "pal-25d/data/sprites/mgo-549.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot；帧4:foot；帧5:foot；帧6:foot；帧7:foot；帧8:foot；帧9:foot；帧10:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo552",
+    "order": 5520,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 552,
+      "chapters": [
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-552.json",
+      "pal-25d/data/sprites/mgo-552.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 6,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "jitter": 6,
+        "height": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-552.jpg"
+    },
+    "notes": "帧6:height；帧7:height；帧8:height；帧10:height"
+  },
+  {
+    "id": "C2-mgo554",
+    "order": 5540,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 554,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-554.json",
+      "pal-25d/data/sprites/mgo-554.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 2,
+        "jitter": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-554.jpg"
+    },
+    "notes": "帧4:foot；帧7:foot"
+  },
+  {
+    "id": "C2-mgo562",
+    "order": 5620,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 562,
+      "chapters": [
+        9,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-562.json",
+      "pal-25d/data/sprites/mgo-562.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 6
+      },
+      "sheet": "pal-25d/data/sprites/mgo-562.jpg"
+    },
+    "notes": "帧2:foot；帧4:foot；帧5:foot；帧7:foot；帧8:foot；帧11:foot"
+  },
+  {
+    "id": "C2-mgo568",
+    "order": 5680,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 568,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-568.json",
+      "pal-25d/data/sprites/mgo-568.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 8,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 12,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 4,
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-568.jpg"
+    },
+    "notes": "帧8:foot；帧10:foot；帧11:height/foot；帧12:height/foot"
+  },
+  {
+    "id": "C2-mgo578",
+    "order": 5780,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 578,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-578.json",
+      "pal-25d/data/sprites/mgo-578.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-578.jpg"
+    },
+    "notes": "帧2:foot"
+  },
+  {
+    "id": "C2-mgo583",
+    "order": 5830,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 583,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-583.json",
+      "pal-25d/data/sprites/mgo-583.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-583.jpg"
+    },
+    "notes": "帧0:foot"
+  },
+  {
+    "id": "C2-mgo587",
+    "order": 5870,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 587,
+      "chapters": [
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 9,
+    "refs": [
+      "pal-25d/data/sprites/mgo-587.json",
+      "pal-25d/data/sprites/mgo-587.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-587.jpg"
+    },
+    "notes": "帧0:height"
+  },
+  {
+    "id": "C2-mgo591",
+    "order": 5910,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 591,
+      "chapters": [
+        5,
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-591.json",
+      "pal-25d/data/sprites/mgo-591.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 9,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 13,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 3,
+        "foot": 6
+      },
+      "sheet": "pal-25d/data/sprites/mgo-591.jpg"
+    },
+    "notes": "帧1:height/foot；帧5:height/foot；帧6:foot；帧9:height/foot；帧10:foot；帧13:foot"
+  },
+  {
+    "id": "C2-mgo593",
+    "order": 5930,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 593,
+      "chapters": [
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-593.json",
+      "pal-25d/data/sprites/mgo-593.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-593.jpg"
+    },
+    "notes": "帧1:foot"
+  },
+  {
+    "id": "C2-mgo595",
+    "order": 5950,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 595,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-595.json",
+      "pal-25d/data/sprites/mgo-595.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 1,
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-595.jpg"
+    },
+    "notes": "帧0:height/foot"
+  },
+  {
+    "id": "C2-mgo597",
+    "order": 5970,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 597,
+      "chapters": [
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-597.json",
+      "pal-25d/data/sprites/mgo-597.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-597.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot"
+  },
+  {
+    "id": "C2-mgo598",
+    "order": 5980,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 598,
+      "chapters": [
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-598.json",
+      "pal-25d/data/sprites/mgo-598.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 3
+      },
+      "sheet": "pal-25d/data/sprites/mgo-598.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot"
+  },
+  {
+    "id": "C2-mgo599",
+    "order": 5990,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 599,
+      "chapters": [
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-599.json",
+      "pal-25d/data/sprites/mgo-599.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 4,
+        "height": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-599.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:height/foot"
+  },
+  {
+    "id": "C2-mgo600",
+    "order": 6000,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 600,
+      "chapters": [
+        8
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-600.json",
+      "pal-25d/data/sprites/mgo-600.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-600.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:foot；帧3:foot"
+  },
+  {
+    "id": "C2-mgo609",
+    "order": 6090,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 609,
+      "chapters": [
+        7
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 7,
+    "refs": [
+      "pal-25d/data/sprites/mgo-609.json",
+      "pal-25d/data/sprites/mgo-609.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 9,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-609.jpg"
+    },
+    "notes": "帧9:foot"
+  },
+  {
+    "id": "C2-mgo610",
+    "order": 6100,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 610,
+      "chapters": [
+        8,
+        9
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-610.json",
+      "pal-25d/data/sprites/mgo-610.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 1
+      },
+      "sheet": "pal-25d/data/sprites/mgo-610.jpg"
+    },
+    "notes": "帧1:foot"
+  },
+  {
+    "id": "C2-mgo623",
+    "order": 6230,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 623,
+      "chapters": [
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 6,
+    "refs": [
+      "pal-25d/data/sprites/mgo-623.json",
+      "pal-25d/data/sprites/mgo-623.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 4,
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-623.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot；帧2:height/foot；帧3:height/foot"
+  },
+  {
+    "id": "C2-mgo624",
+    "order": 6240,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 624,
+      "chapters": [
+        6
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 6,
+    "refs": [
+      "pal-25d/data/sprites/mgo-624.json",
+      "pal-25d/data/sprites/mgo-624.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 7,
+          "types": [
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "foot": 8,
+        "height": 2
+      },
+      "sheet": "pal-25d/data/sprites/mgo-624.jpg"
+    },
+    "notes": "帧0:foot；帧1:foot；帧2:height/foot；帧3:foot；帧4:height/foot；帧5:foot；帧6:foot；帧7:foot"
+  },
+  {
+    "id": "C2-mgo625",
+    "order": 6250,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 625,
+      "chapters": [
+        5,
+        8,
+        10
+      ],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 5,
+    "refs": [
+      "pal-25d/data/sprites/mgo-625.json",
+      "pal-25d/data/sprites/mgo-625.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 2,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 4,
+        "foot": 4
+      },
+      "sheet": "pal-25d/data/sprites/mgo-625.jpg"
+    },
+    "notes": "帧2:height/foot；帧3:height/foot；帧4:height/foot；帧5:height/foot"
+  },
+  {
+    "id": "C2-mgo635",
+    "order": 6350,
+    "type": "sprite-set",
+    "target": {
+      "mgo": 635,
+      "chapters": [],
+      "chapterBasis": "原版事件首用；无事件引用暂列第8章全局收口"
+    },
+    "chapter": 8,
+    "refs": [
+      "pal-25d/data/sprites/mgo-635.json",
+      "pal-25d/data/sprites/mgo-635.jpg"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {
+      "anomalies": [
+        {
+          "frame": 0,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 1,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 2,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 3,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 4,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 5,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 6,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 10,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 11,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 13,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 14,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 15,
+          "types": [
+            "foot"
+          ]
+        },
+        {
+          "frame": 17,
+          "types": [
+            "height"
+          ]
+        },
+        {
+          "frame": 18,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 19,
+          "types": [
+            "height",
+            "foot"
+          ]
+        },
+        {
+          "frame": 20,
+          "types": [
+            "height",
+            "foot"
+          ]
+        }
+      ],
+      "kinds": {
+        "height": 8,
+        "foot": 15
+      },
+      "sheet": "pal-25d/data/sprites/mgo-635.jpg"
+    },
+    "notes": "帧0:height/foot；帧1:height/foot；帧2:foot；帧3:height/foot；帧4:foot；帧5:foot；帧6:foot；帧10:foot；帧11:foot；帧13:foot；帧14:height/foot；帧15:foot；帧17:height；帧18:height/foot；帧19:height/foot；帧20:height/foot"
+  }
+]

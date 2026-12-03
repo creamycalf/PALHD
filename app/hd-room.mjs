@@ -1,0 +1,61 @@
+import {HDAssets} from './hd-assets.mjs';
+import {walkable,route,step,KEY_DIRECTION,DIRECTIONS,onGrid} from './hd-room-core.mjs';
+import {createCoverSelector,heroDrawRect} from './pal98-cover.mjs';
+import {HD_OCCLUDERS,hdOccludersAt} from './hd-occluders.mjs';
+const $=id=>document.getElementById(id),canvas=$('game'),ctx=canvas.getContext('2d'),ref='/resources/pal98-reference/',hd='/resources/pal98-hd/';
+const worlds={bedroom:{name:'逍遥的房间',prefix:'xiaoyao-room',original:'xiaoyao-room-composite.png',art:'bedroom-v1.png',width:528,height:320,spawn:[240,136],door:{point:[80,232],to:'inn',spawn:[784,248],name:'下楼 · 客栈大厅'}},inn:{name:'云来客栈 · 大厅',prefix:'map-10',original:'map-10-composite.png',art:'inn-v1.png',width:848,height:519,spawn:[496,280],door:{point:[832,224],to:'bedroom',spawn:[128,208],name:'进入 · 逍遥房间'}}};
+const hdAssets=new HDAssets();
+const images=new Map(),keys=new Set(),mask=document.createElement('canvas');let sceneId='bedroom',pos=[240,136],direction=0,mode='hd',split=.5,showCollision=false,path=[],pendingDoor=false,moving=false,time=0,last=0,ready=false,stairsData=[],stairPlan=null,stairMotion=null,stairCooldown=0,logicClock=0,stepPhase=0,frameOffset=0;
+let view={w:1000,h:650,scale:1,x:0,y:0};
+const current=()=>worlds[sceneId];
+async function image(src){if(images.has(src))return images.get(src);const im=new Image();await new Promise((resolve,reject)=>{im.onload=resolve;im.onerror=()=>reject(Error(src));im.src=src;});images.set(src,im);return im;}
+async function json(src){const r=await fetch(src);if(!r.ok)throw Error(src);return r.json();}
+function status(text){$('status').textContent=text;}
+function updateMode(){for(const b of document.querySelectorAll('[data-mode]'))b.classList.toggle('active',b.dataset.mode===mode);$('mode-label').textContent=mode==='hd'?'AI 高清重绘':'仙剑 98 原图';$('mode-label').hidden=mode==='compare';$('slider').hidden=$('split-label').hidden=mode!=='compare';}
+function setScene(id,spawn){sceneId=id;pos=[...(spawn||current().spawn)];path=[];pendingDoor=false;stairPlan=stairMotion=null;direction=0;frameOffset=0;logicClock=0;$('title').textContent=current().name;for(const b of document.querySelectorAll('[data-scene]'))b.classList.toggle('active',b.dataset.scene===id);status('同一套原版碰撞 · 可随时切换画面');}
+function navigate(x,y,door=false){if(stairMotion)return false;stairPlan=null;path=route(current(),pos,[x,y]);pendingDoor=door;if(!path.length&&sceneId==='inn'){
+ for(const stair of stairsData){const first=route(current(),pos,stair.eventPoint),second=route(current(),stair.destinationFromEventCenter,[x,y]);if(first.length&&second.length){path=first;stairPlan={stair,resume:[x,y,door]};pendingDoor=false;break;}}
+ }if(!path.length){pendingDoor=false;status('这里被原版地图阻挡，试试旁边的地面。');return false;}return true;}
+function startStairs(stair,resume=null){path=[];pendingDoor=false;stairPlan=null;stairMotion={stair,resume,index:0,elapsed:0};direction=stair.direction;status('沿原版楼梯脚本'+(stair.id==='up'?'上楼':'下楼')+'…');}
+function doorway(){const s=current();if(Math.hypot(pos[0]-s.door.point[0],pos[1]-s.door.point[1])<42){setScene(s.door.to,s.door.spawn);return true;}status('走近金色门标，按空格进出。');return false;}
+function resize(){const r=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);view.w=r.width;view.h=r.height;canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);}
+new ResizeObserver(resize).observe(canvas);
+function transform(){const s=current();view.scale=Math.min((view.w-34)/s.width,(view.h-55)/s.height);view.x=(view.w-s.width*view.scale)/2;view.y=(view.h-s.height*view.scale)/2;}
+function gesture(){stepPhase=(stepPhase+1)%4;frameOffset=stepPhase&1?(stepPhase+1)/2:0;moving=true;}
+function moveDirection(dir){direction=dir;const next=step(current(),pos,dir);if(!next)return false;pos=next;gesture();return true;}
+function update(dt){stairCooldown=Math.max(0,stairCooldown-dt);logicClock+=dt;if(logicClock<.1)return;logicClock-=.1;moving=false;
+ if(stairMotion){const command=stairMotion.stair.steps[stairMotion.index++];pos[0]+=command.dx;pos[1]+=command.dy;gesture();if(stairMotion.index===stairMotion.stair.steps.length){const resume=stairMotion.resume;stairMotion=null;stairCooldown=.7;status('楼梯脚本完成，原版碰撞保持不变。');if(resume)navigate(...resume);}return;}
+ const held=[...keys].filter(k=>k in KEY_DIRECTION).at(-1);
+ if(held){path=[];pendingDoor=false;stairPlan=null;moveDirection(KEY_DIRECTION[held]);}
+ else {while(path.length&&path[0][0]===pos[0]&&path[0][1]===pos[1])path.shift();if(path.length){const next=path.shift(),dir=DIRECTIONS.findIndex(([dx,dy])=>next[0]-pos[0]===dx&&next[1]-pos[1]===dy);if(dir<0||!moveDirection(dir)){path=[];pendingDoor=false;stairPlan=null;status('原版地图在这里有障碍。');}}
+ if(!path.length&&stairPlan){const plan=stairPlan;startStairs(plan.stair,plan.resume);}else if(!path.length&&pendingDoor){pendingDoor=false;doorway();}}
+ if(!moving){frameOffset=0;stepPhase=(stepPhase&2)^2;}
+ if(sceneId==='inn'&&!stairCooldown&&!stairPlan&&!stairMotion&&!path.length){const stair=stairsData.find(s=>Math.abs(pos[0]-s.eventPoint[0])+2*Math.abs(pos[1]-s.eventPoint[1])<16);if(stair)startStairs(stair);}
+ $('context').textContent=Math.hypot(pos[0]-current().door.point[0],pos[1]-current().door.point[1])<65?`空格 · ${current().door.name}`:'';}
+function polygon(context,points){context.beginPath();points.forEach(([x,y],i)=>i?context.lineTo(x,y):context.moveTo(x,y));context.closePath();}
+function cover(s,tiles,art){const m=mask.getContext('2d');if(mask.width!==s.width*2||mask.height!==s.height*2){mask.width=s.width*2;mask.height=s.height*2;}m.setTransform(2,0,0,2,0,0);m.clearRect(0,0,s.width,s.height);m.globalCompositeOperation='source-over';for(const t of tiles)m.drawImage(images.get(ref+t.image),...t.coverRect);
+ // Remove the obsolete silhouettes near re-authored HD objects. A narrow
+ // expanded shape preserves the empty space between stair rails/table legs.
+ m.globalCompositeOperation='destination-out';m.lineWidth=12;m.lineJoin='round';m.fillStyle=m.strokeStyle='#000';for(const o of HD_OCCLUDERS[sceneId]||[])for(const p of o.polygons){polygon(m,p);m.fill();m.stroke();}
+ m.globalCompositeOperation='source-in';m.drawImage(art,0,0,s.width,s.height);m.globalCompositeOperation='source-over';ctx.drawImage(mask,0,0,s.width,s.height);
+ for(const o of hdOccludersAt(sceneId,pos[0],pos[1]+4))for(const p of o.polygons){ctx.save();polygon(ctx,p);ctx.clip();ctx.drawImage(art,0,0,s.width,s.height);ctx.restore();}}
+function paint(variant){const s=current(),art=images.get(variant==='hd'?hd+s.art:ref+s.original);ctx.save();ctx.translate(view.x,view.y);ctx.scale(view.scale,view.scale);ctx.imageSmoothingEnabled=variant==='hd';ctx.drawImage(art,0,0,s.width,s.height);
+ if(path.length){ctx.fillStyle='#edcd8c77';for(let i=0;i<path.length;i+=5){ctx.beginPath();ctx.ellipse(...path[i],1.5,.8,0,0,Math.PI*2);ctx.fill();}}
+ const frame=direction*3+frameOffset,actor=images.get(ref+`hero-${frame}.png`);const wx=pos[0]-s.occlusion.worldToCropOffset[0],wy=pos[1]-s.occlusion.worldToCropOffset[1];ctx.imageSmoothingEnabled=false;const rect=heroDrawRect(s.occlusion,wx,wy,actor.width,actor.height);if(variant!=='hd'||!hdAssets.draw(ctx,'mgo',2,frame,...rect))ctx.drawImage(actor,...rect);const tiles=s.cover(wx,wy,actor.width,actor.height);ctx.imageSmoothingEnabled=variant==='hd';if(variant==='hd')cover(s,tiles,art);else for(const t of tiles)ctx.drawImage(images.get(ref+t.image),...t.coverRect);
+ if(showCollision){ctx.globalAlpha=.3;ctx.drawImage(s.overlay,0,0);ctx.globalAlpha=1;}
+ const [gx,gy]=s.door.point;ctx.strokeStyle='#e8c77b';ctx.fillStyle='#211c0dbb';ctx.lineWidth=1/view.scale;ctx.beginPath();ctx.ellipse(gx,gy,9,4,0,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle='#ecd596';ctx.font=`${11/view.scale}px "Microsoft YaHei"`;ctx.textAlign='center';ctx.fillText(s.door.name,gx-Math.max(0,gx-s.width+50),gy-12/view.scale);ctx.restore();}
+function render(){ctx.clearRect(0,0,view.w,view.h);ctx.fillStyle='#000';ctx.fillRect(0,0,view.w,view.h);transform();if(mode==='compare'){ctx.save();ctx.beginPath();ctx.rect(0,0,view.w*split,view.h);ctx.clip();paint('original');ctx.restore();ctx.save();ctx.beginPath();ctx.rect(view.w*split,0,view.w*(1-split),view.h);ctx.clip();paint('hd');ctx.restore();ctx.strokeStyle='#e7c384';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(view.w*split,0);ctx.lineTo(view.w*split,view.h);ctx.stroke();}else paint(mode);}
+function frame(t){const dt=Math.min((t-last)/1000||0,.04);last=t;time+=dt;if(ready){update(dt);render();}requestAnimationFrame(frame);}
+for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>{mode=b.dataset.mode;updateMode();status('已切换画面，人物位置与碰撞保持不变。');};
+for(const b of document.querySelectorAll('[data-scene]'))b.onclick=()=>setScene(b.dataset.scene);
+$('split').oninput=e=>split=Number(e.target.value)/100;$('collision').onclick=()=>{showCollision=!showCollision;$('collision').classList.toggle('active',showCollision);$('collision').textContent=showCollision?'隐藏原版碰撞':'显示原版碰撞';status(showCollision?'绿色为原版可走区域；黑底裁图外另作边界限制。':'碰撞数据没有改变。');};$('reset').onclick=()=>setScene(sceneId);$('touch-door').onclick=doorway;
+$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{status('可按 F11 切换浏览器全屏。');}};
+canvas.onpointerdown=e=>{if(!ready||e.button!==0)return;canvas.focus();const r=canvas.getBoundingClientRect(),x=(e.clientX-r.left-view.x)/view.scale,y=(e.clientY-r.top-view.y)/view.scale,d=current().door;const hit=Math.hypot(d.point[0]-x,d.point[1]-y)<22;navigate(hit?d.point[0]:x,hit?d.point[1]:y,hit);};
+addEventListener('keydown',e=>{const key=e.key.length===1?e.key.toLowerCase():e.key;if(['w','a','s','d','ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' ','Enter','e','v'].includes(key)){if(e.target.tagName==='INPUT'||(e.target.tagName==='BUTTON'&&[' ','Enter'].includes(key)))return;e.preventDefault();if([' ','Enter','e'].includes(key)){if(!e.repeat)doorway();}else if(key==='v'&&!e.repeat){mode=mode==='hd'?'original':'hd';updateMode();}else if(!e.repeat)keys.add(key);}});addEventListener('keyup',e=>keys.delete(e.key.length===1?e.key.toLowerCase():e.key));addEventListener('blur',()=>keys.clear());
+for(const b of document.querySelectorAll('[data-key]')){b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key);};b.onpointerup=b.onpointercancel=()=>keys.delete(b.dataset.key);}
+try{for(const s of Object.values(worlds)){const [original,,collision,occlusion]=await Promise.all([image(ref+s.original),image(hd+s.art),json(ref+s.prefix+'-walkable.json'),json(ref+s.prefix+'-occlusion.json')]);s.collision=collision;s.occlusion=occlusion;s.cover=createCoverSelector(occlusion);const c=document.createElement('canvas');c.width=s.width;c.height=s.height;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(original,0,0);const pixels=g.getImageData(0,0,s.width,s.height);s.visible=new Uint8Array(s.width*s.height);for(let i=0;i<s.visible.length;i++)s.visible[i]=(pixels.data[i*4]+pixels.data[i*4+1]+pixels.data[i*4+2])>12?1:0;const overlay=g.createImageData(s.width,s.height);for(let y=0;y<s.height;y++)for(let x=0;x<s.width;x++){const i=(y*s.width+x)*4;if(walkable(s,x,y)){overlay.data[i]=85;overlay.data[i+1]=225;overlay.data[i+2]=150;overlay.data[i+3]=255;}}g.putImageData(overlay,0,0);s.overlay=c;await Promise.all([...new Set(occlusion.tiles.filter(t=>t.height>0).map(t=>ref+t.image))].map(image));}
+ await hdAssets.load();stairsData=(await json(ref+'inn-stairs.json')).stairs;await Promise.all(Array.from({length:12},(_,i)=>image(ref+`hero-${i}.png`)));ready=true;$('loading').hidden=true;resize();updateMode();canvas.focus();requestAnimationFrame(frame);
+}catch(e){console.error(e);$('loading').textContent='素材载入失败，请通过“启动余杭试玩.cmd”启动本地服务。';}
+if(new URLSearchParams(location.search).has('test'))window.hdTest={snapshot:()=>({scene:sceneId,pos:[...pos],mode,ready,pathLength:path.length,showCollision,stairMotion:!!stairMotion,direction,frameOffset,onGrid:onGrid(current(),...pos)}),walkTo:(x,y)=>navigate(x,y),door:()=>navigate(...current().door.point,true),walkable:(x,y)=>walkable(current(),x,y),screen:(x,y)=>{const r=canvas.getBoundingClientRect();return [r.left+view.x+x*view.scale,r.top+view.y+y*view.scale];}};
+
+

@@ -1,0 +1,28 @@
+{
+  "id": 193,
+  "processingVersion": 2,
+  "sourceSha256": "16941e34019626951e7d8fa8618e5e8c297fc0ae7b1b07e51b9e30b2afb7c970",
+  "original": "original-sfx/193.wav",
+  "file": "sfx/193.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 30581,
+  "durationSeconds": 1.3868934240362811,
+  "peak": 1.0,
+  "rms": 0.17154428078939393,
+  "dc": -0.0003816787920808672,
+  "clippedSamples": 5,
+  "gainDb": -3.0980391997148637,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7256964445114136,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.09804dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "19924751fc026a441775dd7dad1331e200319731acab8c74bc6c94e75141f370",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

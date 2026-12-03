@@ -1,0 +1,504 @@
+{
+  "frames": [
+    {
+      "id": "abc:57:0",
+      "logicalSize": [
+        73,
+        66
+      ],
+      "anchor": [
+        36,
+        66
+      ],
+      "sourceRGBA_SHA256": "3d3b0e907ed3303335385e566f077f84d6677746c4d9695d808e0bda27205e47",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:57:1",
+      "logicalSize": [
+        87,
+        94
+      ],
+      "anchor": [
+        43,
+        94
+      ],
+      "sourceRGBA_SHA256": "79efd4fbf31cd307afd919b402a9bff45915e8e53b699e3486197aa20c213406",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:57:2",
+      "logicalSize": [
+        87,
+        94
+      ],
+      "anchor": [
+        43,
+        94
+      ],
+      "sourceRGBA_SHA256": "d562e4344a29f2bdaca4c4a032e5b9fd0492b8e3f0ebc89d3f6dfac5d9ecee87",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:58:0",
+      "logicalSize": [
+        73,
+        94
+      ],
+      "anchor": [
+        36,
+        94
+      ],
+      "sourceRGBA_SHA256": "bdacc10a6996cb664d3f82480e00520530d41d75d3464952b1ea210d67fec6b3",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:58:1",
+      "logicalSize": [
+        99,
+        68
+      ],
+      "anchor": [
+        49,
+        68
+      ],
+      "sourceRGBA_SHA256": "085df3d0ad191952ddcdd80f3164f41d05cc8535f26dbb3f3de9b0acd523ae26",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:58:2",
+      "logicalSize": [
+        87,
+        94
+      ],
+      "anchor": [
+        43,
+        94
+      ],
+      "sourceRGBA_SHA256": "d562e4344a29f2bdaca4c4a032e5b9fd0492b8e3f0ebc89d3f6dfac5d9ecee87",
+      "observedInNativeBattle": false
+    },
+    {
+      "id": "abc:59:0",
+      "logicalSize": [
+        80,
+        92
+      ],
+      "anchor": [
+        40,
+        92
+      ],
+      "sourceRGBA_SHA256": "288cf6278c38282b056654d8e84bb33a07e7d923aa116a8cf80cabb7c0b020df",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:59:1",
+      "logicalSize": [
+        80,
+        92
+      ],
+      "anchor": [
+        40,
+        92
+      ],
+      "sourceRGBA_SHA256": "0cc2f6aa9bd713207aa10c5ad26600bb5d677702ecbd57ff8c8778ddcad59750",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:59:2",
+      "logicalSize": [
+        80,
+        92
+      ],
+      "anchor": [
+        40,
+        92
+      ],
+      "sourceRGBA_SHA256": "5ca2af7b440799133b14caaf0680f186e0cb2a72852050f585e07b53c0ae5546",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:59:3",
+      "logicalSize": [
+        80,
+        92
+      ],
+      "anchor": [
+        40,
+        92
+      ],
+      "sourceRGBA_SHA256": "7ae43e15b14733b784cd8d6a851003bc5e244d806668998c383518d3fb7f36bf",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:60:0",
+      "logicalSize": [
+        116,
+        119
+      ],
+      "anchor": [
+        58,
+        119
+      ],
+      "sourceRGBA_SHA256": "23424c4226c62776f9523ee7b737e5b42f2e6c934d3638583c8969bda59144fc",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:60:1",
+      "logicalSize": [
+        116,
+        119
+      ],
+      "anchor": [
+        58,
+        119
+      ],
+      "sourceRGBA_SHA256": "7698df22e509d2a108fcfa4f9925b57cebba89708a681c1d8f5b73cf7daa1920",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:60:2",
+      "logicalSize": [
+        205,
+        129
+      ],
+      "anchor": [
+        102,
+        129
+      ],
+      "sourceRGBA_SHA256": "20437d63f80e22fef441d93247dd75d4e5515af8778a9c2097356904bda43207",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:61:0",
+      "logicalSize": [
+        102,
+        69
+      ],
+      "anchor": [
+        51,
+        69
+      ],
+      "sourceRGBA_SHA256": "2fb3429321f0c6c7179bfdefff75ca1794c9968144c2d23e6d4118b7569ef095",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:61:1",
+      "logicalSize": [
+        102,
+        69
+      ],
+      "anchor": [
+        51,
+        69
+      ],
+      "sourceRGBA_SHA256": "94f24ce381bdab37dd5502a0111c776489633089dcab7109efa589efbfe146d7",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:61:2",
+      "logicalSize": [
+        102,
+        69
+      ],
+      "anchor": [
+        51,
+        69
+      ],
+      "sourceRGBA_SHA256": "cdebcf1d836748d9111c7c327d1ddd540fe9f4823ddd3950263766d317f6476c",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:62:0",
+      "logicalSize": [
+        104,
+        82
+      ],
+      "anchor": [
+        52,
+        82
+      ],
+      "sourceRGBA_SHA256": "8faed4b580436b91bfe594080924ede6dc6e43e8dc56c85700091e9cb4b677d2",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:62:1",
+      "logicalSize": [
+        104,
+        82
+      ],
+      "anchor": [
+        52,
+        82
+      ],
+      "sourceRGBA_SHA256": "f121b1503f6fd448ffaeb8935996219eb422288bc59947a0f28a51eb02a1bc4b",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:63:0",
+      "logicalSize": [
+        110,
+        100
+      ],
+      "anchor": [
+        55,
+        100
+      ],
+      "sourceRGBA_SHA256": "2281de7f0768c048e0ce427113844d59ed2121c2b567ec5a39c3d474c4d071e3",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:63:1",
+      "logicalSize": [
+        110,
+        100
+      ],
+      "anchor": [
+        55,
+        100
+      ],
+      "sourceRGBA_SHA256": "0bb61f5f9c67685411482cf60eb205922050e9854fdcc2cf724c3710447cf1cd",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:63:2",
+      "logicalSize": [
+        110,
+        100
+      ],
+      "anchor": [
+        55,
+        100
+      ],
+      "sourceRGBA_SHA256": "39878ba776430b40b95197603e0ab218e3d2f81e45651f3108d85ee2257c1a4b",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:64:0",
+      "logicalSize": [
+        194,
+        125
+      ],
+      "anchor": [
+        97,
+        125
+      ],
+      "sourceRGBA_SHA256": "de9969303ee91f48fc0b60ec2f43fdb552d77047f0ca53c20d70aa086dd32928",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:64:1",
+      "logicalSize": [
+        194,
+        125
+      ],
+      "anchor": [
+        97,
+        125
+      ],
+      "sourceRGBA_SHA256": "906fab1ce938f5e44c821f9357e7342ec5c412f9451cf6dec84be58999f518d6",
+      "observedInNativeBattle": true
+    }
+  ],
+  "images": {
+    "enemy-battle/abc-0057-v1.png": {
+      "sha256": "e6f2f607fef545f625173ddd1bc1ab87160b07416c10d383fa39211759ed77b2",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-29ba9d7f-55c3-4eff-8ec8-fa3594150589.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0057-jump-v2.png": {
+      "sha256": "217cd82778de9c49633d4555000e633697350d5e42f3da3d22d53afccf34f323",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-be5f4319-3f3f-4565-b153-74cc24696581.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0058-v2.png": {
+      "sha256": "61dd76238305fa5c99edbaa3a52d943ff679fc7ac9f358078c7aa28b30d7ab2b",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-e246a181-d067-42de-b6fd-83ccaa9a32f1.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0059-v1.png": {
+      "sha256": "952dffa54892a58ff606158df8ff91d9cc676e25d0172e5060cc14bfb51fc9c1",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-ec6bf2f1-cf02-4940-a397-4a526de308f6.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0060-v2.png": {
+      "sha256": "3d5c1134ec32f31048d0c725dda0fe0557106f83aa0c7582b140629a38f8290f",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-9ff4d378-7e52-4fdc-b13a-bf3eafbf7a15.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0061-v3.png": {
+      "sha256": "8a6ad0b664c70ad92e870eee24e0e6238f1cac801d7d1bc5a4a9c27533265165",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-5a830754-9632-4f82-a75a-bb2b6dd18069.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0062-v1.png": {
+      "sha256": "c167415fc323b31b49b5d17da0598b2e740abf2b6bf7d97c0edbac23cf06a2b5",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-33e7625f-248d-43c5-9831-6e54020e7861.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0062-cast-v2.png": {
+      "sha256": "98e66a04dd4ea911d1d2054b17ba31b50e2c2f35ded6f5ae2e84e7b52075cca6",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-7d218ba7-0989-4224-be0d-d9a4cc610ae6.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0063-v1.png": {
+      "sha256": "dc48c4b6d7503fa5e6320ed3690d8d462866c78fc45c9bdf67d4098f3b6a629e",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-4aa5ec8c-27ac-4d09-b44b-d0d7631bfb64.png",
+      "rawBytesMatch": true
+    },
+    "enemy-battle/abc-0064-v1.png": {
+      "sha256": "36773cd0e3e698cb2aac841d69f966c2cd3a0b79e915eaffb428dfee70005306",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-f5edb8bf-bdd1-44c9-8272-b73099ad6372.png",
+      "rawBytesMatch": true
+    }
+  },
+  "nativeBattles": [
+    {
+      "abc": 57,
+      "team": 103,
+      "expectedActiveFrames": [
+        0,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "invariance": {
+        "checked": 115,
+        "mismatches": 0
+      }
+    },
+    {
+      "abc": 58,
+      "team": 179,
+      "expectedActiveFrames": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "invariance": {
+        "checked": 34,
+        "mismatches": 0
+      }
+    },
+    {
+      "abc": 59,
+      "team": 192,
+      "expectedActiveFrames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "invariance": {
+        "checked": 35,
+        "mismatches": 0
+      }
+    },
+    {
+      "abc": 60,
+      "team": 240,
+      "expectedActiveFrames": [
+        0,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "invariance": {
+        "checked": 33,
+        "mismatches": 0
+      }
+    },
+    {
+      "abc": 61,
+      "team": 241,
+      "expectedActiveFrames": [
+        0,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "invariance": {
+        "checked": 29,
+        "mismatches": 0
+      }
+    },
+    {
+      "abc": 62,
+      "team": 242,
+      "expectedActiveFrames": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "invariance": {
+        "checked": 30,
+        "mismatches": 0
+      }
+    },
+    {
+      "abc": 63,
+      "team": 243,
+      "expectedActiveFrames": [
+        0,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "invariance": {
+        "checked": 35,
+        "mismatches": 0
+      }
+    },
+    {
+      "abc": 64,
+      "team": 274,
+      "expectedActiveFrames": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "invariance": {
+        "checked": 30,
+        "mismatches": 0
+      }
+    }
+  ],
+  "registeredSlots": 23,
+  "distinctOriginalPoses": 22,
+  "originalSizesAnchorsAndBoundsUnchanged": true,
+  "notes": [
+    "ABC58 frame2 duplicates ABC57 frame2 byte-for-byte; retained but outside default DATA1 active range.",
+    "Normal story and battle balance are not accepted by high-HP isolated QA battles."
+  ]
+}

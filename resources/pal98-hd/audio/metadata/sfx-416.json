@@ -1,0 +1,28 @@
+{
+  "id": 416,
+  "processingVersion": 2,
+  "sourceSha256": "270f387f4f88c3bb1a02b47841ffe251c1479daa68b8b3d92d4ade472043c0b3",
+  "original": "original-sfx/416.wav",
+  "file": "sfx/416.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 81996,
+  "durationSeconds": 3.718639455782313,
+  "peak": 0.99871826171875,
+  "rms": 0.2108271031558316,
+  "dc": -0.00224817180070617,
+  "clippedSamples": 0,
+  "gainDb": -3.0868990215365093,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7150495648384094,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.08690dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "b372f20bf367d3092fd314ce3d82f4b1fdce7e96e356ada08ed5765f89c3fceb",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

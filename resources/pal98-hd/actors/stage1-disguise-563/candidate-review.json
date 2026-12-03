@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-17",
+  "generator": "builtin image_gen",
+  "originalChunk": "MGO563",
+  "scriptAssignments": [
+    32748,
+    33991
+  ],
+  "sourceSHA256": "ffc88960c64fb744ce15a27faac9a9481f870e0c4de1e35d5ab3b2876fc7ec40",
+  "registration": "candidate-registration.json",
+  "status": "static review, awaiting in-engine playback",
+  "atlasProvenance": [
+    {
+      "atlas": "resources/pal98-hd/actors/stage1-disguise-563/dir0-v1.png",
+      "sha256": "d62a29f305bd97ceebeeb3a84566941c4749e1a7cb3c35eb3e98a67e720daba8",
+      "prompt": "resources/pal98-hd/actors/stage1-disguise-563/dir0-v1.prompt.txt",
+      "promptSHA256": "25788c5382167a3ee6c984e82497bcd78c13622a8eed6b26b73ffea6b95d5bcc",
+      "references": [
+        {
+          "path": "qa/pc-remaster-stage1/story-catalog/563-dir0.png",
+          "sha256": "28f27a224e9ab6e716be014cb6616e3c884735222173641285b710bafa165ee1"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        }
+      ],
+      "frames": [
+        "mgo:563:0",
+        "mgo:563:1",
+        "mgo:563:2"
+      ]
+    },
+    {
+      "atlas": "resources/pal98-hd/actors/stage1-disguise-563/dir1-v1.png",
+      "sha256": "ef563a7c41a552193d70a42cd02300173bca18127125f79abecf53bf9d69f64a",
+      "prompt": "resources/pal98-hd/actors/stage1-disguise-563/dir1-v1.prompt.txt",
+      "promptSHA256": "4734223816f83f92efc9c3e327eee85509794dd6086cef425482b48f438d798b",
+      "references": [
+        {
+          "path": "qa/pc-remaster-stage1/story-catalog/563-dir1.png",
+          "sha256": "358d7af1c15efdcf71203810232d4bf8ddff76d593f860c361dd7b73c171629e"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-disguise-563/dir0-v1.png",
+          "sha256": "d62a29f305bd97ceebeeb3a84566941c4749e1a7cb3c35eb3e98a67e720daba8"
+        }
+      ],
+      "frames": [
+        "mgo:563:3",
+        "mgo:563:4",
+        "mgo:563:5"
+      ]
+    },
+    {
+      "atlas": "resources/pal98-hd/actors/stage1-disguise-563/dir2-v1.png",
+      "sha256": "8c9339265bc681e4367790f23219cf9688f4c2a41c166cb8a6330b22a864e058",
+      "prompt": "resources/pal98-hd/actors/stage1-disguise-563/dir2-v1.prompt.txt",
+      "promptSHA256": "71941f48e516d5dcb40449c07f8d1906089c54b83d645afc37d957f31c0e97f5",
+      "references": [
+        {
+          "path": "qa/pc-remaster-stage1/story-catalog/563-dir2.png",
+          "sha256": "670f5647b1cd5c886dfa80f28d7ccce1d2bd9f9d5d115ad340450bb942302a72"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-disguise-563/dir0-v1.png",
+          "sha256": "d62a29f305bd97ceebeeb3a84566941c4749e1a7cb3c35eb3e98a67e720daba8"
+        }
+      ],
+      "frames": [
+        "mgo:563:6",
+        "mgo:563:7",
+        "mgo:563:8"
+      ]
+    },
+    {
+      "atlas": "resources/pal98-hd/actors/stage1-disguise-563/dir3-v1.png",
+      "sha256": "f8abf769c6b9c53a096da3352469cddbd544f4590ab468b15b5e2f8785cdbd75",
+      "prompt": "resources/pal98-hd/actors/stage1-disguise-563/dir3-v1.prompt.txt",
+      "promptSHA256": "4fc8697e9e0fce151b6a0f0a6fc1b191b7fcf893db4385f1a82a47d5d50663d9",
+      "references": [
+        {
+          "path": "qa/pc-remaster-stage1/story-catalog/563-dir3.png",
+          "sha256": "74152ae6e9277b83c763f34443fe06b1415449bacce6be4a4f4a0f0bcd2fe822"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-disguise-563/dir0-v1.png",
+          "sha256": "d62a29f305bd97ceebeeb3a84566941c4749e1a7cb3c35eb3e98a67e720daba8"
+        }
+      ],
+      "frames": [
+        "mgo:563:9",
+        "mgo:563:10",
+        "mgo:563:11"
+      ]
+    }
+  ]
+}

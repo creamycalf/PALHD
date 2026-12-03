@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "assets": {
+    "mgo:563:0": {
+      "image": "actors/stage1-disguise-563/dir0-v1.png",
+      "sourceRect": [
+        316,
+        51,
+        208,
+        669
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        0,
+        19,
+        48
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:1": {
+      "image": "actors/stage1-disguise-563/dir0-v1.png",
+      "sourceRect": [
+        883,
+        50,
+        322,
+        671
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        48
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:2": {
+      "image": "actors/stage1-disguise-563/dir0-v1.png",
+      "sourceRect": [
+        1510,
+        50,
+        299,
+        666
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        46
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:3": {
+      "image": "actors/stage1-disguise-563/dir1-v1.png",
+      "sourceRect": [
+        290,
+        52,
+        190,
+        671
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        3,
+        0,
+        18,
+        47
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:4": {
+      "image": "actors/stage1-disguise-563/dir1-v1.png",
+      "sourceRect": [
+        875,
+        52,
+        297,
+        674
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        20,
+        45
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:5": {
+      "image": "actors/stage1-disguise-563/dir1-v1.png",
+      "sourceRect": [
+        1537,
+        52,
+        314,
+        684
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        47
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:6": {
+      "image": "actors/stage1-disguise-563/dir2-v1.png",
+      "sourceRect": [
+        271,
+        48,
+        204,
+        670
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        3,
+        0,
+        18,
+        47
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:7": {
+      "image": "actors/stage1-disguise-563/dir2-v1.png",
+      "sourceRect": [
+        894,
+        48,
+        291,
+        658
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        3,
+        1,
+        18,
+        45
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:8": {
+      "image": "actors/stage1-disguise-563/dir2-v1.png",
+      "sourceRect": [
+        1544,
+        48,
+        331,
+        673
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        47
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:9": {
+      "image": "actors/stage1-disguise-563/dir3-v1.png",
+      "sourceRect": [
+        279,
+        50,
+        204,
+        661
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        0,
+        19,
+        48
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:10": {
+      "image": "actors/stage1-disguise-563/dir3-v1.png",
+      "sourceRect": [
+        849,
+        50,
+        323,
+        670
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        19,
+        49
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:563:11": {
+      "image": "actors/stage1-disguise-563/dir3-v1.png",
+      "sourceRect": [
+        1490,
+        50,
+        314,
+        662
+      ],
+      "logicalSize": [
+        21,
+        51
+      ],
+      "spriteBounds": [
+        3,
+        1,
+        18,
+        46
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "actors/stage1-disguise-563/dir0-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "d62a29f305bd97ceebeeb3a84566941c4749e1a7cb3c35eb3e98a67e720daba8",
+      "size": [
+        2086,
+        754
+      ],
+      "reference": "mgo/0563.png",
+      "sourceChunkSHA256": "ffc88960c64fb744ce15a27faac9a9481f870e0c4de1e35d5ab3b2876fc7ec40",
+      "alphaCoverage": 0.18139497623413384,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Paint three precisely pose-matched game sprites of Li Xiaoyao wearing a Black Miao soldier disguise. Image 1 is the authoritative PAL98 pixel sprite pose, clothing and facing reference. Image 2 supplies the visual rendering style of the production front walking strip and the exact face of this young man. Remove all civilian outfit features and have him match the reference uniform. Use a low compact charcoal cloth military cap with a plain cobalt royal blue horizontal band over the brow and black fabric crown, fully tucking in his hair and usual bun. His face is visible and recognizable from this three-quarter front-left direction, and clean-shaven. Maintain the same narrow youthful face shape and facial features, lit and painted in the same manner as Image 2, with focused neutral eyes. His top is a fitted cobalt blue long sleeved shirt under a plain charcoal sleeveless cloth vest with two thin ochre yellow diagonal V strips across the visible chest, thin ochre cuffs and a plain thin ochre waist sash. Loose cobalt trousers taper into black-grey soft ankle boots with light rim at sole and thin muted ochre piping just above foot. No scarf/cape, sword, armor scale, ornament, buttons, exposed bun, or white layers. Exactly three full-body sprites in a single horizontal equal-column row on true transparent background, no labels or shadows. Their head, chest, knees and toes face toward screen LOWER LEFT in all three frames. In order from left to right: boots close together with relaxed arms as in original frame 0; small interleaving step with one boot partially occluded and both elbows slightly away from torso like original frame 1; original frame 2 opposite step with boots modestly spread and grounded, hands close to hips. Preserve the original 3/4 top-down angle, distinct stance phases and sleeve swing. Keep foot lift low and natural, like a calm walk. Match Image 2 character proportions. No added objects. Clear transparent margins between the three figures and around each head and foot.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-disguise-563/dir1-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "ef563a7c41a552193d70a42cd02300173bca18127125f79abecf53bf9d69f64a",
+      "size": [
+        2086,
+        754
+      ],
+      "reference": "mgo/0563.png",
+      "sourceChunkSHA256": "ffc88960c64fb744ce15a27faac9a9481f870e0c4de1e35d5ab3b2876fc7ec40",
+      "alphaCoverage": 0.17890331145364702,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use Image 1 as the hard layout, stance and facing reference for these three PAL98 Li Xiaoyao disguise sprites, original frames 3, 4, 5, in exact left to right order. Use Image 2 only as the exact rendering, scale, character, material and uniform reference. Draw three matching full-body figures in an equal-width single-row game strip on true transparency with clear padding. rear-left, facing diagonally away to screen UPPER LEFT. Show the back of the charcoal cap and vest. Only a tiny edge of his cheek at the LEFT, eyes invisible, and boot toes pointing LEFT. All three must face this identical away-left angle. The rear vest is plain graphite with the thin ochre waistband, no diagonal straps on back. Costume locked from Image 2: low round charcoal cloth military cap with vivid cobalt blue horizontal band, fully tucked short black hair, no bun, cobalt blue shirt and tapered cobalt trousers, dark graphite sleeveless vest, plain thin ochre waist sash, subdued ochre sleeve and trouser cuffs, low black-grey soft boots. No cape, scarf, blades, accessories or embellishment. Keep the short military cap and all matching cloth colors and materials. Match the same compact size of head, torso, and legs on each pose, original camera slightly above. Render exact foot placement and arm pose from Image 1: still stance, then a wider step with feet visible either side and arms held near torso, then the passing step with legs overlapping and elbows out, as in the three original silhouettes. Feet stay low and natural during the slow walk, no high kicks or boot sole pointing toward viewer. No backdrop, shadows, text, frame lines or clipping.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-disguise-563/dir2-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "8c9339265bc681e4367790f23219cf9688f4c2a41c166cb8a6330b22a864e058",
+      "size": [
+        2086,
+        754
+      ],
+      "reference": "mgo/0563.png",
+      "sourceChunkSHA256": "ffc88960c64fb744ce15a27faac9a9481f870e0c4de1e35d5ab3b2876fc7ec40",
+      "alphaCoverage": 0.18107135863442275,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use Image 1 as the hard layout, stance and facing reference for these three PAL98 Li Xiaoyao disguise sprites, original frames 6, 7, 8, in exact left to right order. Use Image 2 only as the exact rendering, scale, character, material and uniform reference. Draw three matching full-body figures in an equal-width single-row game strip on true transparency with clear padding. rear-right, facing diagonally away to screen UPPER RIGHT. Show the back of the charcoal cap and vest. Only a tiny edge of his cheek at the RIGHT, eyes invisible, toes pointing RIGHT. All three must face this identical away-right angle. The rear vest is plain graphite with the thin ochre waistband, no diagonal straps on back. Costume locked from Image 2: low round charcoal cloth military cap with vivid cobalt blue horizontal band, fully tucked short black hair, no bun, cobalt blue shirt and tapered cobalt trousers, dark graphite sleeveless vest, plain thin ochre waist sash, subdued ochre sleeve and trouser cuffs, low black-grey soft boots. No cape, scarf, blades, accessories or embellishment. Keep the short military cap and all matching cloth colors and materials. Match the same compact size of head, torso, and legs on each pose, original camera slightly above. Render exact foot placement and arm pose from Image 1: still stance, then a wider step with feet visible either side and arms held near torso, then the passing step with legs overlapping and elbows out, as in the three original silhouettes. Feet stay low and natural during the slow walk, no high kicks or boot sole pointing toward viewer. No backdrop, shadows, text, frame lines or clipping.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-disguise-563/dir3-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "f8abf769c6b9c53a096da3352469cddbd544f4590ab468b15b5e2f8785cdbd75",
+      "size": [
+        2086,
+        754
+      ],
+      "reference": "mgo/0563.png",
+      "sourceChunkSHA256": "ffc88960c64fb744ce15a27faac9a9481f870e0c4de1e35d5ab3b2876fc7ec40",
+      "alphaCoverage": 0.1826118801356015,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use Image 1 as the hard layout, stance and facing reference for these three PAL98 Li Xiaoyao disguise sprites, original frames 9, 10, 11, in exact left to right order. Use Image 2 only as the exact rendering, scale, character, material and uniform reference. Draw three matching full-body figures in an equal-width single-row game strip on true transparency with clear padding. front-right, a three-quarter front angle aimed diagonally toward the screen LOWER RIGHT. Show his youthful clean shaven face looking toward the RIGHT, as well as the chest and double ochre V strips. All three must face this identical front-right angle, opposite Image 2. Costume locked from Image 2: low round charcoal cloth military cap with vivid cobalt blue horizontal band, fully tucked short black hair, no bun, cobalt blue shirt and tapered cobalt trousers, dark graphite sleeveless vest, plain thin ochre waist sash, subdued ochre sleeve and trouser cuffs, low black-grey soft boots. No cape, scarf, blades, accessories or embellishment. Keep the short military cap and all matching cloth colors and materials. Match the same compact size of head, torso, and legs on each pose, original camera slightly above. Render exact foot placement and arm pose from Image 1: still stance, then a passing step with partially overlapping feet and modest arm swing, finally a step with both feet separated and near arm low like the original silhouettes. Feet stay low and natural during the slow walk, no high kicks or boot sole pointing toward viewer. No backdrop, shadows, text, frame lines or clipping.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

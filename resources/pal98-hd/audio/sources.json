@@ -1,0 +1,32 @@
+[
+  {
+    "file": "fluidsynth.zip",
+    "url": "https://github.com/FluidSynth/fluidsynth/releases/download/v2.6.2/fluidsynth-v2.6.2-win10-x64-cpp11.zip",
+    "bytes": 2729665,
+    "sha256": "808295345d43c9c428f3fa87d29fbf97a9926f356df95559ff2689f3bd4072d7"
+  },
+  {
+    "file": "GeneralUser-GS.sf2",
+    "url": "https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/GeneralUser-GS.sf2",
+    "bytes": 32319396,
+    "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe"
+  },
+  {
+    "file": "GENERALUSER-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/documentation/LICENSE.txt",
+    "bytes": 2317,
+    "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+  },
+  {
+    "file": "GENERALUSER-README.md",
+    "url": "https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/documentation/README.md",
+    "bytes": 67719,
+    "sha256": "fb23217ca2a9cf199e04aed1b04a7e81e024330411941c3638302e081584c151"
+  },
+  {
+    "file": "FLUIDSYNTH-LICENSE",
+    "url": "https://raw.githubusercontent.com/FluidSynth/fluidsynth/v2.6.2/LICENSE",
+    "bytes": 26419,
+    "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+  }
+]

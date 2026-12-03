@@ -1,0 +1,26 @@
+{
+  "generated": 249,
+  "originalSlots": 251,
+  "visibleOriginalSlots": 249,
+  "preservedEmptySlots": [
+    {
+      "chunk": 248,
+      "sourceSHA256": "1cac8db17d8a95d0b831d9156640e5ccee605c2c3b978c6403b7ea9e2da6907c",
+      "atlas": "ball/0248.png",
+      "pixelCount": 3080,
+      "nonzeroAlphaPixels": 0,
+      "policy": "Keep original transparent slot; no invented artwork or generated-coverage claim."
+    },
+    {
+      "chunk": 249,
+      "sourceSHA256": "1cac8db17d8a95d0b831d9156640e5ccee605c2c3b978c6403b7ea9e2da6907c",
+      "atlas": "ball/0249.png",
+      "pixelCount": 3080,
+      "nonzeroAlphaPixels": 0,
+      "policy": "Keep original transparent slot; no invented artwork or generated-coverage claim."
+    }
+  ],
+  "remaining": 0,
+  "errors": [],
+  "scope": "File/alpha/metadata audit; does not prove per-pixel semantic fidelity or in-engine visual acceptance."
+}

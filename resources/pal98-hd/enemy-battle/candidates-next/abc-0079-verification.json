@@ -1,0 +1,64 @@
+{
+  "status": "candidate-canvas-reviewed-pending-in-engine",
+  "identity": {
+    "abc": 79,
+    "object": 476,
+    "name": "锤护院",
+    "suggestedNativeTeam": 297
+  },
+  "rawOutput": "C:\\Users\\lxx\\.codex\\generated_images\\01a1e29a-e031-7731-b696-70b8d1e6e521\\exec-0baa87ff-1cb1-4a18-9cca-0247d1c933c2.png",
+  "sha256": "becd57e80b20fef6c67b1431c4031dd153b44fc273e6ab56ee51f81979f93984",
+  "rawBytesIdentical": true,
+  "size": [
+    2172,
+    724
+  ],
+  "frames": [
+    {
+      "id": "abc:79:0",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        116,
+        132,
+        377,
+        455
+      ]
+    },
+    {
+      "id": "abc:79:1",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        553,
+        250,
+        479,
+        337
+      ]
+    },
+    {
+      "id": "abc:79:2",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        1134,
+        258,
+        461,
+        297
+      ]
+    },
+    {
+      "id": "abc:79:3",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        1676,
+        258,
+        461,
+        296
+      ]
+    }
+  ],
+  "visualReview": "All four native poses compared at logical size x2; distinct wrist angles, lunge, sweep trail and fourth no-trail phase retained. Clear transparency and complete tips/feet. Softer shadows and refined facial features are artistic interpretations.",
+  "integration": "Merge assets and provenance from abc-0079-registration.json into main enemy pack only after parent review; preserve image path or relocate and update provenance keys consistently. No shared manifest has been edited. Native battle and animation timing verification still required."
+}

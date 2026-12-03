@@ -1,0 +1,28 @@
+{
+  "id": 379,
+  "processingVersion": 2,
+  "sourceSha256": "50163ca096ba8ffabcd21f9ccb24c3e7d29e57f2c66b5d6b0df509796b9e8c70",
+  "original": "original-sfx/379.wav",
+  "file": "sfx/379.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 19535,
+  "durationSeconds": 0.8859410430839002,
+  "peak": 0.995025634765625,
+  "rms": 0.259624031460708,
+  "dc": -0.003034648597469286,
+  "clippedSamples": 0,
+  "gainDb": -3.054724591390073,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.6479851007461548,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.05472dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "14db1208b0db356c815942d5ce8d4b7199f32f8dee1406cc9b2063368f372f79",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

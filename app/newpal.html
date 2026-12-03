@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="theme-color" content="#18231f"><title>余杭 · 少年游</title><link rel="stylesheet" href="/app/yuhang.css"></head>
+<body><main id="stage">
+<canvas id="game" tabindex="0" aria-label="余杭镇可游玩场景。方向键或 WASD 移动，点击地面寻路，空格交互。"></canvas><div class="shade"></div>
+<header><div class="seal">仙</div><div><p>仙剑 · 融合场景试作</p><h1 id="place">余杭镇</h1></div><span id="area">江南清晨</span><nav><a class="hd-link" href="/app/hd-room.html">B · 老图高清重绘 →</a><button id="map-btn" title="地图 M">地图 <kbd>M</kbd></button><button id="sound-btn" aria-pressed="false">环境音 · 关</button><button id="full-btn">全屏</button></nav></header>
+<aside id="journey"><span class="overline">这一日，尚未远行</span><h2>故乡走一走</h2><div id="visits"></div><p id="objective">先回客栈，找婶婶说说话。</p></aside>
+<div id="notice" role="status"></div><div id="context"></div>
+<footer><span><b>W A S D</b> / 方向键行走 <i>·</i> 点击地面寻路 <i>·</i> <b>空格 / E</b> 交互</span><button id="reset-btn">回到客栈门前</button><span class="version">本地场景试作 · 自动存档</span></footer>
+<section id="dialogue" hidden aria-label="对话"><div class="portrait"><img id="portrait" alt=""></div><div class="speech"><h2 id="speaker"></h2><p id="words"></p><button id="next">继续 <span>↵</span></button></div></section>
+<section id="atlas" hidden><div class="atlas-card"><button id="close-map" aria-label="关闭地图">×</button><p class="overline">余杭 · 行旅图</p><h2>一镇烟火，一间客栈</h2><div id="atlas-maps"><div><img src="/resources/yuhang/map-7.webp" alt="余杭镇全景"><span>余杭镇 · 客栈与民居</span></div><div><img src="/resources/yuhang/harbor-0.webp" alt="余杭码头全景"><span>海边集市 · 码头</span></div></div><p>点击场景里的金色门标可自动走近并进入。客栈楼梯可以直接走上去。<br>地图、人物来自你提供的新仙剑文件；碰撞、交互与短对话为本次试作搭建。</p></div></section>
+<div id="loading"><div class="seal">仙</div><h2>风起余杭</h2><p id="load-text">正在铺开江南画卷…</p></div>
+<div id="touch"><button data-key="w">↑</button><button data-key="a">←</button><button data-key="s">↓</button><button data-key="d">→</button><button id="touch-talk">交互</button></div>
+</main><script type="module" src="/app/yuhang.mjs"></script></body></html>
+

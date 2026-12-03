@@ -1,0 +1,9 @@
+Use case: precise-object-edit. Correct ONLY the sword scabbard wearing side on this user-created 3 columns x 4 rows character atlas. It is ONE right-handed adult woman walking around, so she ALWAYS wears the sword hilt over her ANATOMICAL RIGHT SHOULDER and the scabbard runs down her back towards her ANATOMICAL LEFT HIP. This wearing side NEVER swaps as she turns.
+ROW1 facing down-left toward viewer: hilt must emerge on IMAGE LEFT of her head over her near RIGHT shoulder. Scabbard is BEHIND her torso, slopes down toward image RIGHT hip behind the body, mostly occluded by body/hair. REMOVE the incorrect hilt currently at image RIGHT of head. No scabbard drawn across chest.
+ROW2 rear facing up-left: hilt at IMAGE RIGHT over far RIGHT shoulder, scabbard runs down-left across back to image LEFT HIP. This row currently has correct hilt placement, preserve it.
+ROW3 rear facing up-right: hilt must be at IMAGE RIGHT over near RIGHT shoulder, scabbard runs down-left across her back to image LEFT hip. REMOVE the incorrect hilt at image LEFT of head.
+ROW4 facing down-right toward viewer: hilt at IMAGE LEFT over far RIGHT shoulder, sheath stays BEHIND body down toward image RIGHT hip. Preserve current correct row4 hilt side.
+Sword is in brown leather sheath with dull-gold pommel and fittings, one consistent length. Preserve ALL face, body, hair, boots, twelve walking poses, clothes, expression, scale, lighting and clear margins. Do NOT mirror the whole character or swap left/right legs. A strap may wrap around body following scabbard but no sword on chest. Real transparent RGBA background no extra graphics or text.
+
+Reference paths
+F:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0007-compact-v1.png

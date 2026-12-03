@@ -1,0 +1,29 @@
+{
+  "id": 441,
+  "processingVersion": 2,
+  "sourceSha256": "7f74150c4668c0bf4d4cb332f3c70e2315ac032f5da162af147aa9ab12c292c5",
+  "original": "original-sfx/441.wav",
+  "file": "sfx/441.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 5383,
+  "durationSeconds": 0.4882539682539683,
+  "peak": 0.9609375,
+  "rms": 0.3810003147609708,
+  "dc": -0.006205879621029166,
+  "clippedSamples": 0,
+  "gainDb": -2.7519420355454556,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.8037947416305542,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-2.75194dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "b3fdd0e01dde6b6ed4469152dc2722fc37b6122680c449479c1dc394ce4fb21a",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

@@ -1,0 +1,132 @@
+#menu-shell{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;padding:clamp(12px,2vw,28px);background:#102e26 url('/resources/pal98-hd/ui/yuhang2/jade-menu-backdrop-v1.png') center/100% 100%;color:#eee3c8}
+#menu-shell[hidden]{display:none}
+#menu-shell .menu-heading{height:auto;min-height:64px;padding:0 0 14px;border-bottom:1px solid #b79a5e66;gap:20px}
+.menu-heading small{font-size:11px;letter-spacing:.2em;color:#bdc7ac}.menu-heading h2{font:600 clamp(24px,3vw,38px) PALTitle,serif;letter-spacing:.16em;margin:6px 0 0;color:#f1db9d}
+#menu-shell button{min-height:48px;touch-action:manipulation}.menu-back{min-width:88px}
+.menu-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(190px,1fr);gap:24px;flex:1;min-height:0;padding:20px 0}
+.menu-list{overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:8px;padding:2px 9px 2px 2px;scrollbar-color:#b99c61 #18382e}
+#menu-shell .menu-option{display:flex;align-items:center;text-align:left;gap:16px;flex-shrink:0;min-height:60px;padding:10px 18px;background:linear-gradient(110deg,#e9dfc4,#cec5a7);color:#243b31;border:1px solid #f0dfb6;border-radius:3px;font:600 clamp(17px,1.9vw,25px) PALTitle,serif}
+.menu-option-mark{font:12px sans-serif;color:#74623f}.menu-option small{margin-left:auto;font:14px sans-serif}
+#menu-shell .menu-option.selected{background:linear-gradient(110deg,#dac084,#f7e7b9);border-color:#fff2b8;box-shadow:inset 4px 0 #8c3c27,0 0 12px #d1b57944}
+#menu-shell .menu-option[data-unavailable=true]{color:#766e5f;background:#b7b4a3;border-color:#98998c}
+.menu-detail{padding:20px;display:flex;flex-direction:column;align-items:flex-start;border-left:1px solid #b79a5e66;min-width:0;overflow:auto}.menu-seal{font:40px PALTitle,serif;color:#ebc58b;border:1px solid #ab7853;padding:2px 13px;background:#743c2d;transform:rotate(-3deg)}
+.menu-detail h3{font:600 clamp(22px,2.7vw,34px) PALTitle,serif;margin:22px 0 12px}.menu-description{line-height:1.9;font-size:16px;color:#d5d9c4;white-space:pre-wrap}.menu-meta{font-size:14px;color:#cbb888;line-height:1.7}.menu-confirm{margin-top:auto;width:100%;background:linear-gradient(110deg,#b59451,#ead4a0)!important;color:#17382d!important;font-weight:bold!important}
+#menu-shell .menu-help{margin:0;padding:6px 0 0;font-size:12px;max-width:none;color:#a8b9a5}.hd-menu-open .touch-controls{visibility:hidden}
+@media(max-width:600px){#menu-shell{position:fixed;inset:calc(58px + env(safe-area-inset-top,0px)) 0 env(safe-area-inset-bottom,0px);padding:18px 14px}.menu-body{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:12px;padding:12px 0}.menu-detail{border-left:0;border-top:1px solid #b79a5e66;padding:12px 4px;display:grid;grid-template-columns:1fr auto;gap:8px}.menu-seal{display:none}.menu-detail h3{font-size:20px;margin:0}.menu-description{grid-column:1/-1;font-size:14px;margin:0}.menu-meta{margin:0}.menu-confirm{grid-column:2;grid-row:1;min-width:96px}.menu-help{font-size:10px!important}#menu-shell .menu-option{min-height:55px}}
+@media(max-height:500px) and (min-width:601px){#menu-shell{position:fixed;inset:46px env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);padding:10px 18px}.menu-heading small,.menu-seal,.menu-help{display:none!important}.menu-heading h2{font-size:23px}.menu-heading{min-height:42px!important;padding-bottom:6px!important}.menu-body{padding:9px 0;gap:12px}.menu-detail{padding:5px 14px}.menu-detail h3{font-size:23px;margin:0}.menu-description{font-size:14px;margin:8px 0}.menu-option{min-height:48px!important;font-size:19px!important}}
+.menu-preview{width:96px;height:96px;object-fit:contain;border:1px solid #b79a5e66;background:#0a241e;border-radius:50%;padding:7px}
+.menu-preview[hidden],.menu-seal[hidden]{display:none}
+@media(max-width:600px),(max-height:500px){.menu-preview{display:none}}
+/* Second direction: light silk, ink green and restrained cinnabar. */
+#menu-shell{background:#efe8d7 url('/resources/pal98-hd/ui/yuhang2/ink-menu-v2.png') center/cover;color:#29463a;padding:clamp(18px,3vw,42px)}
+#menu-shell .menu-heading{border-color:#526e5433}.menu-heading h2{color:#29473b;letter-spacing:.12em}.menu-heading small{color:#6d7c69}
+#menu-shell button{border-radius:4px;box-shadow:none}.menu-back{background:#f8f5eaaa;color:#375544;border-color:#526e5455}
+#menu-shell .menu-option{background:#fffdf4a6;color:#304f41;border:1px solid #72866a33;border-radius:4px;font:500 clamp(17px,1.7vw,23px) PALTitle,serif;min-height:58px}
+#menu-shell .menu-option.selected{background:#355b4b;color:#fff7df;border-color:#355b4b;box-shadow:0 5px 14px #1f49301a}
+.menu-option.selected .menu-option-mark{color:#d5c49b}.menu-option-mark{color:#86917d}.menu-detail{border-color:#72866a33;background:#fffdf34d;border-radius:6px;padding:24px}.menu-detail h3{color:#304e40;font-weight:500}.menu-description{color:#596c5b}.menu-meta{color:#766748}
+.menu-seal{background:#a2523d;border:0;color:#fff1d0;font-size:30px;border-radius:2px}.menu-confirm{background:#345b4b!important;border-color:#345b4b!important;color:#fff4d7!important;letter-spacing:.12em}
+#menu-shell .menu-help{color:#6b7a66}.menu-preview{background:#eee9d9;border:0;border-radius:4px;width:128px;height:128px}
+#welcome{background:#efe8d7 url('/resources/pal98-hd/ui/yuhang2/ink-menu-v2.png') center/cover}#welcome h1{color:#2e503f;text-shadow:none}#welcome .eyebrow,#welcome #status,#welcome .hint{color:#65755e}#start{background:#355b4b;color:#fff1d0;border:0;box-shadow:none}
+#menu-shell[data-kind=main] .menu-body{grid-template-columns:1.4fr 1fr;align-items:center}
+#menu-shell[data-kind=main] .menu-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;overflow:visible}
+#menu-shell[data-kind=main] .menu-option{height:150px;align-items:flex-start;flex-direction:column;padding:22px;font-size:30px;border-color:#577c5040;background:#fffdf3b3}
+#menu-shell[data-kind=main] .menu-option.selected{background:#355b4b;color:#fff7df}
+#menu-shell[data-kind=main] .menu-option small{display:none}
+#menu-shell[data-kind=main] .menu-detail{min-height:330px;background:none;border:0}
+#menu-shell[data-kind=main] .menu-confirm{display:none}
+@media(max-width:600px){#menu-shell[data-kind=main] .menu-body{display:flex;flex-direction:column;align-items:stretch;justify-content:center}#menu-shell[data-kind=main] .menu-option{height:125px;font-size:26px}#menu-shell[data-kind=main] .menu-detail{min-height:0;padding-top:18px}}
+@media(max-height:500px) and (min-width:601px){#menu-shell[data-kind=main] .menu-option{height:90px;padding:10px 18px;gap:4px}#menu-shell[data-kind=main] .menu-detail{min-height:0}}
+/* Dedicated title composition, independent of inventory/detail layouts. */
+#menu-shell[data-kind=start]{background:#102a3c url('/resources/pal98-hd/ui/yuhang2/title-lake-v3.png') center/cover;color:#fff2ce;padding:7%}
+#menu-shell[data-kind=start] .menu-heading{border:0;display:block;margin-top:5%;min-height:0}
+#menu-shell[data-kind=start] .menu-heading h2{font-size:0;line-height:1.4;text-shadow:0 3px 18px #0009}
+#menu-shell[data-kind=start] .menu-heading h2:after{content:'仙剑奇侠传';font-family:KaiTi,STKaiti,PALTitle,serif;font-size:clamp(42px,6vw,78px);color:#f7e7ba;letter-spacing:.08em}
+#menu-shell[data-kind=start] .menu-heading small{color:#cbd9d7;letter-spacing:.45em}
+#menu-shell[data-kind=start] .menu-back,#menu-shell[data-kind=start] .menu-detail{display:none}
+#menu-shell[data-kind=start] .menu-body{display:block;flex:0;margin-top:7%;padding:0;width:38%;min-width:210px}
+#menu-shell[data-kind=start] .menu-list{gap:18px;overflow:visible}
+#menu-shell[data-kind=start] .menu-option{font-family:KaiTi,STKaiti,PALTitle,serif;font-size:30px;letter-spacing:.22em;background:linear-gradient(90deg,#102c3a99,transparent);border:0;border-bottom:1px solid #c4b37c55;color:#e1ded0;min-height:62px;border-radius:0;padding:10px 20px}
+#menu-shell[data-kind=start] .menu-option.selected{color:#ffe4a4;background:linear-gradient(90deg,#a9934a40,transparent);box-shadow:none;border-color:#d8bb74}
+#menu-shell[data-kind=start] .menu-option-mark{font-size:0;width:12px}#menu-shell[data-kind=start] .menu-option.selected .menu-option-mark:after{content:'◆';font-size:10px;color:#ebcb85}
+#menu-shell[data-kind=start] .menu-option small{display:none}#menu-shell[data-kind=start] .menu-help{margin-top:auto;color:#aebfc5}
+#menu-shell[data-kind=main]{background:linear-gradient(90deg,#0b20182b,#0b2018c9),var(--menu-scene) center/cover;color:#f0e1bb;padding:5%}
+#menu-shell[data-kind=main] .menu-heading{border:0}.menu-heading h2{font-weight:500}
+#menu-shell[data-kind=main] .menu-heading h2{color:#f3dfaa}#menu-shell[data-kind=main] .menu-heading small{color:#bed0bf}
+#menu-shell[data-kind=main] .menu-body{display:block;flex:0;width:245px;align-self:flex-end;padding:0;margin-top:20px}
+#menu-shell[data-kind=main] .menu-list{display:flex;gap:12px}#menu-shell[data-kind=main] .menu-detail{display:none}
+#menu-shell[data-kind=main] .menu-option{height:64px;min-height:64px;flex-direction:row;align-items:center;font-size:26px;background:#183b30e6;border:1px solid #a79c6477;border-radius:2px;box-shadow:inset 0 0 0 3px #172d23;letter-spacing:.22em;padding:12px 20px}
+#menu-shell[data-kind=main] .menu-option.selected{background:#d7c391;color:#233d30;border-color:#f0db9b;box-shadow:inset 0 0 0 3px #c0aa78}
+#menu-shell[data-kind=main] .menu-option-mark{color:inherit}#menu-shell[data-kind=main] .menu-help{margin-top:auto;color:#d5decc}
+#welcome{background:#102a3c url('/resources/pal98-hd/ui/yuhang2/title-lake-v3.png') center/cover;align-items:flex-start;padding:7%;text-align:left}#welcome h1{color:#f4dfaf;font-family:KaiTi,STKaiti,PALTitle,serif;text-shadow:0 2px 16px #0008}#welcome .seal{display:none}#welcome .eyebrow,#welcome #status,#welcome .hint{color:#c5d4cf}
+@media(max-width:600px){#menu-shell[data-kind=start]{background-position:58% center;padding:26px}#menu-shell[data-kind=start] .menu-heading{margin-top:25%}#menu-shell[data-kind=start] .menu-heading h2:after{font-size:42px}#menu-shell[data-kind=start] .menu-body{margin-top:20%;width:80%}#menu-shell[data-kind=main] .menu-body{width:190px;margin-top:30px}#menu-shell[data-kind=main] .menu-option{height:64px;font-size:25px}}
+@media(max-height:500px) and (min-width:601px){#menu-shell[data-kind=start]{padding:18px 40px}#menu-shell[data-kind=start] .menu-heading{margin-top:0}#menu-shell[data-kind=start] .menu-heading h2:after{font-size:42px}#menu-shell[data-kind=start] .menu-body{margin-top:20px}#menu-shell[data-kind=start] .menu-option{font-size:24px;min-height:48px}#menu-shell[data-kind=main]{padding:12px 30px}#menu-shell[data-kind=main] .menu-body{margin-top:0;width:200px}#menu-shell[data-kind=main] .menu-list{gap:6px}#menu-shell[data-kind=main] .menu-option{height:48px;min-height:48px}}
+.menu-party{display:none}
+#menu-shell[data-kind=main] .menu-party{display:flex;position:absolute;left:5%;top:28%;width:58%;flex-direction:column;gap:14px}
+.menu-member{display:flex;align-items:center;gap:20px;padding:16px 22px;background:linear-gradient(90deg,#112d26f2,#112d2680);border-left:2px solid #d2bd82;color:#f6e5ba;max-width:500px}
+.menu-member canvas{width:78px;height:91px;object-fit:contain}.menu-member h3{font:24px KaiTi,PALTitle,serif;margin:0 0 4px}.menu-member small{font-size:12px;color:#c3c9ad}.menu-member p{font-size:12px;margin:7px 0 2px}.menu-member meter{display:block;width:190px;height:6px;accent-color:#a3c599}
+#menu-shell[data-kind=main] .menu-option{color:#f1e1b8}
+#menu-shell[data-kind=main] .menu-option.selected{color:#243b2f}
+@media(max-width:600px){#menu-shell[data-kind=main] .menu-party{left:7%;top:20%;width:86%}.menu-member{padding:12px;gap:12px}.menu-member meter{width:130px}#menu-shell[data-kind=main] .menu-body{margin-top:auto;align-self:stretch;width:auto}#menu-shell[data-kind=main] .menu-list{display:grid;grid-template-columns:1fr 1fr}#menu-shell[data-kind=main] .menu-option{font-size:22px;padding:10px;letter-spacing:0}.menu-member canvas{width:65px;height:76px}}
+@media(max-height:500px) and (min-width:601px){#menu-shell[data-kind=main] .menu-party{top:26%;width:57%;gap:6px}.menu-member{padding:8px 12px}.menu-member canvas{width:52px;height:61px}.menu-member h3{font-size:19px}.menu-member p{margin:3px 0 0}.menu-member meter{width:130px}}
+.status-controls{display:none}
+#menu-shell[data-kind=status]{background:none;padding:0;pointer-events:none}
+#menu-shell[data-kind=status]>.menu-heading,#menu-shell[data-kind=status]>.menu-body,#menu-shell[data-kind=status]>.menu-help{display:none}
+#menu-shell[data-kind=status] .status-controls{display:flex;justify-content:center;gap:12px;position:absolute;bottom:4px;left:0;right:0;pointer-events:auto}
+.status-controls button{min-height:44px!important;padding:6px 20px;background:#f0e5cddd;color:#29473b;border:1px solid #73867477}
+@media(max-width:600px){#menu-shell[data-kind=status]{position:absolute;inset:0}#menu-shell[data-kind=status] .status-controls{bottom:0}.status-controls button{font-size:12px;padding:4px 12px}}
+.menu-item-icon{width:44px;height:44px;flex-shrink:0;object-fit:contain}
+#menu-shell[data-kind=inventory] .menu-list,#menu-shell[data-kind=shop-buy] .menu-list,#menu-shell[data-kind=shop-sell] .menu-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:10px}
+#menu-shell[data-kind=inventory] .menu-option,#menu-shell[data-kind=shop-buy] .menu-option,#menu-shell[data-kind=shop-sell] .menu-option{display:grid;grid-template-columns:44px 1fr;gap:5px 10px;font-size:19px;padding:12px;min-height:100px}
+.menu-option:has(.menu-item-icon) .menu-option-mark{display:none}.menu-option:has(.menu-item-icon) small{grid-column:2;margin-left:0;font-size:12px}
+@media(max-width:600px){#menu-shell[data-kind=inventory] .menu-option,#menu-shell[data-kind=shop-buy] .menu-option,#menu-shell[data-kind=shop-sell] .menu-option{font-size:16px;padding:8px;gap:3px 6px;min-height:85px}}
+#menu-shell[data-kind=battle-actions],#menu-shell[data-kind=target]{position:absolute;inset:auto 2% 2%;padding:10px 16px;background:linear-gradient(125deg,#193c34f5,#0b2525f5);border:1px solid #b5a270;color:#eadbb8;max-height:50%;border-radius:3px}
+#menu-shell[data-kind=battle-actions] .menu-heading,#menu-shell[data-kind=target] .menu-heading{min-height:30px;padding:0;border:0}
+#menu-shell[data-kind=battle-actions] .menu-heading small,#menu-shell[data-kind=target] .menu-heading small,#menu-shell[data-kind=battle-actions] .menu-detail,#menu-shell[data-kind=target] .menu-detail,#menu-shell[data-kind=battle-actions] .menu-help,#menu-shell[data-kind=target] .menu-help{display:none}
+#menu-shell[data-kind=battle-actions] h2,#menu-shell[data-kind=target] h2{font-size:19px;color:#eadbb8;margin:0}
+#menu-shell[data-kind=battle-actions] .menu-body,#menu-shell[data-kind=target] .menu-body{display:block;margin:0;padding:8px 0 0}
+#menu-shell[data-kind=battle-actions] .menu-list,#menu-shell[data-kind=target] .menu-list{display:flex;flex-direction:row;overflow:auto;gap:10px;padding:0}
+#menu-shell[data-kind=battle-actions] .menu-option,#menu-shell[data-kind=target] .menu-option{min-width:96px;min-height:48px;font-size:20px;padding:8px 14px;border:1px solid #b5a27077;background:#315245;color:#eadbb8;gap:6px;justify-content:center}
+#menu-shell[data-kind=battle-actions] .menu-option.selected,#menu-shell[data-kind=target] .menu-option.selected{background:#ddc795;color:#234134}
+#menu-shell[data-kind=battle-actions] .menu-option-mark,#menu-shell[data-kind=target] .menu-option-mark,#menu-shell[data-kind=battle-actions] .menu-option small,#menu-shell[data-kind=target] .menu-option small{display:none}
+#menu-shell[data-kind=battle-actions] .menu-back,#menu-shell[data-kind=target] .menu-back{min-height:32px;padding:4px 12px;min-width:65px;color:#eadbb8;background:#274639}
+@media(max-width:600px){#menu-shell[data-kind=battle-actions],#menu-shell[data-kind=target]{position:fixed;inset:auto 8px 20px;max-height:35%}#menu-shell[data-kind=battle-actions] .menu-option,#menu-shell[data-kind=target] .menu-option{font-size:18px;min-width:82px}}
+#menu-shell .menu-option:disabled{opacity:1}
+.menu-detail .menu-seal{display:none}
+#menu-shell[data-kind=target] .menu-option:has(.target-health){flex-direction:column;gap:3px}.target-health{font:11px 'Microsoft YaHei',sans-serif;opacity:.8}
+@media(max-height:500px) and (min-width:601px){
+ #menu-shell[data-kind=battle-actions],#menu-shell[data-kind=target]{position:fixed;inset:54px 6px auto auto;width:142px;max-height:calc(100dvh - 60px);padding:8px;background:#14392ff5}
+ #menu-shell[data-kind=battle-actions] .menu-heading,#menu-shell[data-kind=target] .menu-heading{display:flex;flex-direction:column;gap:5px;align-items:stretch}
+ #menu-shell[data-kind=battle-actions] h2,#menu-shell[data-kind=target] h2{font-size:15px}
+ #menu-shell[data-kind=battle-actions] .menu-back,#menu-shell[data-kind=target] .menu-back{position:absolute;right:5px;top:3px;min-width:42px;min-height:26px;padding:2px 5px;font-size:11px}
+ #menu-shell[data-kind=battle-actions] .menu-list,#menu-shell[data-kind=target] .menu-list{flex-direction:column;gap:6px}
+ #menu-shell[data-kind=battle-actions] .menu-option,#menu-shell[data-kind=target] .menu-option{min-height:44px;width:100%;font-size:17px;padding:7px}
+}
+.status-card{display:none}
+@media(max-width:600px){
+ #menu-shell[data-kind=status]{position:fixed;inset:58px 0 env(safe-area-inset-bottom,0px);background:#f3ecda url('/resources/pal98-hd/ui/yuhang2/ink-menu-v2.png') 65% center/cover;pointer-events:auto;padding:20px 18px 72px}
+ #menu-shell[data-kind=status] .status-card{display:block;overflow:auto;min-height:0;height:100%;color:#2e4c3c}
+ #menu-shell[data-kind=status] .status-controls{bottom:12px}
+ .status-identity{display:flex;align-items:center;gap:16px;padding:5px 0 18px;border-bottom:1px solid #60816644}
+ .status-identity canvas{width:112px;height:131px;object-fit:contain}.status-identity h2{font:28px KaiTi,PALTitle,serif;margin:0 0 6px}.status-identity p{font-size:13px;margin:7px 0 2px}.status-identity meter{width:170px;max-width:100%;height:7px;display:block;accent-color:#527b56}
+ .status-statistics{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px 15px;padding:12px;background:#fffdf366;border-bottom:1px solid #60816633}
+ .status-statistics dt{font-size:14px;color:#62745c}.status-statistics dd{font-size:18px;margin:0;text-align:right}
+ .status-equipment{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:4px 0 12px}.status-equipment section{display:grid;grid-template-columns:55px 1fr;grid-template-rows:22px 35px;align-items:center;background:#fffdf388;border:1px solid #60816633;padding:10px}.status-equipment canvas{grid-column:1;grid-row:1/3;width:48px;height:48px}.status-equipment small{grid-column:2;font-size:11px;color:#7b866a}.status-equipment p{grid-column:2;font:16px PALTitle,serif;margin:0}
+}
+.status-statistics:empty{display:none}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]){background:linear-gradient(#0b251dcc,#0b251dcc),var(--menu-scene) center/cover;color:#f0e2bf;justify-content:center;align-items:center}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-heading{width:min(100%,380px);min-height:55px;border:0;flex-shrink:0}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]) h2{color:#f1dba6;font-size:26px}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-heading small,#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-detail,#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-help{display:none}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-body{display:block;flex:0;width:min(100%,380px);padding:12px 0;min-height:0;max-height:65%;overflow:auto}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-list{gap:10px}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-option{background:#21493c;color:#f0e2bf;border-color:#b9a67666;font-size:24px;min-height:58px}
+#menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-option.selected{background:#dbc796;color:#2b493b}
+#landscape-gate{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;background:#0f292d;color:#f1dfb7;text-align:center;font-family:PALTitle,serif}
+#landscape-gate[hidden]{display:none}.rotate-device{font-size:72px;line-height:1;border:2px solid #b9a271;border-radius:14px;padding:8px 28px;transform:rotate(-90deg);margin-bottom:34px}#landscape-gate h2{font-size:28px;margin:0}#landscape-gate p{font-size:14px;color:#b3c6bd;margin:16px 0 28px}#landscape-gate button{min-height:48px;padding:10px 34px;background:#d5be88;color:#243e31;border:0}
+@media(any-pointer:coarse) and (orientation:landscape){
+ #menu-shell[data-kind=status]{position:fixed;inset:46px env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);background:#f3ecda url('/resources/pal98-hd/ui/yuhang2/ink-menu-v2.png') center/cover;pointer-events:auto;padding:12px 16px 54px}
+ #menu-shell[data-kind=status] .status-card{display:grid;grid-template-columns:minmax(240px,.9fr) minmax(0,1.1fr);grid-template-rows:auto 1fr;gap:8px 20px;height:100%;overflow:auto;color:#2e4c3c}
+ .status-identity{display:flex;align-items:center;gap:12px;grid-column:1;grid-row:1}.status-identity canvas{width:90px;height:105px;object-fit:contain}.status-identity h2{font:24px KaiTi,PALTitle,serif;margin:0}.status-identity p{font-size:12px;margin:4px 0 1px}.status-identity meter{width:155px;height:6px;display:block;accent-color:#527b56}
+ .status-statistics{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:4px 10px;align-content:start;margin:0;grid-column:1;grid-row:2;padding:8px;background:#fffdf366}.status-statistics dt{font-size:12px;color:#62745c}.status-statistics dd{font-size:17px;margin:0;text-align:right}
+ .status-equipment{display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr);gap:7px;grid-column:2;grid-row:1/3;align-content:start}.status-equipment section{display:grid;grid-template-columns:46px 1fr;grid-template-rows:18px 1fr;align-items:center;background:#fffdf388;border:1px solid #60816633;padding:6px}.status-equipment canvas{grid-column:1;grid-row:1/3;width:42px;height:42px}.status-equipment small{grid-column:2;font-size:10px;color:#7b866a}.status-equipment p{grid-column:2;font:15px PALTitle,serif;margin:0}
+}

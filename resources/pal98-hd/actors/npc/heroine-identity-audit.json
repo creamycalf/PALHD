@@ -1,0 +1,63 @@
+{
+  "method": "Visually reviewed all636 source first-frame contacts. Script dialogue decoded gb18030 and per-frame alpha comparison. Existing active heroine old-face groups239/244/398 identified and replaced; others ungenerated, not hidden old-face activation.",
+  "normalSerpent": {
+    "512": "Every cropped alpha silhouette equals corresponding534 frame exactly; scene154/map74/event2478 four frames/direction; script24101 opcode001a operands2,512,2.",
+    "499": "Same four static young serpent directions as512. Reuses generated512 frames0/4/8/12 with target geometry.",
+    "498": "Blue-top variant same auburn hair+blue bows+teal gold tail, four static directions."
+  },
+  "confirmedOldFacesReplaced": {
+    "239": "Script2885 literal 赵灵儿睡着了;6969 dialogue calls 灵儿起床.",
+    "244": "Script3196 and8489 dialogues name赵灵儿 and灵儿.",
+    "398": "Same original Zhao3 four static direction designs; generated3 frames0/3/6/9 reused."
+  },
+  "additionalLinStatic": {
+    "400": "Same original Lin7 four static direction designs; generated7 frames0/3/6/9 reused."
+  },
+  "unbuiltVisualCandidates": {
+    "zhao": [
+      222,
+      235,
+      238,
+      363,
+      364,
+      365,
+      394,
+      500,
+      511,
+      521,
+      629
+    ],
+    "lin": [
+      194,
+      229,
+      240,
+      385,
+      417,
+      434,
+      438,
+      457,
+      459,
+      516
+    ],
+    "unknownSerpent": [
+      246,
+      568
+    ]
+  },
+  "sourceContactFiles": [
+    "actors/npc/references/contact-0.png",
+    "actors/npc/references/contact-96.png",
+    "actors/npc/references/contact-192.png",
+    "actors/npc/references/contact-288.png",
+    "actors/npc/references/contact-384.png",
+    "actors/npc/references/contact-480.png",
+    "actors/npc/references/contact-576.png"
+  ],
+  "caution": "Unbuilt lists are appearance candidates; check scene/script before identity assignment.246/568 may be another serpent woman; not assumed Zhao.4 is not snake;18 elderly biped is not Zhao.",
+  "candidateReviewComplete": "All formervisualheroinecandidates resolved;457excluded,otherscovered. Seeheroine-coverage-v2.json.",
+  "currentConfirmedUncovered": [],
+  "unresolvedCandidates": [
+    246,
+    568
+  ]
+}

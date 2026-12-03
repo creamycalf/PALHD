@@ -1,0 +1,2405 @@
+{
+  "totalExpected": 88,
+  "registered": 88,
+  "packRegistered": 87,
+  "technicalPass": true,
+  "issues": [],
+  "identityRevisionPending": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    88,
+    89
+  ],
+  "visualReview": "Each generated output viewed individually. Final in-engine review pending; Zhao Linger and Lin Yueru require new root-owned identity references per latest user request.",
+  "assets": [
+    {
+      "id": "rgm:1:0",
+      "image": "portraits/xiaoyao-01-v1.png",
+      "pixelSize": [
+        1169,
+        1346
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "6004fa943a481c167c868eb534ba5d72a4ed088e2a308be4c657a63e375458cb",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:2:0",
+      "image": "portraits/rgm-0002-v1.png",
+      "pixelSize": [
+        1169,
+        1346
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "908e248d468769d29d463c40dab207a7bb162bd0229f577f7c12083bdeffd504",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:3:0",
+      "image": "portraits/rgm-0003-v1.png",
+      "pixelSize": [
+        1169,
+        1346
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "93ada11a0588809695444ee853c6098b421f7936653d56c2404da21f98733e6b",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:4:0",
+      "image": "portraits/rgm-0004-v1.png",
+      "pixelSize": [
+        1161,
+        1354
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "c792ad7613942ee93760083ddcedcf440e6643dbda1846b8fa80a6a25cd3360a",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:5:0",
+      "image": "portraits/rgm-0005-v1.png",
+      "pixelSize": [
+        1169,
+        1346
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "24debc38b46a8a76be36ac3db79a5023a9f7e97f9a5d53e1a1fef0f76befc962",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:6:0",
+      "image": "portraits/rgm-0006-v1.png",
+      "pixelSize": [
+        1159,
+        1356
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "fa8792d516a6e4ef890bf0a3b2bc2550a8d44d313a7b6f41e604208d8c6a6536",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:7:0",
+      "image": "portraits/rgm-0007-v1.png",
+      "pixelSize": [
+        1161,
+        1355
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "2674deee5831f5c91b982dfad54ccfd01a1ae80e5be75a2f3f21142d73ff1ab5",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:8:0",
+      "image": "portraits/rgm-0008-v1.png",
+      "pixelSize": [
+        1169,
+        1346
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "63ed66fd6a83973c0f76c0236144a4727cab2931ca63fc1b37c79f0ce620d855",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:9:0",
+      "image": "portraits/rgm-0009-v1.png",
+      "pixelSize": [
+        1160,
+        1356
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "c9095ac66f5d2e2195c6916431a6dcb186ee63a319f4e3991f796ebc38db86c7",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:10:0",
+      "image": "portraits/rgm-0010-v1.png",
+      "pixelSize": [
+        1160,
+        1355
+      ],
+      "logicalSize": [
+        78,
+        91
+      ],
+      "anchor": [
+        39,
+        91
+      ],
+      "sha256": "a86bc96aaf9012ccc8054e6ed12b3daf5cfb8401a455f6cf30762a8131c7ecd1",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:11:0",
+      "image": "portraits/rgm-0011-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        83,
+        94
+      ],
+      "anchor": [
+        41,
+        94
+      ],
+      "sha256": "ca6fa9841470e3e2f5c48a3528bcf5336b46bd57cd5d1c0c8248d83e4c42bd8d",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:12:0",
+      "image": "portraits/rgm-0012-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        83,
+        94
+      ],
+      "anchor": [
+        41,
+        94
+      ],
+      "sha256": "be3002e8d832271e61cacaa815cdbf75af5e3d9d485d96b4645aa68e669d46b2",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:13:0",
+      "image": "portraits/rgm-0013-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        70,
+        84
+      ],
+      "anchor": [
+        35,
+        84
+      ],
+      "sha256": "803da7b724742683c2fc9fafc370bda1c84afec8d60c14690e467e75105a4162",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:14:0",
+      "image": "portraits/rgm-0014-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        83,
+        94
+      ],
+      "anchor": [
+        41,
+        94
+      ],
+      "sha256": "d02e8dad0b19f45dc6555c65db35dcb973351f9e9dde3ae49b47e9aa1cee8c37",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:15:0",
+      "image": "portraits/rgm-0015-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        83,
+        94
+      ],
+      "anchor": [
+        41,
+        94
+      ],
+      "sha256": "acd482f9886ed2797dcc4cf04abbf70c15747c11a80670a1a3e34172c27ec87e",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:16:0",
+      "image": "portraits/rgm-0016-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        83,
+        94
+      ],
+      "anchor": [
+        41,
+        94
+      ],
+      "sha256": "14c61ba7d7a8abde89fee51211614a75f09725cbb6dabba2804217f543708924",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:17:0",
+      "image": "portraits/rgm-0017-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        83,
+        94
+      ],
+      "anchor": [
+        41,
+        94
+      ],
+      "sha256": "8bbf5309ebd54265acd7c5aff9a9b0e2a38278e6aca548328eb7998fc48ee17b",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:18:0",
+      "image": "portraits/rgm-0018-v1.png",
+      "pixelSize": [
+        1184,
+        1328
+      ],
+      "logicalSize": [
+        83,
+        94
+      ],
+      "anchor": [
+        41,
+        94
+      ],
+      "sha256": "c576fab8921e4c2fc5891c14101bc5334732b79674862598e5fefcccb9998556",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:19:0",
+      "image": "portraits/rgm-0019-v1.png",
+      "pixelSize": [
+        1191,
+        1320
+      ],
+      "logicalSize": [
+        84,
+        94
+      ],
+      "anchor": [
+        42,
+        94
+      ],
+      "sha256": "22396a02697d054f1319f1ce91cfe03fddb3d6fdf5f475b1fd29158dd780fe67",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:21:0",
+      "image": "portraits/rgm-0021-v1.png",
+      "pixelSize": [
+        1066,
+        1475
+      ],
+      "logicalSize": [
+        78,
+        111
+      ],
+      "anchor": [
+        39,
+        111
+      ],
+      "sha256": "88c6fbb006fabef6dfe9b8efc04737802d5196ef5d7b33d99dc22debbc318c3b",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:22:0",
+      "image": "portraits/rgm-0022-v1.png",
+      "pixelSize": [
+        1066,
+        1475
+      ],
+      "logicalSize": [
+        78,
+        111
+      ],
+      "anchor": [
+        39,
+        111
+      ],
+      "sha256": "41b377fa92083c80e61e671788cd13fbf3faccaf158e9d3e3a985a54a2e6496a",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:23:0",
+      "image": "portraits/rgm-0023-v1.png",
+      "pixelSize": [
+        1066,
+        1475
+      ],
+      "logicalSize": [
+        78,
+        111
+      ],
+      "anchor": [
+        39,
+        111
+      ],
+      "sha256": "54e1c3db7b4a26dcadb5c659aa00ce8918096f8004516d045490a815ba022f8a",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:24:0",
+      "image": "portraits/rgm-0024-v1.png",
+      "pixelSize": [
+        1066,
+        1475
+      ],
+      "logicalSize": [
+        78,
+        111
+      ],
+      "anchor": [
+        39,
+        111
+      ],
+      "sha256": "6180befb8ca69a066d6968802160e36c27eac5ad1bf69bf021cd8506a5fb447e",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:25:0",
+      "image": "portraits/rgm-0025-v1.png",
+      "pixelSize": [
+        1066,
+        1476
+      ],
+      "logicalSize": [
+        78,
+        111
+      ],
+      "anchor": [
+        39,
+        111
+      ],
+      "sha256": "ddee30c1da2fe8840c1afe986e77f07ce837322f434598b0f44baefee7b32242",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:26:0",
+      "image": "portraits/rgm-0026-v1.png",
+      "pixelSize": [
+        1080,
+        1456
+      ],
+      "logicalSize": [
+        78,
+        108
+      ],
+      "anchor": [
+        39,
+        108
+      ],
+      "sha256": "439dd0bf032b15e3ba6544816ebdad9a300ee7ee15980b45734efbfbb4453b57",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:27:0",
+      "image": "portraits/rgm-0027-v1.png",
+      "pixelSize": [
+        1183,
+        1330
+      ],
+      "logicalSize": [
+        89,
+        101
+      ],
+      "anchor": [
+        44,
+        101
+      ],
+      "sha256": "bf3b79a9457d70672ca469ca301b5f87f540ccb63870e51febd0f3172fa89910",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:28:0",
+      "image": "portraits/rgm-0028-v1.png",
+      "pixelSize": [
+        1189,
+        1323
+      ],
+      "logicalSize": [
+        89,
+        100
+      ],
+      "anchor": [
+        44,
+        100
+      ],
+      "sha256": "48ce2e65b7512ae33104fdd3a42e40f7affb87ba40fd111f3249e3b6152099f7",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:29:0",
+      "image": "portraits/rgm-0029-v1.png",
+      "pixelSize": [
+        1189,
+        1323
+      ],
+      "logicalSize": [
+        89,
+        100
+      ],
+      "anchor": [
+        44,
+        100
+      ],
+      "sha256": "9cee1d48b489b920a358aa11d317ec1db7a910e56664cb0ab556c8aee4f9127b",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:30:0",
+      "image": "portraits/rgm-0030-v1.png",
+      "pixelSize": [
+        1200,
+        1311
+      ],
+      "logicalSize": [
+        89,
+        98
+      ],
+      "anchor": [
+        44,
+        98
+      ],
+      "sha256": "860e40e579faad784d12fe5f7f3ba94abb2fc229e40c3838755bf8a8df4e17b9",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:31:0",
+      "image": "portraits/rgm-0031-v1.png",
+      "pixelSize": [
+        1200,
+        1311
+      ],
+      "logicalSize": [
+        89,
+        98
+      ],
+      "anchor": [
+        44,
+        98
+      ],
+      "sha256": "a7912d32318cf6a6f4bbf68f2813090a66cd45350562beaf8e936ed288538143",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:32:0",
+      "image": "portraits/rgm-0032-v1.png",
+      "pixelSize": [
+        1180,
+        1333
+      ],
+      "logicalSize": [
+        89,
+        98
+      ],
+      "anchor": [
+        44,
+        98
+      ],
+      "sha256": "77d464a9927cdc3f17540a8481b581cf86ee1ff48892e0288a70ca1cf521c477",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:33:0",
+      "image": "portraits/rgm-0033-v1.png",
+      "pixelSize": [
+        1068,
+        1473
+      ],
+      "logicalSize": [
+        63,
+        90
+      ],
+      "anchor": [
+        31,
+        90
+      ],
+      "sha256": "b00423083a3ba81d64b6ff8a17c92d3c816edaa5160995a29096a018d7b592e9",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:34:0",
+      "image": "portraits/rgm-0034-v1.png",
+      "pixelSize": [
+        1068,
+        1473
+      ],
+      "logicalSize": [
+        62,
+        90
+      ],
+      "anchor": [
+        31,
+        90
+      ],
+      "sha256": "408f162d1a63d5894e2d49d36699c4a7ce15505cea85ec1fd7c31000f7099f79",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:35:0",
+      "image": "portraits/rgm-0035-v1.png",
+      "pixelSize": [
+        1068,
+        1473
+      ],
+      "logicalSize": [
+        63,
+        90
+      ],
+      "anchor": [
+        31,
+        90
+      ],
+      "sha256": "3ab6732d777f846c7aaafd0e909e5607a2946d9125ea7c48ed63719e40e66fa0",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:36:0",
+      "image": "portraits/rgm-0036-v1.png",
+      "pixelSize": [
+        1254,
+        1254
+      ],
+      "logicalSize": [
+        93,
+        95
+      ],
+      "anchor": [
+        46,
+        95
+      ],
+      "sha256": "6a5aa69e5ada49537d4188fbe7ea3c73fe66ea9c3df7b820fca58c21e58e3565",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:37:0",
+      "image": "portraits/rgm-0037-v1.png",
+      "pixelSize": [
+        1213,
+        1297
+      ],
+      "logicalSize": [
+        93,
+        100
+      ],
+      "anchor": [
+        46,
+        100
+      ],
+      "sha256": "42a732dc30d8f36b7577465b3fe402be3df6c6f8cae47da06aba47ce5aa015a2",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:38:0",
+      "image": "portraits/rgm-0038-v1.png",
+      "pixelSize": [
+        1180,
+        1333
+      ],
+      "logicalSize": [
+        77,
+        88
+      ],
+      "anchor": [
+        38,
+        88
+      ],
+      "sha256": "26e56599864aa0957dd22c911cc76636a904422e6faa3d33553b0d7cb4881f49",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:39:0",
+      "image": "portraits/rgm-0039-v1.png",
+      "pixelSize": [
+        1189,
+        1323
+      ],
+      "logicalSize": [
+        89,
+        100
+      ],
+      "anchor": [
+        44,
+        100
+      ],
+      "sha256": "9bce9f4ed190ac7ea368abfff5cf4426f1c6c7bae2cc74dcd555e4cab6d3e82d",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:40:0",
+      "image": "portraits/rgm-0040-v1.png",
+      "pixelSize": [
+        1146,
+        1372
+      ],
+      "logicalSize": [
+        78,
+        95
+      ],
+      "anchor": [
+        39,
+        95
+      ],
+      "sha256": "c129c99c6b0eec6099134978c8de45d07724179b6d32e12f2cf6a3f1e6113add",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:41:0",
+      "image": "portraits/rgm-0041-v1.png",
+      "pixelSize": [
+        1065,
+        1476
+      ],
+      "logicalSize": [
+        75,
+        107
+      ],
+      "anchor": [
+        37,
+        107
+      ],
+      "sha256": "6cd4a4e75b6cdf575a9bbd20aaf92f760611e96aa760a4023fb66bf2286b1182",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:42:0",
+      "image": "portraits/rgm-0042-v1.png",
+      "pixelSize": [
+        1018,
+        1545
+      ],
+      "logicalSize": [
+        73,
+        115
+      ],
+      "anchor": [
+        36,
+        115
+      ],
+      "sha256": "4f3d97e3ef6716037c10e0205aca09278d2ed1344640917b3d6f83a95451cdcd",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:43:0",
+      "image": "portraits/rgm-0043-v1.png",
+      "pixelSize": [
+        1181,
+        1332
+      ],
+      "logicalSize": [
+        86,
+        98
+      ],
+      "anchor": [
+        43,
+        98
+      ],
+      "sha256": "3bab33fa2dca1253d5d8ba5dcf36eeb5b34fb35908e88f08dee3d06b5fd2e27b",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:44:0",
+      "image": "portraits/rgm-0044-v1.png",
+      "pixelSize": [
+        1047,
+        1502
+      ],
+      "logicalSize": [
+        68,
+        101
+      ],
+      "anchor": [
+        34,
+        101
+      ],
+      "sha256": "b16a51b2f7051104655f7b494314b639eefd221f19c2bb3d7960b4956578ef68",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:45:0",
+      "image": "portraits/rgm-0045-v1.png",
+      "pixelSize": [
+        1039,
+        1513
+      ],
+      "logicalSize": [
+        71,
+        107
+      ],
+      "anchor": [
+        35,
+        107
+      ],
+      "sha256": "8604f7b2e8378e7555bd031130fe5a7ee175f9b162917cc0588be9a4534ca063",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:46:0",
+      "image": "portraits/rgm-0046-v1.png",
+      "pixelSize": [
+        1122,
+        1402
+      ],
+      "logicalSize": [
+        76,
+        97
+      ],
+      "anchor": [
+        38,
+        97
+      ],
+      "sha256": "d63a3303ec9c77ed8ed3c46011808529dc8a43b62b9cfd7f57316628481da0da",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:47:0",
+      "image": "portraits/rgm-0047-v1.png",
+      "pixelSize": [
+        1217,
+        1292
+      ],
+      "logicalSize": [
+        89,
+        95
+      ],
+      "anchor": [
+        44,
+        95
+      ],
+      "sha256": "ef3f54653d4cac118b0d654eeba068565c779bb9909059b215cbeb3ac7473ee8",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:48:0",
+      "image": "portraits/rgm-0048-v1.png",
+      "pixelSize": [
+        938,
+        1677
+      ],
+      "logicalSize": [
+        67,
+        126
+      ],
+      "anchor": [
+        33,
+        126
+      ],
+      "sha256": "e2556ee05db4fd4a2d5451219cbbc39d996d78daadd3d8c4484ab7e517b043dc",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:49:0",
+      "image": "portraits/rgm-0049-v1.png",
+      "pixelSize": [
+        938,
+        1677
+      ],
+      "logicalSize": [
+        67,
+        126
+      ],
+      "anchor": [
+        33,
+        126
+      ],
+      "sha256": "e488146c891b2ba760707ad15ccd7cd9957585ed523ff864d3d83114e486ac82",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:50:0",
+      "image": "portraits/rgm-0050-v1.png",
+      "pixelSize": [
+        992,
+        1586
+      ],
+      "logicalSize": [
+        62,
+        104
+      ],
+      "anchor": [
+        31,
+        104
+      ],
+      "sha256": "02d68a804e1f2c61acda908ce120a18cc17b2de2a14fcbbb7f0640a086ffe301",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:51:0",
+      "image": "portraits/rgm-0051-v1.png",
+      "pixelSize": [
+        992,
+        1585
+      ],
+      "logicalSize": [
+        62,
+        104
+      ],
+      "anchor": [
+        31,
+        104
+      ],
+      "sha256": "833c72f4fa46ce2a8d29df6ecf488f10737e4c7be4892321119e8bfe0aa031b7",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:52:0",
+      "image": "portraits/rgm-0052-v1.png",
+      "pixelSize": [
+        893,
+        1760
+      ],
+      "logicalSize": [
+        60,
+        126
+      ],
+      "anchor": [
+        30,
+        126
+      ],
+      "sha256": "bef830c429514636a9b0b176f4ebc0031fdcb6b5b16c573282cbf2db617f20d9",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:53:0",
+      "image": "portraits/rgm-0053-v1.png",
+      "pixelSize": [
+        1112,
+        1414
+      ],
+      "logicalSize": [
+        84,
+        109
+      ],
+      "anchor": [
+        42,
+        109
+      ],
+      "sha256": "137e19c2ded2ea942719166cdb0cb0f083bdff63edfb3b172cf6c32afd18d0ce",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:54:0",
+      "image": "portraits/rgm-0054-v1.png",
+      "pixelSize": [
+        1254,
+        1254
+      ],
+      "logicalSize": [
+        84,
+        84
+      ],
+      "anchor": [
+        42,
+        84
+      ],
+      "sha256": "3800028abe3cc996f64ada2641fc0a61962bceecd62ee7136624eb1d295b31c6",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:55:0",
+      "image": "portraits/rgm-0055-v1.png",
+      "pixelSize": [
+        1161,
+        1354
+      ],
+      "logicalSize": [
+        85,
+        99
+      ],
+      "anchor": [
+        42,
+        99
+      ],
+      "sha256": "86d5fbec5f1c319b8a6655b1971e191cc15dc6d1f53a2e9c1a58eaf364516a09",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:56:0",
+      "image": "portraits/rgm-0056-v1.png",
+      "pixelSize": [
+        1197,
+        1315
+      ],
+      "logicalSize": [
+        93,
+        103
+      ],
+      "anchor": [
+        46,
+        103
+      ],
+      "sha256": "50c22c2cbcc0d1299f0ff538180690513910138c387650c4619e4a2bfda22879",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:57:0",
+      "image": "portraits/rgm-0057-v1.png",
+      "pixelSize": [
+        1129,
+        1393
+      ],
+      "logicalSize": [
+        73,
+        92
+      ],
+      "anchor": [
+        36,
+        92
+      ],
+      "sha256": "eaefcfbd3704623a42041ca2e4e49ac84b43360308789b01ea1a1b9170c726d1",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:58:0",
+      "image": "portraits/rgm-0058-v1.png",
+      "pixelSize": [
+        1157,
+        1359
+      ],
+      "logicalSize": [
+        78,
+        93
+      ],
+      "anchor": [
+        39,
+        93
+      ],
+      "sha256": "399b46fa9a0ad4a260a08e8022845453ed9460512dc22c72b8dfea502c85837d",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:59:0",
+      "image": "portraits/rgm-0059-v1.png",
+      "pixelSize": [
+        1109,
+        1419
+      ],
+      "logicalSize": [
+        78,
+        102
+      ],
+      "anchor": [
+        39,
+        102
+      ],
+      "sha256": "2619e54eed471b2bb294e59ab9922cd5882e6cb7a8c186097d8e833ba7092f9b",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:60:0",
+      "image": "portraits/rgm-0060-v1.png",
+      "pixelSize": [
+        1112,
+        1414
+      ],
+      "logicalSize": [
+        73,
+        95
+      ],
+      "anchor": [
+        36,
+        95
+      ],
+      "sha256": "1e009db09629456b632f581aae55b709f70dcf912af07c7b778f187d4b214362",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:61:0",
+      "image": "portraits/rgm-0061-v1.png",
+      "pixelSize": [
+        1281,
+        1228
+      ],
+      "logicalSize": [
+        89,
+        85
+      ],
+      "anchor": [
+        44,
+        85
+      ],
+      "sha256": "59f22aa0206285906f02058e81105c45844c214cffa85b9aebe036a6a04d5fc4",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:62:0",
+      "image": "portraits/rgm-0062-v1.png",
+      "pixelSize": [
+        1254,
+        1254
+      ],
+      "logicalSize": [
+        96,
+        95
+      ],
+      "anchor": [
+        48,
+        95
+      ],
+      "sha256": "fcaefd0fee0743c5c3d70512d80e58c8b659e6d92b56d936ca6529a435de619a",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:63:0",
+      "image": "portraits/rgm-0063-v1.png",
+      "pixelSize": [
+        1214,
+        1295
+      ],
+      "logicalSize": [
+        97,
+        104
+      ],
+      "anchor": [
+        48,
+        104
+      ],
+      "sha256": "5d0254b5b2f1dbe8544afc04f3b58f5fd6ffe86d30c6a33311cc969b80b06aff",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:64:0",
+      "image": "portraits/rgm-0064-v1.png",
+      "pixelSize": [
+        1190,
+        1322
+      ],
+      "logicalSize": [
+        92,
+        103
+      ],
+      "anchor": [
+        46,
+        103
+      ],
+      "sha256": "dae2dba70fbb0158e28d1e98fcaa483e30e6e5c44bc3f0c1cb60fe77fff91552",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:65:0",
+      "image": "portraits/rgm-0065-v1.png",
+      "pixelSize": [
+        1110,
+        1417
+      ],
+      "logicalSize": [
+        75,
+        98
+      ],
+      "anchor": [
+        37,
+        98
+      ],
+      "sha256": "ec62002fb24e23d321294afb6aa9bcde6f355c2c663908550da28a9217275e28",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:66:0",
+      "image": "portraits/rgm-0066-v1.png",
+      "pixelSize": [
+        1068,
+        1473
+      ],
+      "logicalSize": [
+        71,
+        101
+      ],
+      "anchor": [
+        35,
+        101
+      ],
+      "sha256": "872e5ea991139e3336c3c898056f797153fb8ab9f95e870ef4c4e9eb6434a258",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:67:0",
+      "image": "portraits/rgm-0067-v1.png",
+      "pixelSize": [
+        1048,
+        1501
+      ],
+      "logicalSize": [
+        59,
+        88
+      ],
+      "anchor": [
+        29,
+        88
+      ],
+      "sha256": "606154694c061590f1d2f30e75541d2dec3e892c10753aca0886a117b1713321",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:68:0",
+      "image": "portraits/rgm-0068-v1.png",
+      "pixelSize": [
+        976,
+        1611
+      ],
+      "logicalSize": [
+        52,
+        91
+      ],
+      "anchor": [
+        26,
+        91
+      ],
+      "sha256": "bb7461d155a83fb10c8aa9c9d66ab908058626a30903603c9458b93102be6538",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:69:0",
+      "image": "portraits/rgm-0069-v1.png",
+      "pixelSize": [
+        1263,
+        1246
+      ],
+      "logicalSize": [
+        68,
+        67
+      ],
+      "anchor": [
+        34,
+        67
+      ],
+      "sha256": "a3c464b3889a3f569114d19a2770712e75744aab71c1af5010deb124bca8d318",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:70:0",
+      "image": "portraits/rgm-0070-v1.png",
+      "pixelSize": [
+        1246,
+        1262
+      ],
+      "logicalSize": [
+        68,
+        69
+      ],
+      "anchor": [
+        34,
+        69
+      ],
+      "sha256": "cad2e678197cfe4989999d364cdf6a222f5b859089a5d9a32c6a7afee130e3ed",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:71:0",
+      "image": "portraits/rgm-0071-v1.png",
+      "pixelSize": [
+        1188,
+        1324
+      ],
+      "logicalSize": [
+        70,
+        79
+      ],
+      "anchor": [
+        35,
+        79
+      ],
+      "sha256": "c57370d27101c64bd3c2549c64ef767e7fb3eed2e1c0aec710894ede8fd8b747",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:72:0",
+      "image": "portraits/rgm-0072-v1.png",
+      "pixelSize": [
+        1080,
+        1457
+      ],
+      "logicalSize": [
+        95,
+        131
+      ],
+      "anchor": [
+        47,
+        131
+      ],
+      "sha256": "0c58dabb33cf2c450a7cecd256d5f7c11bd77f3921a4ba82f64f744d76dc9054",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:73:0",
+      "image": "portraits/rgm-0073-v1.png",
+      "pixelSize": [
+        1243,
+        1265
+      ],
+      "logicalSize": [
+        109,
+        111
+      ],
+      "anchor": [
+        54,
+        111
+      ],
+      "sha256": "d921a14e3263fc733cb6972b78a08436672d4debd788e6eedc2e0f2afcc1e380",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:74:0",
+      "image": "portraits/rgm-0074-v1.png",
+      "pixelSize": [
+        1031,
+        1525
+      ],
+      "logicalSize": [
+        61,
+        94
+      ],
+      "anchor": [
+        30,
+        94
+      ],
+      "sha256": "682032d4a5d6c5723e30bffa66609f498ef91a247f0c8d7b824b12c5f8ecf8c7",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:75:0",
+      "image": "portraits/rgm-0075-v1.png",
+      "pixelSize": [
+        1299,
+        1211
+      ],
+      "logicalSize": [
+        95,
+        88
+      ],
+      "anchor": [
+        47,
+        88
+      ],
+      "sha256": "68dcb66854b6359568be7973f100d25d0463aa8e9d9a0153088d5917605f227e",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:76:0",
+      "image": "portraits/rgm-0076-v1.png",
+      "pixelSize": [
+        1091,
+        1442
+      ],
+      "logicalSize": [
+        73,
+        99
+      ],
+      "anchor": [
+        36,
+        99
+      ],
+      "sha256": "f73479f99e9843a6ec1822409adb9735bbd04596e881a79ded2393db44e2930d",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:77:0",
+      "image": "portraits/rgm-0077-v1.png",
+      "pixelSize": [
+        1254,
+        1254
+      ],
+      "logicalSize": [
+        84,
+        84
+      ],
+      "anchor": [
+        42,
+        84
+      ],
+      "sha256": "6076faea6d38e05aab0fc00da11b8b561e8fc4f796612af292a562c6d61e22a5",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:80:0",
+      "image": "portraits/rgm-0080-v1.png",
+      "pixelSize": [
+        1205,
+        1305
+      ],
+      "logicalSize": [
+        76,
+        83
+      ],
+      "anchor": [
+        38,
+        83
+      ],
+      "sha256": "99599b843bdb8055b0290089cb2e7ec474d8ac4f5598663432ec26327a471465",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:81:0",
+      "image": "portraits/rgm-0081-v1.png",
+      "pixelSize": [
+        1205,
+        1306
+      ],
+      "logicalSize": [
+        78,
+        83
+      ],
+      "anchor": [
+        39,
+        83
+      ],
+      "sha256": "4e9e759d0a4656aa1150077c1f56649df270ac142e7dc10421c8df8726c8fa5a",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:82:0",
+      "image": "portraits/rgm-0082-v1.png",
+      "pixelSize": [
+        1150,
+        1367
+      ],
+      "logicalSize": [
+        98,
+        118
+      ],
+      "anchor": [
+        49,
+        118
+      ],
+      "sha256": "3b0acdfcde5c1f01b3e5fa7cc697bb45df22fec3cf4a92f5f236b9cc12ebf00e",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:83:0",
+      "image": "portraits/rgm-0083-v1.png",
+      "pixelSize": [
+        1187,
+        1326
+      ],
+      "logicalSize": [
+        85,
+        96
+      ],
+      "anchor": [
+        42,
+        96
+      ],
+      "sha256": "e9c4cd36036627d9f09148a8a083d658e5ad3a621d387575f6a6e82b892d0f59",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:84:0",
+      "image": "portraits/rgm-0084-v1.png",
+      "pixelSize": [
+        1456,
+        1080
+      ],
+      "logicalSize": [
+        135,
+        98
+      ],
+      "anchor": [
+        67,
+        98
+      ],
+      "sha256": "5632270608082dfc01d187d42a8b5bdc83529e79ba2e672a00f72ea9661a5254",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:85:0",
+      "image": "portraits/rgm-0085-v1.png",
+      "pixelSize": [
+        1080,
+        1457
+      ],
+      "logicalSize": [
+        55,
+        77
+      ],
+      "anchor": [
+        27,
+        77
+      ],
+      "sha256": "ea357e5ee1772d936cf1edda103674723a2f65352657f01246c7602fa1e01dd9",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:86:0",
+      "image": "portraits/rgm-0086-v1.png",
+      "pixelSize": [
+        1171,
+        1343
+      ],
+      "logicalSize": [
+        60,
+        70
+      ],
+      "anchor": [
+        30,
+        70
+      ],
+      "sha256": "9cc7be945b0c6fbf51daba3419f025ef66c490bef51a1b868deb1212669e260c",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:87:0",
+      "image": "portraits/rgm-0087-v1.png",
+      "pixelSize": [
+        1108,
+        1420
+      ],
+      "logicalSize": [
+        56,
+        74
+      ],
+      "anchor": [
+        28,
+        74
+      ],
+      "sha256": "f068ee48a0cf0e2b821971f3ffc4e4ae83843ea074590bcdd57cf8017702d9d7",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:88:0",
+      "image": "portraits/rgm-0088-v1.png",
+      "pixelSize": [
+        1182,
+        1331
+      ],
+      "logicalSize": [
+        79,
+        90
+      ],
+      "anchor": [
+        39,
+        90
+      ],
+      "sha256": "ffa21d602e87144faaac45b55fbda32289fcbc12e635b2d052f583bb952a7535",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:89:0",
+      "image": "portraits/rgm-0089-v1.png",
+      "pixelSize": [
+        1182,
+        1331
+      ],
+      "logicalSize": [
+        79,
+        90
+      ],
+      "anchor": [
+        39,
+        90
+      ],
+      "sha256": "d6f1ad73775618b15caf217da4f88f93dab5eb186645b8096ba8e8aab8a2fcd8",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": true
+    },
+    {
+      "id": "rgm:90:0",
+      "image": "portraits/rgm-0090-v1.png",
+      "pixelSize": [
+        1165,
+        1350
+      ],
+      "logicalSize": [
+        74,
+        87
+      ],
+      "anchor": [
+        37,
+        87
+      ],
+      "sha256": "193cddaa253956181b9ae526f78ba83d74c426f4d7bd07bd20c92153bc1842e9",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    },
+    {
+      "id": "rgm:91:0",
+      "image": "portraits/rgm-0091-v1.png",
+      "pixelSize": [
+        1057,
+        1488
+      ],
+      "logicalSize": [
+        68,
+        99
+      ],
+      "anchor": [
+        34,
+        99
+      ],
+      "sha256": "49c901b611fc0920d44b6d01c667e6694d7ec93465325f57c4f6b8b63c0122f4",
+      "checks": {
+        "logicalSize": true,
+        "anchor": true,
+        "rectInside": true,
+        "transparent": true,
+        "nonempty": true,
+        "hash": true,
+        "prompt": true
+      },
+      "needsIdentityRevision": false
+    }
+  ]
+}

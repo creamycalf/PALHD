@@ -1,0 +1,12 @@
+const {chromium}=require('C:/Users/lxx/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict');
+(async()=>{const b=await chromium.launch({headless:true});try{const p=await b.newPage();await p.goto('http://127.0.0.1:4176/app/engine/preview.html');
+ const result=await p.evaluate(async()=>{const {PALHDPresenter}=await import('/app/engine/presenter.mjs');const palette=new Uint8Array(1024);for(let i=0;i<256;i++)palette[i*4+3]=255;palette[4]=100;palette[9]=100;
+ const output=document.createElement('canvas'),assets={has:()=>true,paletteBasis:()=>0,draw(ctx,a,c,f,x,y){ctx.fillStyle=c===1?'rgb(20 80 60)':'rgb(220 220 255)';ctx.fillRect(x,y,c===1?4:3,1);return true;}};
+ const r=new PALHDPresenter(output,{palette,assets,scale:2});const snap=(id,initial,pixels)=>({id,initial,width:4,height:1,pitch:4,depth:8,pixels:Uint8Array.from(pixels)});
+ const bg=snap(1,false,[1,1,1,1]),actual=snap(2,false,[1,1,1,1]);
+ const background={op:'battle-background',source:1,surface:2,colorShift:0,wave:0,sourceSnapshot:bg,snapshot:actual};
+ r.present({screen:2,palette,surfaces:[snap(1,true,[0,0,0,0]),snap(2,true,[0,0,0,0])],events:[{op:'fbp',surface:1,archive:'fbp',chunk:1,frame:0,x:0,y:0,width:4,height:1,pixels:Uint8Array.from([1,1,1,1])},background,{op:'rle',surface:2,archive:'fire',chunk:2,frame:0,x:0,y:0,width:3,height:1,pixels:Uint8Array.from([2,0,0]),alpha:Uint8Array.from([255,0,0])}]});
+ const before=[...output.getContext('2d').getImageData(4,0,1,1).data];r.present({screen:2,palette,surfaces:[actual],events:[background]});const after=[...output.getContext('2d').getImageData(4,0,1,1).data];return{before,after,stats:r.stats};});
+ assert.deepEqual(result.before,[220,220,255,255]);assert.deepEqual(result.after,[20,80,60,255]);assert.equal(result.stats.battleBackgrounds,2);console.log('PASS background rebuild removes HD effect pixels outside original alpha and preserves HD ground.');
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1});

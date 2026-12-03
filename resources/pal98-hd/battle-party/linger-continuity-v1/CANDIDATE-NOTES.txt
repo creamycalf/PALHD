@@ -1,0 +1,50 @@
+PAL98 Zhao Ling’er F1 continuity — unregistered candidates, visual review only
+
+Use the following source selection (frame IDs are zero-based):
+  f1-base-atlas.png: 0, 1, 2, 3, 5, 6, 7. Do not use cells 4, 8, 9 from this image.
+  f1-pivot-4.png: single frame 4. Rightward head turn, blade still down-left.
+  f1-airborne-8-9.png: center cell = frame 8; right cell = frame 9.
+  Reject the left cell of f1-airborne-8-9.png: malformed two-sided face.
+
+PNG SHA-256, RGBA dimensions, grid, alpha envelope (left/top inclusive, right/bottom exclusive):
+  f1-base-atlas.png   a05cf484ca264abaaefc13fcf40e2f402cee498c734f3cfd0511468315693454
+    1086x1448, 3 columns x 4 rows: 0/1/2, 3/4/5, 6/7/8, 9/empty/empty.
+    X splits 0/362/724/1086. Use row splits 0/371/741/1092/1448 for inspection;
+    the nominal Y=362 split clips frame 0's shoe fringe; Y=724 clips frame 5.
+    Alpha >= 1: (0,17,1072,1448). Alpha >= 8: (37,26,1028,1421).
+    Cells 10 and 11 contain sparse alpha 1–7 only; no usable content.
+  f1-pivot-4.png      a00a3285173dc7d28104d7e9a65498dc7f9838aa334277232cf1fc72e5a469fa
+    1024x1536, single image. Alpha >= 1: (39,17,996,1510). Alpha >= 8: (80,89,902,1447).
+  f1-airborne-8-9.png 51caca8f217896ac7635f099160ff9648c74ae225ccc5ad42ba06077eadc2f8c
+    2172x724, 3 columns x 1 row. X splits 0/724/1448/2172.
+    Alpha >= 1: (0,9,2156,724). Alpha >= 8: (130,35,2035,704).
+
+Selected frame envelopes at alpha >= 8, absolute PNG coordinates (not final sourceRect):
+  0  (46,26,267,364)       1  (414,131,625,347)     2  (769,134,970,353)
+  3  (37,426,285,715)      4  (80,89,902,1447)      5  (788,382,1028,725)
+  6  (48,770,280,1079)     7  (438,758,611,1078)    8  (807,35,1317,696)
+  9  (1520,88,2035,704)
+
+Art review: same white puff sleeves with blue cuffs, plain blue back, white wrap belt,
+flat blue panels, white trousers, red ankle ties, charcoal-toed shoes and twin blue bows
+across candidates. Pose direction matches original for selected cells: left/upper-left
+except the rightward head pivot in 4. Exact poses are approximations; some feet are
+spread farther, and frame 4's blade arm is straighter with a clearer right profile.
+Frame 8's free hand is more extended than original; frame 9's far blade sits a little high.
+Do not align every frame on its bottom alpha edge: retain the original frame-by-frame
+foot offsets (especially the airborne clearance in 8/9). Compare apparent head and body
+size in the renderer across sheets; do not fit the largest visible dimension independently.
+Low-alpha residues remain. Dark and light flat composites were checked, but engine
+sampling, anchoring, animations, and the user’s approval have not been verified.
+
+Prompt reference order and source provenance:
+  Base atlas: active battle v3, original F1 repack, active MGO3 v4, Zhao canonical v2.
+  Airborne: original F1 4x preview, generated base atlas, MGO3 v4, Zhao canonical v2.
+  Pivot: original F1 4x preview, MGO3 v4, Zhao canonical v2.
+  battle-party/f-0001-v3.png: dc50579810fe636bb4e89dccbe3b125f72139aceeb21341b398c8ed945d59bb8
+  battle-party/references/f-0001.png: 36ef3825ccec011f367265a3674cb3e9683de44267f91e3af170f62ea3b2daa7
+  actors/npc/mgo-0003-v4.png: cb2e318fdbbe2d5fdcf91663c95f7010c932c5b98dcd0490c6438fd8275804cd
+  characters/zhao-linger-canonical-v2.png: 2f9beefc90d7881fbe99c2b48234c84b8045c9b57bcc453dadda3ee96d65ea76
+  Original F1 4x preview: Pillow alpha-composite original repack over RGB (63,68,78),
+  nearest neighbor resize to 1068x1440, convert to RGB, save PNG.
+  Preview SHA-256: 799e785d5500586fbb4e350a4aa8f942022cad70a848fbdb18b0ad28d42dc1f5

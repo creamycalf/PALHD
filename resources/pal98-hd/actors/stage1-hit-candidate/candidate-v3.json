@@ -1,0 +1,46 @@
+{
+  "tool": "builtin image_gen",
+  "status": "candidate-pending-main-agent-engine-review",
+  "image": "resources/pal98-hd/actors/stage1-hit-candidate/mgo-627-3-v3.png",
+  "sha256": "f213bb2c4b3d67691b61a578daa15f8816dfcc9fccaf97672920677935cb36e1",
+  "size": [
+    1199,
+    1312
+  ],
+  "mode": "RGBA",
+  "alphaBounds": [
+    127,
+    21,
+    1122,
+    1312
+  ],
+  "sourceChunkSHA256": "20eb1936a6007cbb5971f7b4fc747d15cf48300bc7b395cea0ad54088139a533",
+  "originalFrame": {
+    "id": "mgo:627:3",
+    "frame": 3,
+    "rect": [
+      208,
+      4,
+      60,
+      53
+    ],
+    "sourceSize": [
+      60,
+      53
+    ],
+    "anchor": [
+      30,
+      53
+    ]
+  },
+  "prompt": "Precise-object-edit of supplied game sprite. Change ONLY the large checkerboard pattern on the chest to SOLID dark teal-black woven fabric, matching the rest of the dark short tunic. The checkerboard came from incorrectly interpreting pixel dithering; remove the checks completely and use subtle cloth shading and texture without any pattern. Preserve EVERY other aspect exactly: same young Li Xiaoyao identity, black hair/white tie, both hands clutching the head, eyes firmly closed, brows furrowed, mouth open complaining, body pose, leg spacing, boot angles, compact proportions, tan neck scarf, cream waist belt, white sleeves/trousers, exact image composition and position. No new props or accessories. Keep true transparent background and complete figure. No shadow, ground, text, borders. Do not redesign, rotate, resize or change expression. One figure only.\n",
+  "visualReview": "Checker pattern removed; solid dark teal-black cloth matched other approved sprite costume. Both hands/head-clutch, closed eyes, complaining mouth and spread stance retained. Pending engine review.",
+  "evidence": "qa/pc-remaster-stage1/trace/mgo-627-3-original.png",
+  "alphaBounds96": [
+    150,
+    162,
+    707,
+    1141
+  ],
+  "editSource": "mgo-627-3-v2.png"
+}

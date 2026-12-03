@@ -1,0 +1,251 @@
+[
+  {
+    "abc": 82,
+    "names": [
+      "林月如一"
+    ],
+    "chapter": 2
+  },
+  {
+    "abc": 85,
+    "names": [
+      "林月如二"
+    ],
+    "chapter": 2
+  },
+  {
+    "abc": 76,
+    "names": [
+      "赤鬼王"
+    ],
+    "chapter": 3
+  },
+  {
+    "abc": 119,
+    "names": [
+      "石长老"
+    ],
+    "chapter": 3
+  },
+  {
+    "abc": 148,
+    "names": [
+      "石长老1"
+    ],
+    "chapter": 3
+  },
+  {
+    "abc": 81,
+    "names": [
+      "女飞贼",
+      "女飞贼1"
+    ],
+    "chapter": 4
+  },
+  {
+    "abc": 101,
+    "names": [
+      "金蟾鬼母"
+    ],
+    "chapter": 4
+  },
+  {
+    "abc": 68,
+    "names": [
+      "金蟾"
+    ],
+    "chapter": 4
+  },
+  {
+    "abc": 127,
+    "names": [
+      "林天南"
+    ],
+    "chapter": 5
+  },
+  {
+    "abc": 131,
+    "names": [
+      "天鬼皇"
+    ],
+    "chapter": 6
+  },
+  {
+    "abc": 123,
+    "names": [
+      "雷龙"
+    ],
+    "chapter": 6
+  },
+  {
+    "abc": 67,
+    "names": [
+      "凤凰"
+    ],
+    "chapter": 7
+  },
+  {
+    "abc": 66,
+    "names": [
+      "麒麟"
+    ],
+    "chapter": 8
+  },
+  {
+    "abc": 65,
+    "names": [
+      "树妖"
+    ],
+    "chapter": 8
+  },
+  {
+    "abc": 102,
+    "names": [
+      "盖罗娇1"
+    ],
+    "chapter": 8
+  },
+  {
+    "abc": 149,
+    "names": [
+      "拜月教主"
+    ],
+    "chapter": 8
+  },
+  {
+    "abc": 72,
+    "names": [
+      "狐狸精"
+    ],
+    "storyName": "狐妖女",
+    "chapter": 2
+  },
+  {
+    "abc": 75,
+    "names": [
+      "僵尸王"
+    ],
+    "storyName": "鬼将军",
+    "chapter": 3
+  },
+  {
+    "abc": 77,
+    "names": [
+      "木灵道士"
+    ],
+    "storyName": "木道人",
+    "chapter": 7
+  },
+  {
+    "abc": 87,
+    "names": [
+      "胖苗"
+    ],
+    "storyName": "苗人首领",
+    "chapter": 1
+  },
+  {
+    "abc": 88,
+    "names": [
+      "半人蛇"
+    ],
+    "storyName": "蛇妖男",
+    "chapter": 2
+  },
+  {
+    "abc": 96,
+    "names": [
+      "剑老头"
+    ],
+    "storyName": "剑圣",
+    "chapter": 6
+  },
+  {
+    "abc": 99,
+    "names": [
+      "黑蜘蛛精"
+    ],
+    "storyName": "毒娘子",
+    "chapter": 5
+  },
+  {
+    "abc": 121,
+    "names": [
+      "明王"
+    ],
+    "storyName": "镇狱明王",
+    "chapter": 6
+  },
+  {
+    "abc": 135,
+    "names": [
+      "黑凤凰"
+    ],
+    "storyName": "黑凤凰",
+    "chapter": 7
+  },
+  {
+    "abc": 141,
+    "names": [
+      "毒神龙"
+    ],
+    "storyName": "毒神龙",
+    "chapter": 6
+  },
+  {
+    "abc": 142,
+    "names": [
+      "金神龙"
+    ],
+    "storyName": "金神龙",
+    "chapter": 6
+  },
+  {
+    "abc": 143,
+    "names": [
+      "土神龙"
+    ],
+    "storyName": "土神龙",
+    "chapter": 6
+  },
+  {
+    "abc": 144,
+    "names": [
+      "火神龙"
+    ],
+    "storyName": "火神龙",
+    "chapter": 6
+  },
+  {
+    "abc": 145,
+    "names": [
+      "冰神龙"
+    ],
+    "storyName": "冰神龙",
+    "chapter": 6
+  },
+  {
+    "abc": 146,
+    "names": [
+      "风神龙"
+    ],
+    "storyName": "风神龙",
+    "chapter": 6
+  },
+  {
+    "abc": 147,
+    "names": [
+      "雷神龙"
+    ],
+    "storyName": "雷神龙",
+    "chapter": 6
+  },
+  {
+    "abc": 150,
+    "names": [
+      "八头蛇"
+    ],
+    "storyName": "水魔兽",
+    "chapter": 8
+  }
+]

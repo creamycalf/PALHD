@@ -1,0 +1,67 @@
+{
+  "chunks": [
+    500,
+    511,
+    516,
+    521,
+    629
+  ],
+  "frames": 69,
+  "identityEvidence": {
+    "500": "Same source young auburnhair/blue ribbons/green-gold serpent Zhao, map74scene146event2399; single suspended armsV pose and interrupted tail occlusion mask.",
+    "511": "SSS24005赵灵儿 dialogue;24009李逍遥;24016role0sprite511.5frames Li carries serpentZhao through descent/landing/rising.",
+    "516": "Scene174event2867;27747-27761dreamyoungwoman leaving;27780explicit月如！等等我.38 stationary formal-gown darkeningstates.",
+    "521": "26368role0sprite521;26431灵儿;26437-38relief;26472阿奴;26478-79Li mistook her forsomeoneelse.24frames,frames0-22apparentZhao,frame23actualAnu. Preservebowl+bothactors.",
+    "629": "Scene279event4750 trigger35461;35462explicit阿奴施法急救赵灵儿.1frame bothwomen andoriginalsmallbloodstains."
+  },
+  "accepted": "500v2,511v2,629v2,516startv2/endv3 plus originalgeometry stationarydarkening sourceRect mapping;521av2,bv3,cv2 withframes12-14risev4. AllactualCanvasreviewed.",
+  "rejected": [
+    "516endv2 reversedleft-facing and insufficientdarkening",
+    "521bv2 realwhitebackground alpha189-193outside; inactive",
+    "521bv3frames12-14 fullysupine replacedrisev4"
+  ],
+  "samplingNote": {
+    "reason": "Generated identical stationary poses had brightness resets at row/sheet starts. Sampling rectangles reassigned in decreasing measured RGB brightness to original38 chronological darkening frames. Original frame IDs/order/logicalSize/spriteBounds/anchor unchanged; PNG pixels untouched.",
+    "generatedSampleOrder": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      20,
+      15,
+      16,
+      17,
+      18,
+      21,
+      19,
+      22,
+      23,
+      25,
+      24,
+      26,
+      27,
+      30,
+      28,
+      29,
+      31,
+      32,
+      33,
+      35,
+      34,
+      36,
+      37
+    ]
+  },
+  "geometryPolicy": "Frame IDs/order/logicalSize/spriteBounds/anchors unchanged. Generated PNG untouched, no enlargement/pixel edits."
+}

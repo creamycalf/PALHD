@@ -1,0 +1,911 @@
+{
+  "base": "http://127.0.0.1:4178",
+  "errors": [],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/title-lake-v3.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/ink-menu-v2.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/jade-menu-backdrop-v1.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:4178/resources/pal98-hd/ui/scene1/jade-cloud-panel-v1.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:4178/resources/pal98-hd/ui/scene1/jade-battle-actions-v1.png",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/title-lake-v3.png",
+      "status": 404
+    }
+  ],
+  "views": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 320,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1600,
+        "bottom": 896,
+        "left": 320
+      },
+      "canvas": {
+        "x": 321,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1599,
+        "bottom": 895,
+        "left": 321
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 1920,
+      "scrollHeight": 1080,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 640,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1920,
+        "bottom": 896,
+        "left": 640
+      },
+      "canvas": {
+        "x": 641,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1919,
+        "bottom": 895,
+        "left": 641
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 2560,
+      "scrollHeight": 1440,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1920,
+        1200
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 320,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1600,
+        "bottom": 896,
+        "left": 320
+      },
+      "canvas": {
+        "x": 321,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1599,
+        "bottom": 895,
+        "left": 321
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 1920,
+      "scrollHeight": 1200,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        2560,
+        1600
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 640,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1920,
+        "bottom": 896,
+        "left": 640
+      },
+      "canvas": {
+        "x": 641,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1919,
+        "bottom": 895,
+        "left": 641
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 2560,
+      "scrollHeight": 1600,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "packaged runtime opening smoke and layout, not story walkthrough or whole-game acceptance",
+  "opening": {
+    "ready": true,
+    "running": true,
+    "mode": "hd",
+    "errors": [],
+    "stats": {
+      "frames": 536,
+      "replacements": 13,
+      "glyphs": 1344,
+      "unobservedPixels": 0,
+      "overflows": 0,
+      "presentMs": 2608.6999986171722,
+      "maxPresentMs": 101.60000002384186,
+      "battleBackgrounds": 0,
+      "battleWaves": 0,
+      "waveFallbacks": 0,
+      "sceneWaves": 0,
+      "sceneWaveFallbacks": 0
+    },
+    "scene": 0,
+    "viewport": {
+      "x": 0,
+      "y": 0
+    },
+    "frame": 536,
+    "inBattle": false,
+    "nativeHash": 1251391200
+  },
+  "modeInvariant": {
+    "sameHash": true,
+    "sameViewport": true
+  },
+  "maps": [
+    {
+      "map": 15,
+      "entries": [
+        {
+          "id": "yuhang4-garden-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-pond",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 51,
+      "entries": [
+        {
+          "id": "yuhang4-rooms51",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 33,
+      "entries": [
+        {
+          "id": "yuhang4-rooms33",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 34,
+      "entries": [
+        {
+          "id": "yuhang4-room34-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-room34-e",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-room34-sw",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 31,
+      "entries": [
+        {
+          "id": "yuhang4-court31-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-fragments",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-roof",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-center",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 50,
+      "entries": [
+        {
+          "id": "yuhang4-court50-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-fragments",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-roof",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-center",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 32,
+      "entries": [
+        {
+          "id": "yuhang4-hall32",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    }
+  ],
+  "mobileLandscape": {
+    "viewport": [
+      844,
+      390
+    ],
+    "stage": {
+      "x": 153.203125,
+      "y": 50,
+      "width": 537.59375,
+      "height": 335.984375,
+      "top": 50,
+      "right": 690.796875,
+      "bottom": 385.984375,
+      "left": 153.203125
+    },
+    "buttons": [
+      {
+        "x": 10,
+        "y": 278,
+        "width": 48,
+        "height": 48,
+        "top": 278,
+        "right": 58,
+        "bottom": 326,
+        "left": 10
+      },
+      {
+        "x": 64,
+        "y": 278,
+        "width": 48,
+        "height": 48,
+        "top": 278,
+        "right": 112,
+        "bottom": 326,
+        "left": 64
+      },
+      {
+        "x": 10,
+        "y": 332,
+        "width": 48,
+        "height": 48,
+        "top": 332,
+        "right": 58,
+        "bottom": 380,
+        "left": 10
+      },
+      {
+        "x": 64,
+        "y": 332,
+        "width": 48,
+        "height": 48,
+        "top": 332,
+        "right": 112,
+        "bottom": 380,
+        "left": 64
+      },
+      {
+        "x": 784,
+        "y": 194,
+        "width": 50,
+        "height": 48,
+        "top": 194,
+        "right": 834,
+        "bottom": 242,
+        "left": 784
+      },
+      {
+        "x": 784,
+        "y": 332,
+        "width": 50,
+        "height": 48,
+        "top": 332,
+        "right": 834,
+        "bottom": 380,
+        "left": 784
+      }
+    ]
+  },
+  "mobilePortrait": {
+    "viewport": [
+      390,
+      844
+    ],
+    "startDisabled": false,
+    "bodyClass": "landscape-required",
+    "text": "仙剑奇侠传\n原版画面\n全屏\n设置\n\n故人依旧，山河新绘\n\n仙剑奇侠传\n\n江湖已备，静候故人。\n\n进入江湖\n\n方向键行走 · 空格 / 回车确认 · Esc 取消 / 菜单\n\n↗\n↖\n↙\n↘\n返回\n确认\n方向键 ↗ ↖ ↙ ↘\n空格 / 回车 · 确认　Esc · 返回\n已就绪\n↻\n请横屏游玩\n\n旋转手机，开启仙剑旅程\n\n进入横屏"
+  },
+  "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   {\n+     status: 404,\n+     url: 'http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/title-lake-v3.png'\n+   },\n+   {\n+     status: 404,\n+     url: 'http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/ink-menu-v2.png'\n+   },\n+   {\n+     status: 404,\n+     url: 'http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/jade-menu-backdrop-v1.png'\n+   },\n+   {\n+     status: 404,\n+     url: 'http://127.0.0.1:4178/resources/pal98-hd/ui/scene1/jade-cloud-panel-v1.png'\n+   },\n+   {\n+     status: 404,\n+     url: 'http://127.0.0.1:4178/resources/pal98-hd/ui/scene1/jade-battle-actions-v1.png'\n+   },\n+   {\n+     status: 404,\n+     url: 'http://127.0.0.1:4178/resources/pal98-hd/ui/yuhang2/title-lake-v3.png'\n+   }\n+ ]\n- []"
+}

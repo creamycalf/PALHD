@@ -1,0 +1,14 @@
+{
+  "queueValidation": "pass",
+  "mapRegions": 3028,
+  "mapReworks": 1,
+  "spriteGroups": 131,
+  "nonblackCoverage": "185张todo地图的非黑区域全覆盖，建队列时逐像素验证",
+  "registration": {
+    "pass": 42,
+    "fail": 82,
+    "warn": 11,
+    "unknown": 19
+  },
+  "archiveSHA256": "6fbdb25decb42a5fcf382e00cf3c3e86e6a2f85b2ed3369303d66c056d1a3b4f"
+}

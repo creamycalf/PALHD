@@ -1,0 +1,2147 @@
+{
+  "errors": [],
+  "tests": [
+    {
+      "ready": true,
+      "pos": [
+        1216,
+        928
+      ],
+      "yaw": 0.7853981633974483,
+      "pitch": 0.5235987755982988,
+      "zoom": 12,
+      "fps": 38.968824940047966,
+      "blocked": 0,
+      "vertexCount": 53706,
+      "triangleCount": 17902,
+      "groundTiles": 8056,
+      "depthTest": true,
+      "modelCount": 1,
+      "canWalk": true,
+      "floorY": 0,
+      "fixedCamera": true,
+      "shadow": "geometry projected, stencil single coverage",
+      "cameraControls": false,
+      "terrain": "active official map1 textures in world coordinates",
+      "sourceRecords": [
+        {
+          "image": "scenes/character15-pre-1-nw-v1.png",
+          "world": [
+            -16,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-ne-v1.png",
+          "world": [
+            992,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1264,
+            1244
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-sw-v1.png",
+          "world": [
+            -16,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-se-v1.png",
+          "world": [
+            992,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-0-v2.png",
+          "world": [
+            192,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-1-v2.png",
+          "world": [
+            704,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-2-v2.png",
+          "world": [
+            1216,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-3-v2.png",
+          "world": [
+            192,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-4-v2.png",
+          "world": [
+            704,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-5-v2.png",
+          "world": [
+            1216,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-6-v2.png",
+          "world": [
+            192,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-7-v2.png",
+          "world": [
+            704,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-8-v2.png",
+          "world": [
+            1216,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/scene1-yuhang-inn-door-v3.png",
+          "world": [
+            944,
+            576,
+            672,
+            512
+          ],
+          "source": [
+            1437,
+            1094
+          ]
+        },
+        {
+          "image": "scenes/scene1-doctor-door-v1.png",
+          "world": [
+            1024,
+            1408,
+            448,
+            384
+          ],
+          "source": [
+            1355,
+            1161
+          ]
+        }
+      ],
+      "reconstructed": [
+        "inn",
+        "far-tree",
+        "near-tree"
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "content": [
+        1920,
+        954
+      ],
+      "buffer": [
+        1920,
+        954
+      ],
+      "dpr": 1
+    },
+    {
+      "ready": true,
+      "pos": [
+        1216,
+        928
+      ],
+      "yaw": 0.7853981633974483,
+      "pitch": 0.5235987755982988,
+      "zoom": 12,
+      "fps": 48.19988195947275,
+      "blocked": 0,
+      "vertexCount": 53706,
+      "triangleCount": 17902,
+      "groundTiles": 8056,
+      "depthTest": true,
+      "modelCount": 1,
+      "canWalk": true,
+      "floorY": 0,
+      "fixedCamera": true,
+      "shadow": "geometry projected, stencil single coverage",
+      "cameraControls": false,
+      "terrain": "active official map1 textures in world coordinates",
+      "sourceRecords": [
+        {
+          "image": "scenes/character15-pre-1-nw-v1.png",
+          "world": [
+            -16,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-ne-v1.png",
+          "world": [
+            992,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1264,
+            1244
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-sw-v1.png",
+          "world": [
+            -16,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-se-v1.png",
+          "world": [
+            992,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-0-v2.png",
+          "world": [
+            192,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-1-v2.png",
+          "world": [
+            704,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-2-v2.png",
+          "world": [
+            1216,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-3-v2.png",
+          "world": [
+            192,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-4-v2.png",
+          "world": [
+            704,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-5-v2.png",
+          "world": [
+            1216,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-6-v2.png",
+          "world": [
+            192,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-7-v2.png",
+          "world": [
+            704,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-8-v2.png",
+          "world": [
+            1216,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/scene1-yuhang-inn-door-v3.png",
+          "world": [
+            944,
+            576,
+            672,
+            512
+          ],
+          "source": [
+            1437,
+            1094
+          ]
+        },
+        {
+          "image": "scenes/scene1-doctor-door-v1.png",
+          "world": [
+            1024,
+            1408,
+            448,
+            384
+          ],
+          "source": [
+            1355,
+            1161
+          ]
+        }
+      ],
+      "reconstructed": [
+        "inn",
+        "far-tree",
+        "near-tree"
+      ],
+      "viewport": [
+        2560,
+        1440
+      ],
+      "content": [
+        2560,
+        1314
+      ],
+      "buffer": [
+        2560,
+        1314
+      ],
+      "dpr": 1
+    },
+    {
+      "ready": true,
+      "pos": [
+        1216,
+        928
+      ],
+      "yaw": 0.7853981633974483,
+      "pitch": 0.5235987755982988,
+      "zoom": 12,
+      "fps": 23.608105449537668,
+      "blocked": 0,
+      "vertexCount": 53706,
+      "triangleCount": 17902,
+      "groundTiles": 8056,
+      "depthTest": true,
+      "modelCount": 1,
+      "canWalk": true,
+      "floorY": 0,
+      "fixedCamera": true,
+      "shadow": "geometry projected, stencil single coverage",
+      "cameraControls": false,
+      "terrain": "active official map1 textures in world coordinates",
+      "sourceRecords": [
+        {
+          "image": "scenes/character15-pre-1-nw-v1.png",
+          "world": [
+            -16,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-ne-v1.png",
+          "world": [
+            992,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1264,
+            1244
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-sw-v1.png",
+          "world": [
+            -16,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-se-v1.png",
+          "world": [
+            992,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-0-v2.png",
+          "world": [
+            192,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-1-v2.png",
+          "world": [
+            704,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-2-v2.png",
+          "world": [
+            1216,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-3-v2.png",
+          "world": [
+            192,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-4-v2.png",
+          "world": [
+            704,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-5-v2.png",
+          "world": [
+            1216,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-6-v2.png",
+          "world": [
+            192,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-7-v2.png",
+          "world": [
+            704,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-8-v2.png",
+          "world": [
+            1216,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/scene1-yuhang-inn-door-v3.png",
+          "world": [
+            944,
+            576,
+            672,
+            512
+          ],
+          "source": [
+            1437,
+            1094
+          ]
+        },
+        {
+          "image": "scenes/scene1-doctor-door-v1.png",
+          "world": [
+            1024,
+            1408,
+            448,
+            384
+          ],
+          "source": [
+            1355,
+            1161
+          ]
+        }
+      ],
+      "reconstructed": [
+        "inn",
+        "far-tree",
+        "near-tree"
+      ],
+      "viewport": [
+        1920,
+        1200
+      ],
+      "content": [
+        1920,
+        1074
+      ],
+      "buffer": [
+        1920,
+        1074
+      ],
+      "dpr": 1
+    },
+    {
+      "ready": true,
+      "pos": [
+        1216,
+        928
+      ],
+      "yaw": 0.7853981633974483,
+      "pitch": 0.5235987755982988,
+      "zoom": 12,
+      "fps": 36.715321930688646,
+      "blocked": 0,
+      "vertexCount": 53706,
+      "triangleCount": 17902,
+      "groundTiles": 8056,
+      "depthTest": true,
+      "modelCount": 1,
+      "canWalk": true,
+      "floorY": 0,
+      "fixedCamera": true,
+      "shadow": "geometry projected, stencil single coverage",
+      "cameraControls": false,
+      "terrain": "active official map1 textures in world coordinates",
+      "sourceRecords": [
+        {
+          "image": "scenes/character15-pre-1-nw-v1.png",
+          "world": [
+            -16,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-ne-v1.png",
+          "world": [
+            992,
+            -8,
+            1056,
+            1040
+          ],
+          "source": [
+            1264,
+            1244
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-sw-v1.png",
+          "world": [
+            -16,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character15-pre-1-se-v1.png",
+          "world": [
+            992,
+            1008,
+            1056,
+            1040
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-0-v2.png",
+          "world": [
+            192,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-1-v2.png",
+          "world": [
+            704,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-2-v2.png",
+          "world": [
+            1216,
+            448,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-3-v2.png",
+          "world": [
+            192,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-4-v2.png",
+          "world": [
+            704,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-5-v2.png",
+          "world": [
+            1216,
+            960,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-6-v2.png",
+          "world": [
+            192,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-7-v2.png",
+          "world": [
+            704,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/character13-yuhang-8-v2.png",
+          "world": [
+            1216,
+            1472,
+            576,
+            576
+          ],
+          "source": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "image": "scenes/scene1-yuhang-inn-door-v3.png",
+          "world": [
+            944,
+            576,
+            672,
+            512
+          ],
+          "source": [
+            1437,
+            1094
+          ]
+        },
+        {
+          "image": "scenes/scene1-doctor-door-v1.png",
+          "world": [
+            1024,
+            1408,
+            448,
+            384
+          ],
+          "source": [
+            1355,
+            1161
+          ]
+        }
+      ],
+      "reconstructed": [
+        "inn",
+        "far-tree",
+        "near-tree"
+      ],
+      "viewport": [
+        2560,
+        1600
+      ],
+      "content": [
+        2560,
+        1474
+      ],
+      "buffer": [
+        2560,
+        1474
+      ],
+      "dpr": 1
+    }
+  ],
+  "beforeMove": {
+    "ready": true,
+    "pos": [
+      1216,
+      928
+    ],
+    "yaw": 0.7853981633974483,
+    "pitch": 0.5235987755982988,
+    "zoom": 12,
+    "fps": 18.38768992548148,
+    "blocked": 0,
+    "vertexCount": 53706,
+    "triangleCount": 17902,
+    "groundTiles": 8056,
+    "depthTest": true,
+    "modelCount": 1,
+    "canWalk": true,
+    "floorY": 0,
+    "fixedCamera": true,
+    "shadow": "geometry projected, stencil single coverage",
+    "cameraControls": false,
+    "terrain": "active official map1 textures in world coordinates",
+    "sourceRecords": [
+      {
+        "image": "scenes/character15-pre-1-nw-v1.png",
+        "world": [
+          -16,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-ne-v1.png",
+        "world": [
+          992,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1264,
+          1244
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-sw-v1.png",
+        "world": [
+          -16,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-se-v1.png",
+        "world": [
+          992,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-0-v2.png",
+        "world": [
+          192,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-1-v2.png",
+        "world": [
+          704,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-2-v2.png",
+        "world": [
+          1216,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-3-v2.png",
+        "world": [
+          192,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-4-v2.png",
+        "world": [
+          704,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-5-v2.png",
+        "world": [
+          1216,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-6-v2.png",
+        "world": [
+          192,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-7-v2.png",
+        "world": [
+          704,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-8-v2.png",
+        "world": [
+          1216,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/scene1-yuhang-inn-door-v3.png",
+        "world": [
+          944,
+          576,
+          672,
+          512
+        ],
+        "source": [
+          1437,
+          1094
+        ]
+      },
+      {
+        "image": "scenes/scene1-doctor-door-v1.png",
+        "world": [
+          1024,
+          1408,
+          448,
+          384
+        ],
+        "source": [
+          1355,
+          1161
+        ]
+      }
+    ],
+    "reconstructed": [
+      "inn",
+      "far-tree",
+      "near-tree"
+    ],
+    "viewport": [
+      2560,
+      1600
+    ],
+    "content": [
+      2560,
+      1474
+    ],
+    "buffer": [
+      2560,
+      1474
+    ],
+    "dpr": 1
+  },
+  "afterMove": {
+    "ready": true,
+    "pos": [
+      1296,
+      968
+    ],
+    "yaw": 0.7853981633974483,
+    "pitch": 0.5235987755982988,
+    "zoom": 12,
+    "fps": 18.68975014755065,
+    "blocked": 0,
+    "vertexCount": 53706,
+    "triangleCount": 17902,
+    "groundTiles": 8056,
+    "depthTest": true,
+    "modelCount": 1,
+    "canWalk": true,
+    "floorY": 0,
+    "fixedCamera": true,
+    "shadow": "geometry projected, stencil single coverage",
+    "cameraControls": false,
+    "terrain": "active official map1 textures in world coordinates",
+    "sourceRecords": [
+      {
+        "image": "scenes/character15-pre-1-nw-v1.png",
+        "world": [
+          -16,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-ne-v1.png",
+        "world": [
+          992,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1264,
+          1244
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-sw-v1.png",
+        "world": [
+          -16,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-se-v1.png",
+        "world": [
+          992,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-0-v2.png",
+        "world": [
+          192,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-1-v2.png",
+        "world": [
+          704,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-2-v2.png",
+        "world": [
+          1216,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-3-v2.png",
+        "world": [
+          192,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-4-v2.png",
+        "world": [
+          704,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-5-v2.png",
+        "world": [
+          1216,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-6-v2.png",
+        "world": [
+          192,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-7-v2.png",
+        "world": [
+          704,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-8-v2.png",
+        "world": [
+          1216,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/scene1-yuhang-inn-door-v3.png",
+        "world": [
+          944,
+          576,
+          672,
+          512
+        ],
+        "source": [
+          1437,
+          1094
+        ]
+      },
+      {
+        "image": "scenes/scene1-doctor-door-v1.png",
+        "world": [
+          1024,
+          1408,
+          448,
+          384
+        ],
+        "source": [
+          1355,
+          1161
+        ]
+      }
+    ],
+    "reconstructed": [
+      "inn",
+      "far-tree",
+      "near-tree"
+    ],
+    "viewport": [
+      2560,
+      1600
+    ],
+    "content": [
+      2560,
+      1474
+    ],
+    "buffer": [
+      2560,
+      1474
+    ],
+    "dpr": 1
+  },
+  "afterTouch": {
+    "ready": true,
+    "pos": [
+      1264,
+      904
+    ],
+    "yaw": 0.7853981633974483,
+    "pitch": 0.5235987755982988,
+    "zoom": 12,
+    "fps": 20.655060489820027,
+    "blocked": 0,
+    "vertexCount": 53706,
+    "triangleCount": 17902,
+    "groundTiles": 8056,
+    "depthTest": true,
+    "modelCount": 1,
+    "canWalk": true,
+    "floorY": 0,
+    "fixedCamera": true,
+    "shadow": "geometry projected, stencil single coverage",
+    "cameraControls": false,
+    "terrain": "active official map1 textures in world coordinates",
+    "sourceRecords": [
+      {
+        "image": "scenes/character15-pre-1-nw-v1.png",
+        "world": [
+          -16,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-ne-v1.png",
+        "world": [
+          992,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1264,
+          1244
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-sw-v1.png",
+        "world": [
+          -16,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-se-v1.png",
+        "world": [
+          992,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-0-v2.png",
+        "world": [
+          192,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-1-v2.png",
+        "world": [
+          704,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-2-v2.png",
+        "world": [
+          1216,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-3-v2.png",
+        "world": [
+          192,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-4-v2.png",
+        "world": [
+          704,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-5-v2.png",
+        "world": [
+          1216,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-6-v2.png",
+        "world": [
+          192,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-7-v2.png",
+        "world": [
+          704,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-8-v2.png",
+        "world": [
+          1216,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/scene1-yuhang-inn-door-v3.png",
+        "world": [
+          944,
+          576,
+          672,
+          512
+        ],
+        "source": [
+          1437,
+          1094
+        ]
+      },
+      {
+        "image": "scenes/scene1-doctor-door-v1.png",
+        "world": [
+          1024,
+          1408,
+          448,
+          384
+        ],
+        "source": [
+          1355,
+          1161
+        ]
+      }
+    ],
+    "reconstructed": [
+      "inn",
+      "far-tree",
+      "near-tree"
+    ],
+    "viewport": [
+      2560,
+      1600
+    ],
+    "content": [
+      2560,
+      1474
+    ],
+    "buffer": [
+      2560,
+      1474
+    ],
+    "dpr": 1
+  },
+  "cameraAfterInput": {
+    "ready": true,
+    "pos": [
+      1264,
+      904
+    ],
+    "yaw": 0.7853981633974483,
+    "pitch": 0.5235987755982988,
+    "zoom": 12,
+    "fps": 20.655060489820027,
+    "blocked": 0,
+    "vertexCount": 53706,
+    "triangleCount": 17902,
+    "groundTiles": 8056,
+    "depthTest": true,
+    "modelCount": 1,
+    "canWalk": true,
+    "floorY": 0,
+    "fixedCamera": true,
+    "shadow": "geometry projected, stencil single coverage",
+    "cameraControls": false,
+    "terrain": "active official map1 textures in world coordinates",
+    "sourceRecords": [
+      {
+        "image": "scenes/character15-pre-1-nw-v1.png",
+        "world": [
+          -16,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-ne-v1.png",
+        "world": [
+          992,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1264,
+          1244
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-sw-v1.png",
+        "world": [
+          -16,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-se-v1.png",
+        "world": [
+          992,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-0-v2.png",
+        "world": [
+          192,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-1-v2.png",
+        "world": [
+          704,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-2-v2.png",
+        "world": [
+          1216,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-3-v2.png",
+        "world": [
+          192,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-4-v2.png",
+        "world": [
+          704,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-5-v2.png",
+        "world": [
+          1216,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-6-v2.png",
+        "world": [
+          192,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-7-v2.png",
+        "world": [
+          704,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-8-v2.png",
+        "world": [
+          1216,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/scene1-yuhang-inn-door-v3.png",
+        "world": [
+          944,
+          576,
+          672,
+          512
+        ],
+        "source": [
+          1437,
+          1094
+        ]
+      },
+      {
+        "image": "scenes/scene1-doctor-door-v1.png",
+        "world": [
+          1024,
+          1408,
+          448,
+          384
+        ],
+        "source": [
+          1355,
+          1161
+        ]
+      }
+    ],
+    "reconstructed": [
+      "inn",
+      "far-tree",
+      "near-tree"
+    ],
+    "viewport": [
+      2560,
+      1600
+    ],
+    "content": [
+      2560,
+      1474
+    ],
+    "buffer": [
+      2560,
+      1474
+    ],
+    "dpr": 1
+  },
+  "cameraAfterDragWheel": {
+    "ready": true,
+    "pos": [
+      1264,
+      904
+    ],
+    "yaw": 0.7853981633974483,
+    "pitch": 0.5235987755982988,
+    "zoom": 12,
+    "fps": 22.26093689508322,
+    "blocked": 0,
+    "vertexCount": 53706,
+    "triangleCount": 17902,
+    "groundTiles": 8056,
+    "depthTest": true,
+    "modelCount": 1,
+    "canWalk": true,
+    "floorY": 0,
+    "fixedCamera": true,
+    "shadow": "geometry projected, stencil single coverage",
+    "cameraControls": false,
+    "terrain": "active official map1 textures in world coordinates",
+    "sourceRecords": [
+      {
+        "image": "scenes/character15-pre-1-nw-v1.png",
+        "world": [
+          -16,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-ne-v1.png",
+        "world": [
+          992,
+          -8,
+          1056,
+          1040
+        ],
+        "source": [
+          1264,
+          1244
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-sw-v1.png",
+        "world": [
+          -16,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character15-pre-1-se-v1.png",
+        "world": [
+          992,
+          1008,
+          1056,
+          1040
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-0-v2.png",
+        "world": [
+          192,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-1-v2.png",
+        "world": [
+          704,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-2-v2.png",
+        "world": [
+          1216,
+          448,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-3-v2.png",
+        "world": [
+          192,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-4-v2.png",
+        "world": [
+          704,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-5-v2.png",
+        "world": [
+          1216,
+          960,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-6-v2.png",
+        "world": [
+          192,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-7-v2.png",
+        "world": [
+          704,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/character13-yuhang-8-v2.png",
+        "world": [
+          1216,
+          1472,
+          576,
+          576
+        ],
+        "source": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "image": "scenes/scene1-yuhang-inn-door-v3.png",
+        "world": [
+          944,
+          576,
+          672,
+          512
+        ],
+        "source": [
+          1437,
+          1094
+        ]
+      },
+      {
+        "image": "scenes/scene1-doctor-door-v1.png",
+        "world": [
+          1024,
+          1408,
+          448,
+          384
+        ],
+        "source": [
+          1355,
+          1161
+        ]
+      }
+    ],
+    "reconstructed": [
+      "inn",
+      "far-tree",
+      "near-tree"
+    ],
+    "viewport": [
+      2560,
+      1600
+    ],
+    "content": [
+      2560,
+      1474
+    ],
+    "buffer": [
+      2560,
+      1474
+    ],
+    "dpr": 1
+  }
+}

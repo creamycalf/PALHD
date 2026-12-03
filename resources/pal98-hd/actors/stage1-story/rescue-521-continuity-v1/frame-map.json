@@ -1,0 +1,165 @@
+{
+  "status": "candidate-only; static alpha-composited inspection complete; placement and renderer verification reserved for parent",
+  "primaryCandidate": "mgo-521-12-15-candidate-a.png",
+  "reasonAllFour": "Current effective frames 12–14 use mgo-0521-rise-v4.png and frame15 uses mgo-0521-b-v3.png via the later actors/npc pack. All four show long male ponytail, inconsistent with current MGO2 topknot, so full requested subset retained.",
+  "references": [
+    {
+      "path": "resources/pal98-hd/actors/npc/references/mgo-0521.png",
+      "sha256": "8775425274c1b825dc30184f6d9922da8a17789508f0e7295db2303990e485e3",
+      "role": "original poses fourth row of 4x6"
+    },
+    {
+      "path": "qa/atlas-mgo-521.png",
+      "sha256": "a25e38d050eedda7dbb02425b3d723dcf1d19d9de54ebb6ac09589eae06556b1",
+      "role": "existing official renderer comparison"
+    },
+    {
+      "path": "resources/pal98-hd/actors/xiaoyao-walk-v6.png",
+      "sha256": "4a81bf99d45a8efab682e11b11d29294cccc4bfb6f54c1dda0659320c963ab5f",
+      "role": "current MGO2 identity"
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/mgo-0003-v4.png",
+      "sha256": "cb2e318fdbe2d5fdcf91663c95f7010c932c5b98dcd0490c6438fd8275804cd",
+      "role": "current MGO3 identity"
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/mgo-0521-rise-v4.png",
+      "sha256": "3c21daa1474320e87c477123ee35a83f296e4acf9465c3ea5088780bf6992e86",
+      "role": "current HD staging"
+    }
+  ],
+  "size": [
+    1536,
+    1024
+  ],
+  "grid": [
+    2,
+    2
+  ],
+  "cellSize": [
+    768,
+    512
+  ],
+  "frameOrder": [
+    "mgo:521:12",
+    "mgo:521:13",
+    "mgo:521:14",
+    "mgo:521:15"
+  ],
+  "cellRects": [
+    [
+      0,
+      0,
+      768,
+      512
+    ],
+    [
+      768,
+      0,
+      768,
+      512
+    ],
+    [
+      0,
+      512,
+      768,
+      512
+    ],
+    [
+      768,
+      512,
+      768,
+      512
+    ]
+  ],
+  "candidates": [
+    {
+      "file": "mgo-521-12-15-candidate-a.png",
+      "sha256": "8c81fa3e8c312587c8bcdcd0a1c12da7ee8fb263952c73108eea72afcf3c496e",
+      "prompt": "mgo-521-12-15-candidate-a.prompt.txt",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaZeroPixels": 966927,
+      "alphaAtLeast8Bounds": [
+        [
+          108,
+          25,
+          562,
+          465
+        ],
+        [
+          865,
+          24,
+          573,
+          467
+        ],
+        [
+          100,
+          536,
+          570,
+          467
+        ],
+        [
+          836,
+          537,
+          602,
+          462
+        ]
+      ],
+      "source": "C:/Users/lxx/.codex/generated_images/01a1f420-b508-7b02-8193-f5636a238c67/exec-95b55fd3-22b3-465e-b23f-d246e5054c51.png"
+    },
+    {
+      "file": "mgo-521-12-15-candidate-b.png",
+      "sha256": "aa68c14654bb49e6fe9c66c360c23b1c7130ae117762194b36cdaea270f9fb39",
+      "prompt": "mgo-521-12-15-candidate-b.prompt.txt",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "alphaZeroPixels": 1065200,
+      "alphaAtLeast8Bounds": [
+        [
+          81,
+          22,
+          573,
+          471
+        ],
+        [
+          845,
+          21,
+          601,
+          473
+        ],
+        [
+          83,
+          530,
+          570,
+          475
+        ],
+        [
+          818,
+          532,
+          628,
+          471
+        ]
+      ],
+      "source": "C:/Users/lxx/.codex/generated_images/01a1f420-b508-7b02-8193-f5636a238c67/exec-86a82117-daa0-4c17-9498-d39cbe2e4f47.png",
+      "note": "Transparency-only request subtly redrew and shifted people and bowls; not preferred for placement continuity."
+    }
+  ],
+  "preview": "candidate-a-alpha-preview.jpg (inspection composite only, not a sprite)",
+  "visualFindings": [
+    "All four have compact topknot and ivory ribbons, no long black ponytail. Faces and clothing visibly follow MGO2 and MGO3.",
+    "Frame12 reclines; frame13 shoulders/head lift; frame14 settles back; frame15 sits upright and reaches toward Zhao while bracing with other hand. Zhao kneels throughout; no embrace.",
+    "Four tan bowls stay separately at right. Candidate A maintains visibly more consistent local bowl position than candidate B.",
+    "Natural limb lengths improved, but kneeling head/body proportions and scarf width still need parent renderer review; first three rise angles are painterly approximations, not pixel-exact tracing.",
+    "PNG RGB contains background-colored pixels under alpha0 and very low alpha. A composites cleanly against green. Do not treat raw RGB haze or whole-image getbbox as opaque object bounds.",
+    "Bounds reported include bowl and are measurements, not approved runtime sourceRects. Preserve original logicalSize, spriteBounds and anchor when integrating, assess contain fit, avoid nonuniform stretching."
+  ],
+  "sharedChanges": false,
+  "gameRun": false,
+  "userConfirmed": false
+}

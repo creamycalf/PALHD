@@ -1,0 +1,28 @@
+{
+  "id": 360,
+  "processingVersion": 2,
+  "sourceSha256": "a3c9a602efdbb90807da6950b4e8a3dcea7b7c1baeaa1a92e84e0b9a86b2b5d0",
+  "original": "original-sfx/360.wav",
+  "file": "sfx/360.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 11926,
+  "durationSeconds": 0.5408616780045351,
+  "peak": 0.99774169921875,
+  "rms": 0.17011342216742695,
+  "dc": -0.002742989319553916,
+  "clippedSamples": 0,
+  "gainDb": -3.0784016662755542,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7184916734695435,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.07840dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "9688dd596b5e2aee54a0c54e27b0b9c96642065acc2e12768608778148f91a2a",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

@@ -1,0 +1,150 @@
+{
+  "records": [
+    {
+      "map": 31,
+      "shots": [
+        {
+          "name": "map31-event546",
+          "x": 1472,
+          "y": 912
+        },
+        {
+          "name": "map31-event547",
+          "x": 672,
+          "y": 512
+        },
+        {
+          "name": "map31-event548",
+          "x": 1088,
+          "y": 688
+        },
+        {
+          "name": "map31-event551",
+          "x": 1200,
+          "y": 760
+        },
+        {
+          "name": "map31-event900",
+          "x": 1024,
+          "y": 200
+        },
+        {
+          "name": "map31-event901",
+          "x": 1040,
+          "y": 680
+        },
+        {
+          "name": "map31-event902",
+          "x": 1944,
+          "y": 2040
+        }
+      ],
+      "segments": [
+        {
+          "id": "yuhang4-court31-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-fragments",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-roof",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-center",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 50,
+      "shots": [
+        {
+          "name": "map50-event570",
+          "x": 672,
+          "y": 512
+        },
+        {
+          "name": "map50-event900",
+          "x": 1472,
+          "y": 912
+        },
+        {
+          "name": "map50-event901",
+          "x": 1088,
+          "y": 688
+        },
+        {
+          "name": "map50-event902",
+          "x": 1944,
+          "y": 2040
+        }
+      ],
+      "segments": [
+        {
+          "id": "yuhang4-court50-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-fragments",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-roof",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-center",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "dpr": 1,
+  "note": "1280x400 comparison canvas; two 640x400 views each 320x200 logical; not widescreen acceptance"
+}

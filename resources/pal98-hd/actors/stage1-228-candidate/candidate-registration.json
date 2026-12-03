@@ -1,0 +1,577 @@
+{
+  "version": 1,
+  "assets": {
+    "mgo:228:0": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq0-v1.png",
+      "sourceRect": [
+        88,
+        99,
+        233,
+        540
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        24,
+        48
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:1": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq0-v1.png",
+      "sourceRect": [
+        632,
+        214,
+        244,
+        409
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        9,
+        13,
+        24,
+        37
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:2": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq0-v1.png",
+      "sourceRect": [
+        1117,
+        214,
+        413,
+        409
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        9,
+        13,
+        36,
+        37
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:3": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq0-v1.png",
+      "sourceRect": [
+        1660,
+        212,
+        413,
+        411
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        9,
+        13,
+        34,
+        37
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:4": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq1-v1.png",
+      "sourceRect": [
+        44,
+        191,
+        423,
+        461
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        15,
+        42,
+        47
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:5": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq1-v1.png",
+      "sourceRect": [
+        587,
+        191,
+        422,
+        461
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        15,
+        40,
+        47
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:6": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq1-v1.png",
+      "sourceRect": [
+        1129,
+        191,
+        423,
+        461
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        15,
+        40,
+        47
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:7": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq1-v1.png",
+      "sourceRect": [
+        1672,
+        191,
+        423,
+        461
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        15,
+        40,
+        47
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:8": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq2-v1.png",
+      "sourceRect": [
+        42,
+        186,
+        425,
+        468
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        15,
+        40,
+        47
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:9": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq2-v1.png",
+      "sourceRect": [
+        586,
+        201,
+        427,
+        453
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        4,
+        16,
+        42,
+        46
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:10": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq2-v1.png",
+      "sourceRect": [
+        1128,
+        201,
+        428,
+        454
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        4,
+        16,
+        42,
+        46
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:11": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq2-v1.png",
+      "sourceRect": [
+        1672,
+        201,
+        428,
+        455
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        4,
+        16,
+        42,
+        46
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:12": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq3-v1.png",
+      "sourceRect": [
+        43,
+        191,
+        424,
+        463
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        16,
+        40,
+        46
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:13": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq3-v1.png",
+      "sourceRect": [
+        585,
+        201,
+        425,
+        453
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        17,
+        40,
+        45
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:14": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq3-v1.png",
+      "sourceRect": [
+        1129,
+        312,
+        424,
+        342
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        28,
+        43,
+        34
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:15": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq3-v1.png",
+      "sourceRect": [
+        1672,
+        338,
+        425,
+        316
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        28,
+        42,
+        34
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:16": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq4-v1.png",
+      "sourceRect": [
+        59,
+        185,
+        415,
+        392
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        6,
+        17,
+        56,
+        39
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:17": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq4-v1.png",
+      "sourceRect": [
+        601,
+        186,
+        416,
+        391
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        6,
+        17,
+        55,
+        39
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:18": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq4-v1.png",
+      "sourceRect": [
+        1145,
+        186,
+        415,
+        391
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        17,
+        56,
+        39
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:228:19": {
+      "image": "actors/stage1-228-candidate/mgo-228-seq4-v1.png",
+      "sourceRect": [
+        1688,
+        186,
+        415,
+        391
+      ],
+      "logicalSize": [
+        62,
+        62
+      ],
+      "spriteBounds": [
+        5,
+        17,
+        57,
+        39
+      ],
+      "anchor": [
+        31,
+        62
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "actors/stage1-228-candidate/mgo-228-seq0-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "e3f61d35ef0e8dac417a494df46fe932c1c068d8d6a68af899fc2ae078d06476",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0228.png",
+      "sourceChunkSHA256": "e1aad5e0d6286868304dbd7d392bbafcad1d47a2348bdd6aa47710b69be74745",
+      "alphaCoverage": 0.21522033311966465,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 4,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "PAL98 isometric hand-painted game sprite sheet, ONE row, FOUR equal separated slots, a composite of the original characters and silhouette exactly as first reference frame guide. True transparent RGBA. Match young adult Li Xiaoyao's exact narrow youthful jaw, compact high white-bound dark bun, short dark teal-black tunic, cream cloth sash, muted tan shoulder scarf, off-white sleeves and trousers, dark brown boots in reference Image 2. Match Zhao Ling'er's fine young face, blue ribbons on double side buns and trailing straight black lengths, white blouse and saturated royal blue clothing in Image 3. Only characters present in each pixel pose guide, same heads, costume, height and relative screen stance across frames, same four-head RPG proportions and slightly elevated camera. Faithful facial concern and gentle acting. No extra scenery / weapons / writing / ground / backdrop / shadow. Leave all full boots/hands visible, never join adjacent cells. Frame 0: Li only, standing with a tense stagger facing diagonally right, upper body recoils, grip near chest, one knee reflexively bends, one tiny dull red speck on his cream cloth representing the original impact, no wound exposed. Frame 1: Li only, drops low with one knee to the floor, other bent, one hand braced down and other near chest. Frame 2: SAME low Li pose on left, Ling'er kneels facing in from his immediate screen-right, her near arm gently supports his shoulder. Frame 3: same footprints, Ling'er remains there supporting him, lifts head a little, instead of rearranging both bodies. The two adult characters are worried and fully clothed.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-228-candidate/mgo-228-seq1-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "d6e719bac1d9b76b05edd3ef8aae8c0f70094fe19505edfe4a8e297c4c48661f",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0228.png",
+      "sourceChunkSHA256": "e1aad5e0d6286868304dbd7d392bbafcad1d47a2348bdd6aa47710b69be74745",
+      "alphaCoverage": 0.22840674379088957,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 4,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "PAL98 isometric hand-painted game sprite sheet, ONE row, FOUR equal separated slots, a composite of the original characters and silhouette exactly as first reference frame guide. True transparent RGBA. Match young adult Li Xiaoyao's exact narrow youthful jaw, compact high white-bound dark bun, short dark teal-black tunic, cream cloth sash, muted tan shoulder scarf, off-white sleeves and trousers, dark brown boots in reference Image 2. Match Zhao Ling'er's fine young face, blue ribbons on double side buns and trailing straight black lengths, white blouse and saturated royal blue clothing in Image 3. Only characters present in each pixel pose guide, same heads, costume, height and relative screen stance across frames, same four-head RPG proportions and slightly elevated camera. Faithful facial concern and gentle acting. No extra scenery / weapons / writing / ground / backdrop / shadow. Leave all full boots/hands visible, never join adjacent cells. Frame 4 through 7: Li lies prone diagonally horizontally, boot tips to upper-left and face/head to lower-right near ground, his black topknot visible and white collar under beige short scarf, body stays exactly fixed across four cells. Ling'er kneels upright at right of his torso, her blue and white robe and feet are tucked under slightly to right, face looks down-left over him, blue ribbons, concerned. Frame 4 her hands lift near chin. Frame 5 she draws hands together at chest height. Frame 6 slight distinct alternate hand seal at chest level, preserve wrists and change hand arrangement only, head unchanged. Frame 7 she holds hands in front of breast, still no luminous effects or outlines. Keep Li's boots, head, arm and Ling'er's knee position exactly stable across cells.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-228-candidate/mgo-228-seq2-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "0fcffdf57c1b1f3f589743ce29478a872e7cd7756a30c9a6552e56bb490216ea",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0228.png",
+      "sourceChunkSHA256": "e1aad5e0d6286868304dbd7d392bbafcad1d47a2348bdd6aa47710b69be74745",
+      "alphaCoverage": 0.2307850798205183,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 4,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Edit Image 1 (an existing FOUR-cell one-row transparent isometric game spritesheet) into the four new sequential frames prescribed by Image 2 original pixel pose guide. Exactly four poses in separate equal cells, same spacing, scale and identity as Image 1. Keep Li Xiaoyao absolutely still in all four frames, prone diagonal from boots upper-left to bowed head lower-right, same face, white-bound dark topknot, brown boots cream trousers tan scarf dark teal top. Keep worried blue-and-white-clad Zhao Ling'er exactly behind and right of his torso, lavender-blue ties and dark side buns. The entire sprite layer should have true transparent RGBA and no shadow, no environment, no text or added props. Change only Zhao Ling'er's hands/head as indicated and render only the very specific effect present in corresponding original slot. Frame 8 in first cell: Ling'er kneels upright with hands held together at mid-chest, a single crisp white-cyan slender STAR with flat horizontal axis and diagonal rays centered on her hands; no gradient halo, no extra sparks. Frame 9 second cell: same man prone and same relative footprint, Ling'er places both hands onto his upper back, a fine icy pale-blue 1-line glow hugs ONLY his exact existing silhouette around scarf, trousers, boots and hair and her sleeve edges, no star. Frame 10 third cell: same as second cell only subtle shift of palm and thin ivory-gold outline replacing blue, not a golden fill. Frame 11 fourth cell: same kneeling pose, white thin silhouette outline slightly stronger, only at the figures' edges. Each of the four original turns of the effect must be visibly distinct, restrained at gameplay size. No huge aura or magical rings. Both bodies exactly aligned with reference1, no movement by the man.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-228-candidate/mgo-228-seq3-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "4c13e6dcf38db6385342473a428bb299e91f7116647db25bb3289b922f995b6d",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0228.png",
+      "sourceChunkSHA256": "e1aad5e0d6286868304dbd7d392bbafcad1d47a2348bdd6aa47710b69be74745",
+      "alphaCoverage": 0.21759230996204837,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 4,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Edit Image 1 (an existing FOUR-cell one-row transparent isometric game spritesheet) into the four new sequential frames prescribed by Image 2 original pixel pose guide. Exactly four poses in separate equal cells, same spacing, scale and identity as Image 1. Keep Li Xiaoyao absolutely still in all four frames, prone diagonal from boots upper-left to bowed head lower-right, same face, white-bound dark topknot, brown boots cream trousers tan scarf dark teal top. Keep worried blue-and-white-clad Zhao Ling'er exactly behind and right of his torso, lavender-blue ties and dark side buns. The entire sprite layer should have true transparent RGBA and no shadow, no environment, no text or added props. Change only Zhao Ling'er's hands/head as indicated and render only the very specific effect present in corresponding original slot. First and second cells frames 12 and 13: Zhao Ling'er quietly kneels upright beside him with her lowered palms gently pressed down at the upper back, head lowers by a few degrees in second. No bright light or effect. Third and fourth cells frames 14 and 15: she leans far forward over his shoulder with worried exhaustion, her bowed head and blue ribbons fall toward his right shoulder and her hands brace close together. Fourth frame she bows a few degrees more and hands shift slightly. She stays kneeling and fully clothed, neither romance nor kiss. Both figures faithfully match the hover silhouette of Image 2. Li remains prone and absolutely stationary with head lower-right. Same skin and compact proportions. No extra person.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-228-candidate/mgo-228-seq4-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "7978354d234c6204b32473768da6d6b1010f579291ab8c46e74c42b952981623",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0228.png",
+      "sourceChunkSHA256": "e1aad5e0d6286868304dbd7d392bbafcad1d47a2348bdd6aa47710b69be74745",
+      "alphaCoverage": 0.21336027085050313,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 4,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "PAL98 isometric hand-painted game sprite sheet, ONE row, FOUR equal separated slots, a composite of the original characters and silhouette exactly as first reference frame guide. True transparent RGBA. Match young adult Li Xiaoyao's exact narrow youthful jaw, compact high white-bound dark bun, short dark teal-black tunic, cream cloth sash, muted tan shoulder scarf, off-white sleeves and trousers, dark brown boots in reference Image 2. Match Zhao Ling'er's fine young face, blue ribbons on double side buns and trailing straight black lengths, white blouse and saturated royal blue clothing in Image 3. Only characters present in each pixel pose guide, same heads, costume, height and relative screen stance across frames, same four-head RPG proportions and slightly elevated camera. Faithful facial concern and gentle acting. No extra scenery / weapons / writing / ground / backdrop / shadow. Leave all full boots/hands visible, never join adjacent cells. Frame 16 through 19: Li is now seated on screen LEFT, feet and trousers aimed to lower-right and one knee raised, topknot, looks right toward kneeling Ling'er at screen RIGHT. She faces left with tucked knees and hands lowered. Frame16 both steady, frame17 Ling'er raises near hand gently toward chin as she speaks. Frame18 same kneeling Ling'er, Li lifts his near visible hand beside the left of his head, palm turned out, NOT a punch. Frame19 Li holds the same raised-hand gesture and Ling'er lowers her hand. Same four-head proportions, correct modest folded limbs and separation; two figures per cell. Neither smiles broadly or carries any prop.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

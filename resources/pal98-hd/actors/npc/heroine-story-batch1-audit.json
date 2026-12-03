@@ -1,0 +1,26 @@
+{
+  "chunks": [
+    222,
+    235,
+    238,
+    364,
+    394,
+    385,
+    434,
+    438
+  ],
+  "frames": 19,
+  "identityEvidence": {
+    "222": "Same original blue-white Zhao hair/clothes;3 kneeling poses. Scene20/map8/event284 and21/map9/event351.",
+    "235": "Same Zhao head/blue ribbon/blue-white torso;2 cheek-supported upper-body views. Scene27/event506 near confirmed sleeping239 and seated244.",
+    "238": "Script10455 explicitly Zhao Linger unconscious,10459 gives Zhao medicine,10467 dialogue赵灵儿.",
+    "364": "Scripts28457赵灵儿 dialogue,28465赵灵儿睡着了 and28018赵灵儿依然昏迷不醒.",
+    "394": "Script12679 opcode0065 temporarily394;12687 switches back3. Both crouching frames match Zhao source.",
+    "385": "Script14343 opcode0065 selects385;14357 onward林月如 interrogation dialogue.2kneeling bound-arm poses.",
+    "434": "Source purple/gold/ivory outfit+red sword exact Lin7, back-left upright/bow. Scene111/map126/event2061.",
+    "438": "Script8544林月如,8545瞧我这身衣裳好不好看;formal gown four directions."
+  },
+  "sourceEvidence": "actors/npc/references/story-sources.png",
+  "accepted": "All QA actual Canvas qa/atlas-mgo-N.png; assets v2 except434v3",
+  "rejected": "434v2 long sleeves never activated"
+}

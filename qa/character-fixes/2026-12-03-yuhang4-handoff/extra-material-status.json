@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "yueruF2": "user-selected all10 registered; frozen; braided state future only",
+  "F0Invariant": {
+    "mappingCount": 11,
+    "sourceImageCount": 4,
+    "unchanged": true
+  },
+  "registeredAdditionalNpc": {
+    "mgo56": 3,
+    "adultSixGroups": 45,
+    "farmer35": 5
+  },
+  "uncompletedNpcSpecialGroups": [
+    36,
+    42,
+    48,
+    49,
+    96
+  ],
+  "candidateOnlyEffects": {
+    "fire15": 16,
+    "fire24": 2,
+    "source": "2026-11-30-yuhang2-enemy-quality/batch2/ready-to-merge.json",
+    "note": "actual images/crop metadata prepared; not merged by root; cast/story QA deferred"
+  },
+  "mapReview": "no new map art registered; saved evidence summary completed",
+  "naturalRouteProcess": "Node89212 own-browser-closed, original save preserved; dev server38664 retained",
+  "registrations": [
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/abc132-crops16-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/abc132-smooth16-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/effects-native9-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/effects27-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/farmer35-5-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/linger-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/npc-adult45-v3-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/npc-special33-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/taoist56-3-registration.json",
+    "qa/character-fixes/2026-11-30-yuhang2-chapter-refurb/yueru-user-selected10-registration.json"
+  ]
+}

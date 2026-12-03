@@ -1,0 +1,28 @@
+{
+  "id": 138,
+  "processingVersion": 2,
+  "sourceSha256": "4c2160417adbf5d92ebdc6f667b362ec44eda1ad27ad686e4b3c4b78a33a29fa",
+  "original": "original-sfx/138.wav",
+  "file": "sfx/138.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 41746,
+  "durationSeconds": 1.8932426303854875,
+  "peak": 0.992584228515625,
+  "rms": 0.21612666988885873,
+  "dc": -0.0020045580772802335,
+  "clippedSamples": 0,
+  "gainDb": -3.033386605192983,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7129679918289185,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.03339dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "c4e202744e7b319c140ecd8e2f62da2e918cb7e7a1dee6b69d4c5ca02463ec6e",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

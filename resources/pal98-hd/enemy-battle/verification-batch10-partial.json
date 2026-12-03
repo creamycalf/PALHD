@@ -1,0 +1,94 @@
+{
+  "frames": [
+    {
+      "id": "abc:75:0",
+      "logicalSize": [
+        165,
+        140
+      ],
+      "anchor": [
+        82,
+        140
+      ],
+      "sourceRGBA_SHA256": "340b33dbf5df232488985e281d10dc556e9dde656898d383c30bdc7795945dcd",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:75:1",
+      "logicalSize": [
+        165,
+        140
+      ],
+      "anchor": [
+        82,
+        140
+      ],
+      "sourceRGBA_SHA256": "d2cec3b3269820f83537452c3458d41e8a17ba6054885b837825f62bcd304e61",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:75:2",
+      "logicalSize": [
+        165,
+        140
+      ],
+      "anchor": [
+        82,
+        140
+      ],
+      "sourceRGBA_SHA256": "b629576b1c9643fb521e2925094170e66f396814cd7aaecd50cd2fb5caff9610",
+      "observedInNativeBattle": true
+    },
+    {
+      "id": "abc:75:3",
+      "logicalSize": [
+        165,
+        140
+      ],
+      "anchor": [
+        82,
+        140
+      ],
+      "sourceRGBA_SHA256": "557f4035b9ef0923fb0219b3a0671cbb6b73a00676cf65c5f37d7d23720b0ce6",
+      "observedInNativeBattle": true
+    }
+  ],
+  "images": {
+    "enemy-battle/abc-0075-v1.png": {
+      "sha256": "76398067b7d19d7d2acdb471c348b9d91f43b786de20780b5e0b691f632d2092",
+      "rawSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a1df71-0cd7-7b31-a6ea-539578cb7603\\exec-d462d56f-9674-4ddd-a35e-4a37ff55d701.png",
+      "rawBytesMatch": true
+    }
+  },
+  "nativeBattles": [
+    {
+      "abc": 75,
+      "team": 26,
+      "expectedActiveFrames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "invariance": {
+        "checked": 43,
+        "mismatches": 0
+      },
+      "reportSHA256": "9c85b78bb00b828ccc906845268a1d36815f65612888d921110eaf7503b583cd"
+    }
+  ],
+  "registeredSlots": 4,
+  "distinctOriginalPoses": 4,
+  "originalSizesAnchorsAndBoundsUnchanged": true,
+  "nativeReportsMatchCurrentArt": true,
+  "notes": [
+    "All four original ABC75 slots played. ABC73/74/76-80 remain unfinished.",
+    "Original battle rules, enemies and AI unchanged; high-HP isolated QA does not accept normal-story encounters or balance."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 365,
+  "processingVersion": 2,
+  "sourceSha256": "aaaf442cebaa49673e54861a27bc875b6cf63f3890ae38a8ce61b053b0ab658b",
+  "original": "original-sfx/365.wav",
+  "file": "sfx/365.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 12059,
+  "durationSeconds": 0.5468934240362812,
+  "peak": 0.99603271484375,
+  "rms": 0.16925655812090398,
+  "dc": -0.002642937665041411,
+  "clippedSamples": 0,
+  "gainDb": -3.0635112622206555,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.6382665038108826,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.06351dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "8601b4a779266ec1fc16895acfe87a7806fb990f53e8c931a05551135fdb4324",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>仙剑98 · 音频试听</title><style>body{background:#17251f;color:#eee2c5;font:16px "Microsoft YaHei",sans-serif;max-width:960px;margin:45px auto;padding:0 24px}h1{font-family:serif;font-weight:400;letter-spacing:4px}p{line-height:1.8;color:#bcbea9}section{padding:24px;margin:22px 0;background:#21372c;border:1px solid #a7946144}select,button,a{font:inherit;color:#ecd39b}select,button{padding:9px;background:#16281e;border:1px solid #a79461;margin:5px}audio{width:100%;margin:8px 0}label{display:block;margin:10px 0}small{color:#b8bca6}#status{color:#dfc788}a{display:inline-block;margin-top:15px}</style>
+<h1>旧曲新声</h1><p>86首原MIDI使用采样音源重新演奏，旋律、节奏与曲号保持不变。363条原录音音效保守修复，保留原声对照。</p>
+<section><h2>原曲 · 采样乐器重配</h2><select id="music"></select><button id="play">播放</button><button id="pause">暂停 / 继续</button><button id="stop">停止</button><label><input type="checkbox" id="loop" checked> 按原MIDI长度循环</label><p id="status">载入曲库…</p><a id="midi" download>下载本曲原MIDI</a><p><small>原MIDI不是录音，原音色取决于合成器。这是GeneralUser GS采样音源重配，尚未逐首人工听审。</small></p></section>
+<section><h2>音效 · 原声与处理版</h2><select id="sfx"></select><label>原始WAV<audio id="before" controls preload="none"></audio></label><label>保守处理版<audio id="after" controls preload="none"></audio></label><small>仅去低频偏置、对低位深素材轻度降噪、控制响度和峰值。原录音已有的失真无法保证恢复。</small></section>
+<script type="module">
+import {createPalAudio} from './pal-audio.mjs';
+const $=id=>document.getElementById(id),base='/resources/pal98-hd/audio/',player=createPalAudio();window.audioPlayer=player;
+const [music,sounds]=await Promise.all(['music-manifest.json','sfx-manifest.json'].map(p=>fetch(base+p).then(r=>r.json())));await player.init();
+for(const t of music.tracks)$('music').add(new Option(`${String(t.id).padStart(3,'0')} · ${Math.round(t.durationSeconds)}秒`,t.id));
+for(const t of sounds.sounds)$('sfx').add(new Option(`${String(t.id).padStart(3,'0')} · ${t.bits}bit / ${t.sampleRate}Hz`,t.id));
+const update=()=>{const t=music.tracks.find(t=>t.id===+$('music').value);$('midi').href=base+t.original;};update();$('music').onchange=update;
+$('play').onclick=async()=>{await player.unlock();const ok=await player.playMusic(+$('music').value,$('loop').checked,.3);$('status').textContent=ok?'正在播放采样音源版本':'未接管，请检查浏览器音频权限或文件';};
+$('pause').onclick=async()=>{if(player.state==='running'){await player.pause();$('status').textContent='已暂停';}else{await player.resume();$('status').textContent='已继续';}};
+$('stop').onclick=()=>{player.stopMusic(.3);$('status').textContent='已停止';};
+const effect=()=>{const s=sounds.sounds.find(s=>s.id===+$('sfx').value);$('before').src=base+s.original;$('after').src=base+s.file;};effect();$('sfx').onchange=effect;$('status').textContent='曲库已就绪 · 点击播放';
+</script></html>

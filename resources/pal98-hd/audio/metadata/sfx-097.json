@@ -1,0 +1,28 @@
+{
+  "id": 97,
+  "processingVersion": 2,
+  "sourceSha256": "9985e6b30cc44613e13be27385f35e3e7300552953546de189670132defe8ca5",
+  "original": "original-sfx/097.wav",
+  "file": "sfx/097.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 18791,
+  "durationSeconds": 0.8521995464852608,
+  "peak": 0.998565673828125,
+  "rms": 0.2505735045792389,
+  "dc": -0.011184074430682409,
+  "clippedSamples": 0,
+  "gainDb": -3.0855718576244944,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7527024745941162,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.08557dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "165fa3ccee61a87234e91133ea38ff522fead669f3300f0563ed85e4ab91430c",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

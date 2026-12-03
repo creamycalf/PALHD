@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "frames": 64,
+  "evidence": {
+    "98": "Four source frames exactly match 97:0/3/6/9; red-robed constable with original sword orientation.",
+    "99": "No direct event reference; source black/white/gold long-robed martial man, 12 frames.",
+    "100": "Scripts 6221 applicant, 7388 swordsman, 6564 gambler; generic multiple NPC reuse. Exact original RGBA match 99 standing frames.",
+    "101": "No direct event reference; olive-brown short armored vest, pale khaki limbs, 12 frames.",
+    "102": "6213 applicant, 7373 house guard, 8131 audience. Exact source RGBA match 101 standing frames.",
+    "103": "No direct event reference; red chest, brown waist/thigh armor, purple limbs, 12 frames.",
+    "104": "7369 martial artist, 6234 applicant, 8134 audience. Exact source RGBA match 103 standing frames.",
+    "105": "6711 wealthy gentleman searching for daughter Xiaoyu; 14047 antique merchant. Red/gold robe, green lower garment, black cap/goatee; reused generic NPC identity."
+  },
+  "sharedFrameEvidence": "batch98-exact-reuse.json: size and SHA256 for each of 16 alpha-cropped source frames.",
+  "review": "Actual Canvas qa/atlas-mgo-98 through 105.png, all directions and frames reviewed. True alpha background; low alpha RGB haze is invisible in Canvas.",
+  "generation": "Four builtin imagegen PNGs copied unchanged with prompts and SHA in manifest. No generated-pixel edits. No logic changes.",
+  "registry": {
+    "groups": 148,
+    "frames": 1079
+  }
+}

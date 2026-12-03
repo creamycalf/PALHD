@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "assets": {
+    "abc:80:0": {
+      "image": "enemy-battle/candidates-next/abc-0080-v1.png",
+      "sourceRect": [
+        23,
+        246,
+        349,
+        274
+      ],
+      "logicalSize": [
+        102,
+        95
+      ],
+      "spriteBounds": [
+        1,
+        20,
+        86,
+        67
+      ],
+      "anchor": [
+        51,
+        95
+      ],
+      "review": "pending-in-engine"
+    },
+    "abc:80:1": {
+      "image": "enemy-battle/candidates-next/abc-0080-v1.png",
+      "sourceRect": [
+        448,
+        282,
+        392,
+        242
+      ],
+      "logicalSize": [
+        102,
+        95
+      ],
+      "spriteBounds": [
+        2,
+        29,
+        93,
+        58
+      ],
+      "anchor": [
+        51,
+        95
+      ],
+      "review": "pending-in-engine"
+    },
+    "abc:80:2": {
+      "image": "enemy-battle/candidates-next/abc-0080-v1.png",
+      "sourceRect": [
+        895,
+        169,
+        380,
+        359
+      ],
+      "logicalSize": [
+        102,
+        95
+      ],
+      "spriteBounds": [
+        3,
+        0,
+        95,
+        87
+      ],
+      "anchor": [
+        51,
+        95
+      ],
+      "review": "pending-in-engine"
+    },
+    "abc:80:3": {
+      "image": "enemy-battle/candidates-next/abc-0080-v1.png",
+      "sourceRect": [
+        1416,
+        281,
+        298,
+        277
+      ],
+      "logicalSize": [
+        102,
+        95
+      ],
+      "spriteBounds": [
+        26,
+        9,
+        76,
+        86
+      ],
+      "anchor": [
+        51,
+        95
+      ],
+      "review": "pending-in-engine"
+    },
+    "abc:80:4": {
+      "image": "enemy-battle/candidates-next/abc-0080-v1.png",
+      "sourceRect": [
+        1856,
+        334,
+        289,
+        224
+      ],
+      "logicalSize": [
+        102,
+        95
+      ],
+      "spriteBounds": [
+        32,
+        39,
+        70,
+        56
+      ],
+      "anchor": [
+        51,
+        95
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "enemy-battle/candidates-next/abc-0080-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "ac0bd2ea9323ebe35371cea466b3c160558e210176830a0458ee956b4408adad",
+      "size": [
+        2171,
+        724
+      ],
+      "reference": "abc/0080.png",
+      "sourceChunkSHA256": "8cd2c481ba6aad85fe7e2dfade3a73dec30e56aa0123b6a07cf2332db2050fa8",
+      "alphaCoverage": 0.09042476033907536,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 5,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: stylized-concept. Faithful HD reconstruction of attached original PAL98 enemy ABC80 小双钩 sprite sheet. First image is authoritative original identity, pose and weapons reference, not merely inspiration. Five complete distinct frames left to right in five equal-width well-separated transparent cells. Adult Chinese martial estate guard, athletic and lean, black hair small high knot with gold tie, stern adult face. Original asymmetrical clothing: dark red long tunic and left sleeve, pale gray-white right sleeve and pale gray-white baggy trousers, long white front sash panel, narrow gold waist belt, dark shoes, trailing red garment ends. Preserve exact original color placement. TWO slim SILVER HOOK SWORDS, one in each hand, with narrow gently hooked tips; not sticks, spears, giant sabers or ropes. Oblique 3/4 battle camera matching reference. Frame0 torso twisted leftward, both arms drawn across front toward upper-left, prominent blade diagonally upper-left, stance with bent knee left and extended foot right. Frame1 torso more frontward, pale-sleeved arm sweeping diagonally low-left, red-sleeved arm stretched right with hooked blade curving down; thin pale overhead diagonal sweep trace from upper-left. Frame2 pale-sleeved arm raised straight overhead holding a vertical silver blade, red-sleeved arm still extended right holding the downcurving hook sword, low wide stance identical to reference. Frame3 pale-sleeved arm down across body striking lower-right, red-sleeved arm extended upper-right holding second blade, torso leaning forward; thin silver downward swoosh from above-left to lower-right. Frame4 same low finishing pose with both blades pointing right, one low and one high, WITHOUT preceding swoosh. Preserve all five distinct poses, head directions, sleeve colors, bent knees, weapon angles and thin motion lines exactly. Carefully match original silhouette and natural adult body proportions. Detailed restrained hand-painted wuxia HD game sprites, clean transparent alpha, soft semitransparent olive shadows toward right. Keep all weapon tips, motion traces, feet and shadows inside each cell with ample blank margins. No scenery, text, labels, grids, glow, background or neighboring-frame spill. Output wide landscape.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

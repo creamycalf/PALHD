@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-03",
+  "demo": "app/experiments/yuhang-3d-town/index.html",
+  "requiredFiles": [
+    "app/experiments/yuhang-3d-town/index.html",
+    "app/experiments/yuhang-3d-town/town.mjs",
+    "app/hd-assets.mjs",
+    "resources/pal98-hd/actors/npc/manifest.json",
+    "resources/pal98-hd/actors/npc/yuhang2/aunt628-q-v2.png",
+    "resources/pal98-hd/actors/npc/yuhang2/heroes-left-facing-v1.png",
+    "resources/pal98-hd/actors/stage1-story/mgo-193-a.png",
+    "resources/pal98-hd/actors/stage1-story/mgo-193-b.png",
+    "resources/pal98-hd/actors/stage1-story/mgo-193-c.png",
+    "resources/pal98-hd/actors/stage1-story/mgo-193-continuity-v1.png",
+    "resources/pal98-hd/actors/stage1-story/mgo-627-continuity-v1.png",
+    "resources/pal98-hd/actors/stage1-wake-candidate/mgo-193-2-9-v1.png",
+    "resources/pal98-hd/actors/stage1/xiaoyao-sleep-v4.png",
+    "resources/pal98-hd/actors/xiaoyao-walk-compact-v2.png",
+    "resources/pal98-hd/battle-party/manifest.json",
+    "resources/pal98-hd/battle/manifest.json",
+    "resources/pal98-hd/enemy-battle/manifest.json",
+    "resources/pal98-hd/items/manifest.json",
+    "resources/pal98-hd/manifest.json",
+    "resources/pal98-hd/portraits/manifest.json",
+    "resources/pal98-hd/portraits/rgm-0055-v1.png",
+    "resources/pal98-hd/portraits/xiaoyao-01-v1.png",
+    "resources/pal98-hd/scenes/character13-yuhang-0-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-1-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-2-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-3-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-4-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-5-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-6-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-7-v2.png",
+    "resources/pal98-hd/scenes/character13-yuhang-8-v2.png",
+    "resources/pal98-hd/scenes/character15-pre-1-ne-v1.png",
+    "resources/pal98-hd/scenes/character15-pre-1-nw-v1.png",
+    "resources/pal98-hd/scenes/character15-pre-1-se-v1.png",
+    "resources/pal98-hd/scenes/character15-pre-1-sw-v1.png",
+    "resources/pal98-hd/scenes/manifest.json",
+    "resources/pal98-hd/scenes/scene1-doctor-door-v1.png",
+    "resources/pal98-hd/scenes/scene1-yuhang-inn-door-v3.png",
+    "resources/pal98-reference/map-1-collision.json"
+  ],
+  "files": [
+    {
+      "path": "app/experiments/yuhang-3d-town/index.html",
+      "exists": true,
+      "bytes": 2375,
+      "sha256": "c7cf63b7c47db2ddcb47ccabe0f87fb8559e76898ddc107e0901cd3fad323620",
+      "reasons": [
+        "demo entry, inline CSS/UI"
+      ],
+      "inHdRuntimeFiles": false
+    },
+    {
+      "path": "app/experiments/yuhang-3d-town/town.mjs",
+      "exists": true,
+      "bytes": 17168,
+      "sha256": "3a8794c63c9c8ca0138ddca72866b6452b5f071002cd6678e47ec0427dbe176d",
+      "reasons": [
+        "demo geometry/renderer/input module"
+      ],
+      "inHdRuntimeFiles": false
+    },
+    {
+      "path": "app/hd-assets.mjs",
+      "exists": true,
+      "bytes": 10282,
+      "sha256": "3adbc033765a32acd9c9e97a54f3288d90d32f03918bc1d67bbba773b7e1aff3",
+      "reasons": [
+        "shared presentation asset loader imported by demo"
+      ],
+      "inHdRuntimeFiles": false
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/manifest.json",
+      "exists": true,
+      "bytes": 3247297,
+      "sha256": "ea155ee44a03d025348c9f8bdecb6435c1c47bb56c92a08253370180bd657e44",
+      "reasons": [
+        "HDAssets.load reads every pack before preloading"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/yuhang2/aunt628-q-v2.png",
+      "exists": true,
+      "bytes": 572757,
+      "sha256": "c4dd98f72845b66031d0bcd08be75480c0bcfd1fe609d63b3a152a18da192ca4",
+      "reasons": [
+        "HDAssets.load warm preload mgo:628"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/npc/yuhang2/heroes-left-facing-v1.png",
+      "exists": true,
+      "bytes": 1946274,
+      "sha256": "5ada4d1d172ebf173cf6725887a1bf802df10fe570576f0b9de30ca6d5b28079",
+      "reasons": [
+        "HDAssets.load warm preload mgo:2"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-a.png",
+      "exists": true,
+      "bytes": 494284,
+      "sha256": "f9f7cd61578ea1d06c09df65d2dc1bf31393d214c495cd35d513ca45a90fc224",
+      "reasons": [
+        "HDAssets.load warm preload mgo:193"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-b.png",
+      "exists": true,
+      "bytes": 589986,
+      "sha256": "f59efb441afc922248c20476a57b910ecbf81ca8efe2f0c7a3b634b7a647319e",
+      "reasons": [
+        "HDAssets.load warm preload mgo:193"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-c.png",
+      "exists": true,
+      "bytes": 600101,
+      "sha256": "f05f18a7e73b2f29e2de1fe6cf4d5108294e5f3af23bcb30a1eb7b39bf3043e9",
+      "reasons": [
+        "HDAssets.load warm preload mgo:193"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-193-continuity-v1.png",
+      "exists": true,
+      "bytes": 995881,
+      "sha256": "d2ef3a6d9700db74388739d3a4d45c3afd9652f82fb5523d7d06205bce7c08f3",
+      "reasons": [
+        "HDAssets.load warm preload mgo:193"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-story/mgo-627-continuity-v1.png",
+      "exists": true,
+      "bytes": 920362,
+      "sha256": "684f60101f1ef4c2657202d428e72f312944fcb50db61e42df413f34739eb8d3",
+      "reasons": [
+        "HDAssets.load warm preload mgo:627"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-wake-candidate/mgo-193-2-9-v1.png",
+      "exists": true,
+      "bytes": 969458,
+      "sha256": "e9866c1346298626d34c52cdd887fabdd41cdaa10e424238954f7d95b8fd8a74",
+      "reasons": [
+        "HDAssets.load warm preload mgo:193"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1/xiaoyao-sleep-v4.png",
+      "exists": true,
+      "bytes": 1357051,
+      "sha256": "8b467447d46b0de2f58e745e08f3a623acee4be91e90bc1ff02f7a9ba0493f1b",
+      "reasons": [
+        "HDAssets.load warm preload mgo:193"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/actors/xiaoyao-walk-compact-v2.png",
+      "exists": true,
+      "bytes": 1191805,
+      "sha256": "4851053dfc3cdc4439f32ca8e7338281d164350b10bfb086ddc3919cac0543c6",
+      "reasons": [
+        "HDAssets.load warm preload mgo:2"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/battle-party/manifest.json",
+      "exists": true,
+      "bytes": 199490,
+      "sha256": "11d96620025a1ca2278684cfc1dad6e33c9ca1c9d698b8e080eadd526bb2d52f",
+      "reasons": [
+        "HDAssets.load reads every pack before preloading"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/battle/manifest.json",
+      "exists": true,
+      "bytes": 454900,
+      "sha256": "4907dff59dc2911608b92fb808103088c936cd04be003629136c6dfcc597504b",
+      "reasons": [
+        "HDAssets.load reads every pack before preloading"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/enemy-battle/manifest.json",
+      "exists": true,
+      "bytes": 504965,
+      "sha256": "bdc0533d240e52f1a844e28c1c0e3dc8b374a2f993c4365bd4965123158f3ff2",
+      "reasons": [
+        "HDAssets.load reads every pack before preloading"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/items/manifest.json",
+      "exists": true,
+      "bytes": 469532,
+      "sha256": "b2c47fda324fa30fb55c214e958496dde4faf632c8c4d37a686cacd9d5bc7b49",
+      "reasons": [
+        "HDAssets.load reads every pack before preloading"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/manifest.json",
+      "exists": true,
+      "bytes": 683282,
+      "sha256": "681d27969a5438dcf47e066803e4488fe514beb26b600e78006f6c5664f9d5e8",
+      "reasons": [
+        "HDAssets root registry"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/portraits/manifest.json",
+      "exists": true,
+      "bytes": 207696,
+      "sha256": "0342ff4a6527160c3245e5825fd7a3f38bff42b90f46ab059dcb4873a085b398",
+      "reasons": [
+        "HDAssets.load reads every pack before preloading"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/portraits/rgm-0055-v1.png",
+      "exists": true,
+      "bytes": 1932724,
+      "sha256": "86d5fbec5f1c319b8a6655b1971e191cc15dc6d1f53a2e9c1a58eaf364516a09",
+      "reasons": [
+        "HDAssets.load warm preload rgm:55"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/portraits/xiaoyao-01-v1.png",
+      "exists": true,
+      "bytes": 1878348,
+      "sha256": "6004fa943a481c167c868eb534ba5d72a4ed088e2a308be4c657a63e375458cb",
+      "reasons": [
+        "HDAssets.load warm preload rgm:1"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-0-v2.png",
+      "exists": true,
+      "bytes": 3465928,
+      "sha256": "4338622f3c9b517157e9c77c3266f7eb4168beda1315f3519a5e60329e11fa0b",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-0"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-1-v2.png",
+      "exists": true,
+      "bytes": 3626128,
+      "sha256": "d15dc5794690407ab6790cadb9b11c5e7abca4cbe6ed865d123a4c60bd8ad3ae",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-1"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-2-v2.png",
+      "exists": true,
+      "bytes": 3597365,
+      "sha256": "4320e9be1b76464bc6d334ef9918e76df7c370dc8470f20123382d6429a1d860",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-2"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-3-v2.png",
+      "exists": true,
+      "bytes": 3307244,
+      "sha256": "a0565fd1b9665ee74f94ad9d27ba6098439f5424766ad78c851366a78fba9b4c",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-3"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-4-v2.png",
+      "exists": true,
+      "bytes": 3583315,
+      "sha256": "cbbf5776868ffc549e6e00077f373d8289db73a09baf39c1d607b8db69c7acc2",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-4"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-5-v2.png",
+      "exists": true,
+      "bytes": 3564953,
+      "sha256": "56e4c371566da889ebc4af4aee9df82ec77e03e84dcd21f100afa359d2150409",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-5"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-6-v2.png",
+      "exists": true,
+      "bytes": 3476447,
+      "sha256": "b57d939671eb5cb878f01793fccc1dfa1eeb011b165813f4d9e64d73a7560862",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-6"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-7-v2.png",
+      "exists": true,
+      "bytes": 3548348,
+      "sha256": "c6677ada65d58bd42226aa112b5bca25c5f1dff3b6cbf5a04ec41d6469c036f7",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-7"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character13-yuhang-8-v2.png",
+      "exists": true,
+      "bytes": 3697815,
+      "sha256": "86040d72b9bc679e8a2657ad21debc2b88a461b98fc332ef56bea750d146ad2a",
+      "reasons": [
+        "active map1 terrain texture map-1-detail-8"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character15-pre-1-ne-v1.png",
+      "exists": true,
+      "bytes": 3596212,
+      "sha256": "13702f0788df5416097ba29f9d61c690ec4e0b4c7633d2322f00121a2a84d508",
+      "reasons": [
+        "active map1 terrain texture character15-pre-1-ne"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character15-pre-1-nw-v1.png",
+      "exists": true,
+      "bytes": 3297416,
+      "sha256": "bb8c924c7ce2ca083b589ef32de684772c508283d4e81443ecb2c4eeb3ead096",
+      "reasons": [
+        "active map1 terrain texture character15-pre-1-nw"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character15-pre-1-se-v1.png",
+      "exists": true,
+      "bytes": 3853417,
+      "sha256": "b1935d1e34f63d9d4df7f4f5ffe61ea38e1bcd2f32e7905e2733413c25653dd7",
+      "reasons": [
+        "active map1 terrain texture character15-pre-1-se"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/character15-pre-1-sw-v1.png",
+      "exists": true,
+      "bytes": 3532291,
+      "sha256": "e11bdee32e4ea37c5f1f8cfb8867dab6509431caeedc70a8e7baf7c7f7a6a053",
+      "reasons": [
+        "active map1 terrain texture character15-pre-1-sw"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/manifest.json",
+      "exists": true,
+      "bytes": 313423,
+      "sha256": "8692ada76617076d6b526fbf7ff67060892acc1964e5cdd961c3f483c081d1f6",
+      "reasons": [
+        "map1 active terrain source registry"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/scene1-doctor-door-v1.png",
+      "exists": true,
+      "bytes": 2750033,
+      "sha256": "5739d9619a016144707f488d943f74f7c0c1928cf06d0bf52f8f58fe9abb6e3d",
+      "reasons": [
+        "active map1 terrain texture scene1-doctor-door"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-hd/scenes/scene1-yuhang-inn-door-v3.png",
+      "exists": true,
+      "bytes": 3076309,
+      "sha256": "127b8bb9bde6610591cc4ebd503390697b09f36bd3420378a1133be1c8c6cc5b",
+      "reasons": [
+        "active map1 terrain texture yuhang-inn-exterior"
+      ],
+      "inHdRuntimeFiles": true
+    },
+    {
+      "path": "resources/pal98-reference/map-1-collision.json",
+      "exists": true,
+      "bytes": 49664,
+      "sha256": "e140b6d8031c809af035225b4e9f6980df166e2216f68fb8fe16eedc10dd58ad",
+      "reasons": [
+        "original map1 collision fetched at startup"
+      ],
+      "inHdRuntimeFiles": false
+    }
+  ],
+  "totalBytes": 71582326,
+  "missing": [],
+  "outsideHdRuntimeFiles": [
+    "app/experiments/yuhang-3d-town/index.html",
+    "app/experiments/yuhang-3d-town/town.mjs",
+    "app/hd-assets.mjs",
+    "resources/pal98-reference/map-1-collision.json"
+  ],
+  "packagingRule": "runtime_files(hd) selects HD resources only; copy application tree separately and explicitly include map1-collision.json. QA evidence is optional documentation, not a browser runtime dependency.",
+  "optionalLaunchFiles": [
+    "tools/server.mjs"
+  ],
+  "optionalDocumentation": [
+    "app/experiments/yuhang-3d-town/README.md",
+    "qa/character-fixes/2026-12-03-true3d-town/handoff.md",
+    "qa/character-fixes/2026-12-03-true3d-town/verification.json",
+    "qa/character-fixes/2026-12-03-true3d-town/delivery-dependencies.json"
+  ],
+  "notRequired": [
+    "resources/pal98-reference/map-1-composite-full.png (obsolete sampler removed)",
+    "engine/dist/",
+    "resources/pal98-runtime.zip",
+    "QA screenshots/scripts for browser execution"
+  ],
+  "candidateScope": {
+    "geometry": [
+      "original inn only",
+      "two original-position trees"
+    ],
+    "otherMapObjects": "baked into ground texture, not 3D",
+    "camera": "fixed original 2:1 direction",
+    "movement": "map1 collision plus demo bounds/model box, differs from original",
+    "mainGameReplacement": false,
+    "userVisualAcceptance": "open",
+    "offlineStatus": "see offline-check.json; actual isolated whitelist test required"
+  }
+}

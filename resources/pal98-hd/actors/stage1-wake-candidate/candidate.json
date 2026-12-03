@@ -1,0 +1,77 @@
+{
+  "status": "candidate-only-not-registered-not-in-engine-verified",
+  "generator": "builtin image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a1e3fc-3995-7012-be08-b7c2ed99121c/exec-0f546b53-940c-4675-b113-6da63df2d9f5.png",
+  "imageSHA256": "e9866c1346298626d34c52cdd887fabdd41cdaa10e424238954f7d95b8fd8a74",
+  "promptSHA256": "c9df07a5fec87ff3b9a6b65dcbcdc341c50e40a5972390621f48227d31d72c97",
+  "size": [
+    2178,
+    722
+  ],
+  "frameOrder": [
+    2,
+    9
+  ],
+  "columns": 2,
+  "references": [
+    {
+      "path": "resources/pal98-hd/actors/stage1-wake-candidate/original-193-2-nearest.png",
+      "sha256": "d120806466ec190ff43b1ffbdb9de0c4af8ead34eda6ddc4a3d62ddc2fecf838"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-wake-candidate/original-193-9-nearest.png",
+      "sha256": "ae0e57e6bbf8cb93c446c362628fa2e3d610054dc93cd41b37a32b18b34f7111"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-hit-candidate/mgo-627-3-v3.png",
+      "sha256": "f213bb2c4b3d67691b61a578daa15f8816dfcc9fccaf97672920677935cb36e1"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1/xiaoyao-sleep-v4.png",
+      "sha256": "8b467447d46b0de2f58e745e08f3a623acee4be91e90bc1ff02f7a9ba0493f1b"
+    },
+    {
+      "path": "resources/pal98-hd/portraits/xiaoyao-01-v1.png",
+      "sha256": "6004fa943a481c167c868eb534ba5d72a4ed088e2a308be4c657a63e375458cb"
+    }
+  ],
+  "poseSource": "resources/pal98-catalog/mgo/0193.png; enlarged nearest-neighbor original crops for inspection only",
+  "runtimeReferences": [
+    "qa/pc-remaster-stage1/trace/mgo-193-2-original.png",
+    "qa/pc-remaster-stage1/trace/mgo-193-9-original.png"
+  ],
+  "review": [
+    "Identity follows high compact bun and white cloth tie, dark teal tunic, ivory trousers and sleeves, beige belt and scarf, brown boots.",
+    "Frame2 keeps raised left-screen knee and folded right-screen leg, arms lowered, waking face; frame9 rear upper-right view and boots trailing lower-left.",
+    "No pixel processing of generated PNG. Original PNG copied unchanged.",
+    "Head/body scale and knee silhouette require actual runtime review against original footprint; do not accept on identity alone."
+  ],
+  "alphaCellBounds": [
+    [
+      33,
+      19,
+      1089,
+      708
+    ],
+    [
+      17,
+      13,
+      1069,
+      709
+    ]
+  ],
+  "alpha96CellBounds": [
+    [
+      347,
+      26,
+      815,
+      698
+    ],
+    [
+      241,
+      22,
+      783,
+      706
+    ]
+  ]
+}

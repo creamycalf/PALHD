@@ -1,0 +1,154 @@
+{
+  "98": [
+    {
+      "frame": 0,
+      "source": "mgo:97:0",
+      "rgbaSize": [
+        22,
+        51
+      ],
+      "rgbaSHA256": "57504e4234c5504501249f12179ff6d933740190d07c7b1b8988f2a3524dfcce"
+    },
+    {
+      "frame": 1,
+      "source": "mgo:97:3",
+      "rgbaSize": [
+        26,
+        50
+      ],
+      "rgbaSHA256": "29774de79155fda3754989d14e242f797c5f6cbb6eec812f05cf4ba9b7df146f"
+    },
+    {
+      "frame": 2,
+      "source": "mgo:97:6",
+      "rgbaSize": [
+        24,
+        50
+      ],
+      "rgbaSHA256": "b5bd87521a70febb4338d22911ed225b44da456ca827a7451c179a8088ee1a35"
+    },
+    {
+      "frame": 3,
+      "source": "mgo:97:9",
+      "rgbaSize": [
+        20,
+        51
+      ],
+      "rgbaSHA256": "0e072680e3d5e8d809beb59560eebefb9c0215ac6917e70b76bbef4ec1661471"
+    }
+  ],
+  "100": [
+    {
+      "frame": 0,
+      "source": "mgo:99:0",
+      "rgbaSize": [
+        19,
+        49
+      ],
+      "rgbaSHA256": "59e5557c40bc4869328e6b62b3a361907b93700a6a69619d9f2044f31f2ffda8"
+    },
+    {
+      "frame": 1,
+      "source": "mgo:99:3",
+      "rgbaSize": [
+        18,
+        48
+      ],
+      "rgbaSHA256": "d3baa685dd3b3506ac12a773e9cfd729c4d79b2bce32fab6b46e3428f16c24bb"
+    },
+    {
+      "frame": 2,
+      "source": "mgo:99:6",
+      "rgbaSize": [
+        18,
+        48
+      ],
+      "rgbaSHA256": "ae4126ce0c42e055225eadd1039d51c38a704a7ac97e57e6bd670e43e926641b"
+    },
+    {
+      "frame": 3,
+      "source": "mgo:99:9",
+      "rgbaSize": [
+        18,
+        49
+      ],
+      "rgbaSHA256": "d66cf9caa9783e2c456bce79cf519ccbc4c8e85cbb72fbe8297e2c754a09999c"
+    }
+  ],
+  "102": [
+    {
+      "frame": 0,
+      "source": "mgo:101:0",
+      "rgbaSize": [
+        18,
+        49
+      ],
+      "rgbaSHA256": "a39aecf83da394cafb8f5eb63e111250152ba2802fc0ff3caaae371adfb05418"
+    },
+    {
+      "frame": 1,
+      "source": "mgo:101:3",
+      "rgbaSize": [
+        18,
+        48
+      ],
+      "rgbaSHA256": "8a37f098c60a861658fe710c6e4c911887446f787422849761e5c15a6c457e86"
+    },
+    {
+      "frame": 2,
+      "source": "mgo:101:6",
+      "rgbaSize": [
+        18,
+        48
+      ],
+      "rgbaSHA256": "af2a536c26f644c69e33a79df83b7fe66f1c3969367723264eab2408aaaf1935"
+    },
+    {
+      "frame": 3,
+      "source": "mgo:101:9",
+      "rgbaSize": [
+        18,
+        49
+      ],
+      "rgbaSHA256": "f2ca4ab780ca9e9f32ba7f7fd9f6dbee71c2197973cea06f6428aad035a7a4c5"
+    }
+  ],
+  "104": [
+    {
+      "frame": 0,
+      "source": "mgo:103:0",
+      "rgbaSize": [
+        17,
+        49
+      ],
+      "rgbaSHA256": "c078d1ff0b4c7b111a178e5b38ad7aee28f52ce826f6a2f8f524db68c1cb3c2d"
+    },
+    {
+      "frame": 1,
+      "source": "mgo:103:3",
+      "rgbaSize": [
+        18,
+        48
+      ],
+      "rgbaSHA256": "aecf349d7dd71a3f2bc63f9f7e06c4a779bb5f4295f36f8918a4b5a9a933fc6b"
+    },
+    {
+      "frame": 2,
+      "source": "mgo:103:6",
+      "rgbaSize": [
+        18,
+        48
+      ],
+      "rgbaSHA256": "360ff27cdd362f6af0bb220b00dd1d7b04f41c71283def0390f12bc71d1b8997"
+    },
+    {
+      "frame": 3,
+      "source": "mgo:103:9",
+      "rgbaSize": [
+        18,
+        49
+      ],
+      "rgbaSHA256": "d3cce15304f19e189f17b73ea99b4c7dc214bbca3b1eb85a9f1ea768be1cf007"
+    }
+  ]
+}

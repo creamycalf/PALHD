@@ -1,0 +1,1293 @@
+{
+  "date": "2026-12-03",
+  "errors": [],
+  "tests": [
+    {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        272,
+        352
+      ],
+      "world": [
+        1216,
+        928
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.73828125
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        288,
+        368
+      ],
+      "world": [
+        1600,
+        1680
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 33.88736485461347,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.2092391304347827
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        272,
+        352
+      ],
+      "world": [
+        1216,
+        928
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 61.16811365286271,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1
+      },
+      "content": {
+        "width": 2266,
+        "height": 1300,
+        "buffer": [
+          2266,
+          1300
+        ],
+        "scale": 2.44140625
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        288,
+        368
+      ],
+      "world": [
+        1600,
+        1680
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 29.202764529730846,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1
+      },
+      "content": {
+        "width": 2266,
+        "height": 1300,
+        "buffer": [
+          2266,
+          1300
+        ],
+        "scale": 1.6983695652173914
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        272,
+        352
+      ],
+      "world": [
+        1216,
+        928
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 28.844241095334393,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1200,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 1060,
+        "buffer": [
+          1626,
+          1060
+        ],
+        "scale": 1.97265625
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        288,
+        368
+      ],
+      "world": [
+        1600,
+        1680
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 43.43962878453675,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1200,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 1060,
+        "buffer": [
+          1626,
+          1060
+        ],
+        "scale": 1.372282608695652
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        272,
+        352
+      ],
+      "world": [
+        1216,
+        928
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 37.7583465827705,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 2560,
+        "height": 1600,
+        "dpr": 1
+      },
+      "content": {
+        "width": 2266,
+        "height": 1460,
+        "buffer": [
+          2266,
+          1460
+        ],
+        "scale": 2.75390625
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        288,
+        368
+      ],
+      "world": [
+        1600,
+        1680
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 25.97152750998537,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 2560,
+        "height": 1600,
+        "dpr": 1
+      },
+      "content": {
+        "width": 2266,
+        "height": 1460,
+        "buffer": [
+          2266,
+          1460
+        ],
+        "scale": 1.9157608695652173
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    }
+  ],
+  "acceptance": "technical verification only; visual user review open",
+  "town": {
+    "before": {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        272,
+        352
+      ],
+      "world": [
+        1216,
+        928
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 23.39728591483388,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          2266,
+          1460
+        ],
+        "scale": 2.75390625
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "after": {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        176,
+        400
+      ],
+      "world": [
+        1120,
+        976
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 24.64511041067388,
+      "blocked": 0,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.73828125
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "moved": true,
+    "stopped": {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        160,
+        408
+      ],
+      "world": [
+        1104,
+        984
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 47.02655040438679,
+      "blocked": 31,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.73828125
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "again": {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        160,
+        408
+      ],
+      "world": [
+        1104,
+        984
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 47.880299251870326,
+      "blocked": 34,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.73828125
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "collisionStable": true
+  },
+  "hill": {
+    "before": {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        288,
+        368
+      ],
+      "world": [
+        1600,
+        1680
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 47.880299251870326,
+      "blocked": 34,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.2092391304347827
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "after": {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        192,
+        416
+      ],
+      "world": [
+        1504,
+        1728
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 47.880299251870326,
+      "blocked": 34,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.2092391304347827
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "moved": true,
+    "stopped": {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        144,
+        440
+      ],
+      "world": [
+        1456,
+        1752
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 41.716328965027,
+      "blocked": 63,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.2092391304347827
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "again": {
+      "ready": true,
+      "scene": "hill",
+      "map": 4,
+      "pos": [
+        144,
+        440
+      ],
+      "world": [
+        1456,
+        1752
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 40.64637652231767,
+      "blocked": 66,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "content": {
+        "width": 1626,
+        "height": 940,
+        "buffer": [
+          1626,
+          940
+        ],
+        "scale": 1.2092391304347827
+      },
+      "source": {
+        "width": 1254,
+        "height": 1254,
+        "logical": [
+          736,
+          736
+        ]
+      },
+      "objects": [
+        {
+          "id": "north-rock",
+          "base": 248,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "south-rock",
+          "base": 600,
+          "faces": 3,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "near-bush",
+          "base": 380,
+          "faces": 324,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "collisionStable": true
+  },
+  "mobile": {
+    "before": {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        272,
+        352
+      ],
+      "world": [
+        1216,
+        928
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 40.64637652231767,
+      "blocked": 66,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "dpr": 1
+      },
+      "content": {
+        "width": 643,
+        "height": 288,
+        "buffer": [
+          643,
+          288
+        ],
+        "scale": 0.46484375
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "after": {
+      "ready": true,
+      "scene": "town",
+      "map": 1,
+      "pos": [
+        208,
+        384
+      ],
+      "world": [
+        1152,
+        960
+      ],
+      "walkable": true,
+      "mode": "depth",
+      "auto": false,
+      "yaw": 0,
+      "pitch": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "fps": 40.64637652231767,
+      "blocked": 66,
+      "cameraFixed": true,
+      "depthTest": true,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "dpr": 1
+      },
+      "content": {
+        "width": 643,
+        "height": 288,
+        "buffer": [
+          643,
+          288
+        ],
+        "scale": 0.46484375
+      },
+      "source": {
+        "width": 1437,
+        "height": 1094,
+        "logical": [
+          672,
+          512
+        ]
+      },
+      "objects": [
+        {
+          "id": "inn",
+          "base": 350,
+          "faces": 5,
+          "surface": "roof-wall-relief"
+        },
+        {
+          "id": "far-tree",
+          "base": 130,
+          "faces": 352,
+          "surface": "hemispherical-relief-shell"
+        },
+        {
+          "id": "near-tree",
+          "base": 449,
+          "faces": 408,
+          "surface": "hemispherical-relief-shell"
+        }
+      ],
+      "renderer": "WebKit WebGL"
+    },
+    "moved": true
+  },
+  "visualReview": {
+    "overall3DAccepted": false,
+    "widescreenAccepted": false,
+    "notes": [
+      "single-view relief shells, not complete volumetric assets",
+      "large unfilled lateral margins",
+      "source hill tile sawtooth outer edge",
+      "town source density insufficient at 2560-wide test sizes"
+    ],
+    "osDisplayScaling": "not measured; headless browser DPR=1",
+    "unmeasured": [
+      "3840x2160",
+      "DPR2",
+      "real mobile device",
+      "complete walk/occlusion coverage",
+      "formal game dialogue/UI"
+    ]
+  },
+  "filesSHA256": {
+    "app/experiments/yuhang-outdoor-depth/config.mjs": "d868d52fcc29a89f4b470ed8698bb728d0e5abdf8e93aa3317b6b94f6dddcf61",
+    "app/experiments/yuhang-outdoor-depth/index.html": "228527d3d150b28c20093c1d2b02892e722af027a85a9eb8dfd2fe58511910af",
+    "app/experiments/yuhang-outdoor-depth/outdoor.mjs": "434341f41f8af4cc34f8bc2505ff51e43ed8b340c0d1747a8b394ccac375c434",
+    "app/experiments/yuhang-outdoor-depth/README.md": "de5ac50872b13bfaa56035ce221e605e4a4ef156f0b414e1acd64b347632f2c6"
+  },
+  "delivery": {
+    "dependencies": "delivery-dependencies.json",
+    "smokeTest": "delivery-check.json",
+    "isolatedAllowlistFiles": 27,
+    "allRequests200": true,
+    "pageErrors": 0,
+    "consoleWarnings": 0,
+    "nativePCAndAPK": "not tested"
+  }
+}

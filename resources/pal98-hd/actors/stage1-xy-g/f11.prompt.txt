@@ -1,0 +1,23 @@
+Use case: precise-object-edit / identity-preserve.
+Correct the TWO FRAME transparent Li Xiaoyao sprite sheet (input1), only walking leg/boot pose and the split front tunic panel. The previous image has a gait error. Preserve its face, small head proportions, high black ponytail with white cloth ROOT tie and naturally hanging loose black tail, costume colours/material, upper-body direction, painterly 2.5D style and overall identity.
+Input1 xiaoyao-f10-f11-v1.png = EDIT TARGET, left F10 and right F11.
+Input2 native-f9-f10-f11-reference.png = ABSOLUTE pose authority. Read CENTER original as output LEFT F10, RIGHT original as output RIGHT F11. Original F9 left is context only. Do not render F9.
+Input3 xiaoyao-f9-v1.png = fixed F9 STYLE reference, do not alter or output.
+
+CRITICAL CORRECTIONS, use SCREEN coordinates:
+LEFT F10 currently has the wrong leg on the lower/near side. Fix it:
+- The LONG WHITE TROUSER LEG must be SCREEN-LEFT of the pelvis. It descends almost vertically to the LOWER/NEAR boot at lower screen-left/center. This boot is planted, its toes point screen-right.
+- The OTHER, SHORTER TROUSER LEG must be SCREEN-RIGHT, partly occluded by the long leg. Its boot appears behind and to SCREEN-RIGHT of the lower boot, just a little higher, also with toes pointing screen-right.
+- NO bent boot sticking out behind to screen-left. No sole facing viewer. Do not cross legs.
+- At the lowest boots, near boot is on screen-left and lower; far boot is on screen-right and slightly higher. Copy this exact arrangement from native CENTER.
+- Preserve outward/back swing of near screen-left arm and modest forward far hand. Keep the front dark tunic panel a simple intact short panel like fixed F9, not a new coat split into two pointed tails.
+RIGHT F11 has the correct alternating leg side but excessive rear-foot lift. Fix it:
+- SCREEN-LEFT leg bends only mildly, its lower boot is set back toward screen-left with a nearly horizontal sole very close to ground.
+- SCREEN-RIGHT leg extends down with the forward boot to screen-right. The lowest edge of the screen-left boot should be only about 1 logical pixel HIGHER than the right boot at the intended 46px-tall sprite scale (about 2% of full figure height). Both boots stay LOW, close to a walking ground plane.
+- No high heel kick, no sharply folded knee, no foot lifted behind to calf height. Match native RIGHT two-low-boots arrangement.
+- Preserve its inward/down near arm beside upper thigh and narrow far hand.
+Both frames are modest slow WALKING steps, not running, not jumping, no athletic stride. Copy original boot silhouettes and measured close-to-ground arrangement, do not interpret generic walking.
+Keep the torso/head facing diagonal screen-right and toward viewer, elevated three-quarter game camera.
+Identical same character and scale across both cells. Preserve small youthful face, F9 hair, pale beige shoulder scarf/waist sash, charcoal sleeveless tunic, off-white sleeves/trousers, dark cuffs, dark brown boots. No new accessories, weapon, text, or props.
+Output exactly two whole figures LEFT F10 then RIGHT F11, each centered in its equal-width half with clear transparent gutter and margin. Genuine alpha transparency; no ground shadow, no floor, no background/checkerboard, no borders/labels/watermark. All hair, tail, scarf, fingers and both toes fully visible. Do not include source reference board or original pixel sprites.
+Untouched output will only be cropped through metadata to original F10 bounds [0,1,21,49] and F11 [2,1,19,46] in logical 22x50 anchored (11,50).

@@ -1,0 +1,40 @@
+{
+  "saves": [
+    {
+      "slot": 1,
+      "label": "莲池机关后（尚未取药）",
+      "source": "qa/character-fixes/2026-11-26-character15-pre-suzhou/natural-story/natural-scene19-checkpoint.rpg",
+      "sha256": "58c18df07569e3e51a824226c7f5a29da2517e644697dfbe52c79e86fefba2f8",
+      "nativeSaveUnmodified": true
+    },
+    {
+      "slot": 2,
+      "label": "山神庙授剑后",
+      "source": "qa/character-fixes/2026-11-26-character15-pre-suzhou/natural-story-resumed/natural-sword-learned-checkpoint.rpg",
+      "sha256": "c3010d5b0dbe4ca8e20c88594d57470c0456762f1a13b695fd3152f9a96c12a4",
+      "nativeSaveUnmodified": true
+    },
+    {
+      "slot": 3,
+      "label": "姥姥诀别后",
+      "source": "qa/character-fixes/2026-11-26-character15-pre-suzhou/natural-story-sword-retry/natural-after-grandmother-checkpoint.rpg",
+      "sha256": "6d9fdfd15c0a42392197fb708e437338b9cd8ea05e30c8968405c8e98f3d537d",
+      "nativeSaveUnmodified": true
+    },
+    {
+      "slot": 4,
+      "label": "客栈决战前",
+      "source": "qa/character-fixes/2026-11-26-character15-pre-suzhou/natural-story-sword-retry/natural-before-chief-prepared.rpg",
+      "sha256": "e375edc0712f052306fbda5aee8dd3f94fe35266b62fc10dd1c3f02afcd52900",
+      "nativeSaveUnmodified": true
+    },
+    {
+      "slot": 5,
+      "label": "抵达苏州",
+      "source": "qa/character-fixes/2026-11-26-character15-pre-suzhou/natural-story-sword-retry/natural-suzhou-arrival-checkpoint.rpg",
+      "sha256": "3e80c748d1cfcb870744def4970f90a680d9b38868c900bc3f86d91e820a7f73",
+      "nativeSaveUnmodified": true
+    }
+  ],
+  "storage": "Independent /trial-pre-suzhou IDBFS mount"
+}

@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-03",
+  "method": "Ephemeral local HTTP server exposes only exact delivery-dependencies.files; no fallback to full workspace",
+  "network": "all observed runtime requests confined to localhost; no external requests observed",
+  "requests": [
+    {
+      "path": "/app/experiments/yuhang-outdoor-depth/index.html",
+      "status": 200
+    },
+    {
+      "path": "/app/experiments/yuhang-outdoor-depth/outdoor.mjs",
+      "status": 200
+    },
+    {
+      "path": "/app/experiments/yuhang-outdoor-depth/config.mjs",
+      "status": 200
+    },
+    {
+      "path": "/app/hd-assets.mjs",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/manifest.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/portraits/manifest.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/npc/manifest.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/items/manifest.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/battle/manifest.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/enemy-battle/manifest.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/battle-party/manifest.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/npc/yuhang2/heroes-left-facing-v1.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/xiaoyao-walk-compact-v2.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/stage1/xiaoyao-sleep-v4.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/stage1-story/mgo-193-continuity-v1.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/stage1-wake-candidate/mgo-193-2-9-v1.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/stage1-story/mgo-193-a.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/stage1-story/mgo-193-b.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/stage1-story/mgo-193-c.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/stage1-story/mgo-627-continuity-v1.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/actors/npc/yuhang2/aunt628-q-v2.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/portraits/xiaoyao-01-v1.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/portraits/rgm-0055-v1.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-reference/map-1-collision.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/scenes/scene1-yuhang-inn-door-v3.png",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-reference/map-4-collision.json",
+      "status": 200
+    },
+    {
+      "path": "/resources/pal98-hd/scenes/character13-shilipo-se-v4.png",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "scenes": {
+    "town": {
+      "before": {
+        "ready": true,
+        "scene": "town",
+        "map": 1,
+        "pos": [
+          272,
+          352
+        ],
+        "world": [
+          1216,
+          928
+        ],
+        "walkable": true,
+        "mode": "depth",
+        "auto": false,
+        "yaw": 0,
+        "pitch": 0,
+        "angles": [
+          0,
+          0
+        ],
+        "fps": 0,
+        "blocked": 0,
+        "cameraFixed": true,
+        "depthTest": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1200,
+          "dpr": 1
+        },
+        "content": {
+          "width": 1626,
+          "height": 1060,
+          "buffer": [
+            1626,
+            1060
+          ],
+          "scale": 1.97265625
+        },
+        "source": {
+          "width": 1437,
+          "height": 1094,
+          "logical": [
+            672,
+            512
+          ]
+        },
+        "objects": [
+          {
+            "id": "inn",
+            "base": 350,
+            "faces": 5,
+            "surface": "roof-wall-relief"
+          },
+          {
+            "id": "far-tree",
+            "base": 130,
+            "faces": 352,
+            "surface": "hemispherical-relief-shell"
+          },
+          {
+            "id": "near-tree",
+            "base": 449,
+            "faces": 408,
+            "surface": "hemispherical-relief-shell"
+          }
+        ],
+        "renderer": "WebKit WebGL"
+      },
+      "after": {
+        "ready": true,
+        "scene": "town",
+        "map": 1,
+        "pos": [
+          272,
+          352
+        ],
+        "world": [
+          1216,
+          928
+        ],
+        "walkable": true,
+        "mode": "depth",
+        "auto": false,
+        "yaw": 0,
+        "pitch": 0,
+        "angles": [
+          0,
+          0
+        ],
+        "fps": 30.146092604279367,
+        "blocked": 0,
+        "cameraFixed": true,
+        "depthTest": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1200,
+          "dpr": 1
+        },
+        "content": {
+          "width": 1626,
+          "height": 1060,
+          "buffer": [
+            1626,
+            1060
+          ],
+          "scale": 1.97265625
+        },
+        "source": {
+          "width": 1437,
+          "height": 1094,
+          "logical": [
+            672,
+            512
+          ]
+        },
+        "objects": [
+          {
+            "id": "inn",
+            "base": 350,
+            "faces": 5,
+            "surface": "roof-wall-relief"
+          },
+          {
+            "id": "far-tree",
+            "base": 130,
+            "faces": 352,
+            "surface": "hemispherical-relief-shell"
+          },
+          {
+            "id": "near-tree",
+            "base": 449,
+            "faces": 408,
+            "surface": "hemispherical-relief-shell"
+          }
+        ],
+        "renderer": "WebKit WebGL"
+      }
+    },
+    "hill": {
+      "before": {
+        "ready": true,
+        "scene": "hill",
+        "map": 4,
+        "pos": [
+          288,
+          368
+        ],
+        "world": [
+          1600,
+          1680
+        ],
+        "walkable": true,
+        "mode": "depth",
+        "auto": false,
+        "yaw": 0,
+        "pitch": 0,
+        "angles": [
+          0,
+          0
+        ],
+        "fps": 30.146092604279367,
+        "blocked": 0,
+        "cameraFixed": true,
+        "depthTest": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1200,
+          "dpr": 1
+        },
+        "content": {
+          "width": 1626,
+          "height": 1060,
+          "buffer": [
+            1626,
+            1060
+          ],
+          "scale": 1.372282608695652
+        },
+        "source": {
+          "width": 1254,
+          "height": 1254,
+          "logical": [
+            736,
+            736
+          ]
+        },
+        "objects": [
+          {
+            "id": "north-rock",
+            "base": 248,
+            "faces": 3,
+            "surface": "roof-wall-relief"
+          },
+          {
+            "id": "south-rock",
+            "base": 600,
+            "faces": 3,
+            "surface": "roof-wall-relief"
+          },
+          {
+            "id": "near-bush",
+            "base": 380,
+            "faces": 324,
+            "surface": "hemispherical-relief-shell"
+          }
+        ],
+        "renderer": "WebKit WebGL"
+      },
+      "after": {
+        "ready": true,
+        "scene": "hill",
+        "map": 4,
+        "pos": [
+          272,
+          376
+        ],
+        "world": [
+          1584,
+          1688
+        ],
+        "walkable": true,
+        "mode": "depth",
+        "auto": false,
+        "yaw": 0,
+        "pitch": 0,
+        "angles": [
+          0,
+          0
+        ],
+        "fps": 60.43474022247441,
+        "blocked": 0,
+        "cameraFixed": true,
+        "depthTest": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1200,
+          "dpr": 1
+        },
+        "content": {
+          "width": 1626,
+          "height": 1060,
+          "buffer": [
+            1626,
+            1060
+          ],
+          "scale": 1.372282608695652
+        },
+        "source": {
+          "width": 1254,
+          "height": 1254,
+          "logical": [
+            736,
+            736
+          ]
+        },
+        "objects": [
+          {
+            "id": "north-rock",
+            "base": 248,
+            "faces": 3,
+            "surface": "roof-wall-relief"
+          },
+          {
+            "id": "south-rock",
+            "base": 600,
+            "faces": 3,
+            "surface": "roof-wall-relief"
+          },
+          {
+            "id": "near-bush",
+            "base": 380,
+            "faces": 324,
+            "surface": "hemispherical-relief-shell"
+          }
+        ],
+        "renderer": "WebKit WebGL"
+      }
+    }
+  },
+  "listedFiles": 27,
+  "requestedUniqueFiles": 27,
+  "allRequestsAllowed": true,
+  "missingRuntimePaths": [],
+  "acceptance": "offline dependency smoke test, not native PC/APK visual acceptance"
+}

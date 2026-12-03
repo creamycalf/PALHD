@@ -1,0 +1,46 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "mgo/0061.png",
+  "sourceChunkSHA256": "591c5859a2f8e75cdd4c4eec33eb11902c1f101318842e39967a426156c2252b",
+  "size": [
+    90,
+    56
+  ],
+  "columns": 2,
+  "rows": 1,
+  "cellSize": [
+    45,
+    56
+  ],
+  "frames": [
+    {
+      "id": "mgo:61:6",
+      "rect": [
+        8,
+        8,
+        29,
+        40
+      ],
+      "anchor": [
+        22,
+        48
+      ],
+      "rgbaSHA256": "8c1a7fb02a6e36bb40053fcd441e0879665eb395098377dcaa0f5c106a0d182b"
+    },
+    {
+      "id": "mgo:61:7",
+      "rect": [
+        53,
+        8,
+        29,
+        40
+      ],
+      "anchor": [
+        67,
+        48
+      ],
+      "rgbaSHA256": "b431a345d05f50ad9ae0abd4cc7a0da0150e12f6b23cf3c51ef9352730eebf5a"
+    }
+  ]
+}

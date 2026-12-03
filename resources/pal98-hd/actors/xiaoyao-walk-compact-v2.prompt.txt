@@ -1,0 +1,4 @@
+Use case: precise-object-edit. Edit this user-created 3x4 transparent RPG sprite sheet. Keep 3 columns x 4 rows, same camera, proportions and all four orientations, same gentle face and haircut and outfit. Fix walk cycle in the RIGHTMOST column only so in all 4 rows the forward-moving leg visibly changes. In column 3 the NEAR leg trails behind the near hip, far leg reaches ahead from far hip, counter-swing the arms, stride quite short. Show the near knee flexing and trailing boot under the scarf. Distinguish clearly from middle column where near leg is out in front and far leg behind. Feet must follow same diagonal as head. Leave neutral plus middle columns and clear margins unchanged. No outlines, floor, shadows, text, grid or additional figures. True transparent background.
+
+Input images in order
+C:/Users/lxx/.codex/generated_images/01a1f854-05b0-78f0-954d-009bd9a4e7e8/exec-d2e91335-c6b6-4df9-a094-159e1fc1ec0c.png

@@ -1,0 +1,1211 @@
+{
+  "date": "2026-12-03",
+  "regions": 144,
+  "mapNumbers": 32,
+  "sceneCount": 34,
+  "meaning": "registered coverage; not full visual/story/user acceptance",
+  "previous129Unchanged": true,
+  "lockedFilesUnchanged": {
+    "resources/pal98-hd/manifest.json": true,
+    "resources/pal98-hd/actors/npc/manifest.json": true,
+    "resources/pal98-hd/battle/manifest.json": true,
+    "resources/pal98-hd/enemy-battle/manifest.json": true,
+    "resources/pal98-hd/battle-party/manifest.json": true,
+    "app/menu-shell.mjs": true,
+    "app/dialogue-shell.mjs": true,
+    "app/dialogue-shell.css": true,
+    "app/full-game.mjs": true,
+    "app/engine/presenter.mjs": true,
+    "engine/dist/bridge/sdlpal.js": true,
+    "engine/dist/bridge/sdlpal.wasm": true
+  },
+  "entries": [
+    {
+      "map": 31,
+      "id": "yuhang4-court31-nw",
+      "image": "scenes/suzhou-courtyard/court31-nw-v1.png",
+      "x": -16,
+      "y": 48,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1608,
+        978
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5461538461538462,
+        1.5474683544303798
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "ad2b8b55223dd4e159866b8c1eca202793dc3dc97864ccb6db8ea7ff5dee41b3",
+      "sourceMapChunkSHA256": "ec765496c7d22895d5b2673d3725f54be612ff1ce05a11a16d3fa840cef99d20",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. Preserve all existing baked-in spectators at exact positions, no new people. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region nw; keep every crop boundary unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 31,
+      "id": "yuhang4-court31-ne",
+      "image": "scenes/suzhou-courtyard/court31-ne-v1.png",
+      "x": 1024,
+      "y": 48,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1609,
+        978
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5471153846153847,
+        1.5474683544303798
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "757ade57365c74def2b085fb8e9127a643e202d1a074d7b86491631f9c1a2274",
+      "sourceMapChunkSHA256": "ec765496c7d22895d5b2673d3725f54be612ff1ce05a11a16d3fa840cef99d20",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. Preserve all existing baked-in spectators at exact positions, no new people. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region ne; keep every crop boundary unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 31,
+      "id": "yuhang4-court31-sw",
+      "image": "scenes/suzhou-courtyard/court31-sw-v1.png",
+      "x": -16,
+      "y": 680,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1609,
+        977
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5471153846153847,
+        1.5458860759493671
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "eb400d733c76f7f5e1e89148c6d03bf4a778f5852db0230604f35e52a322ac44",
+      "sourceMapChunkSHA256": "ec765496c7d22895d5b2673d3725f54be612ff1ce05a11a16d3fa840cef99d20",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. Preserve all existing baked-in spectators at exact positions, no new people. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region sw; keep every crop boundary unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 31,
+      "id": "yuhang4-court31-se",
+      "image": "scenes/suzhou-courtyard/court31-se-v1.png",
+      "x": 1024,
+      "y": 680,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1609,
+        978
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5471153846153847,
+        1.5474683544303798
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "b764bab2114f05b4b374cad2dab31a438d976713872b0adfa4e855a091194604",
+      "sourceMapChunkSHA256": "ec765496c7d22895d5b2673d3725f54be612ff1ce05a11a16d3fa840cef99d20",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. Preserve all existing baked-in spectators at exact positions, no new people. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region se; keep every crop boundary unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 50,
+      "id": "yuhang4-court50-nw",
+      "image": "scenes/suzhou-courtyard/court50-nw-v1.png",
+      "x": -16,
+      "y": 48,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1609,
+        978
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5471153846153847,
+        1.5474683544303798
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "d3b51a992dd9f40e4a00f86ec8678ae7292e0ef4113128eba77db137f0d9043a",
+      "sourceMapChunkSHA256": "6b3791fa75a49e8158ef230f9ad80255596001a342c8b78aeb81b9c04e0f3307",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. This is EMPTY map50 variant, NO people/spectators anywhere. Keep the original CLOSED lower-right wall red door and empty platform with NO stairs, do not import objects from other variants. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region nw; exact crop boundaries unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 50,
+      "id": "yuhang4-court50-ne",
+      "image": "scenes/suzhou-courtyard/court50-ne-v1.png",
+      "x": 1024,
+      "y": 48,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1609,
+        977
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5471153846153847,
+        1.5458860759493671
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "f411feab74ebd083e8db647ce2ce172442d39f8dee82375f89ee3f6d67254ed4",
+      "sourceMapChunkSHA256": "6b3791fa75a49e8158ef230f9ad80255596001a342c8b78aeb81b9c04e0f3307",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. This is EMPTY map50 variant, NO people/spectators anywhere. Keep the original CLOSED lower-right wall red door and empty platform with NO stairs, do not import objects from other variants. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region ne; exact crop boundaries unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 50,
+      "id": "yuhang4-court50-sw",
+      "image": "scenes/suzhou-courtyard/court50-sw-v1.png",
+      "x": -16,
+      "y": 680,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1609,
+        978
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5471153846153847,
+        1.5474683544303798
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "0e9c9c1f720440af59f9b1e7a8284f3773194fd7b57ad5ef1b90ae1080434256",
+      "sourceMapChunkSHA256": "6b3791fa75a49e8158ef230f9ad80255596001a342c8b78aeb81b9c04e0f3307",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. This is EMPTY map50 variant, NO people/spectators anywhere. Keep the original CLOSED lower-right wall red door and empty platform with NO stairs, do not import objects from other variants. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region sw; exact crop boundaries unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 50,
+      "id": "yuhang4-court50-se",
+      "image": "scenes/suzhou-courtyard/court50-se-v1.png",
+      "x": 1024,
+      "y": 680,
+      "width": 1040,
+      "height": 632,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1609,
+        977
+      ],
+      "pixelsPerLogicalPixel": [
+        1.5471153846153847,
+        1.5458860759493671
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "431291f9efb027994fe6e4eae88d7f22582f7b2391ca14ae8b8c9a8c492eff5f",
+      "sourceMapChunkSHA256": "6b3791fa75a49e8158ef230f9ad80255596001a342c8b78aeb81b9c04e0f3307",
+      "prompt": "Use case: style-transfer. Image1 is EDIT TARGET a 1040x632 exact original PAL98 game-map quadrant. Image2 is STYLE REFERENCE ONLY showing the overall courtyard; do NOT copy its composition. Repaint ONLY Image1 in the detailed HD 2.5D style of Image2, maintaining exactly the target crop's 1040:632 aspect, object coordinates, partial/clipped objects at edges, large black off-map spaces and all edge intersections. It is one tile of a larger stitched map. Do NOT recenter, zoom, complete clipped structures or introduce margins. Fixed original orthographic oblique angle. This is EMPTY map50 variant, NO people/spectators anywhere. Keep the original CLOSED lower-right wall red door and empty platform with NO stairs, do not import objects from other variants. Blue-grey diamond paving remains walkable and unchanged; charcoal roof tiles, vermilion lattice, ivory plaster/stone footing; natural varied plants/flowers only within original planted strips, subtle volume/contact shadows. Match target paving grid size/direction and wall geometry. No text/UI/watermark except existing partial banner characters. Render crisp material detail at 1600x972 or higher. Region se; exact crop boundaries unchanged.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 31,
+      "id": "yuhang4-court31-fragments",
+      "image": "scenes/suzhou-courtyard/court31-fragments-v1.png",
+      "x": 1824,
+      "y": 2000,
+      "width": 240,
+      "height": 80,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        2172,
+        724
+      ],
+      "pixelsPerLogicalPixel": [
+        9.05,
+        9.05
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "4bca41db24610c4a635dfe71452ae09bbc2ce2a03bfc51d5d49bb46fc2c61603",
+      "sourceMapChunkSHA256": "ec765496c7d22895d5b2673d3725f54be612ff1ce05a11a16d3fa840cef99d20",
+      "prompt": "Use case: style-transfer. EDIT TARGET: sparse original game tile strip, exact 240x80 image 3:1 aspect. Repaint precisely in HD 2.5D hand-painted Chinese architecture materials. Preserve ALL black empty areas, keep the tiny tile row at exact relative placement in the upper half with empty bottom. Keep tiny disconnected brown details far left, red/ivory lattice/stone/charcoal roof/grass fragments at their exact positions. Map31 plain ivory top diamond. Output whole original crop, NOT a complete room; do not recenter, connect, grow or complete fragments. No people, no new objects, no watermark. Natural shadows crisp materials. The top and bottom empty margins must remain the same fractions as reference. Render at 1920x640 or more.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 50,
+      "id": "yuhang4-court50-fragments",
+      "image": "scenes/suzhou-courtyard/court50-fragments-v1.png",
+      "x": 1824,
+      "y": 2000,
+      "width": 240,
+      "height": 80,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        2172,
+        724
+      ],
+      "pixelsPerLogicalPixel": [
+        9.05,
+        9.05
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "d494e343037843c58c31bbddc5747866954f7474f93fcf31d8ccd667ea3e9f1a",
+      "sourceMapChunkSHA256": "6b3791fa75a49e8158ef230f9ad80255596001a342c8b78aeb81b9c04e0f3307",
+      "prompt": "Use case: style-transfer. EDIT TARGET: sparse original game tile strip, exact 240x80 image 3:1 aspect. Repaint precisely in HD 2.5D hand-painted Chinese architecture materials. Preserve ALL black empty areas, keep the tiny tile row at exact relative placement in the upper half with empty bottom. Keep tiny disconnected brown details far left, red/ivory lattice/stone/charcoal roof/grass fragments at their exact positions. Map50 grey mottled patterned plaster top diamond. Output whole original crop, NOT a complete room; do not recenter, connect, grow or complete fragments. No people, no new objects, no watermark. Natural shadows crisp materials. The top and bottom empty margins must remain the same fractions as reference. Render at 1920x640 or more.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 31,
+      "id": "yuhang4-court31-roof",
+      "image": "scenes/suzhou-courtyard/court31-roofwall-v2.png",
+      "x": -16,
+      "y": 48,
+      "width": 1344,
+      "height": 768,
+      "active": true,
+      "feather": 16,
+      "generatedSize": [
+        1659,
+        948
+      ],
+      "pixelsPerLogicalPixel": [
+        1.234375,
+        1.234375
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "2e98f48d71149afe7de08a6ab310474e19bed5d4b7bb8a2a1aca610c666d2ce3",
+      "sourceMapChunkSHA256": "ec765496c7d22895d5b2673d3725f54be612ff1ce05a11a16d3fa840cef99d20",
+      "prompt": "Use case: style-transfer. Image1 edit target is an exact 1344x768 original map crop. Image2 is material style ONLY. Repaint ONLY Image1 in crisp HD2.5D game art retaining every fractional coordinate and exact crop borders. Entire single long diagonal roof must be continuous, its outline, ridge, width, end cap exactly as original; do not turn into a new building. Preserve black triangular void and red lattice wall with repeated lanterns, pavilion and stairs at their precise positions, clipped side walls and potted plants. Preserve original partial stage and spectators. No zoom/reframe/extra margins. Charcoal ceramic roof tiles, warm ivory plaster and stone footing, red lacquer, same bluegrey paving grid size/direction as target, gentle sunlight/contact shadows. Only add natural varied flowers in existing planted strips. Render at least1600x914 in same1344:768 aspect. Critical: roof has ONE straight uninterrupted ridge throughout left to upper-right. No visible seams, no new geometry, no watermark/UI.\n Shared architecture under independent center variant overlay.",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 50,
+      "id": "yuhang4-court50-roof",
+      "image": "scenes/suzhou-courtyard/court31-roofwall-v2.png",
+      "x": -16,
+      "y": 48,
+      "width": 1344,
+      "height": 768,
+      "active": true,
+      "feather": 16,
+      "generatedSize": [
+        1659,
+        948
+      ],
+      "pixelsPerLogicalPixel": [
+        1.234375,
+        1.234375
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "2e98f48d71149afe7de08a6ab310474e19bed5d4b7bb8a2a1aca610c666d2ce3",
+      "sourceMapChunkSHA256": "6b3791fa75a49e8158ef230f9ad80255596001a342c8b78aeb81b9c04e0f3307",
+      "prompt": "Use case: style-transfer. Image1 edit target is an exact 1344x768 original map crop. Image2 is material style ONLY. Repaint ONLY Image1 in crisp HD2.5D game art retaining every fractional coordinate and exact crop borders. Entire single long diagonal roof must be continuous, its outline, ridge, width, end cap exactly as original; do not turn into a new building. Preserve black triangular void and red lattice wall with repeated lanterns, pavilion and stairs at their precise positions, clipped side walls and potted plants. Preserve original partial stage and spectators. No zoom/reframe/extra margins. Charcoal ceramic roof tiles, warm ivory plaster and stone footing, red lacquer, same bluegrey paving grid size/direction as target, gentle sunlight/contact shadows. Only add natural varied flowers in existing planted strips. Render at least1600x914 in same1344:768 aspect. Critical: roof has ONE straight uninterrupted ridge throughout left to upper-right. No visible seams, no new geometry, no watermark/UI.\n Shared architecture under independent center variant overlay.",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 31,
+      "id": "yuhang4-court31-center",
+      "image": "scenes/suzhou-courtyard/court31-center-v1.png",
+      "x": 624,
+      "y": 400,
+      "width": 768,
+      "height": 512,
+      "active": true,
+      "feather": 16,
+      "generatedSize": [
+        1536,
+        1024
+      ],
+      "pixelsPerLogicalPixel": [
+        2.0,
+        2.0
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "b1e2fd7112ce7bd4e9616b9b6548f8b1e3c366bc9f4fc58fb8a72fafbbf7a518",
+      "sourceMapChunkSHA256": "ec765496c7d22895d5b2673d3725f54be612ff1ce05a11a16d3fa840cef99d20",
+      "prompt": "Use case: style-transfer. Image1 EDIT TARGET is the exact original map31 center crop. Image2 STYLE ONLY is an HD quadrant in the same courtyard. Repaint Image1 into the same crisp HD 2.5D material style. Output ONLY the exact Image1 crop and aspect, preserve precise fractional coordinates of all objects and clipped edge intersections. No reframe/zoom. Preserve complete martial arts platform at EXACT footprint and empty top, front-right stairs and its original height, both lantern poles and banner 比武招親, original compact spectators at same positions. Keep pavilion on upper left clipped at top/left, original stage distance from pavilion, blue-grey paving grid same size and exact direction, green tile rectangle below stage. The platform must be one coherent object with no seams, spectators no duplicates. Keep fixed original orthographic oblique view; charcoal ceramic tiles, ivory plaster stone footing, red lacquered wood, same soft warm daylight and blue-grey paving as style reference. Crisp high-detail at least 1536px wide, no UI/watermark.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 50,
+      "id": "yuhang4-court50-center",
+      "image": "scenes/suzhou-courtyard/court50-center-v1.png",
+      "x": 624,
+      "y": 400,
+      "width": 768,
+      "height": 512,
+      "active": true,
+      "feather": 16,
+      "generatedSize": [
+        1536,
+        1024
+      ],
+      "pixelsPerLogicalPixel": [
+        2.0,
+        2.0
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "ba74600b963934f0363415e76ac632a6ab373b1727f6e62d9a1f2d76ef0cb2e4",
+      "sourceMapChunkSHA256": "6b3791fa75a49e8158ef230f9ad80255596001a342c8b78aeb81b9c04e0f3307",
+      "prompt": "Use case: style-transfer. Image1 EDIT TARGET is the exact original map50 center crop. Image2 STYLE ONLY is an HD quadrant in the same courtyard. Repaint Image1 into the same crisp HD 2.5D material style. Output ONLY the exact Image1 crop and aspect, preserve precise fractional coordinates of all objects and clipped edge intersections. No reframe/zoom. Preserve complete martial arts platform at EXACT footprint and empty top, original visible wooden supports and its original height, no staircase, both lantern poles and banner 比武招親, NO spectators; this variant must have NO people. Keep pavilion on upper left clipped at top/left, original stage distance from pavilion, blue-grey paving grid same size and exact direction, green tile rectangle below stage. The platform must be one coherent object with no seams, spectators no duplicates. Keep fixed original orthographic oblique view; charcoal ceramic tiles, ivory plaster stone footing, red lacquered wood, same soft warm daylight and blue-grey paving as style reference. Crisp high-detail at least 1536px wide, no UI/watermark.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    },
+    {
+      "map": 32,
+      "id": "yuhang4-hall32",
+      "image": "scenes/suzhou-hall32-v1.png",
+      "x": 640,
+      "y": 896,
+      "width": 976,
+      "height": 576,
+      "active": true,
+      "feather": 0,
+      "generatedSize": [
+        1633,
+        963
+      ],
+      "pixelsPerLogicalPixel": [
+        1.673155737704918,
+        1.671875
+      ],
+      "tool": "builtin image_gen",
+      "sha256": "0fa772ac25bd98a0d9dfe5afed66b971be25cb6c243a71f6dfefa535b7ac1b6b",
+      "sourceMapChunkSHA256": "1aede0aa4b5ebd8244388f12627d809f4837aa8295aeb9254e3c177ff0e3fffc",
+      "prompt": "Use case: style-transfer. EDIT TARGET original PAL98 Lin family ceremonial hall map32 crop 976x576. Repaint as polished HD 2.5D hand-painted game environment; exact original orthographic oblique camera, NO perspective reframe/zoom. Preserve every fractional object position, door/threshold and lower-right exit notch, every floor corner and wall boundary. Whole exact crop, same 976:576 aspect, output at least1600x944. Black outside map stays black. Large SOLID brown/ochre upper diamond is original cutaway ceiling/hidden roof plane, keep as plain subdued flat plane with subtle texture, do NOT invent a room/roof/structures there. Retain left red lattice doorway open at precisely same location. Warm ivory walls dark bluegrey stone base and fine grey diamond paving same grid. Large red carpet exact rectangular isometric footprint, no added furniture over open carpet. Central ancestral/warrior portrait and altar with two red kneeling cushions, two flanking wooden offering tables with candlesticks/blue-green porcelain/red dishes. Round dark wood table with stools upper right, standing blue folding screen and potted flowering plant. At left of offering table is an ORIGINAL dark bronze standing armored warrior STATUE holding a polearm, it is not a living NPC: preserve statue exact scale/location and metallic identity. Preserve wall scrolls, left small plant pots, right small chest/low stool, lower-left cream folding screen and four original large brown vase/chair stands around carpet. Keep all counts and clipped borders; no new characters, no human NPCs. Elegant worn wood, glaze, lacquer, cloth weave and soft warm lighting/contact shadow, crisp readable materials without overdecorating or darkening paths. Existing art/calligraphy may remain decorative. No UI/watermark.\n",
+      "review": "pending-full-scene-walkthrough",
+      "geometryPolicy": "original world coordinates, original collision untouched"
+    }
+  ],
+  "allEnabledAssetHashAudit": [
+    {
+      "id": "character15-pre-1-nw",
+      "sha256": "bb8c924c7ce2ca083b589ef32de684772c508283d4e81443ecb2c4eeb3ead096",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-1-ne",
+      "sha256": "13702f0788df5416097ba29f9d61c690ec4e0b4c7633d2322f00121a2a84d508",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-1-sw",
+      "sha256": "e11bdee32e4ea37c5f1f8cfb8867dab6509431caeedc70a8e7baf7c7f7a6a053",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-1-se",
+      "sha256": "b1935d1e34f63d9d4df7f4f5ffe61ea38e1bcd2f32e7905e2733413c25653dd7",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-2-nw",
+      "sha256": "31e2b30c6c436068edc92eb3cbc85ab73e9fd5ade5d1bbc42386951e23f57576",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-2-ne",
+      "sha256": "6f9428facfaca04182c8f17a85ae4561e154f66989c1bb2ca706f5ab588bb4bb",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-2-sw",
+      "sha256": "0f84d5e4791e40dc80ecdb08fb629a56df4b49d656f7c71d6a8e2e92a7a82d97",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-2-se",
+      "sha256": "d55287f6233a085c5fd5249c7087af5755c67f6c1002e88722f56fe111b723ba",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-3-nw",
+      "sha256": "be0345ae9ddd584272ef68f16156d971e97c7b12921acf749a6c0044781375d3",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-3-ne",
+      "sha256": "13babba836b6dcbc6f4b5daa4c60bab03fe388d34aa0d86fd4de23d044d0b63c",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-3-sw",
+      "sha256": "d0a8afeebd3f916312f541c9ddb88e63498b1ccc26e6cf7a60254e419463ba0e",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-7-ne",
+      "sha256": "89c5f799c23a0674e4d87dc8b9b0bbfd5df8a1708c5ebc57439aa0d805ef8588",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-7-sw",
+      "sha256": "a402aebd33bceddd3eea892fc36f557df7284b309ae61e4852a35744d298f24f",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-7-se",
+      "sha256": "b733b18e97ac19af7db512839412f2342536412c9b93d63490d291d78c05f37e",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-6-nw",
+      "sha256": "aff584eb7c86d119d11bf92626d635aecbf653cec5bc1e8cba1d0e8ba1726d92",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-6-ne",
+      "sha256": "757fa52a8647d0f3cad62dcfc983caa0d98ad7650d731b1f34ac441d3cbd9223",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-6-sw",
+      "sha256": "69bcbc5a8c87df4fac9725ebafaddbee29b80b2eca56afe3c5b40fd6890e3531",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-6-se",
+      "sha256": "4d1455934d3eb9c21a53a27fd6ccbfb1e9969d84f9698729c4694f036af1c7d5",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-25-nw",
+      "sha256": "eda3f81a3e5752d39a0b3f5984887292e16b034cd723418e3ef5216211a4e9c9",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-25-ne",
+      "sha256": "c384a2776bbe9e19c101e7500dbcd8ebc634ff833bfc1536f4948ae5145df562",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-25-sw",
+      "sha256": "69bcbc5a8c87df4fac9725ebafaddbee29b80b2eca56afe3c5b40fd6890e3531",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-25-se",
+      "sha256": "4d1455934d3eb9c21a53a27fd6ccbfb1e9969d84f9698729c4694f036af1c7d5",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-3-se",
+      "sha256": "254f6c68fe3c58ac1e83ad28067c54781e0613952899573c751558601cd82829",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-7-nw",
+      "sha256": "293c59bcbcb651ca48c0cf79d5c21f949831e56eaf300d851ecc99c742bd3977",
+      "matches": true
+    },
+    {
+      "id": "bedroom",
+      "sha256": "87f876acc58887daa95400202c15e6f34d2a4b1003cbea6343f1f284e976007c",
+      "matches": true
+    },
+    {
+      "id": "inn",
+      "sha256": "fa7a2998f8cbaaca235c3f733030e15cfba10da2f65467e8eba62f70d42a39e1",
+      "matches": true
+    },
+    {
+      "id": "harbor-detail-0",
+      "sha256": "1b184e56cc0ff6f214f791f52e1bd0a2b7888c0509dc0e7c9dc3195ed04eb8bc",
+      "matches": true
+    },
+    {
+      "id": "harbor-detail-1",
+      "sha256": "91ea8a541bb85c9d70f943fb7a50b3f0cf0eb47f0c90cb8f386e0c3fa49e29a2",
+      "matches": true
+    },
+    {
+      "id": "harbor-detail-2",
+      "sha256": "2836338ac6e7be3530f927bda15f02724a29b7dc1d27e3befd297c065293a3e6",
+      "matches": true
+    },
+    {
+      "id": "harbor-detail-3",
+      "sha256": "bd8b369b61d3da324f60fc05b5abde4c17dc7d65707f0b21c550de350e6c05a4",
+      "matches": true
+    },
+    {
+      "id": "map-3-detail-0",
+      "sha256": "e3c4313fad4170380e7258b33dabfd3a8aab29837434f6742c1c920b1ea68c6f",
+      "matches": true
+    },
+    {
+      "id": "map-3-detail-1",
+      "sha256": "45e7928fd2977d878c78329b70b3c439b70b1ffc2fabc0c3fec3d1b9197cc358",
+      "matches": true
+    },
+    {
+      "id": "map-3-detail-2",
+      "sha256": "dcb636ebda0c3d2b63890bc6d1370e7976106bb6bb0bf129da3a44f6d2f9a271",
+      "matches": true
+    },
+    {
+      "id": "map-3-detail-3",
+      "sha256": "99ca42f32efe602da9b0783651c63267b1841785808af79690907d3100d34c78",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-0",
+      "sha256": "4338622f3c9b517157e9c77c3266f7eb4168beda1315f3519a5e60329e11fa0b",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-1",
+      "sha256": "d15dc5794690407ab6790cadb9b11c5e7abca4cbe6ed865d123a4c60bd8ad3ae",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-2",
+      "sha256": "4320e9be1b76464bc6d334ef9918e76df7c370dc8470f20123382d6429a1d860",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-3",
+      "sha256": "a0565fd1b9665ee74f94ad9d27ba6098439f5424766ad78c851366a78fba9b4c",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-4",
+      "sha256": "cbbf5776868ffc549e6e00077f373d8289db73a09baf39c1d607b8db69c7acc2",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-5",
+      "sha256": "56e4c371566da889ebc4af4aee9df82ec77e03e84dcd21f100afa359d2150409",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-6",
+      "sha256": "b57d939671eb5cb878f01793fccc1dfa1eeb011b165813f4d9e64d73a7560862",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-7",
+      "sha256": "c6677ada65d58bd42226aa112b5bca25c5f1dff3b6cbf5a04ec41d6469c036f7",
+      "matches": true
+    },
+    {
+      "id": "map-1-detail-8",
+      "sha256": "86040d72b9bc679e8a2657ad21debc2b88a461b98fc332ef56bea750d146ad2a",
+      "matches": true
+    },
+    {
+      "id": "map-2-boats",
+      "sha256": "2fc55fc90e3ebd3af74224985fde746451aeb1820dbd5f40c89cb1ea20a53f17",
+      "matches": true
+    },
+    {
+      "id": "yuhang-inn-exterior",
+      "sha256": "127b8bb9bde6610591cc4ebd503390697b09f36bd3420378a1133be1c8c6cc5b",
+      "matches": true
+    },
+    {
+      "id": "map-4-southeast",
+      "sha256": "5407f97dfbeb8e82985a99b31bf97411a365b15328ab33fafc9a54f82adae0a4",
+      "matches": true
+    },
+    {
+      "id": "map-4-northwest",
+      "sha256": "ce68f554245204d877ae3b6eb08699c929ec50480156be950ee2bb1f4b18eb3c",
+      "matches": true
+    },
+    {
+      "id": "character12-inn-kitchen",
+      "sha256": "d444253001f48ccb912a46cb2e0049a61da1d512d48c22ad3c4b724bda7d93d6",
+      "matches": true
+    },
+    {
+      "id": "character12-inn-guest",
+      "sha256": "71b5ead4255c007b7b7f30bbbabcd6f953181fc121cf86e45d13b788af672bc8",
+      "matches": true
+    },
+    {
+      "id": "character12-inn-store",
+      "sha256": "b8b843471fda170a925de45805d641c5f81b74726debe8691db24b9e59754520",
+      "matches": true
+    },
+    {
+      "id": "character12-inn-sickroom",
+      "sha256": "15a723ba6ab8d9bd1ada6c4d16e2701cf3ea666ac487fa0a80b0e33d302fb81d",
+      "matches": true
+    },
+    {
+      "id": "character12-inn-guest2",
+      "sha256": "ca517046e1ff9a43a9c3b2af6714fa6517e630320888b61d74fd96af88c2a3f0",
+      "matches": true
+    },
+    {
+      "id": "character12-house11-north",
+      "sha256": "404b75fbeb1f85cd1ed6af9b1a95b17fcb31f73f8552387860ecbeb86a399f00",
+      "matches": true
+    },
+    {
+      "id": "character12-house11-south",
+      "sha256": "d7d6d226ac31ed56042eb7743aac8a608f2cad0e9fcc16a4510eb8a30f2a594e",
+      "matches": true
+    },
+    {
+      "id": "character12-house13-store",
+      "sha256": "f38deef93f08a4d714825064fe2791fa4355d12ba51a773256f86741dfd6650b",
+      "matches": true
+    },
+    {
+      "id": "character12-house13-main",
+      "sha256": "bb6d73c9356a6975d7eb83265e22c6f8d46aceb5df421d0911902aea2fe2dd52",
+      "matches": true
+    },
+    {
+      "id": "character12-house14",
+      "sha256": "74a3a60c7f0b5a67fc591989382255a4ee40d1ccc6190741e2cf9bc6b4ca1f22",
+      "matches": true
+    },
+    {
+      "id": "character12-house21",
+      "sha256": "8d9a81874ce7576ec21f5b881515858e8982423d53bfa9848678bcbcc05d65f0",
+      "matches": true
+    },
+    {
+      "id": "character12-house22",
+      "sha256": "c04973727d5d070ea26ba7915591c7b757db973feab5161fbe3c003403aa664c",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-nw",
+      "sha256": "0fc7a3f9ec494ff0bd4e9a8174240c4831425b58be64b07b6d4335f015ed147e",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-n",
+      "sha256": "9f74be016faecf411be33b6294255278f5a7ed18648fcf26c8346bdfae336f43",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-ne",
+      "sha256": "f30f1886a86891061ac23c621b7a54c58839cae55091fb3c0dcf0a07c48f3c7a",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-w",
+      "sha256": "2d196ee7bf1c0a97550e79c1407545866686d8443dd7c3428bd3b235d8d4a527",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-center",
+      "sha256": "4df50f55a6627c4c350a8f96131e001b3c91a3140e4be4e499f5df741d91ba15",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-e",
+      "sha256": "05524a877f61241145163b9e8acb08a1e5683680d8b6cc01d3424a54ea4df510",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-sw",
+      "sha256": "9dd124f3d0ee7d76935b0ca377a80ca4da53a042e649d65666654e29a01dcb6c",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-s",
+      "sha256": "21378ace7ee0dd928dfd53b88317dd25be89d8e27d657764666d2e29ba48dc6e",
+      "matches": true
+    },
+    {
+      "id": "character13-temple-se",
+      "sha256": "bdf30bf3d1256fb233ad33ffe5732a58ee8f61f97b735fb820fa78f70c04617a",
+      "matches": true
+    },
+    {
+      "id": "character12-temple5",
+      "sha256": "6fa2ab11cdde50cfb8c98f055123d8a1b4e75f03ad8c201e8a4e7ec2acaf6982",
+      "matches": true
+    },
+    {
+      "id": "character12-temple19",
+      "sha256": "821af2ebcc8730317446073f353a912e1b489fddb8087e4a5fce468efc77a8c9",
+      "matches": true
+    },
+    {
+      "id": "character12-market-core",
+      "sha256": "bb91287124b4d1fa5576bdbd080f6b211ef67a154fe133c7c9e4b6311c76acd2",
+      "matches": true
+    },
+    {
+      "id": "character12-market-north",
+      "sha256": "52ca382a811991b082a5a50612442544694b86c8e8dee814cfcfd72d8fd94b78",
+      "matches": true
+    },
+    {
+      "id": "character12-market-piers",
+      "sha256": "eda298764c17d6807d07285488c441ba6de0cd9237cabf1d11e4c367973b020d",
+      "matches": true
+    },
+    {
+      "id": "character12-market-south",
+      "sha256": "bb820a658f41310d3590006178b84ae6552fa118bdf9ac8d9413e493a6bd785b",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-nw",
+      "sha256": "57a0f98039f6e4e957f2f3046b6d7cc153f0808d9e3e553392ed2864f27da607",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-n",
+      "sha256": "b5a75e1c7f02463bcd1a72673f6e2cbdd68398f187f325221c83d6565e87ed17",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-ne",
+      "sha256": "e69c4de981dfc8bfcffbab4d4d3e0945f25164c4b2a5116a4cc3e41b079d9e8e",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-w",
+      "sha256": "9198a5efdc2b1f09a28c03da3a75ebd122a2c36811770c7fe5a0844e62a34d37",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-center",
+      "sha256": "62ab7b34b7b0b651788cc5892846a7cf4483eaa97ec46a1af1f82dee04d97709",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-e",
+      "sha256": "bd16aee34ccc52096046cffb7ef6241c41f6adbd3dca4f72ccdbf58d9efec9c0",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-sw",
+      "sha256": "9ea3860e678fc28f37b75ca6f3f3b09fb50be96c35f551110f77fc1a8016ecb4",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-s",
+      "sha256": "1a948a1b078c728d2d7487093a20e3e1eaad64cdcf2a01a7ec0ebd389d8b14da",
+      "matches": true
+    },
+    {
+      "id": "character12-shilipo-se",
+      "sha256": "5a8bd77516d22966b2393915644f6a15c3c28b4d983a56cf4add5d9a35785764",
+      "matches": true
+    },
+    {
+      "id": "character14-island-path-sw",
+      "sha256": "3496e6206d3c6df0f8b0fc1184a58504a6edacec7cb1f44875b2f64df713ec8d",
+      "matches": true
+    },
+    {
+      "id": "character14-island-path-mid",
+      "sha256": "95325a602e7ef414d6192d21a84e3c37a70571e0e4c040a4d52b2a7c9fdc2257",
+      "matches": true
+    },
+    {
+      "id": "character14-island-path-ne",
+      "sha256": "2362fcd3b6f6cbe8cb5c723a824d427940f36464eb2309fe911b9c14fc717a66",
+      "matches": true
+    },
+    {
+      "id": "character14-island-maze-entry",
+      "sha256": "99d35e044afae52d806a2582bc06ff53ab4c4023dad05e4ec1f3c4973565717a",
+      "matches": true
+    },
+    {
+      "id": "character14-island-maze-west",
+      "sha256": "f2103568ad6421641b49728dcc626888840d78911de07a8de95660874c49c492",
+      "matches": true
+    },
+    {
+      "id": "character14-island-maze-center",
+      "sha256": "65532529b43f0cd1dd58eaf06e8e5cb6e547bdb4359b473c6cf4b7d48a35eebf",
+      "matches": true
+    },
+    {
+      "id": "character14-island-maze-open-center",
+      "sha256": "d566f4db1ad797011247e6c6d5d014c935adde0e2c413002bbec8703948fa860",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-119-nw",
+      "sha256": "4c55df4b98dcbc0b06c776ed3042cefa96325a7491f203064f144121bbe0a08f",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-119-ne",
+      "sha256": "8405206c6cf733ea099e53d547e346877ffc56fc9cf8b6a8a13cd8a41e9395c4",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-119-sw",
+      "sha256": "8171c35c029c921fa1f900998b79b6adee3d3b8b7fd4fc85a0f6b39437e04d0c",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-119-se",
+      "sha256": "169734ab02266b5d006c1276936dbfb0c1e57a64deeda075cfb155a8027adce6",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-8-nw",
+      "sha256": "17ea893cd9889e9b8a5403e6d3709cba9d9a9c72355838e2b79a23ea988c59e8",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-8-ne",
+      "sha256": "bbbc6d5b7a7a8f968de4439c8507f461ce353cc66322426516fb1ad509cb6f38",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-8-sw",
+      "sha256": "e2ef8a94953e41284ccc4605849e404cb193b5a6461e09c34104fe48f7eca8ec",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-9-west",
+      "sha256": "a3ed8e71b1934591ecb6577eca7fccaacfd441a9050affc7de1f0d36f2a5dada",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-9-east",
+      "sha256": "a45d0eab1ddc51181a0d476e4e5258bfb9d872e6c5bbaf5ed9f74dfd7d2a24be",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-8-se",
+      "sha256": "e56c521504ce787abc1d92d84e3e1fb32720ca7bf3283eb973227ea380184db9",
+      "matches": true
+    },
+    {
+      "id": "character15-pre-13-south",
+      "sha256": "4782174fb9f11e9a0e0816e7bed6314965555e0ae7e0b39adb9aa701f6f2fc4e",
+      "matches": true
+    },
+    {
+      "id": "scene1-return-seam2",
+      "sha256": "9c6726b9722091cde6a9c21bdd677a5c3efb318482255d242d1bae230e108c0d",
+      "matches": true
+    },
+    {
+      "id": "scene1-doctor-door",
+      "sha256": "5739d9619a016144707f488d943f74f7c0c1928cf06d0bf52f8f58fe9abb6e3d",
+      "matches": true
+    },
+    {
+      "id": "yuhang2-map6-seam",
+      "sha256": "15c14a5254545f1fb184d954dcfe0f9f6d4b9d80abf04fa554dc4e970c9f794f",
+      "matches": true
+    },
+    {
+      "id": "yuhang2-map6-south-edges",
+      "sha256": "cdbdecc92905d86a7c38e1dc4d4bea3bf0f9d028a8916b6c9f82dd7aa79e8a74",
+      "matches": true
+    },
+    {
+      "id": "yuhang2-map6-north-edges",
+      "sha256": "fbd9f27272610f6b4468baa5e64aad0cd2aaedfdf794348840129996ab913e8a",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-suzhou-nw",
+      "sha256": "d089ad5f5f9f963343e4fc975d29c304a72ef009e6018978b50e35e34938940d",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-suzhou-ne",
+      "sha256": "b742a87a9864a575b27ac4002cb50ec3b848cccf22b47878d6c2d81616615862",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-suzhou-sw",
+      "sha256": "1b9231c7c5418433c7d299b6de1251a4c03c84b0dd294faefb86ae81caacfa90",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-suzhou-se",
+      "sha256": "514354b972ea750ea68834ca9ccef41c95bc6dbdb4f5f203fb90922438d104d3",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-suzhou-dock",
+      "sha256": "9df13c21c921100bc4fee694ae958507555227955d35658fcd8e701f78360ef4",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-suzhou-gate",
+      "sha256": "566a9a70f255e4c2defbf508ddef7bd2dccddef519b8579ebbd6001eee28062a",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-city-nw",
+      "sha256": "c2dd1c388d34cd03dbc765247af87fefe200c790a03fa89435f95744c29a8327",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-city-ne",
+      "sha256": "5d7b47430ae9bba67d75aa987599a41679f929fba10c6082cce3d034e845dc78",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-city-sw",
+      "sha256": "1dd8d64a8865a90c42bcb06b9f21c9de802c0b8d850ab9cc711df75fb1b62a09",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-city-se",
+      "sha256": "181cbc558f6592c9bb325c8d466eee899a4916cdcae6025e7251904bea9dfce4",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-house-nw",
+      "sha256": "990f33753a27ef86d92e7e84002c39ade327299db761e11315ba88a6d390bf24",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-house-ne",
+      "sha256": "d9d73e2b0ee63586fd16c8a3a335f19280d8a3f584e3eef37bdaf630603e5f4a",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-house-sw",
+      "sha256": "b3fc0f6b125559cce45291a6e7bd57289baa6a80cedd49ae72dd5be27351134c",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-house-se",
+      "sha256": "c0110590d4459abff666559b4de0265764299720be722a0e9346703698ff9624",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-hall",
+      "sha256": "f0c90584786b5296b52ee98aa3cf40b9c03262a6bd47b4bd68a9ce5d9e1c83c6",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-guest-west",
+      "sha256": "2a4611654168116df5761ff5ba89ce40ca3acc35bc904b2460ff6491a0a3bab4",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-guest-east",
+      "sha256": "dc836cd90a7a62a7ab510374fb6ef9cbb9ff23ad039e70e4b7772c37b10d56cd",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-guest-south",
+      "sha256": "d27f8be96977ef1f13bac6d82f2db979a64e670e9374fe98262d134e7b0658e0",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-guest-row",
+      "sha256": "3eeae084888170ae26f9d82a79873d988efa12558fcae3f1dfc501a0c4a05fd1",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-private-room",
+      "sha256": "430e43c22c3463697d80686061144e1dcf54dae0189ab93a294fb77ac44be4fe",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-shop29",
+      "sha256": "91be761fbd078ba33c03d3e69ab88818365f0ca9cee75834f86dec6ccc07996f",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-shop30",
+      "sha256": "cbd01b9524d6117a64bf93e973c539aef5006068d425ce7bea9f1a3de87acc03",
+      "matches": true
+    },
+    {
+      "id": "yuhang3-shop28",
+      "sha256": "45944c700aa1c3e8cd9be19d0bdc162b7c2718d9a635ac4697c17e639bb15ef0",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court31-nw",
+      "sha256": "ad2b8b55223dd4e159866b8c1eca202793dc3dc97864ccb6db8ea7ff5dee41b3",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court31-ne",
+      "sha256": "757ade57365c74def2b085fb8e9127a643e202d1a074d7b86491631f9c1a2274",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court31-sw",
+      "sha256": "eb400d733c76f7f5e1e89148c6d03bf4a778f5852db0230604f35e52a322ac44",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court31-se",
+      "sha256": "b764bab2114f05b4b374cad2dab31a438d976713872b0adfa4e855a091194604",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court50-nw",
+      "sha256": "d3b51a992dd9f40e4a00f86ec8678ae7292e0ef4113128eba77db137f0d9043a",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court50-ne",
+      "sha256": "f411feab74ebd083e8db647ce2ce172442d39f8dee82375f89ee3f6d67254ed4",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court50-sw",
+      "sha256": "0e9c9c1f720440af59f9b1e7a8284f3773194fd7b57ad5ef1b90ae1080434256",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court50-se",
+      "sha256": "431291f9efb027994fe6e4eae88d7f22582f7b2391ca14ae8b8c9a8c492eff5f",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court31-fragments",
+      "sha256": "4bca41db24610c4a635dfe71452ae09bbc2ce2a03bfc51d5d49bb46fc2c61603",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court50-fragments",
+      "sha256": "d494e343037843c58c31bbddc5747866954f7474f93fcf31d8ccd667ea3e9f1a",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court31-roof",
+      "sha256": "2e98f48d71149afe7de08a6ab310474e19bed5d4b7bb8a2a1aca610c666d2ce3",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court50-roof",
+      "sha256": "2e98f48d71149afe7de08a6ab310474e19bed5d4b7bb8a2a1aca610c666d2ce3",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court31-center",
+      "sha256": "b1e2fd7112ce7bd4e9616b9b6548f8b1e3c366bc9f4fc58fb8a72fafbbf7a518",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-court50-center",
+      "sha256": "ba74600b963934f0363415e76ac632a6ab373b1727f6e62d9a1f2d76ef0cb2e4",
+      "matches": true
+    },
+    {
+      "id": "yuhang4-hall32",
+      "sha256": "0fa772ac25bd98a0d9dfe5afed66b971be25cb6c243a71f6dfefa535b7ac1b6b",
+      "matches": true
+    }
+  ],
+  "scenesManifestSHA256": "8692ada76617076d6b526fbf7ff67060892acc1964e5cdd961c3f483c081d1f6",
+  "evidenceSHA256": {
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-center-prompt.txt": "e6f6d7e39f3a1193b7a3642ce8a1dbc0afc2af578d16b9785efb1ed918a70320",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-center-v1.png": "b1e2fd7112ce7bd4e9616b9b6548f8b1e3c366bc9f4fc58fb8a72fafbbf7a518",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-fragments-prompt.txt": "48ac7104275341e45600762decdc5539cd8bbda00c59cdf857c7c99bceece296",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-fragments-v1.png": "4bca41db24610c4a635dfe71452ae09bbc2ce2a03bfc51d5d49bb46fc2c61603",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-ne-prompt.txt": "99018369c711f9e9c8e2e755a19ad43c84c7fe41be05322c8826ca356501b3ac",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-ne-reference.png": "614f9cae5b4d4b2647bcecd81817ae5ef891a9332cfcecef43ad1cde588f5423",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-ne-v1.png": "757ade57365c74def2b085fb8e9127a643e202d1a074d7b86491631f9c1a2274",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-nw-prompt.txt": "da0d348a6ccc110ea4124a4a76c967f97b5584b35f1d62857b8d6aa8e5b37d4a",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-nw-reference.png": "b520e67167a876459d6e6600349ff405da282fc4ad3bacf1dde2bcad8aedb7fc",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-nw-v1.png": "ad2b8b55223dd4e159866b8c1eca202793dc3dc97864ccb6db8ea7ff5dee41b3",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-overview-v1.png": "7d875eafcb82c9bad4b2f78593764927c44dc7533ea6c1bce8b6b88ad51407f9",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-prompt.txt": "5861403c95c46467121d1bfc9b73521fb2b9e3f36ea0234ec16cd0a9addc936c",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-roof-prompt.txt": "213f4cb09900fc5f021cd0dc9d81e96195708698b2fae8ed59615e954882ed98",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-roof-v1.png": "02641cb3665f45a274bb4d35bb30f39deab7c48a0cc3f7afbda1d1dcb74ca9ad",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-roofwall-prompt.txt": "242f9e427e5df4b6e2e0aba5baa40ee9efe19f75dbe81632b8e04ddaeda58003",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-roofwall-v2.png": "2e98f48d71149afe7de08a6ab310474e19bed5d4b7bb8a2a1aca610c666d2ce3",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-se-prompt.txt": "2f6a5c66a3f65dbdbdc869068319142b1f6e7ff064172cac7eb0735eebe1cefe",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-se-reference.png": "0da10c110c792dc1adfdf6f8ccd3bdd179ed1833037774653a1b51eab33262c0",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-se-v1.png": "b764bab2114f05b4b374cad2dab31a438d976713872b0adfa4e855a091194604",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-stitch-inspect.png": "867d4105531ca7500c8bf000a37821c13da1f8c9bec9f70aed3ee9754d11d0eb",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-sw-prompt.txt": "37c103bba3262468002b06d4fb2da9e1eca8f860a749ab8b4149a81b5b1acdde",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-sw-reference.png": "9323053e7d02b88b26d1d5b8fbe7bce8610dae1ba0bee274025f82a4ac30a38b",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court31-sw-v1.png": "eb400d733c76f7f5e1e89148c6d03bf4a778f5852db0230604f35e52a322ac44",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-center-prompt.txt": "c7222b2d7d9631fba4ff858e88d5d670081d8acf86c8d26e8fa26b05888cfde2",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-center-v1.png": "ba74600b963934f0363415e76ac632a6ab373b1727f6e62d9a1f2d76ef0cb2e4",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-fragments-prompt.txt": "b5cb77c739287a7ba292570c13b5ecbb6d7656c51b34108e03cdda115b90d332",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-fragments-v1.png": "d494e343037843c58c31bbddc5747866954f7474f93fcf31d8ccd667ea3e9f1a",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-ne-prompt.txt": "e8b64bd20c6bd06513b11abb78a737e8759dd91631e665b56d092a2f6440cab9",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-ne-reference.png": "8166dd7b92cfeeb148ff5232499998bcd4997f3ae900b951917cb5cfabf453f8",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-ne-v1.png": "f411feab74ebd083e8db647ce2ce172442d39f8dee82375f89ee3f6d67254ed4",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-nw-prompt.txt": "4676a6e039fd75b5267b8bcb974a003460b4fad04d85460f102e6b7f7b446700",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-nw-reference.png": "6793d92f2939ba2ceef515dffd643d043dca366f4f0722483e3afde19589a998",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-nw-v1.png": "d3b51a992dd9f40e4a00f86ec8678ae7292e0ef4113128eba77db137f0d9043a",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-overview-v1.png": "7803936766b9d1e462d5d41c6555bf3d378d42a6023a8d1cc325590d64ea4fc8",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-prompt.txt": "770c2d18aa4ec3159f46da461ef452972949942ff4f6a9771044485faa146398",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-se-prompt.txt": "63f59b8d9bba1c45cb0d71a44739e7a81170e115ae81f97e348beb0eca5e7ff9",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-se-reference.png": "3ea1b636e696d8145635d4e392d881b9dd658c0b36742a27e59f7bd4f17985c3",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-se-v1.png": "431291f9efb027994fe6e4eae88d7f22582f7b2391ca14ae8b8c9a8c492eff5f",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-sw-prompt.txt": "911dc46a3d369eaa8e2f2ddd34277f43808d2b533fa79ca6b134f878af921b2a",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-sw-reference.png": "45a3e10d755d475ba6897b5c3ade5d5d91859961ffcbf6e3abd7057d5f11f0f3",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/court50-sw-v1.png": "0e9c9c1f720440af59f9b1e7a8284f3773194fd7b57ad5ef1b90ae1080434256",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/layout-evidence.json": "648bd163af8e62d95852e695a49f17dca3259ee0eb2d8ee268cf8002e7fe0487",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map31-event546.png": "1da5a8ff1ed8b9847b0d7b752870812dbfef341ea434906a279537fd6f0ffcdf",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map31-event547.png": "972eabdc1ce286eab4529418f3b197513049eab19adc6231890c411749717627",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map31-event548.png": "d1f7e248f8ae0ee92813c385e6c756355f5b76efc72e28567214ddd10767d614",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map31-event551.png": "b60abb36a1dc8878847e33d7f7dcd24324c6d0ce4a09833d7834f4e818150c38",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map31-event900.png": "798d3dae2b468745b27d5a75089ddcfe5c2a3dc7becb479f0c960b785614bdae",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map31-event901.png": "679893e2831c89f9864a6523f62e433be6ca9815ea9e360978edb2ff771d9c04",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map31-event902.png": "b1498493db950a55c2a8972fa1083560470becc95b9830270751a584c3496304",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map50-event570.png": "a9a9a41b42f4e22b3e87a03fe57e4dc4ef3a8a134bd444d1f4861b4fd7a0bbc9",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map50-event900.png": "3f96cee538fa9ecbe476628de1317e046f2ab2d83f5bd23dda7d450e4e8533e4",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map50-event901.png": "648783f2c07c86c96d8a07c3ec1a5f57c8181978aa6a6719c9e53a415b28e577",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/map50-event902.png": "2d2195bbcf2df97e9e978b9fddb12164b2360345bcf6983a1d23140e3179710b",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/next-map32-inspect.png": "dd3d8201712014219511c0d50ffcfef2fcb04a1bc93ec103cbdd2fb425cfbc92",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/render-check.cjs": "6c8007f4b018f07033b28125b08f2d98c43c42af64711e5973e78cb1c68555ac",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/render-check.json": "9697749e289865a157cbe8fc26b8a89204553d7bee1d18afa9ae5483b9d0b64d",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/se31-inspect.png": "3e3b3606e031ad61e6109a1106e3f76f850b0cb7d15326990fab8a927475d03d",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/se31-v1-candidate.png": "7c8d4fa6b3ba83235a48875e2ad05112fde441b9a213007c71e85499d3590a78",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/se50-inspect.png": "e6acda0a141a7ed05a882e9d978e34ecc8cb3dd8f991e45001ca25d39ac59b7e",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/hall32-prompt.txt": "3803643ecd58ad0610391e9c191ce81dd5d4a544a76c103d4062e3fc1e67eb8e",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/hall32-v1-original.png": "0fa772ac25bd98a0d9dfe5afed66b971be25cb6c243a71f6dfefa535b7ac1b6b",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/layout-evidence.json": "004296184d38c0cf5809a0003290efdc10960659ed6c90ea7eb3819e7c70e961",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/map32-event571.png": "6099f87a76032a958ad16a2b85fc697c97f75e87cd6eeae1dc3ee4faafcb8404",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/map32-event572.png": "826b3d756c5188c92f5ba72bf8902db4698f6746ead8654fcb1fcb611956d474",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/map32-event573.png": "82604801be13f65db50951dc44290c538399c9120377968ca72e417fbe731075",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/map32-event576.png": "ad849c7663dd7a35aebfb5eb4299464130ddd2644b344eebf106b2425748445f",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/render-check.cjs": "c77f64751e7434f6b3d59e487d70b21fc9f84ee07aa6e4d6fe84b72ead1d15b7",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/render-check.json": "b7006e1a88f8fb025f493378a950e6fd9f900157ab8447e2e5f9324b65bbfb86"
+  },
+  "visualReview": {
+    "staticSamples": 15,
+    "actorOcclusionAndWalk": "not tested this batch",
+    "seams": "center platform and long roof repainted after rejected seams; perimeter paving/plant seam audit incomplete",
+    "variantPolicy": "map31 spectators/open exit; map50 empty/closed exit, independent center art. Common roofwall under each variant center."
+  },
+  "widescreen": {
+    "formalGame": "not tested at requested resolutions",
+    "staticEvidence": "1280x400 two320x200 logical views at2x; not widescreen proof",
+    "demos": "independently tested four required viewports, DPR1; see separate handoffs; no user acceptance",
+    "4K": "not tested"
+  },
+  "nextScene": 36,
+  "nextMap": 15,
+  "finalDocumentationSHA256": {
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/handoff.md": "f768ca40f91a31274844c17aa55755abf3408336b56f37e47f812233027d5a78",
+    "qa/character-fixes/2026-12-03-yuhang4-hall/handoff.md": "1e7d067836fe32a3b97db8baa659a4a2dc9f6b04dc4c2a9d7cf1177c0ac7034d",
+    "qa/character-fixes/2026-12-03-yuhang4-courtyard/se31-v1-candidate-prompt.txt": "676e01fcd90cc668278e6a9f38d872cc781b6e5d74101a555de279b1e0e7fd04"
+  }
+}

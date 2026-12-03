@@ -1,0 +1,39 @@
+{
+  "tool": "builtin image_gen",
+  "status": "candidate-pending-main-agent-engine-review",
+  "image": "resources/pal98-hd/actors/stage1-hit-candidate/mgo-627-3-v2.png",
+  "sha256": "d2a5b8af49f98b6ffa8665c30a0223819b24d7320df646be40b22132e27c6d14",
+  "size": [
+    1199,
+    1312
+  ],
+  "mode": "RGBA",
+  "alphaBounds": [
+    127,
+    21,
+    1122,
+    1312
+  ],
+  "sourceChunkSHA256": "20eb1936a6007cbb5971f7b4fc747d15cf48300bc7b395cea0ad54088139a533",
+  "originalFrame": {
+    "id": "mgo:627:3",
+    "frame": 3,
+    "rect": [
+      208,
+      4,
+      60,
+      53
+    ],
+    "sourceSize": [
+      60,
+      53
+    ],
+    "anchor": [
+      30,
+      53
+    ]
+  },
+  "prompt": "Use case: identity-preserve. Asset type: one transparent game sprite for PAL98 Li Xiaoyao, frame mgo:627:3. Image 1 is exact original pose reference. Image 2 is approved portrait for face identity, hairstyle and painted style only. Redraw ONLY the single original figure in a delicate hand-painted Chinese wuxia game illustration style, not pixel art. Preserve the original high isometric viewing angle, compact FOUR-HEADS-TALL proportions and silhouette. He has just been comically tapped on the head by his aunt, grimacing in pain: BOTH hands firmly clutch the sides/top of his own head, both elbows out, BOTH EYES SQUEEZED CLOSED, brow furrowed and mouth open in a small complaining grimace. Slightly bent forward, two legs spread as original, boots planted; body and face angle toward lower-left. No hand on waist, no pointing finger, no smiling or calm face. Black hair with white tie, youthful clean-shaven face recognizably the approved portrait; tan short scarf/collar, white sleeves and pale trousers, short dark teal-black tunic, dark boots. Follow original costume, head pose, hand placement and leg spacing precisely. Exactly two arms and two legs. One isolated complete full body sprite, true transparent background, enough transparent margin around entire silhouette. No aunt, prop, weapon, floor, shadow, particles, labels, text or border. The reference portrait is identity only; do not use its expression or portrait crop.\n",
+  "visualReview": "Both hands now clutch head; both eyes closed, mouth complaining, two arms/two legs. Original squat/bent stance retained; needs actual engine rendering review. Original checked chest pattern preserved; compare costume continuity against current smooth vest sprites. No manifest edited.",
+  "evidence": "qa/pc-remaster-stage1/trace/mgo-627-3-original.png"
+}

@@ -1,0 +1,29 @@
+{
+  "id": 487,
+  "processingVersion": 2,
+  "sourceSha256": "b94e1408577c14ef499d083b5996d4953b12a5180c2499eefa0b19a4d470fea6",
+  "original": "original-sfx/487.wav",
+  "file": "sfx/487.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 5775,
+  "durationSeconds": 0.5238095238095238,
+  "peak": 0.953125,
+  "rms": 0.17004893174505767,
+  "dc": -0.007233495670995671,
+  "clippedSamples": 0,
+  "gainDb": -2.681036420252461,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.8639170527458191,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-2.68104dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "4a96aab387ed32c3922fa220ca518099793c6709239bed5878b5521543b08328",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

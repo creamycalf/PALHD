@@ -1,0 +1,14 @@
+[
+  {
+    "target": "abc:25:3",
+    "source": "abc:25:1",
+    "sourceRGBA_SHA256": "49676fca147045323e35e00a4ff135f14730c00cdbe230a50ad7380fc2c4ff04",
+    "policy": "Byte-identical original frame pixels and geometry; reuse generated artwork while retaining original frame slots/timing."
+  },
+  {
+    "target": "abc:25:4",
+    "source": "abc:25:2",
+    "sourceRGBA_SHA256": "334600a7ac9bd8a2b6177ecdea80d4d9c9b74e1de9b84617477b11fb855456a9",
+    "policy": "Byte-identical original frame pixels and geometry; reuse generated artwork while retaining original frame slots/timing."
+  }
+]

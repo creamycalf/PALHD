@@ -1,0 +1,17 @@
+{
+  "map": 10,
+  "heightfieldEncoding": "L = \u539f\u78b0\u649e\u963b\u6321\u533a\u5185\u5730\u9762\u70b9\u4e0a\u65b9\u7684\u7269\u4f53\u9ad8\u5ea6(\u539f\u50cf\u7d20)\uff0c\u7528\u4e8e\u5b9e\u65f6\u6295\u5f71",
+  "smoothEncoding": "R,G = round(smoothBaseY*4) 16\u4f4d\uff0c\u4ec5\u7528\u4e8e\u5149\u7167",
+  "size": [
+    2048,
+    2048
+  ],
+  "encoding": "R=baseY>>8,G=baseY&255,B=object flag",
+  "rule": "engine scene.c:164 (dy+H)*16+dh*8",
+  "sourceMapChunkSHA256": "69ae65f9c0d75e31a0423ab20ffabc848f98a5d3c2cc705c0d722df8e7d0432f",
+  "objectPixelRatio": 0.013966083526611328,
+  "refinedGroundPixels": 1296,
+  "autoFilledFrontRatio": 0.0036194324493408203,
+  "maxHeight": 152,
+  "outputSHA256": "3907ef9d5eb6bd509ac31eb5325a9db3cf31ccc7b269ac1794a41ac9b46baba7"
+}

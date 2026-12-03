@@ -1,0 +1,78 @@
+{
+  "chunks": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "addedVisibleFrames": 32,
+  "cumulativeVisibleFrames": 139,
+  "remainingVisibleFrames": 482,
+  "checkedFrameIDs": [
+    "abc:33:0",
+    "abc:33:1",
+    "abc:33:2",
+    "abc:34:0",
+    "abc:34:1",
+    "abc:34:2",
+    "abc:34:3",
+    "abc:34:4",
+    "abc:35:0",
+    "abc:35:1",
+    "abc:35:2",
+    "abc:35:3",
+    "abc:36:0",
+    "abc:36:1",
+    "abc:36:2",
+    "abc:36:3",
+    "abc:36:4",
+    "abc:37:0",
+    "abc:37:1",
+    "abc:37:2",
+    "abc:37:3",
+    "abc:37:4",
+    "abc:38:0",
+    "abc:38:1",
+    "abc:38:2",
+    "abc:39:0",
+    "abc:39:1",
+    "abc:40:0",
+    "abc:40:1",
+    "abc:40:2",
+    "abc:40:3",
+    "abc:40:4"
+  ],
+  "rawUnchangedSHA256": {
+    "enemy-battle/abc-0033-v1.png": "309292b7a8e072d24fc02cf970303254e716b825dce8cc38bbac04b459b94cd3",
+    "enemy-battle/abc-0034-v1.png": "08292d1b1cfb26b03f9b54fddfb0b328fd7f37764cc5834efee31fa35ca9b5c4",
+    "enemy-battle/abc-0035-v1.png": "6ef6fe65f39b278fe59d0ea40c1d18526aa743fdcd93f253df50cb4f3a843d3b",
+    "enemy-battle/abc-0036-v1.png": "3b6c9713e2bc80eca1301db739a7ed9cbe7ebb616874a77d06f60341190719c7",
+    "enemy-battle/abc-0037-v1.png": "9b360f0efdff080d22e939246c1d14cef65a2606be4a4634cd98041bc453447b",
+    "enemy-battle/abc-0038-v1.png": "f7554fe122e171ac8fd4e29bf535b42e950922a1db10a0fbd606a0c3fa1a52f0",
+    "enemy-battle/abc-0039-v2.png": "d3946a63e6a3393163e8db5ad37099d01f2df0a689877c81496db3edb6593814",
+    "enemy-battle/abc-0040-v1.png": "1cfd33bb2cc0bce0203fd91e2ddc324a7f465dd3e9d09e0343b2e179a133addc"
+  },
+  "checks": {
+    "originalLogicalSizeAnchorSpriteBounds": "passed",
+    "sourceChunkSHAAndGeneratedRawSHA": "passed",
+    "fiveOriginalBlankIDsRemainUnregistered": "passed",
+    "all32CanvasFramesVisuallyReviewed": "passed"
+  },
+  "visualEvidence": [
+    "comparison-33-34.png",
+    "comparison-35-36.png",
+    "comparison-37-38.png",
+    "comparison-39-40.png"
+  ],
+  "corrections": [
+    "ABC39 v1 rejected for visible gray-white matte. Builtin imagegen cleanup v2 preserves creature and original shadow; Canvas rechecked clean."
+  ],
+  "limitations": [
+    "Static Canvas comparisons at original logical scale x2; no integrated gameplay battle/timing acceptance.",
+    "Fine painted details and smooth translucent shadows interpret source pixel art; not pixel-exact silhouettes."
+  ]
+}

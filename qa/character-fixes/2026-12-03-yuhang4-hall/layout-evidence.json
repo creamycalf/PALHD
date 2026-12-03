@@ -1,0 +1,127 @@
+{
+  "scene": 35,
+  "map": 32,
+  "enter": 8212,
+  "events": [
+    {
+      "id": 571,
+      "x": 1472,
+      "y": 1408,
+      "trigger": 7633,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 5,
+      "sprite": 0
+    },
+    {
+      "id": 572,
+      "x": 688,
+      "y": 1128,
+      "trigger": 7637,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 5,
+      "sprite": 0
+    },
+    {
+      "id": 573,
+      "x": 1216,
+      "y": 1216,
+      "trigger": 0,
+      "auto": 0,
+      "state": 2,
+      "triggerMode": 0,
+      "sprite": 3
+    },
+    {
+      "id": 574,
+      "x": 1184,
+      "y": 1264,
+      "trigger": 8485,
+      "auto": 0,
+      "state": 2,
+      "triggerMode": 2,
+      "sprite": 247
+    },
+    {
+      "id": 575,
+      "x": 1184,
+      "y": 1264,
+      "trigger": 0,
+      "auto": 0,
+      "state": 0,
+      "triggerMode": 0,
+      "sprite": 122
+    },
+    {
+      "id": 576,
+      "x": 992,
+      "y": 1264,
+      "trigger": 8641,
+      "auto": 0,
+      "state": 2,
+      "triggerMode": 2,
+      "sprite": 124
+    },
+    {
+      "id": 577,
+      "x": 1344,
+      "y": 1344,
+      "trigger": 0,
+      "auto": 8454,
+      "state": 0,
+      "triggerMode": 0,
+      "sprite": 405
+    },
+    {
+      "id": 578,
+      "x": 1104,
+      "y": 1240,
+      "trigger": 8645,
+      "auto": 0,
+      "state": 2,
+      "triggerMode": 2,
+      "sprite": 147
+    },
+    {
+      "id": 579,
+      "x": 1088,
+      "y": 1248,
+      "trigger": 8645,
+      "auto": 0,
+      "state": 2,
+      "triggerMode": 2,
+      "sprite": 144
+    },
+    {
+      "id": 580,
+      "x": 736,
+      "y": 1072,
+      "trigger": 0,
+      "auto": 35651,
+      "state": 1,
+      "triggerMode": 0,
+      "sprite": 9
+    },
+    {
+      "id": 581,
+      "x": 1264,
+      "y": 1176,
+      "trigger": 0,
+      "auto": 35652,
+      "state": 1,
+      "triggerMode": 0,
+      "sprite": 9
+    },
+    {
+      "id": 582,
+      "x": 992,
+      "y": 1280,
+      "trigger": 9024,
+      "auto": 9105,
+      "state": 0,
+      "triggerMode": 2,
+      "sprite": 148
+    }
+  ]
+}

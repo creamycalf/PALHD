@@ -1,0 +1,74 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "mgo/0398.png",
+  "sourceChunkSHA256": "84dc32d986e2ee4f339b5bae797f1426b90c070d13f88f18dcea5425bfed87ee",
+  "size": [
+    76,
+    124
+  ],
+  "columns": 2,
+  "rows": 2,
+  "cellSize": [
+    38,
+    62
+  ],
+  "frames": [
+    {
+      "id": "mgo:398:0",
+      "rect": [
+        8,
+        8,
+        22,
+        46
+      ],
+      "anchor": [
+        19,
+        54
+      ],
+      "rgbaSHA256": "413e1040213c7f62b47db30675456eeaaf6e5a526ce7b995ebebc6b7471657b2"
+    },
+    {
+      "id": "mgo:398:1",
+      "rect": [
+        46,
+        8,
+        22,
+        46
+      ],
+      "anchor": [
+        57,
+        54
+      ],
+      "rgbaSHA256": "ed3db3166a859f505f754a08b58a125ac55fe4cae9769b5754e8f658ce89b8e3"
+    },
+    {
+      "id": "mgo:398:2",
+      "rect": [
+        8,
+        70,
+        22,
+        46
+      ],
+      "anchor": [
+        19,
+        116
+      ],
+      "rgbaSHA256": "c9951dd4fa8d0f59f2b85e34a9f88181e8dd24d18bb75a3c064a9065ce9654a0"
+    },
+    {
+      "id": "mgo:398:3",
+      "rect": [
+        46,
+        70,
+        22,
+        46
+      ],
+      "anchor": [
+        57,
+        116
+      ],
+      "rgbaSHA256": "e8a5b937c7bc4abe4d7fa0fe067e1389972ace50a348e7ea68497ce5c2bb68c5"
+    }
+  ]
+}

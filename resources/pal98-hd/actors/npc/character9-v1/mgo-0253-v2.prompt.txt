@@ -1,0 +1,1 @@
+Remove all background and ground shadows from this seven-cell coffin sprite atlas. True transparent PNG RGBA alpha0 outside the seven coffin/character combinations. Preserve coffin wood, skull characters, clothing, poses, colors and positions exactly. Four columns two rows, last cell empty transparent. No white or gray background, fog, glow or floor. Keep artwork unchanged.

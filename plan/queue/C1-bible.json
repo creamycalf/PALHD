@@ -1,0 +1,1985 @@
+[
+  {
+    "id": "C1-person-01",
+    "order": 10,
+    "type": "character-bible",
+    "target": {
+      "name": "李逍遥",
+      "mgo": [
+        2
+      ],
+      "rgm": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "mgoCandidates": [
+        3,
+        4,
+        7,
+        10,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        26,
+        31,
+        32,
+        49,
+        83,
+        90,
+        91,
+        105,
+        123,
+        135,
+        141,
+        143,
+        145,
+        147,
+        148,
+        152,
+        198,
+        206,
+        210,
+        212,
+        220,
+        229,
+        239,
+        244,
+        245,
+        251,
+        252,
+        338,
+        349,
+        350,
+        355,
+        358,
+        360,
+        365,
+        372,
+        375,
+        382,
+        384,
+        387,
+        393,
+        396,
+        400,
+        405,
+        423,
+        428,
+        438,
+        443,
+        445,
+        446,
+        447,
+        451,
+        476,
+        478,
+        492,
+        505,
+        506,
+        535,
+        553,
+        588
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-02",
+    "order": 20,
+    "type": "character-bible",
+    "target": {
+      "name": "赵灵儿",
+      "mgo": [
+        3
+      ],
+      "rgm": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        88,
+        89,
+        90,
+        91
+      ],
+      "mgoCandidates": [
+        3,
+        18,
+        105,
+        138,
+        148,
+        149,
+        210,
+        212,
+        220,
+        229,
+        239,
+        244,
+        365,
+        372,
+        393
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-03",
+    "order": 30,
+    "type": "character-bible",
+    "target": {
+      "name": "林月如",
+      "mgo": [
+        7
+      ],
+      "rgm": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "mgoCandidates": [
+        7,
+        19,
+        23,
+        51,
+        91,
+        145,
+        198,
+        220,
+        229,
+        245,
+        252,
+        349,
+        350,
+        382,
+        384,
+        387,
+        396,
+        400,
+        401,
+        428,
+        438,
+        441,
+        445,
+        446,
+        451,
+        476,
+        492,
+        505,
+        506
+      ],
+      "abc": [
+        82,
+        85
+      ],
+      "bossChapters": [
+        2,
+        2
+      ]
+    },
+    "chapter": 2,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-04",
+    "order": 40,
+    "type": "character-bible",
+    "target": {
+      "name": "阿奴",
+      "mgo": [
+        5
+      ],
+      "rgm": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "mgoCandidates": [
+        26,
+        423,
+        478
+      ]
+    },
+    "chapter": 7,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-05",
+    "order": 50,
+    "type": "character-bible",
+    "target": {
+      "name": "秀兰",
+      "mgo": [],
+      "rgm": [
+        33,
+        34,
+        35
+      ],
+      "mgoCandidates": [
+        4
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-06",
+    "order": 60,
+    "type": "character-bible",
+    "target": {
+      "name": "唐钰",
+      "mgo": [],
+      "rgm": [
+        36
+      ],
+      "mgoCandidates": [
+        412
+      ]
+    },
+    "chapter": 8,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-07",
+    "order": 70,
+    "type": "character-bible",
+    "target": {
+      "name": "酒剑仙",
+      "mgo": [],
+      "rgm": [
+        37
+      ],
+      "mgoCandidates": [
+        16,
+        384,
+        476,
+        616
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-08",
+    "order": 80,
+    "type": "character-bible",
+    "target": {
+      "name": "江少云",
+      "mgo": [],
+      "rgm": [
+        38
+      ],
+      "mgoCandidates": [
+        15
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-09",
+    "order": 90,
+    "type": "character-bible",
+    "target": {
+      "name": "张四",
+      "mgo": [],
+      "rgm": [
+        39
+      ],
+      "mgoCandidates": [
+        13
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-10",
+    "order": 100,
+    "type": "character-bible",
+    "target": {
+      "name": "刘晋元",
+      "mgo": [],
+      "rgm": [
+        40
+      ],
+      "mgoCandidates": [
+        405,
+        451
+      ]
+    },
+    "chapter": 2,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-11",
+    "order": 110,
+    "type": "character-bible",
+    "target": {
+      "name": "姬三娘（女飞贼）",
+      "mgo": [],
+      "rgm": [
+        41,
+        42
+      ],
+      "mgoCandidates": [
+        349,
+        350
+      ],
+      "abc": [
+        81
+      ],
+      "bossChapters": [
+        4
+      ]
+    },
+    "chapter": 4,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-12",
+    "order": 120,
+    "type": "character-bible",
+    "target": {
+      "name": "天鬼皇",
+      "mgo": [],
+      "rgm": [
+        43
+      ],
+      "mgoCandidates": [
+        506
+      ],
+      "abc": [
+        131
+      ],
+      "bossChapters": [
+        6
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-13",
+    "order": 130,
+    "type": "character-bible",
+    "target": {
+      "name": "盖罗娇",
+      "mgo": [
+        26
+      ],
+      "rgm": [
+        44
+      ],
+      "mgoCandidates": [
+        26,
+        198,
+        428
+      ],
+      "abc": [
+        102
+      ],
+      "bossChapters": [
+        8
+      ]
+    },
+    "chapter": 4,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-14",
+    "order": 140,
+    "type": "character-bible",
+    "target": {
+      "name": "白苗族长",
+      "mgo": [],
+      "rgm": [
+        45
+      ],
+      "mgoCandidates": [
+        24
+      ]
+    },
+    "chapter": 8,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-15",
+    "order": 150,
+    "type": "character-bible",
+    "target": {
+      "name": "阿桃",
+      "mgo": [],
+      "rgm": [
+        46
+      ],
+      "mgoCandidates": [
+        22
+      ]
+    },
+    "chapter": 7,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-16",
+    "order": 160,
+    "type": "character-bible",
+    "target": {
+      "name": "姜婉儿",
+      "mgo": [],
+      "rgm": [
+        47
+      ],
+      "mgoCandidates": []
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-17",
+    "order": 170,
+    "type": "character-bible",
+    "target": {
+      "name": "彩依",
+      "mgo": [],
+      "rgm": [
+        48,
+        49
+      ],
+      "mgoCandidates": [
+        23,
+        445,
+        451
+      ]
+    },
+    "chapter": 5,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-18",
+    "order": 180,
+    "type": "character-bible",
+    "target": {
+      "name": "韩梦慈",
+      "mgo": [],
+      "rgm": [
+        50,
+        51
+      ],
+      "mgoCandidates": [
+        138
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-19",
+    "order": 190,
+    "type": "character-bible",
+    "target": {
+      "name": "香兰",
+      "mgo": [],
+      "rgm": [
+        52
+      ],
+      "mgoCandidates": [
+        20
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-20",
+    "order": 200,
+    "type": "character-bible",
+    "target": {
+      "name": "毒娘子",
+      "mgo": [],
+      "rgm": [
+        53
+      ],
+      "mgoCandidates": [],
+      "abc": [
+        99
+      ]
+    },
+    "chapter": 5,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-21",
+    "order": 210,
+    "type": "character-bible",
+    "target": {
+      "name": "李大娘",
+      "mgo": [],
+      "rgm": [
+        54,
+        55
+      ],
+      "mgoCandidates": [
+        18,
+        21
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-22",
+    "order": 220,
+    "type": "character-bible",
+    "target": {
+      "name": "莺莺夫人",
+      "mgo": [],
+      "rgm": [
+        56
+      ],
+      "mgoCandidates": [
+        322,
+        323
+      ]
+    },
+    "chapter": 5,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-23",
+    "order": 230,
+    "type": "character-bible",
+    "target": {
+      "name": "蛇妖男",
+      "mgo": [],
+      "rgm": [
+        57
+      ],
+      "mgoCandidates": [
+        251
+      ],
+      "abc": [
+        88
+      ]
+    },
+    "chapter": 2,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-24",
+    "order": 240,
+    "type": "character-bible",
+    "target": {
+      "name": "蜀山前辈遗灵",
+      "mgo": [],
+      "rgm": [
+        58
+      ],
+      "mgoCandidates": [
+        505
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-25",
+    "order": 250,
+    "type": "character-bible",
+    "target": {
+      "name": "苗人首领",
+      "mgo": [],
+      "rgm": [
+        59
+      ],
+      "mgoCandidates": [
+        21,
+        207
+      ],
+      "abc": [
+        87
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-26",
+    "order": 260,
+    "type": "character-bible",
+    "target": {
+      "name": "石长老",
+      "mgo": [],
+      "rgm": [
+        60
+      ],
+      "mgoCandidates": [
+        138
+      ],
+      "abc": [
+        119,
+        148
+      ],
+      "bossChapters": [
+        3,
+        3
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-27",
+    "order": 270,
+    "type": "character-bible",
+    "target": {
+      "name": "判官",
+      "mgo": [],
+      "rgm": [
+        61
+      ],
+      "mgoCandidates": [
+        372
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-28",
+    "order": 280,
+    "type": "character-bible",
+    "target": {
+      "name": "扬州太守",
+      "mgo": [],
+      "rgm": [
+        62
+      ],
+      "mgoCandidates": [
+        382
+      ]
+    },
+    "chapter": 4,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-29",
+    "order": 290,
+    "type": "character-bible",
+    "target": {
+      "name": "剑圣",
+      "mgo": [],
+      "rgm": [
+        63
+      ],
+      "mgoCandidates": [
+        358
+      ],
+      "abc": [
+        96
+      ]
+    },
+    "chapter": 4,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-30",
+    "order": 300,
+    "type": "character-bible",
+    "target": {
+      "name": "林天南",
+      "mgo": [],
+      "rgm": [
+        64
+      ],
+      "mgoCandidates": [],
+      "abc": [
+        127
+      ],
+      "bossChapters": [
+        5
+      ]
+    },
+    "chapter": 2,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-31",
+    "order": 310,
+    "type": "character-bible",
+    "target": {
+      "name": "韩医仙",
+      "mgo": [],
+      "rgm": [
+        65
+      ],
+      "mgoCandidates": [
+        91,
+        393
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-32",
+    "order": 320,
+    "type": "character-bible",
+    "target": {
+      "name": "骆员外",
+      "mgo": [],
+      "rgm": [
+        66
+      ],
+      "mgoCandidates": [
+        90
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-33",
+    "order": 330,
+    "type": "character-bible",
+    "target": {
+      "name": "刘夫人（云姨）",
+      "mgo": [],
+      "rgm": [
+        67
+      ],
+      "mgoCandidates": [
+        81
+      ]
+    },
+    "chapter": 5,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-34",
+    "order": 340,
+    "type": "character-bible",
+    "target": {
+      "name": "RGM68未具名NPC",
+      "mgo": [],
+      "rgm": [
+        68
+      ],
+      "mgoCandidates": []
+    },
+    "chapter": 5,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-35",
+    "order": 350,
+    "type": "character-bible",
+    "target": {
+      "name": "书中仙",
+      "mgo": [],
+      "rgm": [
+        69
+      ],
+      "mgoCandidates": [
+        504
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-36",
+    "order": 360,
+    "type": "character-bible",
+    "target": {
+      "name": "巫王",
+      "mgo": [],
+      "rgm": [
+        70,
+        71
+      ],
+      "mgoCandidates": []
+    },
+    "chapter": 8,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-37",
+    "order": 370,
+    "type": "character-bible",
+    "target": {
+      "name": "灵月宫主",
+      "mgo": [],
+      "rgm": [
+        72
+      ],
+      "mgoCandidates": []
+    },
+    "chapter": 9,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-38",
+    "order": 380,
+    "type": "character-bible",
+    "target": {
+      "name": "巫后（林青儿）",
+      "mgo": [
+        525
+      ],
+      "rgm": [
+        73
+      ],
+      "mgoCandidates": []
+    },
+    "chapter": 9,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-39",
+    "order": 390,
+    "type": "character-bible",
+    "target": {
+      "name": "幼年赵灵儿",
+      "mgo": [],
+      "rgm": [
+        74
+      ],
+      "mgoCandidates": [
+        553
+      ]
+    },
+    "chapter": 9,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-40",
+    "order": 400,
+    "type": "character-bible",
+    "target": {
+      "name": "回梦妇人（身份待核）",
+      "mgo": [],
+      "rgm": [
+        75
+      ],
+      "mgoCandidates": [
+        553,
+        588
+      ]
+    },
+    "chapter": 9,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-41",
+    "order": 410,
+    "type": "character-bible",
+    "target": {
+      "name": "婢女阿香",
+      "mgo": [],
+      "rgm": [
+        76
+      ],
+      "mgoCandidates": [
+        405
+      ]
+    },
+    "chapter": 5,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-42",
+    "order": 420,
+    "type": "character-bible",
+    "target": {
+      "name": "姥姥",
+      "mgo": [],
+      "rgm": [
+        77
+      ],
+      "mgoCandidates": [
+        212
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-43",
+    "order": 430,
+    "type": "character-bible",
+    "target": {
+      "name": "拜月教主",
+      "mgo": [],
+      "rgm": [
+        80,
+        81
+      ],
+      "mgoCandidates": [],
+      "abc": [
+        149
+      ],
+      "bossChapters": [
+        8
+      ]
+    },
+    "chapter": 10,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-44",
+    "order": 440,
+    "type": "character-bible",
+    "target": {
+      "name": "圣姑",
+      "mgo": [],
+      "rgm": [
+        82
+      ],
+      "mgoCandidates": [
+        609
+      ]
+    },
+    "chapter": 7,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-45",
+    "order": 450,
+    "type": "character-bible",
+    "target": {
+      "name": "金蟾鬼母",
+      "mgo": [],
+      "rgm": [
+        83,
+        84
+      ],
+      "mgoCandidates": [
+        19,
+        145
+      ],
+      "abc": [
+        101,
+        68
+      ],
+      "bossChapters": [
+        4,
+        4
+      ]
+    },
+    "chapter": 4,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-46",
+    "order": 460,
+    "type": "character-bible",
+    "target": {
+      "name": "幼年李逍遥",
+      "mgo": [],
+      "rgm": [
+        85
+      ],
+      "mgoCandidates": [
+        10,
+        535
+      ]
+    },
+    "chapter": 9,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-47",
+    "order": 470,
+    "type": "character-bible",
+    "target": {
+      "name": "小石头（智泽）",
+      "mgo": [],
+      "rgm": [
+        86
+      ],
+      "mgoCandidates": [
+        372,
+        396
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-person-48",
+    "order": 480,
+    "type": "character-bible",
+    "target": {
+      "name": "王小虎",
+      "mgo": [
+        32
+      ],
+      "rgm": [
+        87
+      ],
+      "mgoCandidates": [
+        32
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "mgo为已知编号；mgoCandidates仅同事件脚本关联线索，可能是对话对象，不作为身份定论；空mgo待C1按原事件/联系表核对。冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc65",
+    "order": 1065,
+    "type": "character-bible",
+    "target": {
+      "name": "树妖",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        65
+      ]
+    },
+    "chapter": 8,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "原版战斗Boss；无已证实mgo/rgm编号，不臆造；地图身份后续核对。战斗非Q，冻结五帧不改。"
+  },
+  {
+    "id": "C1-boss-abc66",
+    "order": 1066,
+    "type": "character-bible",
+    "target": {
+      "name": "麒麟",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        66
+      ]
+    },
+    "chapter": 8,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "原版战斗Boss；无已证实mgo/rgm编号，不臆造；地图身份后续核对。战斗非Q，冻结五帧不改。"
+  },
+  {
+    "id": "C1-boss-abc67",
+    "order": 1067,
+    "type": "character-bible",
+    "target": {
+      "name": "凤凰",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        67
+      ]
+    },
+    "chapter": 7,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "原版战斗Boss；无已证实mgo/rgm编号，不臆造；地图身份后续核对。战斗非Q，冻结五帧不改。"
+  },
+  {
+    "id": "C1-boss-abc72",
+    "order": 1072,
+    "type": "character-bible",
+    "target": {
+      "name": "狐妖女",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        72
+      ],
+      "originalNames": [
+        "狐狸精"
+      ]
+    },
+    "chapter": 2,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc75",
+    "order": 1075,
+    "type": "character-bible",
+    "target": {
+      "name": "鬼将军",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        75
+      ],
+      "originalNames": [
+        "僵尸王"
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc76",
+    "order": 1076,
+    "type": "character-bible",
+    "target": {
+      "name": "赤鬼王",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        76
+      ]
+    },
+    "chapter": 3,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "原版战斗Boss；无已证实mgo/rgm编号，不臆造；地图身份后续核对。战斗非Q，冻结五帧不改。"
+  },
+  {
+    "id": "C1-boss-abc77",
+    "order": 1077,
+    "type": "character-bible",
+    "target": {
+      "name": "木道人",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        77
+      ],
+      "originalNames": [
+        "木灵道士"
+      ]
+    },
+    "chapter": 7,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc121",
+    "order": 1121,
+    "type": "character-bible",
+    "target": {
+      "name": "镇狱明王",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        121
+      ],
+      "originalNames": [
+        "明王"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc123",
+    "order": 1123,
+    "type": "character-bible",
+    "target": {
+      "name": "雷龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        123
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "原版战斗Boss；无已证实mgo/rgm编号，不臆造；地图身份后续核对。战斗非Q，冻结五帧不改。"
+  },
+  {
+    "id": "C1-boss-abc135",
+    "order": 1135,
+    "type": "character-bible",
+    "target": {
+      "name": "黑凤凰",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        135
+      ],
+      "originalNames": [
+        "黑凤凰"
+      ]
+    },
+    "chapter": 7,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc141",
+    "order": 1141,
+    "type": "character-bible",
+    "target": {
+      "name": "毒神龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        141
+      ],
+      "originalNames": [
+        "毒神龙"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc142",
+    "order": 1142,
+    "type": "character-bible",
+    "target": {
+      "name": "金神龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        142
+      ],
+      "originalNames": [
+        "金神龙"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc143",
+    "order": 1143,
+    "type": "character-bible",
+    "target": {
+      "name": "土神龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        143
+      ],
+      "originalNames": [
+        "土神龙"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc144",
+    "order": 1144,
+    "type": "character-bible",
+    "target": {
+      "name": "火神龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        144
+      ],
+      "originalNames": [
+        "火神龙"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc145",
+    "order": 1145,
+    "type": "character-bible",
+    "target": {
+      "name": "冰神龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        145
+      ],
+      "originalNames": [
+        "冰神龙"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc146",
+    "order": 1146,
+    "type": "character-bible",
+    "target": {
+      "name": "风神龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        146
+      ],
+      "originalNames": [
+        "风神龙"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc147",
+    "order": 1147,
+    "type": "character-bible",
+    "target": {
+      "name": "雷神龙",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        147
+      ],
+      "originalNames": [
+        "雷神龙"
+      ]
+    },
+    "chapter": 6,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  },
+  {
+    "id": "C1-boss-abc150",
+    "order": 1150,
+    "type": "character-bible",
+    "target": {
+      "name": "水魔兽",
+      "mgo": [],
+      "rgm": [],
+      "abc": [
+        150
+      ],
+      "originalNames": [
+        "八头蛇"
+      ]
+    },
+    "chapter": 8,
+    "refs": [
+      "resources/pal98-hd/enemy-battle/native-context.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "剧情名与原战斗内部名分别保留；无已证实mgo/rgm编号，不臆造。战斗非Q；冻结素材不改。"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "id": 260,
+  "processingVersion": 2,
+  "sourceSha256": "21ddb407b4105c0f78ad4e32d048d0b56a3057f86410cb726b32d57cc10c3953",
+  "original": "original-sfx/260.wav",
+  "file": "sfx/260.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 34548,
+  "durationSeconds": 1.5668027210884354,
+  "peak": 0.77862548828125,
+  "rms": 0.17607972655310622,
+  "dc": -0.00025265777471289945,
+  "clippedSamples": 0,
+  "gainDb": -0.9246115243399898,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7207098603248596,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-0.92461dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "cd3fa9d546331bd32ac19b4103f6314d18e52a0f72fa9ec5d5405ff7433f2982",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

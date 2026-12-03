@@ -1,0 +1,28 @@
+{
+  "id": 420,
+  "processingVersion": 2,
+  "sourceSha256": "cdbd5a33765ec7ee1597905bb424001cf0a2d39469d2e413a04998088b57eb09",
+  "original": "original-sfx/420.wav",
+  "file": "sfx/420.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 16005,
+  "durationSeconds": 0.7258503401360544,
+  "peak": 1.0,
+  "rms": 0.19976982709475846,
+  "dc": -0.0023540159569275226,
+  "clippedSamples": 2,
+  "gainDb": -3.0980391997148637,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7105228900909424,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.09804dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "28c23c67388f1be8d163eb31c2a43838697555a54b3adf04628677cbc9c7253f",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

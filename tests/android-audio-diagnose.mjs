@@ -1,0 +1,2 @@
+import {connect} from '../tools/release/android-cdp.mjs';
+const c=await connect();try{console.log(await c.evaluate("({hidden:document.hidden,visibility:document.visibilityState,running:palFullTest.state().running,hd:palFullTest.audio.state,native:Module.SDL2.audioContext.state})"));await c.tap('#settings-close');console.log(await c.evaluate("({hd:palFullTest.audio.state,native:Module.SDL2.audioContext.state})"));}finally{c.close();}

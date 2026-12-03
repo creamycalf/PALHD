@@ -1,0 +1,11 @@
+Use case: identity-preserve. Redraw these user-provided battle poses with STRICT RIGHT-HANDED sword anatomy. EXACTLY FOUR sprites in 2 columns 2 rows corresponding to original guide frames 3,4,5,6, in that order. Same adult woman as reference2, compact 3.2-head standing-equivalent anatomy, loose long black hair, white high collar/shoulder panels, purple split tunic and boots, ivory trousers. Original guide1 is pose authority.
+ALL four are viewed from BEHIND, back of violet tunic and hair prominent. Her ANATOMICAL RIGHT SHOULDER is on the RIGHT side of her upper back in the image, RIGHT upper arm connected there, RIGHT elbow then forearm and RIGHT HAND gripping sword. Trace that connection visibly with an unobstructed elbow and sword hilt. Anatomical LEFT arm is on LEFT side of back and its hand is EMPTY. ONE sword only.
+TOP LEFT F2:3: back-three-quarter facing upper-left, right upper arm at screen RIGHT raised and bends ACROSS toward screen LEFT near the brow, sword held in RIGHT HAND with blade tip toward UPPER LEFT above eye line. Left EMPTY hand reaches toward screen LEFT below chest, its forearm is lower than right sword forearm. Wide grounded lunge.
+TOP RIGHT F2:4: back-three-quarter head twists upper-RIGHT while body recoils backwards, sword RIGHT HAND low at right waist, blade extends horizontally across waist to screen LEFT. EMPTY LEFT arm pulled back to left, clearly separate empty fingers.
+BOTTOM LEFT F2:5: back-three-quarter facing upper-left, RIGHT arm at screen RIGHT hip holds sword diagonally up-RIGHT, LEFT EMPTY elbow on screen LEFT raises forearm near head with open palm, planted spread boots.
+BOTTOM RIGHT F2:6: back-three-quarter facing upper-left, RIGHT ARM and sword remain at SCREEN RIGHT HIP, blade diagonally up-RIGHT. LEFT EMPTY ARM extends horizontally straight screen LEFT, open palm leading. Never put sword in extended left hand.
+Same head scale in all sprites. No scabbard or second blade, no facial look toward viewer, no hand swap, no labels, effects, ground, cast shadows or background. Separate whole sprites with generous safe transparent padding. Genuine transparent RGBA.
+
+Reference paths
+F:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/references/f-0002.png
+F:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0007-compact-v1.png

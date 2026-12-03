@@ -1,0 +1,1 @@
+Edit image1: completely remove all dark brown/gray background haze and glow, leave only five elderly man sprites on TRUE TRANSPARENT RGBA. Preserve exactly the same five characters, clothing, poses, staff, grid and proportions. No matte, no shadows or ground. Do not crop limbs/staff. Image2 is original pose reference.

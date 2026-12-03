@@ -1,0 +1,67 @@
+[
+  {
+    "id": "abc:115:9",
+    "sourceChunkSHA256": "74d8b10002297c74452f72371b58c5716ee9ced7caa6c100d932e39108081f32",
+    "atlas": "abc/0115.png",
+    "rect": [
+      1398,
+      54,
+      54,
+      131
+    ],
+    "nonzeroAlphaPixels": 0,
+    "policy": "Preserve original transparent frame and native animation timing."
+  },
+  {
+    "id": "abc:115:10",
+    "sourceChunkSHA256": "74d8b10002297c74452f72371b58c5716ee9ced7caa6c100d932e39108081f32",
+    "atlas": "abc/0115.png",
+    "rect": [
+      1548,
+      54,
+      54,
+      131
+    ],
+    "nonzeroAlphaPixels": 0,
+    "policy": "Preserve original transparent frame and native animation timing."
+  },
+  {
+    "id": "abc:126:6",
+    "sourceChunkSHA256": "5c52201624f00309fd8c665fc4d5498dfaf18da1dc9f8a3f1c007e5362cd7044",
+    "atlas": "abc/0126.png",
+    "rect": [
+      730,
+      140,
+      9,
+      3
+    ],
+    "nonzeroAlphaPixels": 0,
+    "policy": "Preserve original transparent frame and native animation timing."
+  },
+  {
+    "id": "abc:126:7",
+    "sourceChunkSHA256": "5c52201624f00309fd8c665fc4d5498dfaf18da1dc9f8a3f1c007e5362cd7044",
+    "atlas": "abc/0126.png",
+    "rect": [
+      843,
+      140,
+      9,
+      3
+    ],
+    "nonzeroAlphaPixels": 0,
+    "policy": "Preserve original transparent frame and native animation timing."
+  },
+  {
+    "id": "abc:126:8",
+    "sourceChunkSHA256": "5c52201624f00309fd8c665fc4d5498dfaf18da1dc9f8a3f1c007e5362cd7044",
+    "atlas": "abc/0126.png",
+    "rect": [
+      956,
+      140,
+      9,
+      3
+    ],
+    "nonzeroAlphaPixels": 0,
+    "policy": "Preserve original transparent frame and native animation timing."
+  }
+]

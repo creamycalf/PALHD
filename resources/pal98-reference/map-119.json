@@ -1,0 +1,29 @@
+{
+  "mapId": 119,
+  "mapChunk": 119,
+  "gopChunk": 119,
+  "paletteChunk": 0,
+  "paletteMode": "day, VGA channel << 2",
+  "fullSize": [
+    2080,
+    2112
+  ],
+  "cropBox": [
+    0,
+    24,
+    2064,
+    2079
+  ],
+  "cropSize": [
+    2064,
+    2055
+  ],
+  "worldOriginInFull": [
+    16,
+    32
+  ],
+  "sourceMapChunkSHA256": "38c2e2986da1576da89ea2f7f75cd4edcdd9a82e23376fb129b32c8c46075957",
+  "nativeResolution": true,
+  "containsActors": false,
+  "containsUI": false
+}

@@ -1,0 +1,54 @@
+{
+  "id": 47,
+  "sourceSha256": "cacae483ab08b4ee89b2ad43a5b509499bc1516d4b955e952a2431472b633384",
+  "original": "original-midi/047.mid",
+  "file": "music/047.ogg",
+  "format": 0,
+  "tracks": 1,
+  "ticksPerQuarter": 120,
+  "endTick": 7680,
+  "durationSeconds": 22.857152,
+  "noteOnCount": 789,
+  "programChanges": [
+    [
+      0,
+      99
+    ],
+    [
+      1,
+      48
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      25
+    ],
+    [
+      4,
+      25
+    ],
+    [
+      5,
+      37
+    ],
+    [
+      9,
+      16
+    ]
+  ],
+  "markers": [],
+  "loopStart": 0,
+  "loopEnd": 22.857152,
+  "loopPolicy": "Original engine whole-MIDI replay; use engine loop flag, not unconditional looping.",
+  "renderer": "FluidSynth 2.6.2 / GeneralUser GS 2.0.3",
+  "sampleRate": 48000,
+  "renderedDuration": 30.688,
+  "gainDb": 0.379999999999999,
+  "sourceRenderLufs": -18.38,
+  "sourceRenderTruePeakDb": -4.39,
+  "soundfontSha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+  "outputSha256": "5f5477b7eb5a041886715082c4e486db0faa89d718ead81941cc350e2cb62b92"
+}

@@ -1,0 +1,103 @@
+{
+  "updated": "2026-11-15",
+  "batchCompletedChunks": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "addedFrames": 64,
+  "totalRegisteredFrames": 1079,
+  "fullyCoveredGroups": 148,
+  "verification": "All 64 frames in 8 ordinary NPC groups reviewed in actual HDAssets Canvas. Original logicalSize, spriteBounds and anchors verified; generated PNG SHA unchanged. 98/100/102/104 reuse exact source-equivalent 97/99/101/103 standing frames with byte hashes. No game logic edits.",
+  "pendingIdentity": {
+    "47": "Unknown golden small animal, not reliably a chick. inspect-47.png labeled original frames. Events scene5/map1 events93,94; scene50/map46 events822,825,826,829; scene207/map163 events3493-3495. No dialog trigger, autoscripts36275/36311. Do not activate prior chick generations.",
+    "70": "Single small brown debris/object not yet identified.",
+    "74": "Single thin gold diagonal object not yet identified.",
+    "75": "Previously deferred unknown.",
+    "457": "Excluded from heroine batch: Shangshu wife (尚书夫人), script19987 explicit sleeping woman; Lin calls her云姨19991-19992. Purple long gown and twin buns, not Lin. Later NPC art."
+  },
+  "characterStyleHold": {},
+  "nextCandidates": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+  ],
+  "rootOwned": [
+    2,
+    71,
+    73,
+    193,
+    627,
+    628
+  ],
+  "heroineV2": {
+    "completed": [
+      3,
+      7,
+      194,
+      222,
+      229,
+      235,
+      238,
+      239,
+      240,
+      244,
+      245,
+      363,
+      364,
+      365,
+      385,
+      394,
+      398,
+      400,
+      417,
+      434,
+      438,
+      459,
+      498,
+      499,
+      500,
+      511,
+      512,
+      516,
+      521,
+      533,
+      534,
+      629
+    ],
+    "framesReplaced": 24,
+    "references": [
+      "characters/zhao-linger-canonical-v2.png",
+      "characters/lin-yueru-canonical-v2.png"
+    ],
+    "review": "Actual Canvas all 24 frames, directions and original logicalSize/anchors unchanged.",
+    "next": [],
+    "identityEvidence": {
+      "3": "DATA3 role1 Zhao Linger",
+      "7": "DATA3 role2 Lin Yueru",
+      "245": "SSS opcode0065 entry8824 role2;13 purple gown gesture frames",
+      "533": "SSS opcode0065 entry24773 role2;12 monochrome red walking frames",
+      "534": "SSS opcode0065 entry24772 role1;16 young female serpent red frames"
+    },
+    "needsInvestigation": "Confirmed heroine candidates complete.246/568 remain unidentified serpent women, not assumed Zhao.4/18/457 excluded. OrdinaryNPCmayresume.",
+    "coverageManifest": "actors/npc/heroine-coverage-v2.json"
+  }
+}

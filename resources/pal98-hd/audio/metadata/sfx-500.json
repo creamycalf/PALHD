@@ -1,0 +1,29 @@
+{
+  "id": 500,
+  "processingVersion": 2,
+  "sourceSha256": "cde178f6cf312147bc480915ca02a946898a9db05cbf62ea8bd23e147667dda9",
+  "original": "original-sfx/500.wav",
+  "file": "sfx/500.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 20812,
+  "durationSeconds": 1.8877097505668934,
+  "peak": 0.9609375,
+  "rms": 0.21174104388884823,
+  "dc": -0.0049438124639630985,
+  "clippedSamples": 0,
+  "gainDb": -2.7519420355454556,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7384889721870422,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-2.75194dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "6262446562bc6ad8e44757da44793b48a8f0d66de61443cb186a822681a845aa",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

@@ -1,0 +1,11 @@
+const {spawn}=require('node:child_process');
+const path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const pc=path.join(root,'deliverables/2026-11-16-r5b/PAL98-HD-PC');
+const server=spawn(path.join(pc,'runtime/node.exe'),['tools/server.mjs'],{cwd:pc,env:{...process.env,PAL_PORT:'4181'},windowsHide:true,stdio:['ignore','pipe','inherit']});
+let started=false;
+server.stdout.on('data',data=>{if(started||!data.toString().includes('http://'))return;started=true;
+ const test=spawn(process.execPath,['tests/full-game-browser.cjs'],{cwd:root,env:{...process.env,PAL_TEST_BASE_URL:'http://127.0.0.1:4181',PAL_TEST_PREFIX:'r5b-package'},windowsHide:true,stdio:'inherit'});
+ test.on('exit',code=>{server.kill();process.exitCode=code??1;});
+});
+server.on('exit',()=>{if(!started)process.exitCode=1;});

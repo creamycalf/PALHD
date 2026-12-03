@@ -1,0 +1,75 @@
+{
+  "status": "candidate-canvas-reviewed-pending-in-engine",
+  "identity": {
+    "abc": 80,
+    "object": 477,
+    "name": "小双钩",
+    "suggestedNativeTeam": 298
+  },
+  "rawOutput": "C:\\Users\\lxx\\.codex\\generated_images\\01a1e29a-e031-7731-b696-70b8d1e6e521\\exec-fb1325d3-3534-49d8-be1a-8446732d327e.png",
+  "sha256": "ac0bd2ea9323ebe35371cea466b3c160558e210176830a0458ee956b4408adad",
+  "rawBytesIdentical": true,
+  "size": [
+    2171,
+    724
+  ],
+  "frames": [
+    {
+      "id": "abc:80:0",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        23,
+        246,
+        349,
+        274
+      ]
+    },
+    {
+      "id": "abc:80:1",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        448,
+        282,
+        392,
+        242
+      ]
+    },
+    {
+      "id": "abc:80:2",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        895,
+        169,
+        380,
+        359
+      ]
+    },
+    {
+      "id": "abc:80:3",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        1416,
+        281,
+        298,
+        277
+      ]
+    },
+    {
+      "id": "abc:80:4",
+      "logicalSizeUnchanged": true,
+      "anchorUnchanged": true,
+      "sourceRect": [
+        1856,
+        334,
+        289,
+        224
+      ]
+    }
+  ],
+  "visualReview": "All five native poses compared at logical size x2: crossed high-left arms, downward-left sweep, overhead vertical sword, low right slash and no-trail finish. Asymmetric red and white sleeves preserved. Clear alpha composite and complete weapon tips/feet. Refined face/anatomy, more rounded hook tips and softer shadows remain artistic interpretations, not pixel-identical silhouettes.",
+  "integration": "Merge assets and provenance from abc-0080-registration.json into main enemy pack only after parent review. No shared manifest edited. Native battle and animation timing validation required."
+}

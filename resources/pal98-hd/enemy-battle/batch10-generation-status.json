@@ -1,0 +1,21 @@
+{
+  "completed": [
+    75
+  ],
+  "pending": [
+    73,
+    74,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "generationInterruption": {
+    "requestIDs": [
+      "8a513390-1cce-4a68-a5f7-41bbf8d527bb"
+    ],
+    "error": "image_gen HTTP400 output moderation_blocked self-harm",
+    "scope": "Concurrent calls75/76/77:75 returned;76/77 no result. Error did not identify which pending call. No generated output accepted for76/77; original fallback preserved. No bypass attempted."
+  }
+}

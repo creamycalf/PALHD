@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "assets": {
+    "mgo:538:0": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir0-v2.png",
+      "sourceRect": [
+        255,
+        40,
+        198,
+        648
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        0,
+        19,
+        48
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:1": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir0-v2.png",
+      "sourceRect": [
+        928,
+        41,
+        287,
+        647
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        21,
+        48
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:2": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir0-v2.png",
+      "sourceRect": [
+        1674,
+        41,
+        287,
+        656
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        20,
+        50
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:3": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir1-v2.png",
+      "sourceRect": [
+        274,
+        63,
+        170,
+        606
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        4,
+        0,
+        17,
+        47
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:4": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir1-v2.png",
+      "sourceRect": [
+        937,
+        63,
+        256,
+        606
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        4,
+        1,
+        18,
+        47
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:5": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir1-v2.png",
+      "sourceRect": [
+        1659,
+        63,
+        244,
+        609
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        20,
+        47
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:6": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir2-v2.png",
+      "sourceRect": [
+        249,
+        72,
+        147,
+        578
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        0,
+        19,
+        47
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:7": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir2-v2.png",
+      "sourceRect": [
+        931,
+        72,
+        260,
+        567
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        19,
+        46
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:8": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir2-v2.png",
+      "sourceRect": [
+        1658,
+        72,
+        221,
+        589
+      ],
+      "logicalSize": [
+        22,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        19,
+        47
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:9": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir3-v2.png",
+      "sourceRect": [
+        269,
+        57,
+        175,
+        590
+      ],
+      "logicalSize": [
+        22,
+        52
+      ],
+      "spriteBounds": [
+        2,
+        0,
+        20,
+        48
+      ],
+      "anchor": [
+        11,
+        52
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:10": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir3-v2.png",
+      "sourceRect": [
+        963,
+        56,
+        252,
+        576
+      ],
+      "logicalSize": [
+        22,
+        52
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        19,
+        48
+      ],
+      "anchor": [
+        11,
+        52
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:538:11": {
+      "image": "actors/stage1-538-candidate/mgo-538-dir3-v2.png",
+      "sourceRect": [
+        1628,
+        57,
+        246,
+        599
+      ],
+      "logicalSize": [
+        22,
+        52
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        51
+      ],
+      "anchor": [
+        11,
+        52
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "actors/stage1-538-candidate/mgo-538-dir0-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "47dc8ce5e77ac731a5a2ba44f0425558d6449e540ce68cf23e08b20a952b197f",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0538.png",
+      "sourceChunkSHA256": "7f639723eae5f53cfed5781416293df9b3c2ac5e16b12c43e293f0e561a92f9e",
+      "alphaCoverage": 0.16402315252892158,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Edit first image (three-frame transparent walking sprite row), using the second image as exact original frame geometry. Fixed lower left character direction, height, sprite placements, head/face, compact topknot, white cloth medical straps, trousers, boots and age. Keep the first sprite unchanged. REPOSE ONLY body below neck in middle and right to follow the key poses of the source. Important motion beat is left: feet together. middle: spread feet both planted and spaced apart. right: narrow opposite walking phase with legs overlapping. Do not leave the same forward leg in both action frames. Middle: front boot visibly screen-left, rear boot far enough screen-right to form a clear gap, both touch the ground. Right sprite: opposite leg now leads and narrow profile means boots overlap around center; allow only a few pixels of lift in hidden rear boot. Preserve the same single wrapped forearm and over-shoulder bandage, no scarf or weapon. Change the square brown patch marks on bandages only into subtly irregular faded rust stains on linen (no bare injury). Original game-size isometric painterly sprite, exactly three separate full figures in one row, transparent RGBA behind them, no effects, cast shadow, background or text.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-538-candidate/mgo-538-dir1-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "9b24fa72c3329e1c1b7496b1479dbc0e2b5a2ff7706ee87263b87167d38f3203",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0538.png",
+      "sourceChunkSHA256": "7f639723eae5f53cfed5781416293df9b3c2ac5e16b12c43e293f0e561a92f9e",
+      "alphaCoverage": 0.13531269395521098,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Edit first image (three-frame transparent walking sprite row), using the second image as exact original frame geometry. Fixed upper left character direction, height, sprite placements, head/face, compact topknot, white cloth medical straps, trousers, boots and age. Keep the first sprite unchanged. REPOSE ONLY body below neck in middle and right to follow the key poses of the source. Important motion beat is left: feet together. middle: spread feet both planted and spaced apart. right: narrow opposite walking phase with legs overlapping. Do not leave the same forward leg in both action frames. Middle: stance remains spread with both boot soles low and close in y, draw his bare screen-left arm near torso not behind. Right: narrow the legs into overlap and keep planted-boot toe pointed left, put the barely lifted boot only a few pixels higher, keep bare arm swinging gently to left. Preserve the same single wrapped forearm and over-shoulder bandage, no scarf or weapon. Change the square brown patch marks on bandages only into subtly irregular faded rust stains on linen (no bare injury). Original game-size isometric painterly sprite, exactly three separate full figures in one row, transparent RGBA behind them, no effects, cast shadow, background or text.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-538-candidate/mgo-538-dir2-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "c7f7805acbf7e6c10e84a86aaf0b1d94f44602ef4a2819977e905e2c4a937f51",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0538.png",
+      "sourceChunkSHA256": "7f639723eae5f53cfed5781416293df9b3c2ac5e16b12c43e293f0e561a92f9e",
+      "alphaCoverage": 0.11719600541294019,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Edit first image (three-frame transparent walking sprite row), using the second image as exact original frame geometry. Fixed upper right character direction, height, sprite placements, head/face, compact topknot, white cloth medical straps, trousers, boots and age. Keep the first sprite unchanged. REPOSE ONLY body below neck in middle and right to follow the key poses of the source. Important motion beat is left: feet together. middle: spread feet both planted and spaced apart. right: narrow opposite walking phase with legs overlapping. Do not leave the same forward leg in both action frames. Middle: spread feet into a shallow A stance: leading boot extends to screen-right, trailing boot visibly screen-left; soles at similar height, wrapped right forearm rests closer to torso. Right: legs nearly overlap in the opposite narrow phase with wrapped forearm only swinging modestly as in pixel pose. Preserve the same single wrapped forearm and over-shoulder bandage, no scarf or weapon. Change the square brown patch marks on bandages only into subtly irregular faded rust stains on linen (no bare injury). Original game-size isometric painterly sprite, exactly three separate full figures in one row, transparent RGBA behind them, no effects, cast shadow, background or text.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "actors/stage1-538-candidate/mgo-538-dir3-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "d0a40980aba103082abd968662fae22426d1cf5c7cabb0e32fd5d52e2f30decd",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "mgo/0538.png",
+      "sourceChunkSHA256": "7f639723eae5f53cfed5781416293df9b3c2ac5e16b12c43e293f0e561a92f9e",
+      "alphaCoverage": 0.13389014376850525,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Edit first image (three-frame transparent walking sprite row), using the second image as exact original frame geometry. Fixed lower right character direction, height, sprite placements, head/face, compact topknot, white cloth medical straps, trousers, boots and age. Keep the first sprite unchanged. REPOSE ONLY body below neck in middle and right to follow the key poses of the source. Important motion beat is left: feet together. middle: spread feet both planted and spaced apart. right: narrow opposite walking phase with legs overlapping. Do not leave the same forward leg in both action frames. Middle: visible foot separation, short forward boot reaching screen-right, screen-left trailing boot extending slightly sideways; both soles flat on ground at similar height. Right: anatomically opposite leading foot, boots nearly overlap under center, wrapped forearm sways to left and free arm close to side. Avoid any boot rising to calf level. Preserve the same single wrapped forearm and over-shoulder bandage, no scarf or weapon. Change the square brown patch marks on bandages only into subtly irregular faded rust stains on linen (no bare injury). Original game-size isometric painterly sprite, exactly three separate full figures in one row, transparent RGBA behind them, no effects, cast shadow, background or text.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

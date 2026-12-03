@@ -1,0 +1,28 @@
+{
+  "id": 301,
+  "processingVersion": 2,
+  "sourceSha256": "81a4e9410fae3b88db76b5fc1661900ec35ab70be61e90ff459737d957167175",
+  "original": "original-sfx/301.wav",
+  "file": "sfx/301.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 66068,
+  "durationSeconds": 2.996281179138322,
+  "peak": 1.0,
+  "rms": 0.24520868295626164,
+  "dc": -0.00016649558814521592,
+  "clippedSamples": 1101,
+  "gainDb": -3.0980391997148637,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7609500885009766,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.09804dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "aac1f86422f0a8b1de2ac84509ad1448504558ac0c5c6500a4c9f8fbf59bb7d1",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

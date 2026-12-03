@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "assets": {
+    "mgo:259:0": {
+      "image": "actors/stage1-fishing-259/frames-0-2-v1.png",
+      "sourceRect": [
+        199,
+        70,
+        334,
+        578
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "spriteBounds": [
+        68,
+        29,
+        35,
+        58
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:259:1": {
+      "image": "actors/stage1-fishing-259/frames-0-2-v1.png",
+      "sourceRect": [
+        702,
+        260,
+        517,
+        381
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "spriteBounds": [
+        44,
+        50,
+        63,
+        38
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:259:2": {
+      "image": "actors/stage1-fishing-259/frames-0-2-v1.png",
+      "sourceRect": [
+        1367,
+        298,
+        591,
+        361
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "spriteBounds": [
+        37,
+        55,
+        70,
+        39
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "actors/stage1-fishing-259/frames-0-2-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "871114a0d4ec1d525958399171f77ea45e7447f1bed079729279e9f1558e8245",
+      "size": [
+        2050,
+        767
+      ],
+      "reference": "mgo/0259.png",
+      "sourceChunkSHA256": "2cc4986de1d8d34143a92295a8363d600d3a6909d2a62ae8ec2d3d6c5cd4163c",
+      "alphaCoverage": 0.09729767545393837,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Create a transparent picture strip for three EXACT archive frames of a classic game fishing action, identical original relative geometry, frames 0,1,2 in order. Image 1 is a strict geometry tracing target: preserve original thin bamboo arch, thin pale-gray fishing line, tiny green-red float, plus where rod ends meet his fingertips. Match original profile angle, arms, bent or straight knees, foot location and rod trajectory. Image 2 is the identity and rendering reference only: the original young male adult Li Xiaoyao, high compact dark bun with white cloth band, narrow familiar face, ivory sleeves and trousers, dark teal-black tunic, cream waist sash, modest beige shoulder scarf, brown low boots. Use this exact costume and youthful face in all three sprites. In panel 1 he stands left-facing at the right side with thin bamboo pole raised steeply toward upper left, both rod and visible gray line meet hand at his hip. Panel 2 he kneels on far knee and holds rod extended upper left at shallow angle, small red-green float hangs near the middle. Panel 3 he is sitting on his heels with one leg extended left and bent at knee, another bent low to the right as in Image 1, holding rod pointing horizontally left, line curves back down to middle and then toward him. Preserve rod/line/float silhouettes as BEAM THIN, no large props, no reel, no fish or water here. All poses keep head and torso turned toward screen lower left, eye direction follows the rod. Make an equal three-column single row. Exact small rod-to-character geometry, no clipped margins. Everything outside sprites and fishing gear is true transparent; no scenery, floor, backdrop, halos, shadows, text or dividers.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

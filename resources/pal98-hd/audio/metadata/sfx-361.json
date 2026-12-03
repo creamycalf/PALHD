@@ -1,0 +1,28 @@
+{
+  "id": 361,
+  "processingVersion": 2,
+  "sourceSha256": "01c57a0703656ec96f3c0620b08df447a281f9ddfbd69b7a5112b917e70a49fc",
+  "original": "original-sfx/361.wav",
+  "file": "sfx/361.ogg",
+  "channels": 1,
+  "bits": 16,
+  "sampleRate": 22050,
+  "frames": 12196,
+  "durationSeconds": 0.5531065759637188,
+  "peak": 0.99859619140625,
+  "rms": 0.16282181948564814,
+  "dc": -0.002070836373413927,
+  "clippedSamples": 0,
+  "gainDb": -3.0858373066301565,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.6823681592941284,
+  "processing": [
+    "highpass=f=15",
+    "aresample=48000",
+    "volume=-3.08584dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "863231f2849cfbda9b077a6b60baac0ba52c9a2288dc1c7bdee4b6cb53d8b5cb",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

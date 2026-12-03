@@ -1,0 +1,121 @@
+{
+  "tool": "builtin image_gen",
+  "status": "candidate-pending-engine-review",
+  "image": "resources/pal98-hd/actors/stage1-hit-candidate/mgo-627-01-v2.png",
+  "sha256": "1031a7315816967b28be4d116a243a30358fb0b832e09c0fb753055b3dbbc322",
+  "size": [
+    1536,
+    1024
+  ],
+  "alphaBounds96": [
+    [
+      215,
+      39,
+      523,
+      993
+    ],
+    [
+      821,
+      99,
+      1424,
+      989
+    ]
+  ],
+  "columns": 2,
+  "frames": [
+    0,
+    1
+  ],
+  "prompt": "Use case: identity-preserve. Production game sprite atlas with EXACTLY TWO full-body figures arranged in ONE ROW and TWO EQUAL-WIDTH CELLS, generous transparent gap, no grid lines. Image1 provides exact original PAL98 poses: LEFT cell is mgo627 frame0 standing calmly with BOTH ARMS CROSSED on chest, feet close; RIGHT cell is frame1, feet spread, arm on image-right bent with hand beside ear, other arm stretching diagonally downward to image-left. Both face lower-left at high isometric angle, eyes OPEN and alert, mouth calm/slightly conversational, NOT pain, no closed eyes. Preserve original pose orientations and joint positions. Images2,3,4 are STRICT SAME PERSON identity and clothing references, not pose references. Use exactly their narrow youthful face, short chin, center-parted wisps, high gathered black hair BUN tied with WHITE cloth band, no separate long ponytail or flowing loose back hair. Same head-to-body scale as reference2/3: compact game character, not realistic tall adult and not round baby face. Identical costume across BOTH figures and reference2/3/4: plain solid deep teal-black short cloth tunic, plain CREAM cloth waist belt, cream-white sleeves/trousers, muted tan neck scarf draping behind shoulder, dark brown boots. NO gold, embroidery, decorated belt, checkerboard fabric, armor or props. Keep the same facial construction, brow shape, nose, jaw, hairline, bun silhouette, hair color and fabric color across both frames; only original pose and open-eye expression differ. Refined hand-painted 2D Chinese wuxia style exactly matching references2/3/4. True transparent background, entire bodies and boots visible, no ground, shadow, floor, labels, borders, effects, text or extra figures. Prefer wide 1536x1024 image, left figure centered in left half, right figure centered in right half. Equal character scale, same foot baseline, do not overlap cells.\n",
+  "originalFrames": [
+    {
+      "id": "mgo:627:0",
+      "frame": 0,
+      "rect": [
+        4,
+        4,
+        60,
+        53
+      ],
+      "sourceSize": [
+        60,
+        53
+      ],
+      "anchor": [
+        30,
+        53
+      ]
+    },
+    {
+      "id": "mgo:627:1",
+      "frame": 1,
+      "rect": [
+        72,
+        4,
+        60,
+        53
+      ],
+      "sourceSize": [
+        60,
+        53
+      ],
+      "anchor": [
+        30,
+        53
+      ]
+    }
+  ],
+  "sourceChunkSHA256": "20eb1936a6007cbb5971f7b4fc747d15cf48300bc7b395cea0ad54088139a533",
+  "identityLock": "resources/pal98-hd/actors/stage1/xiaoyao-identity-lock.json",
+  "review": "Bun/white tie/cream waist belt/narrow face and dark clothes unified to frames2/3 and sleep-v4. Both eyes open. Frame0 crossed arms, frame1 hand near ear and opposite arm diagonally down. Viewer displays gray RGB in transparent pixels; measured alpha is 0 at background samples, so this is NOT visible halo. v3 redundant background extraction retained separately, v2 preferred.",
+  "alphaBackgroundSamples": [
+    {
+      "xy": [
+        100,
+        500
+      ],
+      "rgba": [
+        24,
+        22,
+        20,
+        0
+      ]
+    },
+    {
+      "xy": [
+        600,
+        500
+      ],
+      "rgba": [
+        54,
+        46,
+        36,
+        0
+      ]
+    },
+    {
+      "xy": [
+        768,
+        800
+      ],
+      "rgba": [
+        15,
+        11,
+        9,
+        0
+      ]
+    },
+    {
+      "xy": [
+        1200,
+        10
+      ],
+      "rgba": [
+        28,
+        24,
+        21,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "result": {
+    "missing": false,
+    "firstSfx": false,
+    "cachedSfx": true,
+    "emptySfx": false,
+    "started": true,
+    "startGain": 0,
+    "afterGain": 0.75,
+    "looping": {
+      "id": 3,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 3.0967708333333333,
+      "duration": 3.0967708333333333,
+      "volume": 0.75
+    },
+    "repeated": true,
+    "repeatEvents": [
+      {
+        "v": false,
+        "id": 3,
+        "simulatedNativeReset": true
+      },
+      {
+        "v": true,
+        "id": 3
+      }
+    ],
+    "paused": "suspended",
+    "resumed": "running"
+  },
+  "race": {
+    "results": [
+      false,
+      true
+    ],
+    "track": 6,
+    "events": [
+      {
+        "v": false,
+        "id": 29
+      },
+      {
+        "v": false,
+        "id": 3
+      },
+      {
+        "v": true,
+        "id": 3
+      },
+      {
+        "v": false,
+        "id": 3,
+        "simulatedNativeReset": true
+      },
+      {
+        "v": true,
+        "id": 3
+      },
+      {
+        "v": false,
+        "id": 5
+      },
+      {
+        "v": false,
+        "id": 6
+      },
+      {
+        "v": true,
+        "id": 6
+      }
+    ]
+  },
+  "cache": {
+    "before": {
+      "musicEntries": 0,
+      "musicBytes": 0,
+      "soundEntries": 1,
+      "soundBytes": 43008,
+      "loopEntries": 1,
+      "loopBytes": 1189160
+    },
+    "current": 3,
+    "evictedSfx": false,
+    "restoredSfx": true,
+    "after": {
+      "musicEntries": 0,
+      "musicBytes": 0,
+      "soundEntries": 1,
+      "soundBytes": 43680,
+      "loopEntries": 1,
+      "loopBytes": 1189160
+    }
+  },
+  "browserErrors": []
+}

@@ -1,0 +1,9 @@
+{
+  "checked": 148,
+  "uniqueIds": 141,
+  "errors": [],
+  "missingCatalogButRawVerified": [
+    "data:12:0"
+  ],
+  "source": "bridge/sample-frame.json vs resources/pal98-catalog separate PNG decode"
+}

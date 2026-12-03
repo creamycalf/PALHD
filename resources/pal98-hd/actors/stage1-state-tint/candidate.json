@@ -1,0 +1,1230 @@
+{
+  "tints": {
+    "531": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        24,
+        28,
+        44,
+        52
+      ],
+      [
+        54,
+        44,
+        68,
+        76
+      ],
+      [
+        87,
+        88,
+        120,
+        128
+      ],
+      [
+        115,
+        104,
+        132,
+        140
+      ],
+      [
+        151,
+        132,
+        160,
+        168
+      ],
+      [
+        174,
+        168,
+        192,
+        200
+      ],
+      [
+        208,
+        188,
+        208,
+        212
+      ],
+      [
+        239,
+        208,
+        224,
+        228
+      ],
+      [
+        255,
+        228,
+        240,
+        244
+      ]
+    ],
+    "532": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        24,
+        68,
+        0,
+        0
+      ],
+      [
+        54,
+        92,
+        4,
+        4
+      ],
+      [
+        87,
+        136,
+        24,
+        20
+      ],
+      [
+        115,
+        164,
+        40,
+        32
+      ],
+      [
+        151,
+        188,
+        72,
+        60
+      ],
+      [
+        174,
+        212,
+        108,
+        92
+      ],
+      [
+        208,
+        224,
+        128,
+        112
+      ],
+      [
+        239,
+        236,
+        148,
+        132
+      ],
+      [
+        255,
+        252,
+        176,
+        156
+      ]
+    ]
+  },
+  "assets": {
+    "mgo:531:0": {
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "sourceRect": [
+        98,
+        72,
+        381,
+        873
+      ],
+      "baseImageSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        20,
+        48
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:0": {
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "sourceRect": [
+        98,
+        72,
+        381,
+        873
+      ],
+      "baseImageSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        20,
+        48
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:1": {
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "sourceRect": [
+        585,
+        79,
+        397,
+        874
+      ],
+      "baseImageSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        49
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:1": {
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "sourceRect": [
+        585,
+        79,
+        397,
+        874
+      ],
+      "baseImageSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        49
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:2": {
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "sourceRect": [
+        1119,
+        79,
+        379,
+        862
+      ],
+      "baseImageSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        20,
+        47
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:2": {
+      "image": "actors/stage1-walk-v4-candidate/walk-front-v5.png",
+      "sourceRect": [
+        1119,
+        79,
+        379,
+        862
+      ],
+      "baseImageSHA256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        20,
+        47
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:3": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        360,
+        23,
+        268,
+        672
+      ],
+      "baseImageSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        0,
+        18,
+        47
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:3": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        360,
+        23,
+        268,
+        672
+      ],
+      "baseImageSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        0,
+        18,
+        47
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:4": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        921,
+        23,
+        311,
+        682
+      ],
+      "baseImageSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        47
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:4": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        921,
+        23,
+        311,
+        682
+      ],
+      "baseImageSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        47
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:5": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        1517,
+        23,
+        298,
+        672
+      ],
+      "baseImageSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        21,
+        47
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:5": {
+      "image": "actors/stage1-walk-remaining/walk-rear-left-v2.png",
+      "sourceRect": [
+        1517,
+        23,
+        298,
+        672
+      ],
+      "baseImageSHA256": "e977a8a0e11ed3e87a6a347765f042df8b83aa0163ef54cc31b0b71cb4f43afc",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        1,
+        1,
+        21,
+        47
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:6": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        142,
+        79,
+        354,
+        842
+      ],
+      "baseImageSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        3,
+        0,
+        19,
+        47
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:6": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        142,
+        79,
+        354,
+        842
+      ],
+      "baseImageSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        3,
+        0,
+        19,
+        47
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:7": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        596,
+        78,
+        390,
+        857
+      ],
+      "baseImageSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        19,
+        47
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:7": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        596,
+        78,
+        390,
+        857
+      ],
+      "baseImageSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        19,
+        47
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:8": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        1129,
+        79,
+        383,
+        848
+      ],
+      "baseImageSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        20,
+        47
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:8": {
+      "image": "actors/stage1-walk-remaining/walk-rear-right-v1.png",
+      "sourceRect": [
+        1129,
+        79,
+        383,
+        848
+      ],
+      "baseImageSHA256": "a297692cbacbedf0bfdc97df3bc6c073e46723ed9bbd280deb66890fb336af6c",
+      "logicalSize": [
+        22,
+        51
+      ],
+      "anchor": [
+        11,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        20,
+        47
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:9": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        303,
+        24,
+        323,
+        685
+      ],
+      "baseImageSHA256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        0,
+        19,
+        48
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:9": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        303,
+        24,
+        323,
+        685
+      ],
+      "baseImageSHA256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        0,
+        19,
+        48
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:10": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        875,
+        23,
+        359,
+        691
+      ],
+      "baseImageSHA256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        49
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:10": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        875,
+        23,
+        359,
+        691
+      ],
+      "baseImageSHA256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        0,
+        1,
+        21,
+        49
+      ],
+      "proposedTint": "532"
+    },
+    "mgo:531:11": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        1510,
+        23,
+        340,
+        684
+      ],
+      "baseImageSHA256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        19,
+        46
+      ],
+      "proposedTint": "531"
+    },
+    "mgo:532:11": {
+      "image": "actors/stage1-walk-remaining/walk-front-right-v1.png",
+      "sourceRect": [
+        1510,
+        23,
+        340,
+        684
+      ],
+      "baseImageSHA256": "9184a010fdfdd4f5230f6acfd7fdd23f19dbe09755cfa98e709f63be37ca1a85",
+      "logicalSize": [
+        21,
+        51
+      ],
+      "anchor": [
+        10,
+        51
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        19,
+        46
+      ],
+      "proposedTint": "532"
+    }
+  },
+  "geometryAudit": {
+    "archive": "mgo",
+    "scope": "static QA proposal only",
+    "groups": {
+      "2": {
+        "sourceChunkSHA256": "ab47c0b658a07f51a5b7b0a68b74abc2cdfc83ffb519f25b75366f77588668d1",
+        "originalAtlas": "mgo/0002.png"
+      },
+      "531": {
+        "sourceChunkSHA256": "c8916333c46ac33868e8e47e599535dc75dbd2a1dcffd1cc35cdb0507b8ba291",
+        "originalAtlas": "mgo/0531.png"
+      },
+      "532": {
+        "sourceChunkSHA256": "335d08c5ac69361cd662cf028bb0b467c75e2250d7867ea15a7382be4345d115",
+        "originalAtlas": "mgo/0532.png"
+      }
+    },
+    "pairs": [
+      {
+        "baseFrame": 0,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:0",
+            "withoutTranslation": {
+              "iou": 0.7787878787878788,
+              "differingAlpha": 146
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              1,
+              1
+            ],
+            "bestPoseIndex": 0
+          },
+          {
+            "targetFrame": "mgo:532:0",
+            "withoutTranslation": {
+              "iou": 0.7787878787878788,
+              "differingAlpha": 146
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              1,
+              1
+            ],
+            "bestPoseIndex": 0
+          }
+        ]
+      },
+      {
+        "baseFrame": 1,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:1",
+            "withoutTranslation": {
+              "iou": 0.8717532467532467,
+              "differingAlpha": 79
+            },
+            "afterTranslation": {
+              "iou": 0.9982668977469671,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              0,
+              1
+            ],
+            "bestPoseIndex": 1
+          },
+          {
+            "targetFrame": "mgo:532:1",
+            "withoutTranslation": {
+              "iou": 0.8717532467532467,
+              "differingAlpha": 79
+            },
+            "afterTranslation": {
+              "iou": 0.9982668977469671,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              0,
+              1
+            ],
+            "bestPoseIndex": 1
+          }
+        ]
+      },
+      {
+        "baseFrame": 2,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:2",
+            "withoutTranslation": {
+              "iou": 0.8709150326797386,
+              "differingAlpha": 79
+            },
+            "afterTranslation": {
+              "iou": 0.9982547993019197,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              0,
+              1
+            ],
+            "bestPoseIndex": 2
+          },
+          {
+            "targetFrame": "mgo:532:2",
+            "withoutTranslation": {
+              "iou": 0.8709150326797386,
+              "differingAlpha": 79
+            },
+            "afterTranslation": {
+              "iou": 0.9982547993019197,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              0,
+              1
+            ],
+            "bestPoseIndex": 2
+          }
+        ]
+      },
+      {
+        "baseFrame": 3,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:3",
+            "withoutTranslation": {
+              "iou": 0.7138157894736842,
+              "differingAlpha": 174
+            },
+            "afterTranslation": {
+              "iou": 0.9885496183206107,
+              "differingAlpha": 6
+            },
+            "shiftToMatchBase": [
+              1,
+              2
+            ],
+            "bestPoseIndex": 3
+          },
+          {
+            "targetFrame": "mgo:532:3",
+            "withoutTranslation": {
+              "iou": 0.7138157894736842,
+              "differingAlpha": 174
+            },
+            "afterTranslation": {
+              "iou": 0.9885496183206107,
+              "differingAlpha": 6
+            },
+            "shiftToMatchBase": [
+              1,
+              2
+            ],
+            "bestPoseIndex": 3
+          }
+        ]
+      },
+      {
+        "baseFrame": 4,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:4",
+            "withoutTranslation": {
+              "iou": 0.6837748344370861,
+              "differingAlpha": 191
+            },
+            "afterTranslation": {
+              "iou": 0.9980353634577603,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              1,
+              2
+            ],
+            "bestPoseIndex": 4
+          },
+          {
+            "targetFrame": "mgo:532:4",
+            "withoutTranslation": {
+              "iou": 0.6837748344370861,
+              "differingAlpha": 191
+            },
+            "afterTranslation": {
+              "iou": 0.9980353634577603,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              1,
+              2
+            ],
+            "bestPoseIndex": 4
+          }
+        ]
+      },
+      {
+        "baseFrame": 5,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:5",
+            "withoutTranslation": {
+              "iou": 0.7038167938931298,
+              "differingAlpha": 194
+            },
+            "afterTranslation": {
+              "iou": 0.9928571428571429,
+              "differingAlpha": 4
+            },
+            "shiftToMatchBase": [
+              1,
+              2
+            ],
+            "bestPoseIndex": 5
+          },
+          {
+            "targetFrame": "mgo:532:5",
+            "withoutTranslation": {
+              "iou": 0.7038167938931298,
+              "differingAlpha": 194
+            },
+            "afterTranslation": {
+              "iou": 0.9928571428571429,
+              "differingAlpha": 4
+            },
+            "shiftToMatchBase": [
+              1,
+              2
+            ],
+            "bestPoseIndex": 5
+          }
+        ]
+      },
+      {
+        "baseFrame": 6,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:6",
+            "withoutTranslation": {
+              "iou": 0.7914529914529914,
+              "differingAlpha": 122
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              0,
+              2
+            ],
+            "bestPoseIndex": 6
+          },
+          {
+            "targetFrame": "mgo:532:6",
+            "withoutTranslation": {
+              "iou": 0.7914529914529914,
+              "differingAlpha": 122
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              0,
+              2
+            ],
+            "bestPoseIndex": 6
+          }
+        ]
+      },
+      {
+        "baseFrame": 7,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:7",
+            "withoutTranslation": {
+              "iou": 0.7595993322203672,
+              "differingAlpha": 144
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              0,
+              2
+            ],
+            "bestPoseIndex": 7
+          },
+          {
+            "targetFrame": "mgo:532:7",
+            "withoutTranslation": {
+              "iou": 0.7595993322203672,
+              "differingAlpha": 144
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              0,
+              2
+            ],
+            "bestPoseIndex": 7
+          }
+        ]
+      },
+      {
+        "baseFrame": 8,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:8",
+            "withoutTranslation": {
+              "iou": 0.7627388535031847,
+              "differingAlpha": 149
+            },
+            "afterTranslation": {
+              "iou": 0.9981949458483754,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              0,
+              2
+            ],
+            "bestPoseIndex": 8
+          },
+          {
+            "targetFrame": "mgo:532:8",
+            "withoutTranslation": {
+              "iou": 0.7627388535031847,
+              "differingAlpha": 149
+            },
+            "afterTranslation": {
+              "iou": 0.9981949458483754,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              0,
+              2
+            ],
+            "bestPoseIndex": 8
+          }
+        ]
+      },
+      {
+        "baseFrame": 9,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:9",
+            "withoutTranslation": {
+              "iou": 0.6733812949640288,
+              "differingAlpha": 227
+            },
+            "afterTranslation": {
+              "iou": 0.9880341880341881,
+              "differingAlpha": 7
+            },
+            "shiftToMatchBase": [
+              -2,
+              1
+            ],
+            "bestPoseIndex": 9
+          },
+          {
+            "targetFrame": "mgo:532:9",
+            "withoutTranslation": {
+              "iou": 0.6733812949640288,
+              "differingAlpha": 227
+            },
+            "afterTranslation": {
+              "iou": 0.9880341880341881,
+              "differingAlpha": 7
+            },
+            "shiftToMatchBase": [
+              -2,
+              1
+            ],
+            "bestPoseIndex": 9
+          }
+        ]
+      },
+      {
+        "baseFrame": 10,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:10",
+            "withoutTranslation": {
+              "iou": 0.8009049773755657,
+              "differingAlpha": 132
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              -1,
+              1
+            ],
+            "bestPoseIndex": 10
+          },
+          {
+            "targetFrame": "mgo:532:10",
+            "withoutTranslation": {
+              "iou": 0.8009049773755657,
+              "differingAlpha": 132
+            },
+            "afterTranslation": {
+              "iou": 1,
+              "differingAlpha": 0
+            },
+            "shiftToMatchBase": [
+              -1,
+              1
+            ],
+            "bestPoseIndex": 10
+          }
+        ]
+      },
+      {
+        "baseFrame": 11,
+        "stateMasksIdentical": true,
+        "states": [
+          {
+            "targetFrame": "mgo:531:11",
+            "withoutTranslation": {
+              "iou": 0.7900466562986003,
+              "differingAlpha": 135
+            },
+            "afterTranslation": {
+              "iou": 0.9982638888888888,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              -1,
+              1
+            ],
+            "bestPoseIndex": 11
+          },
+          {
+            "targetFrame": "mgo:532:11",
+            "withoutTranslation": {
+              "iou": 0.7900466562986003,
+              "differingAlpha": 135
+            },
+            "afterTranslation": {
+              "iou": 0.9982638888888888,
+              "differingAlpha": 1
+            },
+            "shiftToMatchBase": [
+              -1,
+              1
+            ],
+            "bestPoseIndex": 11
+          }
+        ]
+      }
+    ],
+    "colorRampFit": {
+      "531": {
+        "alignedOpaqueSampleCount": 6671,
+        "meanAbsoluteRGBError": [
+          7.619,
+          7.72,
+          7.606
+        ]
+      },
+      "532": {
+        "alignedOpaqueSampleCount": 6671,
+        "meanAbsoluteRGBError": [
+          7.195,
+          6.608,
+          5.814
+        ]
+      }
+    }
+  },
+  "browserProof": {
+    "alphaChanges": 0,
+    "renderedStateFrames": 24,
+    "comparison": "qa/pc-remaster-stage1/story-catalog/531-532-tint-comparison.png",
+    "caveat": "Canvas preview outside game. Original state event and framebuffer remain untested."
+  }
+}

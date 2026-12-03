@@ -1,0 +1,6 @@
+const {chromium}=require('C:/Users/lxx/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict');
+(async()=>{const b=await chromium.launch({headless:true});try{const p=await b.newPage();await p.goto('http://127.0.0.1:4176/app/engine/preview.html');
+ const pixels=await p.evaluate(async()=>{const {HDAssets}=await import('/app/hd-assets.mjs');const source=document.createElement('canvas');source.width=2;source.height=4;const s=source.getContext('2d');['#f00','#0f0','#00f','#fff'].forEach((c,y)=>{s.fillStyle=c;s.fillRect(0,y,2,1);});const out=document.createElement('canvas');out.width=2;out.height=4;const ctx=out.getContext('2d');const assets=new HDAssets();assets.frames.set('mgo:47:0',{image:'test',logicalSize:[2,4],sourceRect:[0,0,2,4],spriteBounds:[0,0,2,4]});assets.images.set('test',source);assets.draw(ctx,'mgo',47,0,0,0,2,2);return [...ctx.getImageData(0,0,1,4).data];});
+ assert.deepEqual(pixels,[255,0,0,255,0,255,0,255,0,0,0,0,0,0,0,0]);console.log('PASS shortened native RLE height clips the HD image without scaling its animation.');
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,340 @@
+{
+  "updated": "2026-11-15",
+  "scope": "Confirmed Zhao Linger and Lin Yueru MGO groups identified by all636 first-frame contacts plus scene/script and complete candidate-frame review. Includes mixed scenes; not a claim that unidentified groups are heroine-free.",
+  "canonical": [
+    "characters/zhao-linger-canonical-v2.png",
+    "characters/lin-yueru-canonical-v2.png"
+  ],
+  "characters": {
+    "zhaoLinger": {
+      "groups": 19,
+      "frames": 138,
+      "entries": [
+        {
+          "chunk": 3,
+          "frames": 12,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0003-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-3.png"
+        },
+        {
+          "chunk": 222,
+          "frames": 3,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0222-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-222.png"
+        },
+        {
+          "chunk": 235,
+          "frames": 2,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0235-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-235.png"
+        },
+        {
+          "chunk": 238,
+          "frames": 2,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0238-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-238.png"
+        },
+        {
+          "chunk": 239,
+          "frames": 1,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0239-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-239.png"
+        },
+        {
+          "chunk": 244,
+          "frames": 14,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0244-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-244.png"
+        },
+        {
+          "chunk": 363,
+          "frames": 11,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0363-v3.png"
+          ],
+          "qa": "qa/atlas-mgo-363.png"
+        },
+        {
+          "chunk": 364,
+          "frames": 2,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0364-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-364.png"
+        },
+        {
+          "chunk": 365,
+          "frames": 14,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0003-v2.png",
+            "actors/npc/mgo-0365-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-365.png"
+        },
+        {
+          "chunk": 394,
+          "frames": 2,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0394-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-394.png"
+        },
+        {
+          "chunk": 398,
+          "frames": 4,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0003-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-398.png"
+        },
+        {
+          "chunk": 498,
+          "frames": 4,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0498-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-498.png"
+        },
+        {
+          "chunk": 499,
+          "frames": 4,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0512-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-499.png"
+        },
+        {
+          "chunk": 500,
+          "frames": 1,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0500-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-500.png"
+        },
+        {
+          "chunk": 511,
+          "frames": 5,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0511-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-511.png"
+        },
+        {
+          "chunk": 512,
+          "frames": 16,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0512-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-512.png"
+        },
+        {
+          "chunk": 521,
+          "frames": 24,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0521-a-v2.png",
+            "actors/npc/mgo-0521-b-v3.png",
+            "actors/npc/mgo-0521-c-v2.png",
+            "actors/npc/mgo-0521-rise-v4.png"
+          ],
+          "qa": "qa/atlas-mgo-521.png"
+        },
+        {
+          "chunk": 534,
+          "frames": 16,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0534-v3.png"
+          ],
+          "qa": "qa/atlas-mgo-534.png"
+        },
+        {
+          "chunk": 629,
+          "frames": 1,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0629-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-629.png"
+        }
+      ]
+    },
+    "linYueru": {
+      "groups": 13,
+      "frames": 118,
+      "entries": [
+        {
+          "chunk": 7,
+          "frames": 12,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0007-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-7.png"
+        },
+        {
+          "chunk": 194,
+          "frames": 3,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0194-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-194.png"
+        },
+        {
+          "chunk": 229,
+          "frames": 7,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0229-frame5-v3.png",
+            "actors/npc/mgo-0229-start-v3.png",
+            "actors/npc/mgo-0229-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-229.png"
+        },
+        {
+          "chunk": 240,
+          "frames": 12,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0240-frame11-v3.png",
+            "actors/npc/mgo-0240-frame3-v3.png",
+            "actors/npc/mgo-0240-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-240.png"
+        },
+        {
+          "chunk": 245,
+          "frames": 13,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0245-v3.png"
+          ],
+          "qa": "qa/atlas-mgo-245.png"
+        },
+        {
+          "chunk": 385,
+          "frames": 2,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0385-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-385.png"
+        },
+        {
+          "chunk": 400,
+          "frames": 4,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0007-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-400.png"
+        },
+        {
+          "chunk": 417,
+          "frames": 8,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0417-end-v4.png",
+            "actors/npc/mgo-0417-v3.png"
+          ],
+          "qa": "qa/atlas-mgo-417.png"
+        },
+        {
+          "chunk": 434,
+          "frames": 2,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0434-v3.png"
+          ],
+          "qa": "qa/atlas-mgo-434.png"
+        },
+        {
+          "chunk": 438,
+          "frames": 4,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0438-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-438.png"
+        },
+        {
+          "chunk": 459,
+          "frames": 1,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0240-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-459.png"
+        },
+        {
+          "chunk": 516,
+          "frames": 38,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0516-end-v3.png",
+            "actors/npc/mgo-0516-start-v2.png"
+          ],
+          "qa": "qa/atlas-mgo-516.png"
+        },
+        {
+          "chunk": 533,
+          "frames": 12,
+          "status": "covered-canonical-v2",
+          "images": [
+            "actors/npc/mgo-0533-v3.png"
+          ],
+          "qa": "qa/atlas-mgo-533.png"
+        }
+      ]
+    }
+  },
+  "confirmedUncovered": [],
+  "unresolvedCandidates": {
+    "246": "Unidentified serpentwoman; no reliable Zhao evidence, not generated asZhao.",
+    "568": "Unidentified serpentwoman; no reliable Zhao evidence, not generated asZhao."
+  },
+  "excludedCandidates": {
+    "4": "Blueclothed basket-carrying biped, not serpentine Zhao.",
+    "18": "Elderly biped unrelatedZhao.",
+    "457": "Shangshu wife, script19987 andLin calls云姨19991-92."
+  },
+  "mixedSceneNotes": {
+    "511": "Li carries serpentZhao,5frames",
+    "417": "Li gives medicine to supineLin,8frames",
+    "229": "Frame5two men restrainLin,all3retained",
+    "521": "Frames0-22apparentZhao;frame23Anu revealed peroriginalscript. All24covered.",
+    "629": "Anu heals injuredZhao,bothretained"
+  },
+  "coverageNote": "All identified eligible heroine groups use canonicalv2; confirmedUncovered empty. Pending identity candidates remain original. Original gameplay logic unchanged.",
+  "totalGroups": 32,
+  "totalFrames": 256
+}

@@ -1,0 +1,1541 @@
+{
+  "assetSHA256": "0298576054aeea62a936e1efa73c5d56c625f79e4241eadef900829adf28bb7d",
+  "sourceChunkSHA256": "2cc4986de1d8d34143a92295a8363d600d3a6909d2a62ae8ec2d3d6c5cd4163c",
+  "originalAtlas": "mgo/0259.png",
+  "scale": 4,
+  "donors": {
+    "frames-0-2-body-v2.png": {
+      "sha256": "890c81837b8b62decd3b9f590b56faa030d5f67f1e225a07f870c2d0a16e4cd3",
+      "prompt": "frames-0-2-body-v2.prompt.txt",
+      "promptSHA256": "79491d8ee3b49e2dede33d9080e11655f9af0655b8bc2ab2389259e785a540cc",
+      "frames": [
+        0,
+        1
+      ]
+    },
+    "frame-2-body-v3.png": {
+      "sha256": "80675373479f5eba885bd6c056ba3801eeb918b6808b646182ebebbe266ab226",
+      "prompt": "frame-2-body-v3.prompt.txt",
+      "promptSHA256": "0d1a24387ac861482ad72683a2a10e57e4fd0929424f6da20759bcb00ea9cdce",
+      "frames": [
+        2
+      ]
+    },
+    "frames-3-5-body-v1.png": {
+      "sha256": "89c2faffeffb5e74cef0de5d6270cd288803befb7df3d32419babe520cedc3d6",
+      "prompt": "frames-3-5-body-v1.prompt.txt",
+      "promptSHA256": "a11eaeb0fdc9bf05f2fb20d8a9232a6149615986942c41396cf207b5facc099d",
+      "frames": [
+        3,
+        4,
+        5
+      ]
+    },
+    "frames-6-8-body-v1.png": {
+      "sha256": "1678c4959601b89be161db1641161fb6a29d51360a44d3ebc381e54d8db33052",
+      "prompt": "frames-6-8-body-v1.prompt.txt",
+      "promptSHA256": "9b4f41ae640a82fbc864b8a9f1f3c69159603d0be9e0b304f972325e28121aae",
+      "frames": [
+        6,
+        7,
+        8
+      ]
+    },
+    "frames-9-18-body-v1.png": {
+      "sha256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "prompt": "frames-9-18-body-v1.prompt.txt",
+      "promptSHA256": "8e51ec74ffe9fa2e4172fea14647640c58f09e262581e723c487fa32cad90b53",
+      "frames": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "frames-19-20-body-v1.png": {
+      "sha256": "24aa6e1ff5affa7b282ab7ab7dc1f42555feefe3a0c23e8e0ff349136a2b8b33",
+      "prompt": "frames-19-20-body-v1.prompt.txt",
+      "promptSHA256": "1575791ecd305fef6c038bc8cc6c1e1f099b2fd86ede6d71a41009c8a2acad20",
+      "frames": [
+        19,
+        20
+      ]
+    },
+    "frames-21-23-body-v1.png": {
+      "sha256": "17980b839fba369c6350789c903a640fe369edf6fb5092ab08f05c98a30f6991",
+      "prompt": "frames-21-23-body-v1.prompt.txt",
+      "promptSHA256": "4bca7b7131faaec0b9429c7c58ce85b22d68abbf379221fecb3b312d81f7d2b5",
+      "frames": [
+        21,
+        22,
+        23
+      ]
+    },
+    "frames-24-26-body-v1.png": {
+      "sha256": "8dc7b4b7e15dd362f4a1f9c3bfe73d5af4d0840b657fed92b9b2109e4e05f12a",
+      "prompt": "frames-24-26-body-v1.prompt.txt",
+      "promptSHA256": "225a0eb9748ab5fed16576db37fbadc36c41e5976d0d4c78f450c4f650f66b43",
+      "frames": [
+        24,
+        25,
+        26
+      ]
+    }
+  },
+  "evidence": {
+    "mgo:259:0": {
+      "donor": "frames-0-2-body-v2.png",
+      "donorSHA256": "890c81837b8b62decd3b9f590b56faa030d5f67f1e225a07f870c2d0a16e4cd3",
+      "donorSourceRect": [
+        272,
+        32,
+        270,
+        702
+      ],
+      "nativeBodyBox": [
+        85,
+        39,
+        103,
+        87
+      ],
+      "bodyDrawBox": [
+        85,
+        39,
+        103,
+        87
+      ],
+      "nativeGrip": [
+        87,
+        64
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 78,
+      "shadowPixels": 25,
+      "gearPixelsSHA256": "7782d9e359bde5d9eb1e08fd1e1cad3d954b7fc68c9a5e9de541d8ca2e10e454"
+    },
+    "mgo:259:1": {
+      "donor": "frames-0-2-body-v2.png",
+      "donorSHA256": "890c81837b8b62decd3b9f590b56faa030d5f67f1e225a07f870c2d0a16e4cd3",
+      "donorSourceRect": [
+        854,
+        106,
+        335,
+        612
+      ],
+      "nativeBodyBox": [
+        83,
+        50,
+        105,
+        87
+      ],
+      "bodyDrawBox": [
+        83,
+        50,
+        105,
+        87
+      ],
+      "nativeGrip": [
+        85,
+        76
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 87,
+      "shadowPixels": 63,
+      "gearPixelsSHA256": "1efdd9f47ed791acacf5bde562e029861c86b9d2fdafb79aabc8debcf8c99773"
+    },
+    "mgo:259:2": {
+      "donor": "frame-2-body-v3.png",
+      "donorSHA256": "80675373479f5eba885bd6c056ba3801eeb918b6808b646182ebebbe266ab226",
+      "donorSourceRect": [
+        391,
+        89,
+        767,
+        851
+      ],
+      "nativeBodyBox": [
+        77,
+        55,
+        107,
+        94
+      ],
+      "bodyDrawBox": [
+        78,
+        55,
+        107,
+        94
+      ],
+      "nativeGrip": [
+        84,
+        77
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 99,
+      "shadowPixels": 34,
+      "gearPixelsSHA256": "049adc0ccb07953bdf1f3bfdde100213c67b8837a4a3fdd75ed02a93f6082e81"
+    },
+    "mgo:259:3": {
+      "donor": "frames-3-5-body-v1.png",
+      "donorSHA256": "89c2faffeffb5e74cef0de5d6270cd288803befb7df3d32419babe520cedc3d6",
+      "donorSourceRect": [
+        233,
+        14,
+        366,
+        708
+      ],
+      "nativeBodyBox": [
+        82,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        82,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        85,
+        81
+      ],
+      "gripDistanceToHDAlpha": 0.25,
+      "gearPixelsCopiedWithoutRGBAChange": 85,
+      "shadowPixels": 19,
+      "gearPixelsSHA256": "9263c3003f7801e4ee435605b375264c12a966b23bf75a69032aca2c78cc0ea6"
+    },
+    "mgo:259:4": {
+      "donor": "frames-3-5-body-v1.png",
+      "donorSHA256": "89c2faffeffb5e74cef0de5d6270cd288803befb7df3d32419babe520cedc3d6",
+      "donorSourceRect": [
+        911,
+        14,
+        367,
+        708
+      ],
+      "nativeBodyBox": [
+        81,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        81,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        88,
+        81
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 85,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "afdffb505db4d30849e82d7c7fde0e56854b33d31219ce26b8757b9a121af792"
+    },
+    "mgo:259:5": {
+      "donor": "frames-3-5-body-v1.png",
+      "donorSHA256": "89c2faffeffb5e74cef0de5d6270cd288803befb7df3d32419babe520cedc3d6",
+      "donorSourceRect": [
+        1590,
+        14,
+        367,
+        708
+      ],
+      "nativeBodyBox": [
+        81,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        81,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        88,
+        81
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 85,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "afdffb505db4d30849e82d7c7fde0e56854b33d31219ce26b8757b9a121af792"
+    },
+    "mgo:259:6": {
+      "donor": "frames-6-8-body-v1.png",
+      "donorSHA256": "1678c4959601b89be161db1641161fb6a29d51360a44d3ebc381e54d8db33052",
+      "donorSourceRect": [
+        162,
+        14,
+        440,
+        707
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        79,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.25,
+      "gearPixelsCopiedWithoutRGBAChange": 87,
+      "shadowPixels": 19,
+      "gearPixelsSHA256": "e68aeaccf9c3e7a2d16c7416d464b6255d47e203f2757827aa0b105d6754076c"
+    },
+    "mgo:259:7": {
+      "donor": "frames-6-8-body-v1.png",
+      "donorSHA256": "1678c4959601b89be161db1641161fb6a29d51360a44d3ebc381e54d8db33052",
+      "donorSourceRect": [
+        767,
+        13,
+        587,
+        708
+      ],
+      "nativeBodyBox": [
+        75,
+        56,
+        106,
+        97
+      ],
+      "bodyDrawBox": [
+        75,
+        56,
+        106,
+        97
+      ],
+      "nativeGrip": [
+        76,
+        72
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 110,
+      "shadowPixels": 24,
+      "gearPixelsSHA256": "657e2c6883bd8dd6b54ae2f2ea8fd8ed1367d129c47a920a7ce3a5d2ee1f3c07"
+    },
+    "mgo:259:8": {
+      "donor": "frames-6-8-body-v1.png",
+      "donorSHA256": "1678c4959601b89be161db1641161fb6a29d51360a44d3ebc381e54d8db33052",
+      "donorSourceRect": [
+        1505,
+        13,
+        425,
+        708
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        79,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.354,
+      "gearPixelsCopiedWithoutRGBAChange": 98,
+      "shadowPixels": 19,
+      "gearPixelsSHA256": "7c0b391e9976953ca893aa4f5bd7b44be679c0d1cfee3eb4f11dd5e062abecec"
+    },
+    "mgo:259:9": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 88,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "e65d25407d25db606ac023caef094ac220255555cb92171fffe3b67a43dc0dbb"
+    },
+    "mgo:259:10": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 72,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "8ea94e7e1bd010624d5a54e423b1dc4108e7a65f97dd128452fa1d004e831d1b"
+    },
+    "mgo:259:11": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 77,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "84925e01fd52930acba410a86f169c183fe6e4dc6802acd42d2c0125625db737"
+    },
+    "mgo:259:12": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 68,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "3e7c052906bcd8a9f026fe652230f66ff63f0a63797e710b40a0ca0524959ee3"
+    },
+    "mgo:259:13": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 63,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "77e9e8be685d4ff2e7e27af0268045fab4f21b648a27d703c33e10a4b7775b38"
+    },
+    "mgo:259:14": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 55,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "c775e50aa97ceec7821f93cc6a3bd1f47ef42d9260aa77690e3617e9b3c0db67"
+    },
+    "mgo:259:15": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 53,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "f00030c918adc31ca81846329352eb38231cfa2d17fee83ff12d5b7b4d4ec771"
+    },
+    "mgo:259:16": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 54,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "a8533e8142b6cb69914df7300d7466848c61ce0fb271d564205844e5692d868c"
+    },
+    "mgo:259:17": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 151,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "c2636b009437dd50bb0ec0831d1a8f60cce2790f15ea63ea7498ff3caac0abe5"
+    },
+    "mgo:259:18": {
+      "donor": "frames-9-18-body-v1.png",
+      "donorSHA256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "donorSourceRect": [
+        88,
+        99,
+        867,
+        1382
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 156,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "a566a90402f547a8da02ea1a87f823883e194c610cfbafeefd480acc2152ea08"
+    },
+    "mgo:259:19": {
+      "donor": "frames-19-20-body-v1.png",
+      "donorSHA256": "24aa6e1ff5affa7b282ab7ab7dc1f42555feefe3a0c23e8e0ff349136a2b8b33",
+      "donorSourceRect": [
+        214,
+        26,
+        560,
+        861
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 149,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "7ff96a3160c65d36d4e56c597df6b9089dd13a450f86a43adef1c3a4426f3411"
+    },
+    "mgo:259:20": {
+      "donor": "frames-19-20-body-v1.png",
+      "donorSHA256": "24aa6e1ff5affa7b282ab7ab7dc1f42555feefe3a0c23e8e0ff349136a2b8b33",
+      "donorSourceRect": [
+        990,
+        26,
+        560,
+        860
+      ],
+      "nativeBodyBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "bodyDrawBox": [
+        80,
+        56,
+        103,
+        97
+      ],
+      "nativeGrip": [
+        81,
+        79
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 159,
+      "shadowPixels": 17,
+      "gearPixelsSHA256": "6958f1933cb68ac678e97c51923c65c585903bc032883b002b06e7e1a6de7563"
+    },
+    "mgo:259:21": {
+      "donor": "frames-21-23-body-v1.png",
+      "donorSHA256": "17980b839fba369c6350789c903a640fe369edf6fb5092ab08f05c98a30f6991",
+      "donorSourceRect": [
+        124,
+        218,
+        453,
+        474
+      ],
+      "nativeBodyBox": [
+        77,
+        55,
+        107,
+        94
+      ],
+      "bodyDrawBox": [
+        77,
+        55,
+        107,
+        94
+      ],
+      "nativeGrip": [
+        85,
+        59
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 214,
+      "shadowPixels": 34,
+      "gearPixelsSHA256": "a6c9ce3a5927cb4fc86c5c48d716b9a50f3e29433c7120f535e19cb49e8aeb64"
+    },
+    "mgo:259:22": {
+      "donor": "frames-21-23-body-v1.png",
+      "donorSHA256": "17980b839fba369c6350789c903a640fe369edf6fb5092ab08f05c98a30f6991",
+      "donorSourceRect": [
+        909,
+        118,
+        378,
+        575
+      ],
+      "nativeBodyBox": [
+        79,
+        50,
+        105,
+        87
+      ],
+      "bodyDrawBox": [
+        79,
+        50,
+        105,
+        87
+      ],
+      "nativeGrip": [
+        80,
+        54
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 217,
+      "shadowPixels": 63,
+      "gearPixelsSHA256": "f134cd69df8ad835d9e1a874ea608d65df3d99c641a5c316fdd80f25a72eccb6"
+    },
+    "mgo:259:23": {
+      "donor": "frames-21-23-body-v1.png",
+      "donorSHA256": "17980b839fba369c6350789c903a640fe369edf6fb5092ab08f05c98a30f6991",
+      "donorSourceRect": [
+        1654,
+        21,
+        287,
+        686
+      ],
+      "nativeBodyBox": [
+        81,
+        39,
+        103,
+        87
+      ],
+      "bodyDrawBox": [
+        81,
+        39,
+        103,
+        87
+      ],
+      "nativeGrip": [
+        82,
+        43
+      ],
+      "gripDistanceToHDAlpha": 0.0,
+      "gearPixelsCopiedWithoutRGBAChange": 205,
+      "shadowPixels": 25,
+      "gearPixelsSHA256": "e365f945e85b7152b933e127c4d94785581f8a0a1c559abb3477081de4a02e5c"
+    },
+    "mgo:259:24": {
+      "donor": "frames-24-26-body-v1.png",
+      "donorSHA256": "8dc7b4b7e15dd362f4a1f9c3bfe73d5af4d0840b657fed92b9b2109e4e05f12a",
+      "donorSourceRect": [
+        324,
+        9,
+        222,
+        708
+      ],
+      "nativeBodyBox": [
+        85,
+        36,
+        103,
+        87
+      ],
+      "bodyDrawBox": [
+        85,
+        36,
+        103,
+        87
+      ],
+      "nativeGrip": [
+        90,
+        37
+      ],
+      "gripDistanceToHDAlpha": 0.559,
+      "gearPixelsCopiedWithoutRGBAChange": 212,
+      "shadowPixels": 25,
+      "gearPixelsSHA256": "1c30eede77513ceda0202fe967d778031aeedcf00f66f24245527210641065cb"
+    },
+    "mgo:259:25": {
+      "donor": "frames-24-26-body-v1.png",
+      "donorSHA256": "8dc7b4b7e15dd362f4a1f9c3bfe73d5af4d0840b657fed92b9b2109e4e05f12a",
+      "donorSourceRect": [
+        324,
+        9,
+        222,
+        708
+      ],
+      "nativeBodyBox": [
+        85,
+        36,
+        103,
+        87
+      ],
+      "bodyDrawBox": [
+        85,
+        36,
+        103,
+        87
+      ],
+      "nativeGrip": [
+        90,
+        37
+      ],
+      "gripDistanceToHDAlpha": 0.559,
+      "gearPixelsCopiedWithoutRGBAChange": 201,
+      "shadowPixels": 25,
+      "gearPixelsSHA256": "57b28cef216f694f206949f8d1db8764bf8c0b2898950a5522c6977fc660320c"
+    },
+    "mgo:259:26": {
+      "donor": "frames-24-26-body-v1.png",
+      "donorSHA256": "8dc7b4b7e15dd362f4a1f9c3bfe73d5af4d0840b657fed92b9b2109e4e05f12a",
+      "donorSourceRect": [
+        324,
+        9,
+        222,
+        708
+      ],
+      "nativeBodyBox": [
+        85,
+        36,
+        103,
+        87
+      ],
+      "bodyDrawBox": [
+        85,
+        36,
+        103,
+        87
+      ],
+      "nativeGrip": [
+        90,
+        37
+      ],
+      "gripDistanceToHDAlpha": 0.559,
+      "gearPixelsCopiedWithoutRGBAChange": 201,
+      "shadowPixels": 25,
+      "gearPixelsSHA256": "70b14ed27b014e69efef2ea9b99806a779b155274b2dac32e97b0b92c16436d2"
+    }
+  },
+  "assets": {
+    "mgo:259:0": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        272,
+        116,
+        140,
+        232
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        68,
+        29,
+        35,
+        58
+      ]
+    },
+    "mgo:259:1": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        604,
+        200,
+        252,
+        152
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        44,
+        50,
+        63,
+        38
+      ]
+    },
+    "mgo:259:2": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        1004,
+        220,
+        280,
+        156
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        37,
+        55,
+        70,
+        39
+      ]
+    },
+    "mgo:259:3": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        1468,
+        224,
+        240,
+        204
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        46,
+        56,
+        60,
+        51
+      ]
+    },
+    "mgo:259:4": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        1912,
+        224,
+        224,
+        220
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        50,
+        56,
+        56,
+        55
+      ]
+    },
+    "mgo:259:5": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        2340,
+        224,
+        224,
+        220
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        50,
+        56,
+        56,
+        55
+      ]
+    },
+    "mgo:259:6": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        2748,
+        224,
+        244,
+        184
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        45,
+        56,
+        61,
+        46
+      ]
+    },
+    "mgo:259:7": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        3144,
+        224,
+        280,
+        164
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        37,
+        56,
+        70,
+        41
+      ]
+    },
+    "mgo:259:8": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        3520,
+        224,
+        328,
+        164
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        24,
+        56,
+        82,
+        41
+      ]
+    },
+    "mgo:259:9": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        0,
+        800,
+        424,
+        256
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        0,
+        56,
+        106,
+        64
+      ]
+    },
+    "mgo:259:10": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        456,
+        800,
+        396,
+        284
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        7,
+        56,
+        99,
+        71
+      ]
+    },
+    "mgo:259:11": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        892,
+        800,
+        388,
+        288
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        9,
+        56,
+        97,
+        72
+      ]
+    },
+    "mgo:259:12": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        1308,
+        800,
+        400,
+        284
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        6,
+        56,
+        100,
+        71
+      ]
+    },
+    "mgo:259:13": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        1720,
+        800,
+        416,
+        288
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        2,
+        56,
+        104,
+        72
+      ]
+    },
+    "mgo:259:14": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        2144,
+        800,
+        420,
+        292
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        1,
+        56,
+        105,
+        73
+      ]
+    },
+    "mgo:259:15": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        2628,
+        800,
+        364,
+        288
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        15,
+        56,
+        91,
+        72
+      ]
+    },
+    "mgo:259:16": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        3056,
+        800,
+        364,
+        284
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        15,
+        56,
+        91,
+        71
+      ]
+    },
+    "mgo:259:17": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        3484,
+        800,
+        364,
+        352
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        15,
+        56,
+        91,
+        88
+      ]
+    },
+    "mgo:259:18": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        60,
+        1376,
+        364,
+        344
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        15,
+        56,
+        91,
+        86
+      ]
+    },
+    "mgo:259:19": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        488,
+        1376,
+        364,
+        344
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        15,
+        56,
+        91,
+        86
+      ]
+    },
+    "mgo:259:20": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        888,
+        1376,
+        392,
+        320
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        8,
+        56,
+        98,
+        80
+      ]
+    },
+    "mgo:259:21": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        1324,
+        1348,
+        388,
+        324
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        10,
+        49,
+        97,
+        81
+      ]
+    },
+    "mgo:259:22": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        1776,
+        1248,
+        364,
+        368
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        16,
+        24,
+        91,
+        92
+      ]
+    },
+    "mgo:259:23": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        2204,
+        1156,
+        348,
+        460
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        16,
+        1,
+        87,
+        115
+      ]
+    },
+    "mgo:259:24": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        2620,
+        1152,
+        360,
+        468
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        13,
+        0,
+        90,
+        117
+      ]
+    },
+    "mgo:259:25": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        3036,
+        1152,
+        372,
+        468
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        10,
+        0,
+        93,
+        117
+      ]
+    },
+    "mgo:259:26": {
+      "image": "actors/stage1-fishing-259/mgo-259-compose-v2.png",
+      "sourceRect": [
+        3448,
+        1152,
+        388,
+        472
+      ],
+      "logicalSize": [
+        107,
+        144
+      ],
+      "anchor": [
+        53,
+        144
+      ],
+      "spriteBounds": [
+        6,
+        0,
+        97,
+        118
+      ]
+    }
+  },
+  "provenance": {
+    "actors/stage1-fishing-259/mgo-259-compose-v2.png": {
+      "tool": "ImageGen figure-only artwork composited with original native pixels",
+      "sha256": "0298576054aeea62a936e1efa73c5d56c625f79e4241eadef900829adf28bb7d",
+      "size": [
+        3852,
+        1728
+      ],
+      "reference": "mgo/0259.png",
+      "sourceChunkSHA256": "2cc4986de1d8d34143a92295a8363d600d3a6909d2a62ae8ec2d3d6c5cd4163c",
+      "geometryPolicy": "Original sprite dimensions, bounds, anchors and gear placement retained. Generated pose layer uses alpha and source-space hand alignment.",
+      "evidence": "resources/pal98-hd/actors/stage1-fishing-259/composite-v2-candidate.json"
+    }
+  },
+  "status": "candidate, pending native scene playback"
+}

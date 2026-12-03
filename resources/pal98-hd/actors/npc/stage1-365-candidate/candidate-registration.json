@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "assets": {
+    "mgo:365:12": {
+      "image": "actors/npc/mgo-0365-v3.png",
+      "sourceRect": [
+        335,
+        4,
+        273,
+        870
+      ],
+      "logicalSize": [
+        26,
+        46
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        20,
+        42
+      ],
+      "anchor": [
+        13,
+        46
+      ],
+      "review": "pending-in-engine"
+    },
+    "mgo:365:13": {
+      "image": "actors/npc/mgo-0365-v3.png",
+      "sourceRect": [
+        1167,
+        5,
+        273,
+        869
+      ],
+      "logicalSize": [
+        26,
+        46
+      ],
+      "spriteBounds": [
+        4,
+        1,
+        19,
+        42
+      ],
+      "anchor": [
+        13,
+        46
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "actors/npc/mgo-0365-v3.png": {
+      "tool": "builtin image_gen",
+      "sha256": "fbe2fe6d276d79c2ec2945c037d5e62cc1d36c88b18207dc47d393177eb4cb45",
+      "size": [
+        1774,
+        887
+      ],
+      "reference": "mgo/0365.png",
+      "sourceChunkSHA256": "342daf102ce70c82b14fe0f1321ea409d109cdd413d86f3f9238fb191e1dc769",
+      "alphaCoverage": 0.17663443780830207,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: identity-preserve. Edit the TWO full-body adult heroine story frames in image 1, the current gift-scene sprite. Output a transparent PNG wide landscape two-cell sprite strip, no text, line, ground, frame, checkerboard, or shadows. Keep each adult heroine isolated head to feet on TRUE alpha-zero, fully inside its cell, with empty padding above and below. Preserve the original sprite poses and facing from image 3: left cell front-right, right cell front-left; each slightly turned isometric three-quarter pose body and face BOTH turned distinctly toward its original direction, feet close together grounded at equal level, hands modestly clasped together in front at lower waist. Look a little down and sidelong, subtle shy brows and a closed reserved smile, clearly rosy cheeks that read as bashfulness at small scale. Match the EXACT SAME outfit, scale, head/body ratio, and facial construction as the first and tenth standing frames from image 2 (first column at the top and bottom), which show this same character just before and after this story frame in-game. Reproduce their short plain cobalt-blue waist flap, cut above the upper thigh, NOT the long white outlined decorative apron in image 1. Same fitted cobalt chest with small white swirl, white puff sleeves with narrow blue cuffs, white trousers, thin red ankle ties, dark simple shoes. Twin black hair locks, pale blue ties and bangs identical to image 2. Image 4 is the canonical facial identity reference, not relative head size reference; warm almond eyes, delicate nose, soft cheek shape. Game's small proportions from image 2 are mandatory, avoid a taller adult body or overly large manga eyes. Asset will briefly interrupt the usual standing/walking sprite, so keep that character visually identical except for the original gesture, lower gaze and blush. Same painted rendering and colors. Two separate sprites ONLY.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions",
+      "identityReferences": {
+        "actors/npc/mgo-0365-v2.png": "0ffc4506295f2a35be384b92bd122cda2285385f00d96cfec78ffd5f37d3288c",
+        "actors/npc/mgo-0003-v2.png": "cc691a75db37564cb8d70466b3ea2f5c20f798cb599d690665f49e28833c9fac",
+        "actors/npc/references/mgo-0365-end.png": "8f5a4a265d72522ecb2ef549847f9aa8d090a9c615f11aab263dba43d1a48e74",
+        "characters/zhao-linger-canonical-v2.png": "2f9beefc90d7881fbe99c2b48234c84b8045c9b57bcc453dadda3ee96d65ea76"
+      },
+      "originalEvent": {
+        "scene": 21,
+        "event": 349,
+        "script": 4415,
+        "gestures": {
+          "12": [
+            4560
+          ],
+          "13": [
+            4531,
+            4558
+          ]
+        }
+      },
+      "promptFile": "actors/npc/prompts/mgo-0365-v3.prompt.txt"
+    }
+  }
+}

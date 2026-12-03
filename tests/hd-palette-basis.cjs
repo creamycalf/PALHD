@@ -1,0 +1,13 @@
+const {chromium}=require('C:/Users/lxx/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict');
+(async()=>{const b=await chromium.launch({headless:true});try{const p=await b.newPage();await p.goto('http://127.0.0.1:4176/app/engine/preview.html');
+ const result=await p.evaluate(async()=>{const {PALHDPresenter}=await import('/app/engine/presenter.mjs');const pal0=new Uint8Array(1024),pal1=new Uint8Array(1024);for(let i=0;i<256;i++){pal0[i*4+3]=pal1[i*4+3]=255;}pal0[4]=255;pal1[6]=255;
+ const c=document.createElement('canvas');c.width=2;c.height=1;
+ const assets={has:(a,chunk)=>chunk===3,paletteBasis:()=>1,draw(ctx,a,ch,f,x,y){ctx.fillStyle='rgb(30 60 200)';ctx.fillRect(x,y,1,1);return true;}};
+ const renderer=new PALHDPresenter(c,{palette:pal0,palettes:[pal0,pal1],scale:1,assets});
+ const snapshot=(id,initial,pixels)=>({id,initial,pixels:new Uint8Array(pixels),width:2,height:1,pitch:2,depth:8,palette:pal0});
+ const rle=(chunk,x)=>({op:'rle',archive:'mgo',chunk,frame:0,surface:1,x,y:0,width:1,height:1,pixels:new Uint8Array([1]),alpha:new Uint8Array([255]),shadow:false});
+ const frame={screen:2,events:[rle(3,0),rle(99,1),{op:'blit',source:1,surface:2,sourceRect:[0,0,2,1],x:0,y:0}],surfaces:[snapshot(1,true,[0,0]),snapshot(2,true,[0,0]),snapshot(1,false,[1,1]),snapshot(2,false,[1,1])],palette:pal1};
+ renderer.present(frame);const full=[...c.getContext('2d').getImageData(0,0,2,1).data];const half=pal1.slice();half[6]=128;renderer.present({...frame,events:[],surfaces:[snapshot(1,false,[1,1]),snapshot(2,false,[1,1])],palette:half});return{full,half:[...c.getContext('2d').getImageData(0,0,2,1).data]};});
+ assert.deepEqual(result.full,[30,60,200,255,0,0,255,255]);assert.deepEqual(result.half,[15,30,100,255,0,0,128,255]);console.log('PASS per-asset palette basis survives native surface blits and palette fades.');
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1});

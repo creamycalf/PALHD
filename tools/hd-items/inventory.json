@@ -1,0 +1,2229 @@
+[
+  {
+    "chunk": 1,
+    "names": [
+      "水灵珠"
+    ],
+    "duplicates": [
+      1
+    ]
+  },
+  {
+    "chunk": 2,
+    "names": [
+      "圣灵珠"
+    ],
+    "duplicates": [
+      2
+    ]
+  },
+  {
+    "chunk": 3,
+    "names": [
+      "五毒珠"
+    ],
+    "duplicates": [
+      3
+    ]
+  },
+  {
+    "chunk": 4,
+    "names": [
+      "火灵珠"
+    ],
+    "duplicates": [
+      4
+    ]
+  },
+  {
+    "chunk": 5,
+    "names": [
+      "雷灵珠"
+    ],
+    "duplicates": [
+      5
+    ]
+  },
+  {
+    "chunk": 6,
+    "names": [
+      "土灵珠"
+    ],
+    "duplicates": [
+      6
+    ]
+  },
+  {
+    "chunk": 7,
+    "names": [
+      "风灵珠"
+    ],
+    "duplicates": [
+      7
+    ]
+  },
+  {
+    "chunk": 8,
+    "names": [
+      "寿葫芦"
+    ],
+    "duplicates": [
+      8
+    ]
+  },
+  {
+    "chunk": 9,
+    "names": [
+      "炼蛊皿"
+    ],
+    "duplicates": [
+      9
+    ]
+  },
+  {
+    "chunk": 10,
+    "names": [
+      "铁护腕"
+    ],
+    "duplicates": [
+      10
+    ]
+  },
+  {
+    "chunk": 11,
+    "names": [
+      "玉佛珠"
+    ],
+    "duplicates": [
+      11
+    ]
+  },
+  {
+    "chunk": 12,
+    "names": [
+      "蜡烛"
+    ],
+    "duplicates": [
+      12
+    ]
+  },
+  {
+    "chunk": 13,
+    "names": [
+      "金罡珠"
+    ],
+    "duplicates": [
+      13
+    ]
+  },
+  {
+    "chunk": 14,
+    "names": [
+      "黑狗血"
+    ],
+    "duplicates": [
+      14
+    ]
+  },
+  {
+    "chunk": 15,
+    "names": [
+      "糯米"
+    ],
+    "duplicates": [
+      15
+    ]
+  },
+  {
+    "chunk": 16,
+    "names": [
+      "长鞭"
+    ],
+    "duplicates": [
+      16
+    ]
+  },
+  {
+    "chunk": 17,
+    "names": [
+      "糖葫芦"
+    ],
+    "duplicates": [
+      17
+    ]
+  },
+  {
+    "chunk": 18,
+    "names": [
+      "九截鞭"
+    ],
+    "duplicates": [
+      18
+    ]
+  },
+  {
+    "chunk": 19,
+    "names": [
+      "银针"
+    ],
+    "duplicates": [
+      19
+    ]
+  },
+  {
+    "chunk": 20,
+    "names": [
+      "金蛇鞭"
+    ],
+    "duplicates": [
+      20
+    ]
+  },
+  {
+    "chunk": 21,
+    "names": [
+      "紫金葫芦"
+    ],
+    "duplicates": [
+      21
+    ]
+  },
+  {
+    "chunk": 22,
+    "names": [
+      "包袱"
+    ],
+    "duplicates": [
+      22,
+      244
+    ]
+  },
+  {
+    "chunk": 23,
+    "names": [
+      "符纸"
+    ],
+    "duplicates": [
+      23
+    ]
+  },
+  {
+    "chunk": 24,
+    "names": [
+      "铜镜"
+    ],
+    "duplicates": [
+      24
+    ]
+  },
+  {
+    "chunk": 25,
+    "names": [
+      "豹牙手环"
+    ],
+    "duplicates": [
+      25
+    ]
+  },
+  {
+    "chunk": 26,
+    "names": [],
+    "duplicates": [
+      26
+    ]
+  },
+  {
+    "chunk": 27,
+    "names": [
+      "檀香"
+    ],
+    "duplicates": [
+      27
+    ]
+  },
+  {
+    "chunk": 28,
+    "names": [
+      "大蒜"
+    ],
+    "duplicates": [
+      28
+    ]
+  },
+  {
+    "chunk": 29,
+    "names": [
+      "玉镯"
+    ],
+    "duplicates": [
+      29
+    ]
+  },
+  {
+    "chunk": 30,
+    "names": [
+      "茶叶蛋"
+    ],
+    "duplicates": [
+      30
+    ]
+  },
+  {
+    "chunk": 31,
+    "names": [],
+    "duplicates": [
+      31
+    ]
+  },
+  {
+    "chunk": 32,
+    "names": [],
+    "duplicates": [
+      32
+    ]
+  },
+  {
+    "chunk": 33,
+    "names": [],
+    "duplicates": [
+      33
+    ]
+  },
+  {
+    "chunk": 34,
+    "names": [
+      "盐巴"
+    ],
+    "duplicates": [
+      34
+    ]
+  },
+  {
+    "chunk": 35,
+    "names": [
+      "糯米糕"
+    ],
+    "duplicates": [
+      35
+    ]
+  },
+  {
+    "chunk": 36,
+    "names": [
+      "酒"
+    ],
+    "duplicates": [
+      36
+    ]
+  },
+  {
+    "chunk": 37,
+    "names": [
+      "水果"
+    ],
+    "duplicates": [
+      37
+    ]
+  },
+  {
+    "chunk": 38,
+    "names": [
+      "八卦镜"
+    ],
+    "duplicates": [
+      38
+    ]
+  },
+  {
+    "chunk": 39,
+    "names": [
+      "乾坤镜"
+    ],
+    "duplicates": [
+      39
+    ]
+  },
+  {
+    "chunk": 40,
+    "names": [
+      "银杏子"
+    ],
+    "duplicates": [
+      40
+    ]
+  },
+  {
+    "chunk": 41,
+    "names": [
+      "神仙茶"
+    ],
+    "duplicates": [
+      41
+    ]
+  },
+  {
+    "chunk": 42,
+    "names": [
+      "孟婆汤"
+    ],
+    "duplicates": [
+      42
+    ]
+  },
+  {
+    "chunk": 43,
+    "names": [],
+    "duplicates": [
+      43
+    ]
+  },
+  {
+    "chunk": 44,
+    "names": [
+      "驱魔香"
+    ],
+    "duplicates": [
+      44
+    ]
+  },
+  {
+    "chunk": 45,
+    "names": [
+      "灵山仙芝"
+    ],
+    "duplicates": [
+      45
+    ]
+  },
+  {
+    "chunk": 46,
+    "names": [
+      "蟠果"
+    ],
+    "duplicates": [
+      46
+    ]
+  },
+  {
+    "chunk": 47,
+    "names": [
+      "十里香"
+    ],
+    "duplicates": [
+      47
+    ]
+  },
+  {
+    "chunk": 48,
+    "names": [
+      "短刀"
+    ],
+    "duplicates": [
+      48
+    ]
+  },
+  {
+    "chunk": 49,
+    "names": [
+      "铁剑"
+    ],
+    "duplicates": [
+      49
+    ]
+  },
+  {
+    "chunk": 50,
+    "names": [
+      "龙泉剑"
+    ],
+    "duplicates": [
+      50
+    ]
+  },
+  {
+    "chunk": 51,
+    "names": [
+      "苗刀"
+    ],
+    "duplicates": [
+      51
+    ]
+  },
+  {
+    "chunk": 52,
+    "names": [
+      "红缨刀"
+    ],
+    "duplicates": [
+      52
+    ]
+  },
+  {
+    "chunk": 53,
+    "names": [
+      "巫月神刀"
+    ],
+    "duplicates": [
+      53
+    ]
+  },
+  {
+    "chunk": 54,
+    "names": [
+      "金童剑"
+    ],
+    "duplicates": [
+      54
+    ]
+  },
+  {
+    "chunk": 55,
+    "names": [
+      "磐龙剑"
+    ],
+    "duplicates": [
+      55
+    ]
+  },
+  {
+    "chunk": 56,
+    "names": [
+      "木剑"
+    ],
+    "duplicates": [
+      56
+    ]
+  },
+  {
+    "chunk": 57,
+    "names": [
+      "七星剑"
+    ],
+    "duplicates": [
+      57
+    ]
+  },
+  {
+    "chunk": 58,
+    "names": [
+      "青锋剑"
+    ],
+    "duplicates": [
+      58
+    ]
+  },
+  {
+    "chunk": 59,
+    "names": [
+      "长剑"
+    ],
+    "duplicates": [
+      59
+    ]
+  },
+  {
+    "chunk": 60,
+    "names": [
+      "戒刀"
+    ],
+    "duplicates": [
+      60
+    ]
+  },
+  {
+    "chunk": 61,
+    "names": [
+      "双龙剑"
+    ],
+    "duplicates": [
+      61
+    ]
+  },
+  {
+    "chunk": 62,
+    "names": [
+      "玉女剑"
+    ],
+    "duplicates": [
+      62
+    ]
+  },
+  {
+    "chunk": 63,
+    "names": [
+      "仙女剑"
+    ],
+    "duplicates": [
+      63
+    ]
+  },
+  {
+    "chunk": 64,
+    "names": [
+      "芙蓉刀"
+    ],
+    "duplicates": [
+      64
+    ]
+  },
+  {
+    "chunk": 65,
+    "names": [
+      "鬼牙刀"
+    ],
+    "duplicates": [
+      65
+    ]
+  },
+  {
+    "chunk": 66,
+    "names": [
+      "凤鸣刀"
+    ],
+    "duplicates": [
+      66
+    ]
+  },
+  {
+    "chunk": 67,
+    "names": [
+      "玄冥宝刀"
+    ],
+    "duplicates": [
+      67
+    ]
+  },
+  {
+    "chunk": 68,
+    "names": [
+      "天蛇杖"
+    ],
+    "duplicates": [
+      68
+    ]
+  },
+  {
+    "chunk": 69,
+    "names": [
+      "鬼头杖"
+    ],
+    "duplicates": [
+      69
+    ]
+  },
+  {
+    "chunk": 70,
+    "names": [
+      "冥蛇杖"
+    ],
+    "duplicates": [
+      70
+    ]
+  },
+  {
+    "chunk": 71,
+    "names": [
+      "青蛇杖"
+    ],
+    "duplicates": [
+      71
+    ]
+  },
+  {
+    "chunk": 72,
+    "names": [
+      "缠魂丝"
+    ],
+    "duplicates": [
+      72
+    ]
+  },
+  {
+    "chunk": 73,
+    "names": [
+      "透骨钉"
+    ],
+    "duplicates": [
+      73
+    ]
+  },
+  {
+    "chunk": 74,
+    "names": [
+      "藤甲"
+    ],
+    "duplicates": [
+      74
+    ]
+  },
+  {
+    "chunk": 75,
+    "names": [
+      "天师道袍"
+    ],
+    "duplicates": [
+      75
+    ]
+  },
+  {
+    "chunk": 76,
+    "names": [
+      "大刀"
+    ],
+    "duplicates": [
+      76
+    ]
+  },
+  {
+    "chunk": 77,
+    "names": [
+      "柳月刀"
+    ],
+    "duplicates": [
+      77
+    ]
+  },
+  {
+    "chunk": 78,
+    "names": [
+      "布袍"
+    ],
+    "duplicates": [
+      78
+    ]
+  },
+  {
+    "chunk": 79,
+    "names": [
+      "铁鳞甲"
+    ],
+    "duplicates": [
+      79
+    ]
+  },
+  {
+    "chunk": 80,
+    "names": [
+      "无影神针"
+    ],
+    "duplicates": [
+      80
+    ]
+  },
+  {
+    "chunk": 81,
+    "names": [
+      "袖里剑"
+    ],
+    "duplicates": [
+      81
+    ]
+  },
+  {
+    "chunk": 82,
+    "names": [
+      "夜行衣"
+    ],
+    "duplicates": [
+      82
+    ]
+  },
+  {
+    "chunk": 83,
+    "names": [
+      "精铁战甲"
+    ],
+    "duplicates": [
+      83
+    ]
+  },
+  {
+    "chunk": 84,
+    "names": [
+      "护肩"
+    ],
+    "duplicates": [
+      84
+    ]
+  },
+  {
+    "chunk": 85,
+    "names": [
+      "皮帽"
+    ],
+    "duplicates": [
+      85
+    ]
+  },
+  {
+    "chunk": 86,
+    "names": [
+      "龙纹披风"
+    ],
+    "duplicates": [
+      86
+    ]
+  },
+  {
+    "chunk": 87,
+    "names": [
+      "凤纹披风"
+    ],
+    "duplicates": [
+      87
+    ]
+  },
+  {
+    "chunk": 88,
+    "names": [
+      "玄铁剑"
+    ],
+    "duplicates": [
+      88
+    ]
+  },
+  {
+    "chunk": 89,
+    "names": [
+      "玄武战袍"
+    ],
+    "duplicates": [
+      89
+    ]
+  },
+  {
+    "chunk": 90,
+    "names": [
+      "虎纹披风"
+    ],
+    "duplicates": [
+      90
+    ]
+  },
+  {
+    "chunk": 91,
+    "names": [
+      "武士披风"
+    ],
+    "duplicates": [
+      91
+    ]
+  },
+  {
+    "chunk": 92,
+    "names": [
+      "火眼麒麟角"
+    ],
+    "duplicates": [
+      92
+    ]
+  },
+  {
+    "chunk": 93,
+    "names": [
+      "鬼针胄"
+    ],
+    "duplicates": [
+      93
+    ]
+  },
+  {
+    "chunk": 94,
+    "names": [
+      "护心镜"
+    ],
+    "duplicates": [
+      94
+    ]
+  },
+  {
+    "chunk": 95,
+    "names": [
+      "披风"
+    ],
+    "duplicates": [
+      95
+    ]
+  },
+  {
+    "chunk": 96,
+    "names": [
+      "铁履"
+    ],
+    "duplicates": [
+      96
+    ]
+  },
+  {
+    "chunk": 97,
+    "names": [
+      "草鞋"
+    ],
+    "duplicates": [
+      97
+    ]
+  },
+  {
+    "chunk": 98,
+    "names": [
+      "木鞋"
+    ],
+    "duplicates": [
+      98
+    ]
+  },
+  {
+    "chunk": 99,
+    "names": [
+      "魅影神靴"
+    ],
+    "duplicates": [
+      99
+    ]
+  },
+  {
+    "chunk": 100,
+    "names": [
+      "疾风靴"
+    ],
+    "duplicates": [
+      100
+    ]
+  },
+  {
+    "chunk": 101,
+    "names": [
+      "莲花靴"
+    ],
+    "duplicates": [
+      101
+    ]
+  },
+  {
+    "chunk": 102,
+    "names": [
+      "武僧靴"
+    ],
+    "duplicates": [
+      102
+    ]
+  },
+  {
+    "chunk": 103,
+    "names": [
+      "龙鳞靴"
+    ],
+    "duplicates": [
+      103
+    ]
+  },
+  {
+    "chunk": 104,
+    "names": [
+      "步云靴"
+    ],
+    "duplicates": [
+      104
+    ]
+  },
+  {
+    "chunk": 105,
+    "names": [
+      "鹿皮靴"
+    ],
+    "duplicates": [
+      105
+    ]
+  },
+  {
+    "chunk": 106,
+    "names": [
+      "虎皮靴"
+    ],
+    "duplicates": [
+      106
+    ]
+  },
+  {
+    "chunk": 107,
+    "names": [
+      "绣花鞋"
+    ],
+    "duplicates": [
+      107
+    ]
+  },
+  {
+    "chunk": 108,
+    "names": [
+      "八仙石"
+    ],
+    "duplicates": [
+      108
+    ]
+  },
+  {
+    "chunk": 109,
+    "names": [
+      "灵葫仙丹"
+    ],
+    "duplicates": [
+      109
+    ]
+  },
+  {
+    "chunk": 110,
+    "names": [
+      "桂花酒"
+    ],
+    "duplicates": [
+      110
+    ]
+  },
+  {
+    "chunk": 111,
+    "names": [
+      "鸡蛋"
+    ],
+    "duplicates": [
+      111
+    ]
+  },
+  {
+    "chunk": 112,
+    "names": [
+      "金凤凰蛋壳"
+    ],
+    "duplicates": [
+      112
+    ]
+  },
+  {
+    "chunk": 113,
+    "names": [
+      "梅花镖"
+    ],
+    "duplicates": [
+      113
+    ]
+  },
+  {
+    "chunk": 114,
+    "names": [
+      "引路蜂"
+    ],
+    "duplicates": [
+      114
+    ]
+  },
+  {
+    "chunk": 115,
+    "names": [
+      "尸腐肉"
+    ],
+    "duplicates": [
+      115
+    ]
+  },
+  {
+    "chunk": 116,
+    "names": [
+      "孔雀胆"
+    ],
+    "duplicates": [
+      116
+    ]
+  },
+  {
+    "chunk": 117,
+    "names": [
+      "念珠"
+    ],
+    "duplicates": [
+      117
+    ]
+  },
+  {
+    "chunk": 118,
+    "names": [
+      "雷火珠"
+    ],
+    "duplicates": [
+      118
+    ]
+  },
+  {
+    "chunk": 119,
+    "names": [],
+    "duplicates": [
+      119
+    ]
+  },
+  {
+    "chunk": 120,
+    "names": [
+      "隐蛊"
+    ],
+    "duplicates": [
+      120
+    ]
+  },
+  {
+    "chunk": 121,
+    "names": [
+      "金蚕王"
+    ],
+    "duplicates": [
+      121
+    ]
+  },
+  {
+    "chunk": 122,
+    "names": [
+      "爆烈蛊"
+    ],
+    "duplicates": [
+      122
+    ]
+  },
+  {
+    "chunk": 123,
+    "names": [
+      "傀儡虫"
+    ],
+    "duplicates": [
+      123
+    ]
+  },
+  {
+    "chunk": 124,
+    "names": [
+      "火蚕蛊"
+    ],
+    "duplicates": [
+      124
+    ]
+  },
+  {
+    "chunk": 125,
+    "names": [
+      "碧血蚕"
+    ],
+    "duplicates": [
+      125
+    ]
+  },
+  {
+    "chunk": 126,
+    "names": [
+      "赤血蚕"
+    ],
+    "duplicates": [
+      126
+    ]
+  },
+  {
+    "chunk": 127,
+    "names": [
+      "幻蛊"
+    ],
+    "duplicates": [
+      127
+    ]
+  },
+  {
+    "chunk": 128,
+    "names": [
+      "竹笛"
+    ],
+    "duplicates": [
+      128
+    ]
+  },
+  {
+    "chunk": 129,
+    "names": [
+      "食妖虫"
+    ],
+    "duplicates": [
+      129
+    ]
+  },
+  {
+    "chunk": 130,
+    "names": [
+      "灵蛊"
+    ],
+    "duplicates": [
+      130
+    ]
+  },
+  {
+    "chunk": 131,
+    "names": [
+      "三尸蛊"
+    ],
+    "duplicates": [
+      131
+    ]
+  },
+  {
+    "chunk": 132,
+    "names": [
+      "蛊"
+    ],
+    "duplicates": [
+      132
+    ]
+  },
+  {
+    "chunk": 133,
+    "names": [
+      "金蚕蛊"
+    ],
+    "duplicates": [
+      133
+    ]
+  },
+  {
+    "chunk": 134,
+    "names": [
+      "吸星锁"
+    ],
+    "duplicates": [
+      134
+    ]
+  },
+  {
+    "chunk": 135,
+    "names": [
+      "女娲石"
+    ],
+    "duplicates": [
+      135
+    ]
+  },
+  {
+    "chunk": 136,
+    "names": [
+      "止血草"
+    ],
+    "duplicates": [
+      136
+    ]
+  },
+  {
+    "chunk": 137,
+    "names": [
+      "行军丹"
+    ],
+    "duplicates": [
+      137
+    ]
+  },
+  {
+    "chunk": 138,
+    "names": [
+      "金创药"
+    ],
+    "duplicates": [
+      138
+    ]
+  },
+  {
+    "chunk": 139,
+    "names": [
+      "龙涎草"
+    ],
+    "duplicates": [
+      139
+    ]
+  },
+  {
+    "chunk": 140,
+    "names": [
+      "珍珠"
+    ],
+    "duplicates": [
+      140
+    ]
+  },
+  {
+    "chunk": 141,
+    "names": [
+      "紫金丹"
+    ],
+    "duplicates": [
+      141
+    ]
+  },
+  {
+    "chunk": 142,
+    "names": [
+      "鼠儿果"
+    ],
+    "duplicates": [
+      142
+    ]
+  },
+  {
+    "chunk": 143,
+    "names": [
+      "雪莲子"
+    ],
+    "duplicates": [
+      143
+    ]
+  },
+  {
+    "chunk": 144,
+    "names": [
+      "土灵符"
+    ],
+    "duplicates": [
+      144
+    ]
+  },
+  {
+    "chunk": 145,
+    "names": [
+      "银钗"
+    ],
+    "duplicates": [
+      145
+    ]
+  },
+  {
+    "chunk": 146,
+    "names": [
+      "毒龙砂"
+    ],
+    "duplicates": [
+      146
+    ]
+  },
+  {
+    "chunk": 147,
+    "names": [
+      "试炼果"
+    ],
+    "duplicates": [
+      147
+    ]
+  },
+  {
+    "chunk": 148,
+    "names": [
+      "雄黄"
+    ],
+    "duplicates": [
+      148
+    ]
+  },
+  {
+    "chunk": 149,
+    "names": [
+      "玉菩提"
+    ],
+    "duplicates": [
+      149
+    ]
+  },
+  {
+    "chunk": 150,
+    "names": [],
+    "duplicates": [
+      150
+    ]
+  },
+  {
+    "chunk": 151,
+    "names": [
+      "烧肉"
+    ],
+    "duplicates": [
+      151
+    ]
+  },
+  {
+    "chunk": 152,
+    "names": [
+      "火灵符"
+    ],
+    "duplicates": [
+      152
+    ]
+  },
+  {
+    "chunk": 153,
+    "names": [
+      "赎魂灯"
+    ],
+    "duplicates": [
+      153
+    ]
+  },
+  {
+    "chunk": 154,
+    "names": [
+      "还魂香"
+    ],
+    "duplicates": [
+      154
+    ]
+  },
+  {
+    "chunk": 155,
+    "names": [
+      "腌肉"
+    ],
+    "duplicates": [
+      155
+    ]
+  },
+  {
+    "chunk": 156,
+    "names": [
+      "断肠草"
+    ],
+    "duplicates": [
+      156
+    ]
+  },
+  {
+    "chunk": 157,
+    "names": [
+      "蜂王蜜"
+    ],
+    "duplicates": [
+      157
+    ]
+  },
+  {
+    "chunk": 158,
+    "names": [
+      "鹤顶红"
+    ],
+    "duplicates": [
+      158
+    ]
+  },
+  {
+    "chunk": 159,
+    "names": [
+      "腹蛇涎"
+    ],
+    "duplicates": [
+      159
+    ]
+  },
+  {
+    "chunk": 160,
+    "names": [
+      "醍醐香"
+    ],
+    "duplicates": [
+      160
+    ]
+  },
+  {
+    "chunk": 161,
+    "names": [
+      "鬼枯藤"
+    ],
+    "duplicates": [
+      161
+    ]
+  },
+  {
+    "chunk": 162,
+    "names": [
+      "血海棠"
+    ],
+    "duplicates": [
+      162
+    ]
+  },
+  {
+    "chunk": 163,
+    "names": [
+      "天仙玉露"
+    ],
+    "duplicates": [
+      163
+    ]
+  },
+  {
+    "chunk": 164,
+    "names": [
+      "雪蛤蟆"
+    ],
+    "duplicates": [
+      164
+    ]
+  },
+  {
+    "chunk": 165,
+    "names": [
+      "九节菖蒲"
+    ],
+    "duplicates": [
+      165
+    ]
+  },
+  {
+    "chunk": 166,
+    "names": [
+      "天香续命露"
+    ],
+    "duplicates": [
+      166
+    ]
+  },
+  {
+    "chunk": 167,
+    "names": [
+      "迷魂香"
+    ],
+    "duplicates": [
+      167
+    ]
+  },
+  {
+    "chunk": 168,
+    "names": [
+      "天蚕丝带"
+    ],
+    "duplicates": [
+      168
+    ]
+  },
+  {
+    "chunk": 169,
+    "names": [
+      "青丝巾"
+    ],
+    "duplicates": [
+      169
+    ]
+  },
+  {
+    "chunk": 170,
+    "names": [
+      "紫罂粟"
+    ],
+    "duplicates": [
+      170
+    ]
+  },
+  {
+    "chunk": 171,
+    "names": [
+      "忘魂花"
+    ],
+    "duplicates": [
+      171
+    ]
+  },
+  {
+    "chunk": 172,
+    "names": [
+      "化尸水"
+    ],
+    "duplicates": [
+      172
+    ]
+  },
+  {
+    "chunk": 173,
+    "names": [
+      "无影毒"
+    ],
+    "duplicates": [
+      173
+    ]
+  },
+  {
+    "chunk": 174,
+    "names": [
+      "九阴散"
+    ],
+    "duplicates": [
+      174
+    ]
+  },
+  {
+    "chunk": 175,
+    "names": [
+      "赤蝎粉"
+    ],
+    "duplicates": [
+      175
+    ]
+  },
+  {
+    "chunk": 176,
+    "names": [
+      "头巾"
+    ],
+    "duplicates": [
+      176
+    ]
+  },
+  {
+    "chunk": 177,
+    "names": [
+      "发饰"
+    ],
+    "duplicates": [
+      177
+    ]
+  },
+  {
+    "chunk": 178,
+    "names": [
+      "翠玉金钗"
+    ],
+    "duplicates": [
+      178
+    ]
+  },
+  {
+    "chunk": 179,
+    "names": [
+      "紫菁玉蓉膏"
+    ],
+    "duplicates": [
+      179
+    ]
+  },
+  {
+    "chunk": 180,
+    "names": [
+      "天师帽"
+    ],
+    "duplicates": [
+      180
+    ]
+  },
+  {
+    "chunk": 181,
+    "names": [
+      "紫金冠"
+    ],
+    "duplicates": [
+      181
+    ]
+  },
+  {
+    "chunk": 182,
+    "names": [
+      "珍珠冠"
+    ],
+    "duplicates": [
+      182
+    ]
+  },
+  {
+    "chunk": 183,
+    "names": [
+      "冲天冠"
+    ],
+    "duplicates": [
+      183
+    ]
+  },
+  {
+    "chunk": 184,
+    "names": [
+      "越女剑"
+    ],
+    "duplicates": [
+      184
+    ]
+  },
+  {
+    "chunk": 185,
+    "names": [
+      "太极剑"
+    ],
+    "duplicates": [
+      185
+    ]
+  },
+  {
+    "chunk": 186,
+    "names": [
+      "无尘剑"
+    ],
+    "duplicates": [
+      186
+    ]
+  },
+  {
+    "chunk": 187,
+    "names": [
+      "罗汉袍"
+    ],
+    "duplicates": [
+      187
+    ]
+  },
+  {
+    "chunk": 188,
+    "names": [],
+    "duplicates": [
+      188
+    ]
+  },
+  {
+    "chunk": 189,
+    "names": [
+      "毒蛇卵"
+    ],
+    "duplicates": [
+      189
+    ]
+  },
+  {
+    "chunk": 190,
+    "names": [
+      "毒蟾卵"
+    ],
+    "duplicates": [
+      190
+    ]
+  },
+  {
+    "chunk": 191,
+    "names": [],
+    "duplicates": [
+      191
+    ]
+  },
+  {
+    "chunk": 192,
+    "names": [
+      "风灵符"
+    ],
+    "duplicates": [
+      192
+    ]
+  },
+  {
+    "chunk": 193,
+    "names": [
+      "雷灵符"
+    ],
+    "duplicates": [
+      193
+    ]
+  },
+  {
+    "chunk": 194,
+    "names": [
+      "水灵符"
+    ],
+    "duplicates": [
+      194
+    ]
+  },
+  {
+    "chunk": 195,
+    "names": [
+      "还神丹"
+    ],
+    "duplicates": [
+      195
+    ]
+  },
+  {
+    "chunk": 196,
+    "names": [
+      "天师符"
+    ],
+    "duplicates": [
+      196
+    ]
+  },
+  {
+    "chunk": 197,
+    "names": [
+      "观音符"
+    ],
+    "duplicates": [
+      197
+    ]
+  },
+  {
+    "chunk": 198,
+    "names": [
+      "丝衣"
+    ],
+    "duplicates": [
+      198
+    ]
+  },
+  {
+    "chunk": 199,
+    "names": [
+      "蜘蛛卵"
+    ],
+    "duplicates": [
+      199
+    ]
+  },
+  {
+    "chunk": 200,
+    "names": [
+      "毒蝎卵"
+    ],
+    "duplicates": [
+      200
+    ]
+  },
+  {
+    "chunk": 201,
+    "names": [
+      "冰蚕蛊"
+    ],
+    "duplicates": [
+      201
+    ]
+  },
+  {
+    "chunk": 202,
+    "names": [
+      "血玲珑"
+    ],
+    "duplicates": [
+      202
+    ]
+  },
+  {
+    "chunk": 203,
+    "names": [
+      "蜈蚣卵"
+    ],
+    "duplicates": [
+      203
+    ]
+  },
+  {
+    "chunk": 204,
+    "names": [],
+    "duplicates": [
+      204
+    ]
+  },
+  {
+    "chunk": 205,
+    "names": [
+      "菩提袈裟"
+    ],
+    "duplicates": [
+      205
+    ]
+  },
+  {
+    "chunk": 206,
+    "names": [
+      "凤凰羽毛"
+    ],
+    "duplicates": [
+      206
+    ]
+  },
+  {
+    "chunk": 207,
+    "names": [
+      "捆仙绳"
+    ],
+    "duplicates": [
+      207
+    ]
+  },
+  {
+    "chunk": 208,
+    "names": [
+      "金缕衣"
+    ],
+    "duplicates": [
+      208
+    ]
+  },
+  {
+    "chunk": 209,
+    "names": [
+      "青龙宝甲"
+    ],
+    "duplicates": [
+      209
+    ]
+  },
+  {
+    "chunk": 210,
+    "names": [
+      "白虎之铠"
+    ],
+    "duplicates": [
+      210
+    ]
+  },
+  {
+    "chunk": 211,
+    "names": [
+      "蜂巢"
+    ],
+    "duplicates": [
+      211
+    ]
+  },
+  {
+    "chunk": 212,
+    "names": [
+      "布靴"
+    ],
+    "duplicates": [
+      212
+    ]
+  },
+  {
+    "chunk": 213,
+    "names": [
+      "铁锁衣"
+    ],
+    "duplicates": [
+      213
+    ]
+  },
+  {
+    "chunk": 214,
+    "names": [
+      "舍利子"
+    ],
+    "duplicates": [
+      214
+    ]
+  },
+  {
+    "chunk": 215,
+    "names": [
+      "毒龙胆"
+    ],
+    "duplicates": [
+      215
+    ]
+  },
+  {
+    "chunk": 216,
+    "names": [
+      "金刚符"
+    ],
+    "duplicates": [
+      216
+    ]
+  },
+  {
+    "chunk": 217,
+    "names": [
+      "净衣符"
+    ],
+    "duplicates": [
+      217
+    ]
+  },
+  {
+    "chunk": 218,
+    "names": [
+      "灵心符"
+    ],
+    "duplicates": [
+      218
+    ]
+  },
+  {
+    "chunk": 219,
+    "names": [],
+    "duplicates": [
+      219
+    ]
+  },
+  {
+    "chunk": 220,
+    "names": [],
+    "duplicates": [
+      220
+    ]
+  },
+  {
+    "chunk": 221,
+    "names": [
+      "圣灵符"
+    ],
+    "duplicates": [
+      221
+    ]
+  },
+  {
+    "chunk": 222,
+    "names": [
+      "雄黄酒"
+    ],
+    "duplicates": [
+      222
+    ]
+  },
+  {
+    "chunk": 223,
+    "names": [],
+    "duplicates": [
+      223
+    ]
+  },
+  {
+    "chunk": 224,
+    "names": [
+      "护腕"
+    ],
+    "duplicates": [
+      224
+    ]
+  },
+  {
+    "chunk": 225,
+    "names": [
+      "青铜甲"
+    ],
+    "duplicates": [
+      225
+    ]
+  },
+  {
+    "chunk": 226,
+    "names": [
+      "圣灵披风"
+    ],
+    "duplicates": [
+      226
+    ]
+  },
+  {
+    "chunk": 227,
+    "names": [
+      "香袋"
+    ],
+    "duplicates": [
+      227
+    ]
+  },
+  {
+    "chunk": 228,
+    "names": [
+      "朱雀战衣"
+    ],
+    "duplicates": [
+      228
+    ]
+  },
+  {
+    "chunk": 229,
+    "names": [
+      "霓虹羽衣"
+    ],
+    "duplicates": [
+      229
+    ]
+  },
+  {
+    "chunk": 230,
+    "names": [
+      "天蚕宝衣"
+    ],
+    "duplicates": [
+      230
+    ]
+  },
+  {
+    "chunk": 231,
+    "names": [
+      "手卷"
+    ],
+    "duplicates": [
+      231
+    ]
+  },
+  {
+    "chunk": 232,
+    "names": [],
+    "duplicates": [
+      232
+    ]
+  },
+  {
+    "chunk": 233,
+    "names": [
+      "钓竿"
+    ],
+    "duplicates": [
+      233
+    ]
+  },
+  {
+    "chunk": 234,
+    "names": [
+      "捕兽夹"
+    ],
+    "duplicates": [
+      234
+    ]
+  },
+  {
+    "chunk": 235,
+    "names": [
+      "香蕉"
+    ],
+    "duplicates": [
+      235
+    ]
+  },
+  {
+    "chunk": 236,
+    "names": [
+      "六神丹"
+    ],
+    "duplicates": [
+      236
+    ]
+  },
+  {
+    "chunk": 237,
+    "names": [
+      "石钥匙"
+    ],
+    "duplicates": [
+      237
+    ]
+  },
+  {
+    "chunk": 238,
+    "names": [
+      "破天锤"
+    ],
+    "duplicates": [
+      238
+    ]
+  },
+  {
+    "chunk": 239,
+    "names": [
+      "鲤鱼"
+    ],
+    "duplicates": [
+      239
+    ]
+  },
+  {
+    "chunk": 240,
+    "names": [
+      "芦苇漂"
+    ],
+    "duplicates": [
+      240
+    ]
+  },
+  {
+    "chunk": 241,
+    "names": [
+      "玉佩"
+    ],
+    "duplicates": [
+      241
+    ]
+  },
+  {
+    "chunk": 242,
+    "names": [
+      "布包"
+    ],
+    "duplicates": [
+      242
+    ]
+  },
+  {
+    "chunk": 243,
+    "names": [
+      "天书"
+    ],
+    "duplicates": [
+      243
+    ]
+  },
+  {
+    "chunk": 244,
+    "names": [],
+    "duplicates": [
+      22,
+      244
+    ]
+  },
+  {
+    "chunk": 245,
+    "names": [
+      "银杏果"
+    ],
+    "duplicates": [
+      245
+    ]
+  },
+  {
+    "chunk": 246,
+    "names": [
+      "情书"
+    ],
+    "duplicates": [
+      246
+    ]
+  },
+  {
+    "chunk": 247,
+    "names": [],
+    "duplicates": [
+      247
+    ]
+  },
+  {
+    "chunk": 248,
+    "names": [],
+    "duplicates": [
+      248,
+      249
+    ]
+  },
+  {
+    "chunk": 249,
+    "names": [],
+    "duplicates": [
+      248,
+      249
+    ]
+  },
+  {
+    "chunk": 250,
+    "names": [
+      "鹿茸"
+    ],
+    "duplicates": [
+      250
+    ]
+  },
+  {
+    "chunk": 251,
+    "names": [
+      "凤纹手绢"
+    ],
+    "duplicates": [
+      251
+    ]
+  }
+]

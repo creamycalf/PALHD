@@ -1,0 +1,66 @@
+{
+  "id": 80,
+  "sourceSha256": "eef12b42a6d25a6b82bc53da04768fedf31040be4e53fc5cafed7f3f20e6fb16",
+  "original": "original-midi/080.mid",
+  "file": "music/080.ogg",
+  "format": 0,
+  "tracks": 1,
+  "ticksPerQuarter": 120,
+  "endTick": 15360,
+  "durationSeconds": 73.142912,
+  "noteOnCount": 1776,
+  "programChanges": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      48
+    ],
+    [
+      2,
+      49
+    ],
+    [
+      3,
+      49
+    ],
+    [
+      4,
+      102
+    ],
+    [
+      5,
+      37
+    ],
+    [
+      6,
+      99
+    ],
+    [
+      7,
+      99
+    ],
+    [
+      8,
+      52
+    ],
+    [
+      9,
+      16
+    ]
+  ],
+  "markers": [],
+  "loopStart": 0,
+  "loopEnd": 73.142912,
+  "loopPolicy": "Original engine whole-MIDI replay; use engine loop flag, not unconditional looping.",
+  "renderer": "FluidSynth 2.6.2 / GeneralUser GS 2.0.3",
+  "sampleRate": 48000,
+  "renderedDuration": 81.152,
+  "gainDb": 2.6999999999999993,
+  "sourceRenderLufs": -20.7,
+  "sourceRenderTruePeakDb": -6.81,
+  "soundfontSha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+  "outputSha256": "35998a363d2e23cec81532ceefcf89404eaada6f3e944b5d5a9b3ef2a1813347"
+}

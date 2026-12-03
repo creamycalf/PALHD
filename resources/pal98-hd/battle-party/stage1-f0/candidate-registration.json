@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "assets": {
+    "f:0:0": {
+      "image": "battle-party/stage1-f0/f0-0-2-v4.png",
+      "sourceRect": [
+        176,
+        132,
+        269,
+        507
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        6,
+        2,
+        36,
+        54
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:1": {
+      "image": "battle-party/stage1-f0/f0-0-2-v4.png",
+      "sourceRect": [
+        832,
+        259,
+        351,
+        365
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        10,
+        23,
+        37,
+        42
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:2": {
+      "image": "battle-party/stage1-f0/f0-0-2-v4.png",
+      "sourceRect": [
+        1522,
+        317,
+        393,
+        345
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        0,
+        27,
+        37,
+        39
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:3": {
+      "image": "battle-party/stage1-f0/f0-3-5-v4.png",
+      "sourceRect": [
+        169,
+        176,
+        332,
+        473
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        7,
+        1,
+        41,
+        55
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:4": {
+      "image": "battle-party/stage1-f0/f0-3-5-v4.png",
+      "sourceRect": [
+        903,
+        186,
+        293,
+        463
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        17,
+        3,
+        32,
+        55
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:5": {
+      "image": "battle-party/stage1-f0/f0-3-5-v4.png",
+      "sourceRect": [
+        1597,
+        172,
+        248,
+        477
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        11,
+        1,
+        31,
+        54
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:6": {
+      "image": "battle-party/stage1-f0/f0-6-8-v4.png",
+      "sourceRect": [
+        192,
+        129,
+        345,
+        531
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        0,
+        2,
+        40,
+        53
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:7": {
+      "image": "battle-party/stage1-f0/f0-6-8-v4.png",
+      "sourceRect": [
+        893,
+        112,
+        430,
+        548
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        12,
+        0,
+        45,
+        54
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:8": {
+      "image": "battle-party/stage1-f0/f0-6-8-v4.png",
+      "sourceRect": [
+        1651,
+        46,
+        346,
+        615
+      ],
+      "logicalSize": [
+        75,
+        69
+      ],
+      "spriteBounds": [
+        35,
+        0,
+        40,
+        69
+      ],
+      "anchor": [
+        37,
+        69
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:9": {
+      "image": "battle-party/stage1-f0/f0-9-10-v4.png",
+      "sourceRect": [
+        78,
+        211,
+        608,
+        602
+      ],
+      "logicalSize": [
+        75,
+        69
+      ],
+      "spriteBounds": [
+        5,
+        12,
+        46,
+        47
+      ],
+      "anchor": [
+        37,
+        69
+      ],
+      "review": "pending-in-engine"
+    },
+    "f:0:10": {
+      "image": "battle-party/stage1-f0/f0-9-10-v4.png",
+      "sourceRect": [
+        980,
+        301,
+        685,
+        548
+      ],
+      "logicalSize": [
+        75,
+        69
+      ],
+      "spriteBounds": [
+        12,
+        24,
+        54,
+        45
+      ],
+      "anchor": [
+        37,
+        69
+      ],
+      "review": "pending-in-engine"
+    }
+  },
+  "provenance": {
+    "battle-party/stage1-f0/f0-0-2-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "54f9ff0a433f2fe7e6ab42dedd77921165bdee36026375e2a6880a819395d824",
+      "size": [
+        2120,
+        742
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.11614453542185832,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Three slots, in this order: 0 idle facing upper-left in rear three-quarter view, sword held forward diagonally left, both boots planted; 1 weak kneeling with dark hair head lowered upper left, thighs and boots tucked behind lower-right, one hand braces and other arm drawn back with sword handle edge just visible; 2 fully collapsed on the back diagonally (head upper left partly obscured, chest and face angled upward, pale knees and dark boots pointing lower right), both knees bent and arms slack out at sides, no drawn sword visible. Frame 2's original torso opens up and does not remain face-down.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/stage1-f0/f0-3-5-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "2084507890348c9db349dbc97d6c507be112c991cf9e01ba2857fa8e836d04c4",
+      "size": [
+        2120,
+        742
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.10739269185780399,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Three slots, in this order: 3 guard with blade raised across face and pointing screen-left/slightly down, bent arms, feet split and planted, back seen from behind facing upper left; 4 struck and recoiling over back leg, head away from strike, sword point left at chest level, knees slightly bent, both feet planted, tan scarf trails left; 5 before casting, both hands up in front of brow with near forearm vertical and fingers upward, no drawn sword visible, feet split/firmly planted. Keep defense, struck, casting silhouettes distinct according to first reference.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/stage1-f0/f0-6-8-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "4b49cee04efb5743c5c333817eea305aade20667995126a8fe98b944b4e8ecb6",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.14186074906138396,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Three slots, in this order: 6 spell release, upper left facing, push EMPTY leading hand horizontally straight left, back hand rests near chest, legs staggered low and planted, NO sword at all; 7 attack recovery windup, back to camera aligned slightly upper right, feet planted and legs apart, sword held in right hand lower right with blade angled to UPPER RIGHT; 8 airborne winding strike, rear three-quarter, leftward, head lowered, sword raised overhead with blade pointing upper-left, left knee tucks under and right boot tails down-right, scarf streaming right, no ground shadow. Distinguish 6's empty hand from 7 and 8 swords.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/stage1-f0/f0-9-10-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "e37fcf4a4b4f136aaeb7c19d5c349dad073cfcd4ee59b7f2ea74f4a4fead6ded",
+      "size": [
+        1774,
+        887
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.14614200610344333,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Exactly TWO slots: frame 9 from back, bent forward in the original low sword follow-through, leading sword and arm angled to lower-left, body leaning ahead and scarf tail flying right, right boot trails low. Frame 10 from rear, head slightly bowed and hips low, BOTH ARMS OPEN EMPTY with front hand extending left horizontally and rear hand raised toward the right, low backward-staggered crouch with right leg reaching bottom right. No visible sword on frame 10. Preserve frame10 literally with no extra prop.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    }
+  }
+}

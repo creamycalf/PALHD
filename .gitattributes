@@ -1,0 +1,7 @@
+*.png -text
+*.webp -text
+*.wasm -text
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf
+*.md text eol=lf

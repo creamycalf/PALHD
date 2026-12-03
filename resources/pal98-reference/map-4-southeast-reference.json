@@ -1,0 +1,32 @@
+{
+  "map": 4,
+  "worldBox": [
+    1440,
+    1440,
+    576,
+    576
+  ],
+  "fullImageBox": [
+    1456,
+    1472,
+    2032,
+    2048
+  ],
+  "losslessOriginalPixels": true,
+  "resized": false,
+  "sourceMapChunkSHA256": "bcb9c202f2799b3c7aea68a2d863d3b7ec73b563c3683b292aab1e756a86513a",
+  "files": {
+    "base": {
+      "file": "map-4-southeast-reference-base.png",
+      "sha256": "3ea6a703229b45a4edc58942ce7bc529e7b4e72cb242ca64af01ab58f304011b"
+    },
+    "foreground": {
+      "file": "map-4-southeast-reference-foreground.png",
+      "sha256": "2f1da6115fac2ad3b87be074a72a124e9dd5717a796e310385d9ecdee1c5c49b"
+    },
+    "composite": {
+      "file": "map-4-southeast-reference-composite.png",
+      "sha256": "39e37bfc5294fb7c7aa183051246a1273d1f89a2f360c291245d87ad78e01f61"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 442,
+  "processingVersion": 2,
+  "sourceSha256": "4c0e731baafb5cdc43317bfa7c553eb26afe058dca1ca579808eb6cf0f915db9",
+  "original": "original-sfx/442.wav",
+  "file": "sfx/442.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 15686,
+  "durationSeconds": 1.422766439909297,
+  "peak": 0.953125,
+  "rms": 0.26056281576346935,
+  "dc": -0.004648352830549534,
+  "clippedSamples": 0,
+  "gainDb": -2.681036420252461,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7902930378913879,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-2.68104dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "4606b342b147bd1499536c0ac658ea8e5b4ae7f473aa190bfe9d678ddb2f0439",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

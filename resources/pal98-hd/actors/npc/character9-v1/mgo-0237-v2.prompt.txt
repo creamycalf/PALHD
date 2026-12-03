@@ -1,0 +1,1 @@
+Edit this sprite sheet: remove ALL white background and every surrounding shadow completely. Output actual transparent RGBA with alpha zero outside twelve sprites, no white or gray matte. Preserve exactly the twelve Liu Jinyuan sprites including green quilts, all poses/colors/expressions and 3-column 4-row grid. Do not remove white quilt borders or cap.

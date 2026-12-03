@@ -1,0 +1,10 @@
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const base='qa/pc-remaster-stage1/',before=read(base+'manifest-before.json'),after=read('resources/pal98-hd/manifest.json');
+const changed=Object.keys(after.assets).filter(id=>JSON.stringify(before.assets[id])!==JSON.stringify(after.assets[id]));
+const records=changed.map(id=>{const old=before.assets[id],now=after.assets[id];for(const key of ['logicalSize','spriteBounds','anchor'])assert.deepEqual(now[key],old[key],id+' '+key);const sha=hash('resources/pal98-hd/'+now.image);assert.equal(sha,after.provenance[now.image].sha256);return{id,before:old,after:now,sha256:sha,provenance:after.provenance[now.image]};});
+const source=read('engine/source-manifest.json'),mismatches=Object.entries(source.files).filter(([p,h])=>hash('engine/sdlpal/'+p)!==h).map(([p])=>p);assert.deepEqual(mismatches,[]);
+const runtime=hash('resources/pal98-runtime.zip');assert.equal(runtime,'95855d5c5471ef32389c0e9bd2427b19bfa909af8d17f0ca28a80470196be1ff');
+const evidence=process.env.PAL_TRACE_DIR||base+'verified-hit',run=read(evidence+'/runtime.json');assert.equal(run.mismatch,0);assert.deepEqual(run.errors,[]);for(const id of changed){const [,chunk,frame]=id.split(':').map((s,i)=>i?Number(s):s);assert(run.rows.some(r=>r.draws.some(d=>d.chunk===chunk&&d.frame===frame)),'Unobserved changed frame '+id);}
+fs.writeFileSync(base+'verification.json',JSON.stringify({changed:records,sourceFiles:Object.keys(source.files).length,mismatches,sourceRuntimeSHA256:runtime,manifestSHA256:hash('resources/pal98-hd/manifest.json'),evidence,checks:run.checks,bufferMismatches:run.mismatch,errors:run.errors,limitations:['Only opening and bedroom four-direction movement; not full-game acceptance.','Image geometry invariants do not establish pose quality; screenshots must be reviewed.']},null,2));
+console.log(JSON.stringify({changed,sourceFiles:Object.keys(source.files).length,checks:run.checks,mismatches:run.mismatch}));

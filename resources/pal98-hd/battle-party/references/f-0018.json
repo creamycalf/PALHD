@@ -1,0 +1,116 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "f/0018.png",
+  "sourceChunkSHA256": "0e33dc1478685851f0bf1049bbd2b65f9fd94e39458d2527fced481b54ba5cf3",
+  "size": [
+    306,
+    438
+  ],
+  "columns": 3,
+  "rows": 3,
+  "cellSize": [
+    102,
+    146
+  ],
+  "frames": [
+    {
+      "id": "f:18:0",
+      "rect": [
+        8,
+        8,
+        86,
+        130
+      ],
+      "anchor": [
+        51,
+        138
+      ],
+      "rgbaSHA256": "ae7a5918add1115d286aec024c0030cd158b58dbe275b77f187ae2638bb8c5f2"
+    },
+    {
+      "id": "f:18:1",
+      "rect": [
+        110,
+        8,
+        86,
+        130
+      ],
+      "anchor": [
+        153,
+        138
+      ],
+      "rgbaSHA256": "b8489847ef53745d4621cc98185f42ef7a3cdc398e8f291fe3cc180e03b35512"
+    },
+    {
+      "id": "f:18:2",
+      "rect": [
+        212,
+        8,
+        86,
+        130
+      ],
+      "anchor": [
+        255,
+        138
+      ],
+      "rgbaSHA256": "ab88a932bf35d42969b6ddb84952758f413417ee606c8f7549ae7d1381bf724e"
+    },
+    {
+      "id": "f:18:3",
+      "rect": [
+        8,
+        154,
+        86,
+        130
+      ],
+      "anchor": [
+        51,
+        284
+      ],
+      "rgbaSHA256": "d03d65077759e93e99a1bb93ec9d30a77ab418503a9b3321ebeb45c70000e005"
+    },
+    {
+      "id": "f:18:4",
+      "rect": [
+        110,
+        154,
+        86,
+        130
+      ],
+      "anchor": [
+        153,
+        284
+      ],
+      "rgbaSHA256": "c650521534c5f4dd758610e944277d41385d0a5b962549a0aa2d35d0de8b88d3"
+    },
+    {
+      "id": "f:18:5",
+      "rect": [
+        212,
+        154,
+        86,
+        130
+      ],
+      "anchor": [
+        255,
+        284
+      ],
+      "rgbaSHA256": "56cb49c687f90d3e391a6fc2986bb6f4f430cf66760ee0753d418654e3fa383f"
+    },
+    {
+      "id": "f:18:6",
+      "rect": [
+        8,
+        300,
+        86,
+        130
+      ],
+      "anchor": [
+        51,
+        430
+      ],
+      "rgbaSHA256": "d7d6b9516421df395b9c393343392f29dcd6910d1c7a4ece5b62d4ef92f5a3e8"
+    }
+  ]
+}

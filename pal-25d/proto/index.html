@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>余杭 · 固定视角2.5D原型</title>
+<link rel="stylesheet" href="./proto.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="view"></canvas>
+  <canvas id="fx"></canvas>
+  <div id="loading">载入高清地图与原版深度…</div>
+  <div id="hud">
+    <div class="group" id="scenes">
+      <button data-scene="town" onclick="location.search='?scene=town'">城镇</button>
+      <button data-scene="inn" onclick="location.search='?scene=inn'">客栈大厅</button>
+      <button data-scene="room" onclick="location.search='?scene=room'">逍遥房间</button>
+      <button data-scene="harbor" onclick="location.search='?scene=harbor'">余杭码头</button>
+      <button data-scene="cliff" onclick="location.search='?scene=cliff'">瀑布演示</button>
+    </div>
+    <div class="group" id="modes">
+      <button data-mode="0">原2D</button>
+      <button data-mode="1" class="on">白天2.5D</button>
+      <button data-mode="2">夜晚2.5D</button>
+    </div>
+    <div class="group" id="zooms">
+      <button data-z="1">近</button>
+      <button data-z="1.7" class="on">中</button>
+      <button data-z="2.6">远</button>
+    </div>
+    <label class="group" id="sunbox">太阳 <input id="sun" type="range" min="0" max="1" step="0.01" value="0.75"></label>
+    <div class="group" id="toggles">
+      <button data-t="dof" class="on">景深</button>
+      <button data-t="sway" class="on">树叶摆动</button>
+      <button data-t="clouds" class="on">云</button>
+      <button data-t="fx" class="on">落叶</button>
+      <button data-t="npc" class="on">NPC</button>
+      <button data-t="lantern">手提灯笼</button>
+      <button data-t="collision">原碰撞</button>
+      <button data-t="perf">性能档</button>
+    </div>
+    <div id="stats"></div>
+  </div>
+  <div id="pad" aria-label="方向键">
+    <button data-dir="1" aria-label="左上">↖</button>
+    <button data-dir="2" aria-label="右上">↗</button>
+    <button data-dir="0" aria-label="左下">↙</button>
+    <button data-dir="3" aria-label="右下">↘</button>
+  </div>
+</div>
+<div id="rotate">请把手机横过来</div>
+<script type="module" src="./main.mjs"></script>
+</body>
+</html>

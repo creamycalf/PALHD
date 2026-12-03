@@ -1,0 +1,889 @@
+{
+  "base": "http://127.0.0.1:4178",
+  "errors": [],
+  "failedRequests": [],
+  "views": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 320,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1600,
+        "bottom": 896,
+        "left": 320
+      },
+      "canvas": {
+        "x": 321,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1599,
+        "bottom": 895,
+        "left": 321
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 1920,
+      "scrollHeight": 1080,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 352.9375,
+            "y": 666.90625,
+            "width": 175,
+            "height": 204.15625,
+            "top": 666.90625,
+            "right": 527.9375,
+            "bottom": 871.0625,
+            "left": 352.9375
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 555.9375,
+            "y": 729.078125,
+            "width": 1011.125,
+            "height": 141.984375,
+            "top": 729.078125,
+            "right": 1567.0625,
+            "bottom": 871.0625,
+            "left": 555.9375
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 581.9375,
+            "y": 786.96875,
+            "width": 959.125,
+            "height": 34.09375,
+            "top": 786.96875,
+            "right": 1541.0625,
+            "bottom": 821.0625,
+            "left": 581.9375
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 1475.0625,
+            "y": 826.0625,
+            "width": 76,
+            "height": 36,
+            "top": 826.0625,
+            "right": 1551.0625,
+            "bottom": 862.0625,
+            "left": 1475.0625
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 640,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1920,
+        "bottom": 896,
+        "left": 640
+      },
+      "canvas": {
+        "x": 641,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1919,
+        "bottom": 895,
+        "left": 641
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 2560,
+      "scrollHeight": 1440,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 672.9375,
+            "y": 666.90625,
+            "width": 175,
+            "height": 204.15625,
+            "top": 666.90625,
+            "right": 847.9375,
+            "bottom": 871.0625,
+            "left": 672.9375
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 875.9375,
+            "y": 729.078125,
+            "width": 1011.125,
+            "height": 141.984375,
+            "top": 729.078125,
+            "right": 1887.0625,
+            "bottom": 871.0625,
+            "left": 875.9375
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 901.9375,
+            "y": 786.96875,
+            "width": 959.125,
+            "height": 34.09375,
+            "top": 786.96875,
+            "right": 1861.0625,
+            "bottom": 821.0625,
+            "left": 901.9375
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 1795.0625,
+            "y": 826.0625,
+            "width": 76,
+            "height": 36,
+            "top": 826.0625,
+            "right": 1871.0625,
+            "bottom": 862.0625,
+            "left": 1795.0625
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1920,
+        1200
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 320,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1600,
+        "bottom": 896,
+        "left": 320
+      },
+      "canvas": {
+        "x": 321,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1599,
+        "bottom": 895,
+        "left": 321
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 1920,
+      "scrollHeight": 1200,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 352.9375,
+            "y": 666.90625,
+            "width": 175,
+            "height": 204.15625,
+            "top": 666.90625,
+            "right": 527.9375,
+            "bottom": 871.0625,
+            "left": 352.9375
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 555.9375,
+            "y": 729.078125,
+            "width": 1011.125,
+            "height": 141.984375,
+            "top": 729.078125,
+            "right": 1567.0625,
+            "bottom": 871.0625,
+            "left": 555.9375
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 581.9375,
+            "y": 786.96875,
+            "width": 959.125,
+            "height": 34.09375,
+            "top": 786.96875,
+            "right": 1541.0625,
+            "bottom": 821.0625,
+            "left": 581.9375
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 1475.0625,
+            "y": 826.0625,
+            "width": 76,
+            "height": 36,
+            "top": 826.0625,
+            "right": 1551.0625,
+            "bottom": 862.0625,
+            "left": 1475.0625
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        2560,
+        1600
+      ],
+      "dpr": 1,
+      "stage": {
+        "x": 640,
+        "y": 96,
+        "width": 1280,
+        "height": 800,
+        "top": 96,
+        "right": 1920,
+        "bottom": 896,
+        "left": 640
+      },
+      "canvas": {
+        "x": 641,
+        "y": 97,
+        "width": 1278,
+        "height": 798,
+        "top": 97,
+        "right": 1919,
+        "bottom": 895,
+        "left": 641
+      },
+      "buffer": [
+        1280,
+        800
+      ],
+      "scrollWidth": 2560,
+      "scrollHeight": 1600,
+      "touch": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ],
+      "dialogue": [
+        {
+          "className": "dialogue-portrait",
+          "box": {
+            "x": 672.9375,
+            "y": 666.90625,
+            "width": 175,
+            "height": 204.15625,
+            "top": 666.90625,
+            "right": 847.9375,
+            "bottom": 871.0625,
+            "left": 672.9375
+          }
+        },
+        {
+          "className": "dialogue-content",
+          "box": {
+            "x": 875.9375,
+            "y": 729.078125,
+            "width": 1011.125,
+            "height": 141.984375,
+            "top": 729.078125,
+            "right": 1887.0625,
+            "bottom": 871.0625,
+            "left": 875.9375
+          }
+        },
+        {
+          "className": "dialogue-lines",
+          "box": {
+            "x": 901.9375,
+            "y": 786.96875,
+            "width": 959.125,
+            "height": 34.09375,
+            "top": 786.96875,
+            "right": 1861.0625,
+            "bottom": 821.0625,
+            "left": 901.9375
+          }
+        },
+        {
+          "className": "dialogue-next",
+          "box": {
+            "x": 1795.0625,
+            "y": 826.0625,
+            "width": 76,
+            "height": 36,
+            "top": 826.0625,
+            "right": 1871.0625,
+            "bottom": 862.0625,
+            "left": 1795.0625
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "packaged runtime opening smoke and layout, not story walkthrough or whole-game acceptance",
+  "opening": {
+    "ready": true,
+    "running": true,
+    "mode": "hd",
+    "errors": [],
+    "stats": {
+      "frames": 260,
+      "replacements": 15,
+      "glyphs": 52,
+      "unobservedPixels": 231220,
+      "overflows": 0,
+      "presentMs": 4314.699999094009,
+      "maxPresentMs": 911.5999999046326,
+      "battleBackgrounds": 0,
+      "battleWaves": 0,
+      "waveFallbacks": 0,
+      "sceneWaves": 0,
+      "sceneWaveFallbacks": 0
+    },
+    "scene": 2,
+    "viewport": {
+      "x": 1152,
+      "y": 176
+    },
+    "frame": 260,
+    "inBattle": false,
+    "nativeHash": 1794960541
+  },
+  "modeInvariant": {
+    "sameHash": true,
+    "sameViewport": true
+  },
+  "maps": [
+    {
+      "map": 15,
+      "entries": [
+        {
+          "id": "yuhang4-garden-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-garden-pond",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 51,
+      "entries": [
+        {
+          "id": "yuhang4-rooms51",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 33,
+      "entries": [
+        {
+          "id": "yuhang4-rooms33",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 34,
+      "entries": [
+        {
+          "id": "yuhang4-room34-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-room34-e",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-room34-sw",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 31,
+      "entries": [
+        {
+          "id": "yuhang4-court31-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-fragments",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-roof",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court31-center",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 50,
+      "entries": [
+        {
+          "id": "yuhang4-court50-nw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-ne",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-sw",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-se",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-fragments",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-roof",
+          "loaded": true,
+          "failed": false
+        },
+        {
+          "id": "yuhang4-court50-center",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "map": 32,
+      "entries": [
+        {
+          "id": "yuhang4-hall32",
+          "loaded": true,
+          "failed": false
+        }
+      ]
+    }
+  ],
+  "touchEvents": [
+    "Enter"
+  ],
+  "mobileLandscape": {
+    "viewport": [
+      844,
+      390
+    ],
+    "stage": {
+      "x": 153.203125,
+      "y": 50,
+      "width": 537.59375,
+      "height": 335.984375,
+      "top": 50,
+      "right": 690.796875,
+      "bottom": 385.984375,
+      "left": 153.203125
+    },
+    "buttons": [
+      {
+        "x": 10,
+        "y": 278,
+        "width": 48,
+        "height": 48,
+        "top": 278,
+        "right": 58,
+        "bottom": 326,
+        "left": 10
+      },
+      {
+        "x": 64,
+        "y": 278,
+        "width": 48,
+        "height": 48,
+        "top": 278,
+        "right": 112,
+        "bottom": 326,
+        "left": 64
+      },
+      {
+        "x": 10,
+        "y": 332,
+        "width": 48,
+        "height": 48,
+        "top": 332,
+        "right": 58,
+        "bottom": 380,
+        "left": 10
+      },
+      {
+        "x": 64,
+        "y": 332,
+        "width": 48,
+        "height": 48,
+        "top": 332,
+        "right": 112,
+        "bottom": 380,
+        "left": 64
+      },
+      {
+        "x": 784,
+        "y": 194,
+        "width": 50,
+        "height": 48,
+        "top": 194,
+        "right": 834,
+        "bottom": 242,
+        "left": 784
+      },
+      {
+        "x": 784,
+        "y": 332,
+        "width": 50,
+        "height": 48,
+        "top": 332,
+        "right": 834,
+        "bottom": 380,
+        "left": 784
+      }
+    ]
+  },
+  "mobilePortrait": {
+    "viewport": [
+      390,
+      844
+    ],
+    "startDisabled": false,
+    "bodyClass": "landscape-required",
+    "text": "仙剑奇侠传\n原版画面\n全屏\n设置\n↗\n↖\n↙\n↘\n返回\n确认\n方向键 ↗ ↖ ↙ ↘\n空格 / 回车 · 确认　Esc · 返回\n存档保存在本机\n↻\n请横屏游玩\n\n旋转手机，开启仙剑旅程\n\n进入横屏"
+  },
+  "passed": true
+}

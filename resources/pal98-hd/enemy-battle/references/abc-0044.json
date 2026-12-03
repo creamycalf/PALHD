@@ -1,0 +1,116 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "abc/0044.png",
+  "sourceChunkSHA256": "e09eea4f33d74d3944c60c438d7e1b324f3099a56fabc1c030293d3286230360",
+  "size": [
+    656,
+    252
+  ],
+  "columns": 4,
+  "rows": 2,
+  "cellSize": [
+    164,
+    126
+  ],
+  "frames": [
+    {
+      "id": "abc:44:0",
+      "rect": [
+        36,
+        33,
+        92,
+        85
+      ],
+      "anchor": [
+        82,
+        118
+      ],
+      "rgbaSHA256": "4f6c63769f606aeb0eacb7adcd073c770ecc8d7c1b51b17ce815b9b3de70691f"
+    },
+    {
+      "id": "abc:44:1",
+      "rect": [
+        200,
+        33,
+        92,
+        85
+      ],
+      "anchor": [
+        246,
+        118
+      ],
+      "rgbaSHA256": "257cb8415773cbb5b2f15ed929f22d0c42864e0f0c09a9aa3a5ebe355d43196d"
+    },
+    {
+      "id": "abc:44:2",
+      "rect": [
+        364,
+        33,
+        92,
+        85
+      ],
+      "anchor": [
+        410,
+        118
+      ],
+      "rgbaSHA256": "6b420d3f3c66b407185e2ed45e7e0c3e72eb0185569cf1db5cfab6a1cdbc2e08"
+    },
+    {
+      "id": "abc:44:3",
+      "rect": [
+        528,
+        33,
+        92,
+        85
+      ],
+      "anchor": [
+        574,
+        118
+      ],
+      "rgbaSHA256": "f6798ee97f93f14bb0eab543317cffdd76a25205eb3c68b2eb79519739f7644b"
+    },
+    {
+      "id": "abc:44:4",
+      "rect": [
+        36,
+        159,
+        92,
+        85
+      ],
+      "anchor": [
+        82,
+        244
+      ],
+      "rgbaSHA256": "eaa7904718ef11a2d7cf7413c7a0e8804c62f50e8c78483634ca92ee4ba6bf3c"
+    },
+    {
+      "id": "abc:44:5",
+      "rect": [
+        172,
+        134,
+        148,
+        110
+      ],
+      "anchor": [
+        246,
+        244
+      ],
+      "rgbaSHA256": "09037c561b5b83ad3bd2d7d6b4f390d6cc54df073379c2caa3ea0d01816b7985"
+    },
+    {
+      "id": "abc:44:6",
+      "rect": [
+        336,
+        134,
+        148,
+        110
+      ],
+      "anchor": [
+        410,
+        244
+      ],
+      "rgbaSHA256": "b678ac45363372869f83e4205c0b11caf21bcbb6d9f1eedfd5e201554e66dd89"
+    }
+  ]
+}

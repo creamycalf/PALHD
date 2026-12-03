@@ -1,0 +1,46 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "abc/0055.png",
+  "sourceChunkSHA256": "fc6e7ea50a391e1f206cc48fa5de930d769c33cdaa79254ccd720cb968d81fc7",
+  "size": [
+    156,
+    104
+  ],
+  "columns": 2,
+  "rows": 1,
+  "cellSize": [
+    78,
+    104
+  ],
+  "frames": [
+    {
+      "id": "abc:55:0",
+      "rect": [
+        8,
+        8,
+        62,
+        88
+      ],
+      "anchor": [
+        39,
+        96
+      ],
+      "rgbaSHA256": "3f6bf1888e5c46af585a4f7bed2bc5d13ff8ef940f41ccf34d00931070503b99"
+    },
+    {
+      "id": "abc:55:1",
+      "rect": [
+        86,
+        8,
+        62,
+        88
+      ],
+      "anchor": [
+        117,
+        96
+      ],
+      "rgbaSHA256": "3099808679cc5d03dae4f8eb0ece44615cf2925ac8ef35e2ca45d59396345b43"
+    }
+  ]
+}

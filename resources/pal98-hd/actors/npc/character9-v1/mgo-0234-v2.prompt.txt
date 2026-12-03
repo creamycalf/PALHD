@@ -1,0 +1,1 @@
+Edit only unwanted small stray fragment at extreme TOP LEFT edge of image, above the left group. Remove it completely to transparent. Keep all three main sprite cells unchanged including the four people in each first two groups and lying man in third. True transparent RGBA background, no other changes.

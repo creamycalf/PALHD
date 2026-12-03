@@ -1,0 +1,130 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "mgo/0043.png",
+  "sourceChunkSHA256": "b84fafbda67778046997c892fb251758b044715e3fdb686224f10487b99f2ee7",
+  "size": [
+    176,
+    68
+  ],
+  "columns": 4,
+  "rows": 2,
+  "cellSize": [
+    44,
+    34
+  ],
+  "frames": [
+    {
+      "id": "mgo:43:0",
+      "rect": [
+        8,
+        8,
+        28,
+        18
+      ],
+      "anchor": [
+        22,
+        26
+      ],
+      "rgbaSHA256": "ebeef2d6877369035b43faa599faaf2b730bd290e58d1502a84b2e44cc8e86bf"
+    },
+    {
+      "id": "mgo:43:1",
+      "rect": [
+        52,
+        8,
+        28,
+        18
+      ],
+      "anchor": [
+        66,
+        26
+      ],
+      "rgbaSHA256": "d5995ce193f77117a952f5dc69ed2c50b636873893e51a2dcfabe2d192650b78"
+    },
+    {
+      "id": "mgo:43:2",
+      "rect": [
+        96,
+        8,
+        28,
+        18
+      ],
+      "anchor": [
+        110,
+        26
+      ],
+      "rgbaSHA256": "951a300afa06917b181abf340c76088bf51783e38b4154b32e23920107c3b782"
+    },
+    {
+      "id": "mgo:43:3",
+      "rect": [
+        140,
+        8,
+        28,
+        18
+      ],
+      "anchor": [
+        154,
+        26
+      ],
+      "rgbaSHA256": "505d77c998d1e5c92d0d162ec9a61077de002941ca286b84e0980496a31af593"
+    },
+    {
+      "id": "mgo:43:4",
+      "rect": [
+        8,
+        42,
+        28,
+        18
+      ],
+      "anchor": [
+        22,
+        60
+      ],
+      "rgbaSHA256": "ef30a3700f3da650999552d2c34ec3a5c4917b612c7246bc715fab3be5f86765"
+    },
+    {
+      "id": "mgo:43:5",
+      "rect": [
+        52,
+        42,
+        28,
+        18
+      ],
+      "anchor": [
+        66,
+        60
+      ],
+      "rgbaSHA256": "bb8fcbabe6bd82ce97201c2c6edf1d13020f185859291c9c4acbd08cf357e3f1"
+    },
+    {
+      "id": "mgo:43:6",
+      "rect": [
+        96,
+        42,
+        28,
+        18
+      ],
+      "anchor": [
+        110,
+        60
+      ],
+      "rgbaSHA256": "8e1cfc8cce526c406cf529a699ef176028e833a9289d4184571d039c38f2aa42"
+    },
+    {
+      "id": "mgo:43:7",
+      "rect": [
+        140,
+        42,
+        28,
+        18
+      ],
+      "anchor": [
+        154,
+        60
+      ],
+      "rgbaSHA256": "a26d3e19932af00e7a54643bfe134b91e3c1d458f686af93c30ebfa69f09c078"
+    }
+  ]
+}

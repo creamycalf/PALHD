@@ -1,0 +1,4095 @@
+{
+  "source": "sss.mkf chunk1 场景表 + scenes/manifest.json + pal98-reference",
+  "summary": {
+    "todo": 185,
+    "partial": 0,
+    "lowres": 29,
+    "integrated": 7,
+    "unused": 2
+  },
+  "maps": [
+    {
+      "map": 20,
+      "firstScene": 0,
+      "scenes": [
+        0,
+        173,
+        200
+      ],
+      "events": 3,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 10,
+      "chapter": 1,
+      "productionScene": 1,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 12,
+      "firstScene": 1,
+      "scenes": [
+        1,
+        2
+      ],
+      "events": 44,
+      "regions": 6,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.69,
+      "densityMax": 3.09,
+      "place": "indoor",
+      "status": "integrated",
+      "order": 20,
+      "chapter": 1,
+      "productionScene": 2,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 10,
+      "firstScene": 3,
+      "scenes": [
+        3
+      ],
+      "events": 32,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.89,
+      "densityMax": 1.89,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 30,
+      "chapter": 1,
+      "productionScene": 4,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 1,
+      "firstScene": 4,
+      "scenes": [
+        4
+      ],
+      "events": 39,
+      "regions": 15,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 3.02,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 40,
+      "chapter": 1,
+      "productionScene": 5,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 2,
+      "firstScene": 5,
+      "scenes": [
+        5
+      ],
+      "events": 33,
+      "regions": 13,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 2.67,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 50,
+      "chapter": 1,
+      "productionScene": 6,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 4,
+      "firstScene": 6,
+      "scenes": [
+        6,
+        269
+      ],
+      "events": 39,
+      "regions": 11,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.7,
+      "densityMax": 2.18,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 60,
+      "chapter": 1,
+      "productionScene": 7,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 5,
+      "firstScene": 7,
+      "scenes": [
+        7,
+        266
+      ],
+      "events": 13,
+      "regions": 10,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.7,
+      "densityMax": 1.91,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 70,
+      "chapter": 1,
+      "productionScene": 8,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 11,
+      "firstScene": 8,
+      "scenes": [
+        8
+      ],
+      "events": 11,
+      "regions": 2,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.94,
+      "densityMax": 2.25,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 80,
+      "chapter": 1,
+      "productionScene": 9,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 13,
+      "firstScene": 9,
+      "scenes": [
+        9,
+        274
+      ],
+      "events": 7,
+      "regions": 3,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.88,
+      "densityMax": 2.68,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 90,
+      "chapter": 1,
+      "productionScene": 10,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 14,
+      "firstScene": 10,
+      "scenes": [
+        10
+      ],
+      "events": 3,
+      "regions": 1,
+      "coverage": 0.998,
+      "densityVisibleP10": 1.92,
+      "densityMax": 1.92,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 100,
+      "chapter": 1,
+      "productionScene": 11,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 19,
+      "firstScene": 11,
+      "scenes": [
+        11,
+        268
+      ],
+      "events": 9,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.17,
+      "densityMax": 2.17,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 110,
+      "chapter": 1,
+      "productionScene": 12,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 21,
+      "firstScene": 12,
+      "scenes": [
+        12,
+        275
+      ],
+      "events": 4,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.07,
+      "densityMax": 2.07,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 120,
+      "chapter": 1,
+      "productionScene": 13,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 22,
+      "firstScene": 13,
+      "scenes": [
+        13,
+        276
+      ],
+      "events": 5,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.53,
+      "densityMax": 2.53,
+      "place": "indoor",
+      "status": "integrated",
+      "order": 130,
+      "chapter": 1,
+      "productionScene": 14,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 3,
+      "firstScene": 14,
+      "scenes": [
+        14
+      ],
+      "events": 3,
+      "regions": 8,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 1.63,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 140,
+      "chapter": 1,
+      "productionScene": 15,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 7,
+      "firstScene": 15,
+      "scenes": [
+        15
+      ],
+      "events": 6,
+      "regions": 7,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 1.7,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 150,
+      "chapter": 1,
+      "productionScene": 16,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 119,
+      "firstScene": 16,
+      "scenes": [
+        16,
+        170
+      ],
+      "events": 25,
+      "regions": 4,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 1.19,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 160,
+      "chapter": 1,
+      "productionScene": 17,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 6,
+      "firstScene": 17,
+      "scenes": [
+        17
+      ],
+      "events": 30,
+      "regions": 10,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 2.19,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 170,
+      "chapter": 1,
+      "productionScene": 18,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 25,
+      "firstScene": 18,
+      "scenes": [
+        18
+      ],
+      "events": 3,
+      "regions": 6,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 2.19,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 180,
+      "chapter": 1,
+      "productionScene": 19,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 8,
+      "firstScene": 19,
+      "scenes": [
+        19
+      ],
+      "events": 74,
+      "regions": 4,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 1.19,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 190,
+      "chapter": 1,
+      "productionScene": 20,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 9,
+      "firstScene": 20,
+      "scenes": [
+        20,
+        169
+      ],
+      "events": 56,
+      "regions": 2,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.63,
+      "densityMax": 1.63,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 200,
+      "chapter": 1,
+      "productionScene": 21,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 18,
+      "firstScene": 21,
+      "scenes": [
+        21,
+        171,
+        196
+      ],
+      "events": 18,
+      "regions": 6,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 2.19,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 210,
+      "chapter": 2,
+      "productionScene": 22,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 23,
+      "firstScene": 22,
+      "scenes": [
+        22,
+        23
+      ],
+      "events": 54,
+      "regions": 4,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.19,
+      "densityMax": 1.2,
+      "place": "outdoor",
+      "status": "lowres",
+      "order": 220,
+      "chapter": 2,
+      "productionScene": 23,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 38,
+      "firstScene": 24,
+      "scenes": [
+        24
+      ],
+      "events": 17,
+      "regions": 4,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.22,
+      "densityMax": 2.22,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 230,
+      "chapter": 2,
+      "productionScene": 25,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 26,
+      "firstScene": 25,
+      "scenes": [
+        25
+      ],
+      "events": 22,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.85,
+      "densityMax": 1.85,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 240,
+      "chapter": 2,
+      "productionScene": 26,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 36,
+      "firstScene": 26,
+      "scenes": [
+        26
+      ],
+      "events": 12,
+      "regions": 3,
+      "coverage": 1.0,
+      "densityVisibleP10": 3.02,
+      "densityMax": 3.2,
+      "place": "indoor",
+      "status": "integrated",
+      "order": 250,
+      "chapter": 2,
+      "productionScene": 27,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 37,
+      "firstScene": 27,
+      "scenes": [
+        27
+      ],
+      "events": 11,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.1,
+      "densityMax": 2.1,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 260,
+      "chapter": 2,
+      "productionScene": 28,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 27,
+      "firstScene": 28,
+      "scenes": [
+        28
+      ],
+      "events": 11,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.59,
+      "densityMax": 2.59,
+      "place": "indoor",
+      "status": "integrated",
+      "order": 270,
+      "chapter": 2,
+      "productionScene": 29,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 28,
+      "firstScene": 29,
+      "scenes": [
+        29
+      ],
+      "events": 4,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.31,
+      "densityMax": 2.31,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 280,
+      "chapter": 2,
+      "productionScene": 30,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 29,
+      "firstScene": 30,
+      "scenes": [
+        30
+      ],
+      "events": 3,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.8,
+      "densityMax": 2.8,
+      "place": "indoor",
+      "status": "integrated",
+      "order": 290,
+      "chapter": 2,
+      "productionScene": 31,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 30,
+      "firstScene": 31,
+      "scenes": [
+        31
+      ],
+      "events": 4,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.67,
+      "densityMax": 2.67,
+      "place": "indoor",
+      "status": "integrated",
+      "order": 300,
+      "chapter": 2,
+      "productionScene": 32,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 31,
+      "firstScene": 32,
+      "scenes": [
+        32,
+        193
+      ],
+      "events": 39,
+      "regions": 7,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.23,
+      "densityMax": 9.05,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 310,
+      "chapter": 2,
+      "productionScene": 33,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 50,
+      "firstScene": 33,
+      "scenes": [
+        33
+      ],
+      "events": 1,
+      "regions": 7,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.23,
+      "densityMax": 9.05,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 320,
+      "chapter": 2,
+      "productionScene": 34,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 32,
+      "firstScene": 34,
+      "scenes": [
+        34
+      ],
+      "events": 12,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.67,
+      "densityMax": 1.67,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 330,
+      "chapter": 2,
+      "productionScene": 35,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 15,
+      "firstScene": 35,
+      "scenes": [
+        35,
+        194
+      ],
+      "events": 22,
+      "regions": 5,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.5,
+      "densityMax": 3.31,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 340,
+      "chapter": 2,
+      "productionScene": 36,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 51,
+      "firstScene": 36,
+      "scenes": [
+        36
+      ],
+      "events": 11,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.95,
+      "densityMax": 1.95,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 350,
+      "chapter": 2,
+      "productionScene": 37,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 33,
+      "firstScene": 37,
+      "scenes": [
+        37,
+        195
+      ],
+      "events": 13,
+      "regions": 1,
+      "coverage": 1.0,
+      "densityVisibleP10": 1.95,
+      "densityMax": 1.95,
+      "place": "indoor",
+      "status": "lowres",
+      "order": 360,
+      "chapter": 2,
+      "productionScene": 38,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 34,
+      "firstScene": 38,
+      "scenes": [
+        38
+      ],
+      "events": 12,
+      "regions": 3,
+      "coverage": 1.0,
+      "densityVisibleP10": 2.67,
+      "densityMax": 2.86,
+      "place": "indoor",
+      "status": "integrated",
+      "order": 370,
+      "chapter": 2,
+      "productionScene": 39,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 35,
+      "firstScene": 39,
+      "scenes": [
+        39
+      ],
+      "events": 3,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 380,
+      "chapter": 2,
+      "productionScene": 40,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 42,
+      "firstScene": 40,
+      "scenes": [
+        40
+      ],
+      "events": 35,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 390,
+      "chapter": 2,
+      "productionScene": 41,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 131,
+      "firstScene": 41,
+      "scenes": [
+        41
+      ],
+      "events": 16,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 400,
+      "chapter": 2,
+      "productionScene": 42,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 39,
+      "firstScene": 42,
+      "scenes": [
+        42
+      ],
+      "events": 10,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 410,
+      "chapter": 2,
+      "productionScene": 43,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 44,
+      "firstScene": 43,
+      "scenes": [
+        43
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 420,
+      "chapter": 2,
+      "productionScene": 44,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 40,
+      "firstScene": 44,
+      "scenes": [
+        44
+      ],
+      "events": 25,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 430,
+      "chapter": 2,
+      "productionScene": 45,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 41,
+      "firstScene": 45,
+      "scenes": [
+        45
+      ],
+      "events": 22,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 440,
+      "chapter": 2,
+      "productionScene": 46,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 70,
+      "firstScene": 46,
+      "scenes": [
+        46
+      ],
+      "events": 12,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 450,
+      "chapter": 2,
+      "productionScene": 47,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 43,
+      "firstScene": 47,
+      "scenes": [
+        47
+      ],
+      "events": 32,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 460,
+      "chapter": 2,
+      "productionScene": 48,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 45,
+      "firstScene": 48,
+      "scenes": [
+        48
+      ],
+      "events": 11,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 470,
+      "chapter": 3,
+      "productionScene": 49,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 46,
+      "firstScene": 49,
+      "scenes": [
+        49
+      ],
+      "events": 43,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 480,
+      "chapter": 3,
+      "productionScene": 50,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 58,
+      "firstScene": 50,
+      "scenes": [
+        50
+      ],
+      "events": 27,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 490,
+      "chapter": 3,
+      "productionScene": 51,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 48,
+      "firstScene": 51,
+      "scenes": [
+        51
+      ],
+      "events": 14,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 500,
+      "chapter": 3,
+      "productionScene": 52,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 47,
+      "firstScene": 52,
+      "scenes": [
+        52
+      ],
+      "events": 19,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 510,
+      "chapter": 3,
+      "productionScene": 53,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 49,
+      "firstScene": 53,
+      "scenes": [
+        53
+      ],
+      "events": 20,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 520,
+      "chapter": 3,
+      "productionScene": 54,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 59,
+      "firstScene": 54,
+      "scenes": [
+        54
+      ],
+      "events": 8,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 530,
+      "chapter": 3,
+      "productionScene": 55,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 60,
+      "firstScene": 55,
+      "scenes": [
+        55
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 540,
+      "chapter": 3,
+      "productionScene": 56,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 69,
+      "firstScene": 56,
+      "scenes": [
+        56
+      ],
+      "events": 8,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 550,
+      "chapter": 3,
+      "productionScene": 57,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 125,
+      "firstScene": 57,
+      "scenes": [
+        57
+      ],
+      "events": 1,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 560,
+      "chapter": 3,
+      "productionScene": 58,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 71,
+      "firstScene": 58,
+      "scenes": [
+        58
+      ],
+      "events": 38,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 570,
+      "chapter": 3,
+      "productionScene": 59,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 76,
+      "firstScene": 59,
+      "scenes": [
+        59
+      ],
+      "events": 134,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 580,
+      "chapter": 3,
+      "productionScene": 60,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 55,
+      "firstScene": 60,
+      "scenes": [
+        60
+      ],
+      "events": 57,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 590,
+      "chapter": 3,
+      "productionScene": 61,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 52,
+      "firstScene": 61,
+      "scenes": [
+        61
+      ],
+      "events": 16,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 600,
+      "chapter": 3,
+      "productionScene": 62,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 56,
+      "firstScene": 62,
+      "scenes": [
+        62
+      ],
+      "events": 14,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 610,
+      "chapter": 3,
+      "productionScene": 63,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 53,
+      "firstScene": 63,
+      "scenes": [
+        63
+      ],
+      "events": 14,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 620,
+      "chapter": 3,
+      "productionScene": 64,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 54,
+      "firstScene": 64,
+      "scenes": [
+        64
+      ],
+      "events": 19,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 630,
+      "chapter": 3,
+      "productionScene": 65,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 57,
+      "firstScene": 65,
+      "scenes": [
+        65,
+        66
+      ],
+      "events": 102,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 640,
+      "chapter": 3,
+      "productionScene": 66,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 73,
+      "firstScene": 67,
+      "scenes": [
+        67
+      ],
+      "events": 18,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 650,
+      "chapter": 3,
+      "productionScene": 68,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 61,
+      "firstScene": 68,
+      "scenes": [
+        68
+      ],
+      "events": 13,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 660,
+      "chapter": 3,
+      "productionScene": 69,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 62,
+      "firstScene": 69,
+      "scenes": [
+        69
+      ],
+      "events": 9,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 670,
+      "chapter": 3,
+      "productionScene": 70,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 63,
+      "firstScene": 70,
+      "scenes": [
+        70
+      ],
+      "events": 9,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 680,
+      "chapter": 3,
+      "productionScene": 71,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 64,
+      "firstScene": 71,
+      "scenes": [
+        71
+      ],
+      "events": 9,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 690,
+      "chapter": 3,
+      "productionScene": 72,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 65,
+      "firstScene": 72,
+      "scenes": [
+        72
+      ],
+      "events": 9,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 700,
+      "chapter": 3,
+      "productionScene": 73,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 66,
+      "firstScene": 73,
+      "scenes": [
+        73
+      ],
+      "events": 7,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 710,
+      "chapter": 3,
+      "productionScene": 74,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 67,
+      "firstScene": 74,
+      "scenes": [
+        74
+      ],
+      "events": 3,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 720,
+      "chapter": 3,
+      "productionScene": 75,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 68,
+      "firstScene": 75,
+      "scenes": [
+        75
+      ],
+      "events": 9,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 730,
+      "chapter": 3,
+      "productionScene": 76,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 72,
+      "firstScene": 76,
+      "scenes": [
+        76
+      ],
+      "events": 61,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 740,
+      "chapter": 3,
+      "productionScene": 77,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 24,
+      "firstScene": 77,
+      "scenes": [
+        77
+      ],
+      "events": 9,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 750,
+      "chapter": 3,
+      "productionScene": 78,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 75,
+      "firstScene": 78,
+      "scenes": [
+        78
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 760,
+      "chapter": 3,
+      "productionScene": 79,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 79,
+      "firstScene": 79,
+      "scenes": [
+        79,
+        82
+      ],
+      "events": 33,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 770,
+      "chapter": 4,
+      "productionScene": 80,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 77,
+      "firstScene": 80,
+      "scenes": [
+        80
+      ],
+      "events": 12,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 780,
+      "chapter": 4,
+      "productionScene": 81,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 84,
+      "firstScene": 81,
+      "scenes": [
+        81
+      ],
+      "events": 28,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 790,
+      "chapter": 4,
+      "productionScene": 82,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 78,
+      "firstScene": 83,
+      "scenes": [
+        83
+      ],
+      "events": 3,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 800,
+      "chapter": 4,
+      "productionScene": 84,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 80,
+      "firstScene": 84,
+      "scenes": [
+        84
+      ],
+      "events": 45,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 810,
+      "chapter": 4,
+      "productionScene": 85,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 92,
+      "firstScene": 85,
+      "scenes": [
+        85
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 820,
+      "chapter": 4,
+      "productionScene": 86,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 93,
+      "firstScene": 86,
+      "scenes": [
+        86
+      ],
+      "events": 11,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 830,
+      "chapter": 4,
+      "productionScene": 87,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 81,
+      "firstScene": 87,
+      "scenes": [
+        87
+      ],
+      "events": 11,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 840,
+      "chapter": 4,
+      "productionScene": 88,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 82,
+      "firstScene": 88,
+      "scenes": [
+        88,
+        89
+      ],
+      "events": 16,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 850,
+      "chapter": 4,
+      "productionScene": 89,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 120,
+      "firstScene": 90,
+      "scenes": [
+        90
+      ],
+      "events": 3,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 860,
+      "chapter": 4,
+      "productionScene": 91,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 83,
+      "firstScene": 91,
+      "scenes": [
+        91
+      ],
+      "events": 23,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 870,
+      "chapter": 4,
+      "productionScene": 92,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 85,
+      "firstScene": 92,
+      "scenes": [
+        92
+      ],
+      "events": 35,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 880,
+      "chapter": 4,
+      "productionScene": 93,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 86,
+      "firstScene": 93,
+      "scenes": [
+        93
+      ],
+      "events": 37,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 890,
+      "chapter": 4,
+      "productionScene": 94,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 87,
+      "firstScene": 94,
+      "scenes": [
+        94
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 900,
+      "chapter": 4,
+      "productionScene": 95,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 88,
+      "firstScene": 95,
+      "scenes": [
+        95
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 910,
+      "chapter": 4,
+      "productionScene": 96,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 89,
+      "firstScene": 96,
+      "scenes": [
+        96
+      ],
+      "events": 12,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 920,
+      "chapter": 4,
+      "productionScene": 97,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 90,
+      "firstScene": 97,
+      "scenes": [
+        97,
+        197
+      ],
+      "events": 10,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 930,
+      "chapter": 4,
+      "productionScene": 98,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 91,
+      "firstScene": 98,
+      "scenes": [
+        98
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 940,
+      "chapter": 4,
+      "productionScene": 99,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 94,
+      "firstScene": 99,
+      "scenes": [
+        99
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 950,
+      "chapter": 4,
+      "productionScene": 100,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 105,
+      "firstScene": 100,
+      "scenes": [
+        100
+      ],
+      "events": 42,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 960,
+      "chapter": 5,
+      "productionScene": 101,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 98,
+      "firstScene": 101,
+      "scenes": [
+        101
+      ],
+      "events": 37,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 970,
+      "chapter": 5,
+      "productionScene": 102,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 97,
+      "firstScene": 102,
+      "scenes": [
+        102
+      ],
+      "events": 25,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 980,
+      "chapter": 5,
+      "productionScene": 103,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 99,
+      "firstScene": 103,
+      "scenes": [
+        103
+      ],
+      "events": 21,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 990,
+      "chapter": 5,
+      "productionScene": 104,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 100,
+      "firstScene": 104,
+      "scenes": [
+        104
+      ],
+      "events": 39,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1000,
+      "chapter": 5,
+      "productionScene": 105,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 95,
+      "firstScene": 105,
+      "scenes": [
+        105
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1010,
+      "chapter": 5,
+      "productionScene": 106,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 101,
+      "firstScene": 106,
+      "scenes": [
+        106,
+        109
+      ],
+      "events": 42,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1020,
+      "chapter": 4,
+      "productionScene": 107,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 102,
+      "firstScene": 107,
+      "scenes": [
+        107,
+        151
+      ],
+      "events": 11,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1030,
+      "chapter": 4,
+      "productionScene": 108,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 108,
+      "firstScene": 108,
+      "scenes": [
+        108
+      ],
+      "events": 40,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1040,
+      "chapter": 4,
+      "productionScene": 109,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 126,
+      "firstScene": 110,
+      "scenes": [
+        110
+      ],
+      "events": 16,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1050,
+      "chapter": 4,
+      "productionScene": 111,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 103,
+      "firstScene": 111,
+      "scenes": [
+        111,
+        112
+      ],
+      "events": 40,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1060,
+      "chapter": 5,
+      "productionScene": 112,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 96,
+      "firstScene": 113,
+      "scenes": [
+        113
+      ],
+      "events": 11,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1070,
+      "chapter": 5,
+      "productionScene": 114,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 106,
+      "firstScene": 114,
+      "scenes": [
+        114,
+        115,
+        142
+      ],
+      "events": 29,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1080,
+      "chapter": 5,
+      "productionScene": 115,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 107,
+      "firstScene": 116,
+      "scenes": [
+        116
+      ],
+      "events": 3,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1090,
+      "chapter": 5,
+      "productionScene": 117,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 109,
+      "firstScene": 117,
+      "scenes": [
+        117,
+        198
+      ],
+      "events": 12,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1100,
+      "chapter": 5,
+      "productionScene": 118,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 110,
+      "firstScene": 118,
+      "scenes": [
+        118
+      ],
+      "events": 13,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1110,
+      "chapter": 5,
+      "productionScene": 119,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 111,
+      "firstScene": 119,
+      "scenes": [
+        119
+      ],
+      "events": 16,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1120,
+      "chapter": 5,
+      "productionScene": 120,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 127,
+      "firstScene": 120,
+      "scenes": [
+        120
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1130,
+      "chapter": 5,
+      "productionScene": 121,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 128,
+      "firstScene": 121,
+      "scenes": [
+        121
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1140,
+      "chapter": 5,
+      "productionScene": 122,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 112,
+      "firstScene": 122,
+      "scenes": [
+        122
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1150,
+      "chapter": 5,
+      "productionScene": 123,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 113,
+      "firstScene": 123,
+      "scenes": [
+        123
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1160,
+      "chapter": 5,
+      "productionScene": 124,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 114,
+      "firstScene": 124,
+      "scenes": [
+        124,
+        125,
+        126,
+        143
+      ],
+      "events": 21,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1170,
+      "chapter": 5,
+      "productionScene": 125,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 115,
+      "firstScene": 127,
+      "scenes": [
+        127,
+        128
+      ],
+      "events": 25,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1180,
+      "chapter": 5,
+      "productionScene": 128,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 116,
+      "firstScene": 129,
+      "scenes": [
+        129
+      ],
+      "events": 14,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1190,
+      "chapter": 5,
+      "productionScene": 130,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 117,
+      "firstScene": 130,
+      "scenes": [
+        130
+      ],
+      "events": 21,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1200,
+      "chapter": 5,
+      "productionScene": 131,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 118,
+      "firstScene": 131,
+      "scenes": [
+        131
+      ],
+      "events": 14,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1210,
+      "chapter": 5,
+      "productionScene": 132,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 121,
+      "firstScene": 132,
+      "scenes": [
+        132,
+        133,
+        134
+      ],
+      "events": 27,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1220,
+      "chapter": 5,
+      "productionScene": 133,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 122,
+      "firstScene": 135,
+      "scenes": [
+        135
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1230,
+      "chapter": 5,
+      "productionScene": 136,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 123,
+      "firstScene": 136,
+      "scenes": [
+        136
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1240,
+      "chapter": 5,
+      "productionScene": 137,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 124,
+      "firstScene": 137,
+      "scenes": [
+        137
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1250,
+      "chapter": 5,
+      "productionScene": 138,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 130,
+      "firstScene": 138,
+      "scenes": [
+        138,
+        140
+      ],
+      "events": 16,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1260,
+      "chapter": 5,
+      "productionScene": 139,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 129,
+      "firstScene": 139,
+      "scenes": [
+        139,
+        141
+      ],
+      "events": 30,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1270,
+      "chapter": 5,
+      "productionScene": 140,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 185,
+      "firstScene": 144,
+      "scenes": [
+        144
+      ],
+      "events": 7,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1280,
+      "chapter": 6,
+      "productionScene": 145,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 74,
+      "firstScene": 145,
+      "scenes": [
+        145,
+        152,
+        153,
+        199
+      ],
+      "events": 25,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1290,
+      "chapter": 6,
+      "productionScene": 146,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 141,
+      "firstScene": 146,
+      "scenes": [
+        146
+      ],
+      "events": 3,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1300,
+      "chapter": 6,
+      "productionScene": 147,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 144,
+      "firstScene": 147,
+      "scenes": [
+        147,
+        149
+      ],
+      "events": 29,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1310,
+      "chapter": 6,
+      "productionScene": 148,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 146,
+      "firstScene": 148,
+      "scenes": [
+        148
+      ],
+      "events": 29,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1320,
+      "chapter": 6,
+      "productionScene": 149,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 137,
+      "firstScene": 150,
+      "scenes": [
+        150,
+        161
+      ],
+      "events": 14,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1330,
+      "chapter": 6,
+      "productionScene": 151,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 147,
+      "firstScene": 154,
+      "scenes": [
+        154
+      ],
+      "events": 27,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1340,
+      "chapter": 6,
+      "productionScene": 155,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 132,
+      "firstScene": 155,
+      "scenes": [
+        155
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1350,
+      "chapter": 6,
+      "productionScene": 156,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 156,
+      "firstScene": 156,
+      "scenes": [
+        156
+      ],
+      "events": 119,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1360,
+      "chapter": 6,
+      "productionScene": 157,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 133,
+      "firstScene": 157,
+      "scenes": [
+        157
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1370,
+      "chapter": 6,
+      "productionScene": 158,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 134,
+      "firstScene": 158,
+      "scenes": [
+        158
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1380,
+      "chapter": 6,
+      "productionScene": 159,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 135,
+      "firstScene": 159,
+      "scenes": [
+        159
+      ],
+      "events": 24,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1390,
+      "chapter": 6,
+      "productionScene": 160,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 136,
+      "firstScene": 160,
+      "scenes": [
+        160
+      ],
+      "events": 12,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1400,
+      "chapter": 6,
+      "productionScene": 161,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 138,
+      "firstScene": 162,
+      "scenes": [
+        162
+      ],
+      "events": 7,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1410,
+      "chapter": 6,
+      "productionScene": 163,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 139,
+      "firstScene": 163,
+      "scenes": [
+        163
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1420,
+      "chapter": 6,
+      "productionScene": 164,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 140,
+      "firstScene": 164,
+      "scenes": [
+        164
+      ],
+      "events": 0,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1430,
+      "chapter": 6,
+      "productionScene": 165,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 142,
+      "firstScene": 165,
+      "scenes": [
+        165
+      ],
+      "events": 30,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1440,
+      "chapter": 6,
+      "productionScene": 166,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 143,
+      "firstScene": 166,
+      "scenes": [
+        166
+      ],
+      "events": 33,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1450,
+      "chapter": 6,
+      "productionScene": 167,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 145,
+      "firstScene": 167,
+      "scenes": [
+        167
+      ],
+      "events": 32,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1460,
+      "chapter": 6,
+      "productionScene": 168,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 148,
+      "firstScene": 168,
+      "scenes": [
+        168
+      ],
+      "events": 45,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1470,
+      "chapter": 6,
+      "productionScene": 169,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 202,
+      "firstScene": 172,
+      "scenes": [
+        172,
+        174
+      ],
+      "events": 31,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1480,
+      "chapter": 7,
+      "productionScene": 173,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 158,
+      "firstScene": 175,
+      "scenes": [
+        175,
+        183
+      ],
+      "events": 45,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1490,
+      "chapter": 7,
+      "productionScene": 176,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 201,
+      "firstScene": 176,
+      "scenes": [
+        176,
+        177
+      ],
+      "events": 32,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1500,
+      "chapter": 7,
+      "productionScene": 177,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 16,
+      "firstScene": 178,
+      "scenes": [
+        178
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1510,
+      "chapter": 7,
+      "productionScene": 179,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 149,
+      "firstScene": 179,
+      "scenes": [
+        179
+      ],
+      "events": 10,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1520,
+      "chapter": 7,
+      "productionScene": 180,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 157,
+      "firstScene": 180,
+      "scenes": [
+        180
+      ],
+      "events": 18,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1530,
+      "chapter": 7,
+      "productionScene": 181,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 160,
+      "firstScene": 181,
+      "scenes": [
+        181
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1540,
+      "chapter": 7,
+      "productionScene": 182,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 17,
+      "firstScene": 182,
+      "scenes": [
+        182
+      ],
+      "events": 10,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1550,
+      "chapter": 7,
+      "productionScene": 183,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 154,
+      "firstScene": 184,
+      "scenes": [
+        184
+      ],
+      "events": 33,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1560,
+      "chapter": 7,
+      "productionScene": 185,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 152,
+      "firstScene": 185,
+      "scenes": [
+        185
+      ],
+      "events": 87,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1570,
+      "chapter": 7,
+      "productionScene": 186,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 150,
+      "firstScene": 186,
+      "scenes": [
+        186
+      ],
+      "events": 20,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1580,
+      "chapter": 7,
+      "productionScene": 187,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 155,
+      "firstScene": 187,
+      "scenes": [
+        187
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1590,
+      "chapter": 7,
+      "productionScene": 188,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 153,
+      "firstScene": 188,
+      "scenes": [
+        188
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1600,
+      "chapter": 7,
+      "productionScene": 189,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 200,
+      "firstScene": 189,
+      "scenes": [
+        189
+      ],
+      "events": 35,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1610,
+      "chapter": 7,
+      "productionScene": 190,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 159,
+      "firstScene": 190,
+      "scenes": [
+        190
+      ],
+      "events": 22,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1620,
+      "chapter": 7,
+      "productionScene": 191,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 161,
+      "firstScene": 191,
+      "scenes": [
+        191
+      ],
+      "events": 27,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1630,
+      "chapter": 7,
+      "productionScene": 192,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 151,
+      "firstScene": 192,
+      "scenes": [
+        192
+      ],
+      "events": 74,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1640,
+      "chapter": 7,
+      "productionScene": 193,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 187,
+      "firstScene": 201,
+      "scenes": [
+        201,
+        235
+      ],
+      "events": 31,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1650,
+      "chapter": 8,
+      "productionScene": 202,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 162,
+      "firstScene": 202,
+      "scenes": [
+        202,
+        228,
+        230
+      ],
+      "events": 77,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1660,
+      "chapter": 8,
+      "productionScene": 203,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 175,
+      "firstScene": 203,
+      "scenes": [
+        203,
+        233,
+        234
+      ],
+      "events": 59,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1670,
+      "chapter": 8,
+      "productionScene": 204,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 176,
+      "firstScene": 204,
+      "scenes": [
+        204,
+        227,
+        231,
+        241
+      ],
+      "events": 55,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1680,
+      "chapter": 8,
+      "productionScene": 205,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 170,
+      "firstScene": 205,
+      "scenes": [
+        205,
+        236
+      ],
+      "events": 36,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1690,
+      "chapter": 8,
+      "productionScene": 206,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 163,
+      "firstScene": 206,
+      "scenes": [
+        206,
+        229,
+        243
+      ],
+      "events": 126,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1700,
+      "chapter": 8,
+      "productionScene": 207,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 166,
+      "firstScene": 207,
+      "scenes": [
+        207,
+        237
+      ],
+      "events": 59,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1710,
+      "chapter": 8,
+      "productionScene": 208,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 167,
+      "firstScene": 208,
+      "scenes": [
+        208,
+        238
+      ],
+      "events": 41,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1720,
+      "chapter": 8,
+      "productionScene": 209,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 169,
+      "firstScene": 209,
+      "scenes": [
+        209,
+        239
+      ],
+      "events": 20,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1730,
+      "chapter": 8,
+      "productionScene": 210,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 172,
+      "firstScene": 210,
+      "scenes": [
+        210,
+        240
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1740,
+      "chapter": 8,
+      "productionScene": 211,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 173,
+      "firstScene": 211,
+      "scenes": [
+        211,
+        232
+      ],
+      "events": 29,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1750,
+      "chapter": 8,
+      "productionScene": 212,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 186,
+      "firstScene": 212,
+      "scenes": [
+        212,
+        242
+      ],
+      "events": 23,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1760,
+      "chapter": 8,
+      "productionScene": 213,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 225,
+      "firstScene": 213,
+      "scenes": [
+        213
+      ],
+      "events": 39,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1770,
+      "chapter": 8,
+      "productionScene": 214,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 212,
+      "firstScene": 214,
+      "scenes": [
+        214
+      ],
+      "events": 8,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1780,
+      "chapter": 8,
+      "productionScene": 215,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 213,
+      "firstScene": 215,
+      "scenes": [
+        215
+      ],
+      "events": 18,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1790,
+      "chapter": 8,
+      "productionScene": 216,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 214,
+      "firstScene": 216,
+      "scenes": [
+        216
+      ],
+      "events": 16,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1800,
+      "chapter": 8,
+      "productionScene": 217,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 215,
+      "firstScene": 217,
+      "scenes": [
+        217
+      ],
+      "events": 25,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1810,
+      "chapter": 8,
+      "productionScene": 218,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 216,
+      "firstScene": 218,
+      "scenes": [
+        218
+      ],
+      "events": 22,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1820,
+      "chapter": 8,
+      "productionScene": 219,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 217,
+      "firstScene": 219,
+      "scenes": [
+        219
+      ],
+      "events": 50,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1830,
+      "chapter": 8,
+      "productionScene": 220,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 218,
+      "firstScene": 220,
+      "scenes": [
+        220
+      ],
+      "events": 38,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1840,
+      "chapter": 8,
+      "productionScene": 221,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 219,
+      "firstScene": 221,
+      "scenes": [
+        221
+      ],
+      "events": 5,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1850,
+      "chapter": 8,
+      "productionScene": 222,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 220,
+      "firstScene": 222,
+      "scenes": [
+        222
+      ],
+      "events": 44,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1860,
+      "chapter": 8,
+      "productionScene": 223,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 221,
+      "firstScene": 223,
+      "scenes": [
+        223
+      ],
+      "events": 50,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1870,
+      "chapter": 8,
+      "productionScene": 224,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 222,
+      "firstScene": 224,
+      "scenes": [
+        224
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1880,
+      "chapter": 8,
+      "productionScene": 225,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 223,
+      "firstScene": 225,
+      "scenes": [
+        225
+      ],
+      "events": 40,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1890,
+      "chapter": 8,
+      "productionScene": 226,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 224,
+      "firstScene": 226,
+      "scenes": [
+        226
+      ],
+      "events": 43,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1900,
+      "chapter": 8,
+      "productionScene": 227,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 165,
+      "firstScene": 244,
+      "scenes": [
+        244
+      ],
+      "events": 19,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1910,
+      "chapter": 9,
+      "productionScene": 245,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 174,
+      "firstScene": 245,
+      "scenes": [
+        245
+      ],
+      "events": 17,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1920,
+      "chapter": 9,
+      "productionScene": 246,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 177,
+      "firstScene": 246,
+      "scenes": [
+        246,
+        251
+      ],
+      "events": 19,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1930,
+      "chapter": 9,
+      "productionScene": 247,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 184,
+      "firstScene": 247,
+      "scenes": [
+        247,
+        253,
+        284
+      ],
+      "events": 13,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1940,
+      "chapter": 9,
+      "productionScene": 248,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 178,
+      "firstScene": 248,
+      "scenes": [
+        248
+      ],
+      "events": 24,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1950,
+      "chapter": 9,
+      "productionScene": 249,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 203,
+      "firstScene": 249,
+      "scenes": [
+        249,
+        285
+      ],
+      "events": 33,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1960,
+      "chapter": 9,
+      "productionScene": 250,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 188,
+      "firstScene": 250,
+      "scenes": [
+        250
+      ],
+      "events": 29,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1970,
+      "chapter": 9,
+      "productionScene": 251,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 189,
+      "firstScene": 252,
+      "scenes": [
+        252
+      ],
+      "events": 19,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 1980,
+      "chapter": 9,
+      "productionScene": 253,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 193,
+      "firstScene": 254,
+      "scenes": [
+        254
+      ],
+      "events": 17,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 1990,
+      "chapter": 9,
+      "productionScene": 255,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 179,
+      "firstScene": 255,
+      "scenes": [
+        255
+      ],
+      "events": 46,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2000,
+      "chapter": 9,
+      "productionScene": 256,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 183,
+      "firstScene": 256,
+      "scenes": [
+        256,
+        278
+      ],
+      "events": 34,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2010,
+      "chapter": 9,
+      "productionScene": 257,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 182,
+      "firstScene": 257,
+      "scenes": [
+        257,
+        277
+      ],
+      "events": 4,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2020,
+      "chapter": 9,
+      "productionScene": 258,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 180,
+      "firstScene": 258,
+      "scenes": [
+        258,
+        282
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2030,
+      "chapter": 9,
+      "productionScene": 259,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 181,
+      "firstScene": 259,
+      "scenes": [
+        259,
+        283
+      ],
+      "events": 2,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2040,
+      "chapter": 9,
+      "productionScene": 260,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 204,
+      "firstScene": 260,
+      "scenes": [
+        260,
+        286
+      ],
+      "events": 32,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2050,
+      "chapter": 9,
+      "productionScene": 261,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 205,
+      "firstScene": 261,
+      "scenes": [
+        261,
+        287
+      ],
+      "events": 25,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2060,
+      "chapter": 9,
+      "productionScene": 262,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 206,
+      "firstScene": 262,
+      "scenes": [
+        262,
+        288
+      ],
+      "events": 67,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2070,
+      "chapter": 9,
+      "productionScene": 263,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 207,
+      "firstScene": 263,
+      "scenes": [
+        263
+      ],
+      "events": 20,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2080,
+      "chapter": 9,
+      "productionScene": 264,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 208,
+      "firstScene": 264,
+      "scenes": [
+        264,
+        289
+      ],
+      "events": 78,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2090,
+      "chapter": 9,
+      "productionScene": 265,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 209,
+      "firstScene": 265,
+      "scenes": [
+        265,
+        290
+      ],
+      "events": 20,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2100,
+      "chapter": 9,
+      "productionScene": 266,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 195,
+      "firstScene": 267,
+      "scenes": [
+        267
+      ],
+      "events": 9,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2110,
+      "chapter": 9,
+      "productionScene": 268,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 197,
+      "firstScene": 270,
+      "scenes": [
+        270
+      ],
+      "events": 10,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2120,
+      "chapter": 9,
+      "productionScene": 271,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 198,
+      "firstScene": 271,
+      "scenes": [
+        271
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2130,
+      "chapter": 9,
+      "productionScene": 272,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 199,
+      "firstScene": 272,
+      "scenes": [
+        272
+      ],
+      "events": 6,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2140,
+      "chapter": 10,
+      "productionScene": 273,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 196,
+      "firstScene": 273,
+      "scenes": [
+        273
+      ],
+      "events": 11,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2150,
+      "chapter": 10,
+      "productionScene": 274,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 210,
+      "firstScene": 279,
+      "scenes": [
+        279
+      ],
+      "events": 41,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2160,
+      "chapter": 10,
+      "productionScene": 280,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 211,
+      "firstScene": 280,
+      "scenes": [
+        280
+      ],
+      "events": 1,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2170,
+      "chapter": 10,
+      "productionScene": 281,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 194,
+      "firstScene": 281,
+      "scenes": [
+        281
+      ],
+      "events": 12,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2180,
+      "chapter": 10,
+      "productionScene": 282,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 190,
+      "firstScene": 291,
+      "scenes": [
+        291
+      ],
+      "events": 29,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2190,
+      "chapter": 10,
+      "productionScene": 292,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 191,
+      "firstScene": 292,
+      "scenes": [
+        292
+      ],
+      "events": 54,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "todo",
+      "order": 2200,
+      "chapter": 10,
+      "productionScene": 293,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 192,
+      "firstScene": 293,
+      "scenes": [
+        293
+      ],
+      "events": 28,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "indoor",
+      "status": "todo",
+      "order": 2210,
+      "chapter": 10,
+      "productionScene": 294,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 104,
+      "firstScene": null,
+      "scenes": [],
+      "events": 0,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "unused",
+      "order": 2220,
+      "chapter": null,
+      "productionScene": null,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    },
+    {
+      "map": 164,
+      "firstScene": null,
+      "scenes": [],
+      "events": 0,
+      "regions": 0,
+      "coverage": 0.0,
+      "densityVisibleP10": null,
+      "densityMax": null,
+      "place": "outdoor",
+      "status": "unused",
+      "order": 2230,
+      "chapter": null,
+      "productionScene": null,
+      "sceneIndexConvention": "firstScene/scenes 为 SSS 零基行号；productionScene 为游戏一基场景号"
+    }
+  ]
+}

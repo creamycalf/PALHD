@@ -1,0 +1,29 @@
+{
+  "id": 488,
+  "processingVersion": 2,
+  "sourceSha256": "0f65eec53b83655badec8df0c39ad17748fad86b73c5b229d6f336a136db8e49",
+  "original": "original-sfx/488.wav",
+  "file": "sfx/488.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 6741,
+  "durationSeconds": 0.6114285714285714,
+  "peak": 0.921875,
+  "rms": 0.32548844131226123,
+  "dc": -0.005602377243732384,
+  "clippedSamples": 0,
+  "gainDb": -2.391479952880005,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.778020977973938,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-2.39148dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "37d370a298711c9382be4dea1e3675f6eea97c94cb26909dd0c3811c62391301",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

@@ -1,0 +1,87 @@
+{
+  "referenceOnly": true,
+  "losslessOriginalCrops": true,
+  "tiles": [
+    {
+      "index": 0,
+      "x": 208,
+      "y": 480,
+      "worldX": 192,
+      "worldY": 448,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 1,
+      "x": 720,
+      "y": 480,
+      "worldX": 704,
+      "worldY": 448,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 2,
+      "x": 1232,
+      "y": 480,
+      "worldX": 1216,
+      "worldY": 448,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 3,
+      "x": 208,
+      "y": 992,
+      "worldX": 192,
+      "worldY": 960,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 4,
+      "x": 720,
+      "y": 992,
+      "worldX": 704,
+      "worldY": 960,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 5,
+      "x": 1232,
+      "y": 992,
+      "worldX": 1216,
+      "worldY": 960,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 6,
+      "x": 208,
+      "y": 1504,
+      "worldX": 192,
+      "worldY": 1472,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 7,
+      "x": 720,
+      "y": 1504,
+      "worldX": 704,
+      "worldY": 1472,
+      "width": 576,
+      "height": 576
+    },
+    {
+      "index": 8,
+      "x": 1232,
+      "y": 1504,
+      "worldX": 1216,
+      "worldY": 1472,
+      "width": 576,
+      "height": 576
+    }
+  ]
+}

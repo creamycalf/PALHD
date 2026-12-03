@@ -1,0 +1,23 @@
+{
+  "map": 12,
+  "place": "indoor",
+  "blackRatio": 0.8737075328826904,
+  "seeds": {
+    "scenes": [
+      1,
+      2
+    ],
+    "eventSeeds": 44,
+    "usableSeeds": 43
+  },
+  "droppedSmallPixels": 0,
+  "waterNote": "水面按原版合成图偏蓝色近似识别，可能遗漏",
+  "reachablePositions": 15520,
+  "reachableRatio": 0.9472522735595703,
+  "encoding": "L = 允许植物高度(逻辑像素)，0 禁止，上限 96",
+  "forbiddenRatio": 1.0,
+  "lowOnlyRatio": 0.0,
+  "tallRatio": 0.0,
+  "rule": "高度 ≤ 到北侧最近可行走像素距离-4；横向±6px取最小，贴路至少6；可走/已有物体/正面墙与檐下/纯黑/水面=0；面积<900的零碎块作废",
+  "outputSHA256": "47409785b30cc38f1ec62f219ce1c46f885427442416c0768dc470497ef784cb"
+}

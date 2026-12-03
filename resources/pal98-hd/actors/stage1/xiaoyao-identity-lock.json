@@ -1,0 +1,35 @@
+{
+  "character": "Li Xiaoyao",
+  "feedback": "用户确认睡梦与挨敲的李逍遥看起来像两个人；v3跨动作身份一致性验收撤回。",
+  "canonicalReferences": [
+    {
+      "path": "resources/pal98-hd/portraits/xiaoyao-01-v1.png",
+      "sha256": "6004fa943a481c167c868eb534ba5d72a4ed088e2a308be4c657a63e375458cb"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-hit-candidate/mgo-627-2-v2.png",
+      "sha256": "0fd00476ce006279f17c4ad544062a058b3884962dac8d31d1554b632afc17ea"
+    },
+    {
+      "path": "resources/pal98-hd/actors/stage1-hit-candidate/mgo-627-3-v3.png",
+      "sha256": "f213bb2c4b3d67691b61a578daa15f8816dfcc9fccaf97672920677935cb36e1"
+    }
+  ],
+  "lockedFeatures": [
+    "同一较窄年轻脸型与短下巴，不随表情改年龄",
+    "中分碎发、高位收束发髻、白色发带，无独立长披发尾",
+    "深青黑短衣、米色布腰带、米白袖裤、深棕靴",
+    "统一头部与身体比例；允许原帧透视缩短"
+  ],
+  "allowedChanges": [
+    "原帧规定的姿态、方向、闭眼/张口及眉部表情"
+  ],
+  "superseded": "xiaoyao-sleep-v3.png",
+  "candidate": "xiaoyao-sleep-v4.png",
+  "generator": "builtin image_gen",
+  "candidateSHA256": "8b467447d46b0de2f58e745e08f3a623acee4be91e90bc1ff02f7a9ba0493f1b",
+  "status": "runtime-verified-identity-revised-not-user-approved",
+  "runtimeChecks": 988,
+  "runtimeBufferMismatches": 0,
+  "comparison": "qa/pc-remaster-stage1/identity-v4-comparison.png"
+}

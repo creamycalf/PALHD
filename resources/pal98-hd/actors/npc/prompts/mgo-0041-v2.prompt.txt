@@ -1,0 +1,1 @@
+Remove the background. Output transparent PNG cutouts of the four figures, preserving their exact size, pose, facing, positions and 2x2 arrangement. Remove all dark background, colored halos and floor shadows. All space outside the figures must be transparent. Do not redraw the characters or change any details.

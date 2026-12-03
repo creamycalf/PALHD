@@ -1,0 +1,26 @@
+{
+  "chunks": [
+    89,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+  ],
+  "frames": 72,
+  "evidence": {
+    "89": "Source brown scholarhat olivebrownrobe foldedjoined sleeves; noeventreference hence genericidentityonly.",
+    "91": "10090韩医仙;burgundy-indigo robe blackhat;multipleNPC uses.",
+    "92": "6605药铺老板;source4standingframes exactalpha-croppedRGBAmatch91frames0/3/6/9.",
+    "93": "Source91-typephysicianwithgreenclothshoulderbag; noeventreference genericidentityonly.",
+    "94": "20127赵大夫;source4standingframes exactalpha-croppedRGBAmatch93frames0/3/6/9.",
+    "95": "7393赵海dialogue;originaltannedfighter redclothes blackcape silverpauldrons shortrecedingbrownhair.",
+    "96": "3357曾伯;4frames hammerup/down blacksmith andbrickbase.",
+    "97": "13231巡捕;13232扬州府巡捕.12redrobe grayweaponwalkingframes."
+  },
+  "sharedFramePolicy": "Only losslessly identical alpha-cropped source frames reused; target geometry retained.",
+  "review": "ActualCanvas qa/atlas-mgo-{chunk}.png eachallframes, color/directions/steps/props/alpha verified.",
+  "generation": "6builtin imagegen PNGs copiedunchanged withprompt+sha inmanifest, noalgorithmicenlargement orpixel editing."
+}

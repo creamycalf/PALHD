@@ -1,0 +1,88 @@
+{
+  "chunks": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "addedVisibleFrames": 33,
+  "cumulativeVisibleFrames": 172,
+  "remainingVisibleFrames": 449,
+  "checkedFrameIds": [
+    "abc:41:0",
+    "abc:41:1",
+    "abc:41:2",
+    "abc:41:3",
+    "abc:42:0",
+    "abc:42:1",
+    "abc:42:2",
+    "abc:42:3",
+    "abc:42:4",
+    "abc:42:5",
+    "abc:43:0",
+    "abc:43:1",
+    "abc:43:2",
+    "abc:43:3",
+    "abc:43:4",
+    "abc:44:0",
+    "abc:44:1",
+    "abc:44:2",
+    "abc:44:3",
+    "abc:44:4",
+    "abc:44:5",
+    "abc:44:6",
+    "abc:45:0",
+    "abc:45:1",
+    "abc:46:0",
+    "abc:46:1",
+    "abc:46:2",
+    "abc:47:0",
+    "abc:47:1",
+    "abc:47:2",
+    "abc:48:0",
+    "abc:48:1",
+    "abc:48:2"
+  ],
+  "rawUnchangedSHA256": {
+    "enemy-battle/abc-0041-v2.png": "e37e4fd2e0ed1e06d519af96773430fdf0f883c38c7fd9ea42374970a6cd7a7d",
+    "enemy-battle/abc-0042-v2.png": "c2320745e9a5a1cfc73be27589de9db33fcb3048a158b7479191d44293b263a3",
+    "enemy-battle/abc-0043-v1.png": "a4b78ea9b23b782073d49fa199c5dc3236acadaaa8cee2ce3d719e8ec61e3f10",
+    "enemy-battle/abc-0044-v1.png": "ee0151474827878fe99236d39e1a8f165bcb75a564a450536d4fe5824ab4c7ed",
+    "enemy-battle/abc-0045-v1.png": "7eac422bad39524672d44659201d29ac4fd220b60dc6184db51258662d00aa71",
+    "enemy-battle/abc-0046-v1.png": "426c8a54cd15922509c25e17937fe5c1e0512e728778ce704bfb14d7c501a241",
+    "enemy-battle/abc-0047-v1.png": "522078289f8deb3f1729ba80aec9e32607a19c024b263be0b41fffbc9b4de6a7",
+    "enemy-battle/abc-0048-v1.png": "f386c838c646c6811e5e37e2cc17229322d9ea27b16fd2fa0a39051fbefbfcb2"
+  },
+  "preservedOriginalEmptyFrames": [
+    "abc:115:9",
+    "abc:115:10",
+    "abc:126:6",
+    "abc:126:7",
+    "abc:126:8"
+  ],
+  "checks": {
+    "logicalSizeAnchorExact": true,
+    "originalSpriteBoundsExact": true,
+    "sourceChunkSHAExact": true,
+    "generatedSHAEqualsUnchangedRawOutput": true,
+    "canvasPerFrameReview": true
+  },
+  "visualEvidence": [
+    "comparison-41-42.png",
+    "comparison-43-44.png",
+    "comparison-45-46.png",
+    "comparison-47-48.png"
+  ],
+  "corrections": [
+    "ABC41 v1 semitransparent matte rejected; builtin v2 cleanup accepted.",
+    "ABC42 v1 final lower-face anatomy was ambiguous in Canvas; builtin v2 removes duplicate closed face and preserves huge lower maw. Re-rendered comparison reviewed."
+  ],
+  "limitations": [
+    "Static original-versus-HD Canvas review only; integrated battle playthrough and timing acceptance remain pending.",
+    "Fine painted anatomy/ornament and softer shadow treatment are artistic interpretations, not pixel-exact reproduction."
+  ]
+}

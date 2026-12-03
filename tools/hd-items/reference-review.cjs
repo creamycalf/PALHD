@@ -1,0 +1,26 @@
+const {chromium}=require('C:/Users/lxx/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');const fs=require('node:fs/promises');(async()=>{const b=await chromium.launch({headless:true});const p=await b.newPage({viewport:{width:1280,height:750}});await p.setContent('<style>body{background:#222;color:white;font:16px sans-serif;display:grid;grid-template-columns:repeat(4,300px)}figure{margin:0}img{width:280px;height:280px;image-rendering:pixelated}</style>'+await Promise.all([243,245,246,247,248,249,250,251].map(async i=>'<figure><img src="data:image/png;base64,'+(await fs.readFile('resources/pal98-catalog/ball/'+String(i).padStart(4,'0')+'.png')).toString('base64')+'"><figcaption>'+i+'</figcaption></figure>')).then(a=>a.join('')));await p.screenshot({path:'tools/hd-items/reference-review.png'});await b.close()})()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

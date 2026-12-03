@@ -1,0 +1,37 @@
+{
+  "status": "candidate-only; PNG and atlas visually checked on flat background; not registered or game-tested",
+  "rectConvention": "PNG x, y, width, height at alpha >= 8; measured extents, not approved runtime crops",
+  "references": {
+    "actors/npc/mgo-0007-v4.png": "ddcd94916f21f0039e1621283d311b14da0811019a173f0c32f42faeaea212e1",
+    "characters/lin-yueru-canonical-v2.png": "4fcbd535f04678acaba72664b5f7454e812df252e0aa8367f43ba3001b5d21fb",
+    "battle-party/references/f-0002.png": "376eb1c7922befb00d9f5f0171cf318d980e87e5da545466fd6d2947e9492a2",
+    "battle-party/f-0002-v1.png": "b3407366ae689877a6dc18cf4e70ea7539ec4ddd44f98cb743146585f09af3d0",
+    "qa/atlas-f-2.png (workspace relative)": "e9ca808982b4308bb04e1f7f6f1c7192910623dbc6093ac589fc2fd9843fc9e9"
+  },
+  "candidates": [
+    {
+      "image": "f-0002-candidate-a.png",
+      "prompt": "f-0002-candidate-a.prompt.txt",
+      "sha256": "94c880392379dd5c85237c52ac44fd8dcd2157862951439122911583bc73396f",
+      "size": [1131, 1391],
+      "grid": [3, 4],
+      "framesInRowMajorOrder": ["f:2:0", "f:2:1", "f:2:2", "f:2:3", "f:2:4", "f:2:5", "f:2:6", "f:2:7", "f:2:8", "f:2:9", null, null],
+      "rects": [[81, 60, 196, 279], [445, 143, 207, 194], [796, 210, 268, 128], [69, 398, 204, 276], [429, 412, 247, 264], [845, 397, 221, 282], [38, 729, 243, 288], [469, 729, 173, 290], [831, 715, 260, 286], [65, 1088, 221, 268], null, null]
+    },
+    {
+      "image": "f-0002-04-08-candidate-b.png",
+      "prompt": "f-0002-04-08-candidate-b.prompt.txt",
+      "sha256": "8d374d0ec20d37f4bedc34797b658321bea372746984e2623ff7356986b9df9e",
+      "size": [1774, 887],
+      "grid": [2, 1],
+      "framesInRowMajorOrder": ["f:2:4", "f:2:8"],
+      "rects": [[153, 151, 532, 679], [983, 77, 755, 757]]
+    }
+  ],
+  "integrationCaveats": [
+    "Candidate A is the coherent full set; compare candidate B first for the right-facing head twist in frame 4 and spread arms and separate tucked leg in frame 8.",
+    "Candidate B frame 8 is wider than its original target box and its gold hilt and loose hair read slightly larger than elsewhere; check visible character scale, air height and handedness before using it.",
+    "Candidate A frame 2 still reads partly braced on one hand rather than fully limp; frame 6 shows a more open torso than the original.",
+    "Both raw files are unchanged RGBA generations and may retain very low alpha in visually empty gutters. Do not reuse prior HD sourceRects or nonuniformly scale the new sourceRects to the original boxes. Verify anchors, support feet, sword tip reach, jumps and animation continuity in the renderer."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": 443,
+  "processingVersion": 2,
+  "sourceSha256": "94c58ba17016ed8ba4170af5d581a90492a32f177c206cb8ffcafb30ef92b191",
+  "original": "original-sfx/443.wav",
+  "file": "sfx/443.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 3414,
+  "durationSeconds": 0.3096598639455782,
+  "peak": 0.7421875,
+  "rms": 0.25605081473811003,
+  "dc": -0.004054994141769186,
+  "clippedSamples": 0,
+  "gainDb": -0.5083119125344516,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7600955367088318,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-0.50831dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "8e5e89c35556f42ca329ec57c0e38b3f56ba3f6f7ac8396b2ef4f46603b941a5",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

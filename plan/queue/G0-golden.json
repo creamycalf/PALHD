@@ -1,0 +1,430 @@
+[
+  {
+    "id": "G0-map1",
+    "order": 10,
+    "type": "map-region",
+    "target": {
+      "map": 1,
+      "category": "城镇",
+      "name": "余杭镇",
+      "pixelsPerLogicalPixel": 3,
+      "planningOnly": true
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-reference/map-1-composite-full.png",
+      "plan/queue/M1-maps.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "代表性整图定标单元，现状lowres、可见密度P10=1.19；开工时选≤512逻辑像素代表块，现有低密度先超分评估，不整图重画；用户确认前停review。"
+  },
+  {
+    "id": "G0-map10",
+    "order": 20,
+    "type": "map-region",
+    "target": {
+      "map": 10,
+      "category": "室内",
+      "name": "云来客栈大厅",
+      "pixelsPerLogicalPixel": 3,
+      "planningOnly": true
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-reference/map-10-composite-full.png",
+      "plan/queue/M1-maps.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "代表性整图定标单元，现状lowres、可见密度P10=1.89；开工时选≤512逻辑像素代表块，现有低密度先超分评估，不整图重画；用户确认前停review。"
+  },
+  {
+    "id": "G0-map4",
+    "order": 30,
+    "type": "map-region",
+    "target": {
+      "map": 4,
+      "category": "野外",
+      "name": "十里坡",
+      "pixelsPerLogicalPixel": 3,
+      "planningOnly": true
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-reference/map-4-composite-full.png",
+      "plan/queue/M1-maps.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "代表性整图定标单元，现状lowres、可见密度P10=1.7；开工时选≤512逻辑像素代表块，现有低密度先超分评估，不整图重画；用户确认前停review。"
+  },
+  {
+    "id": "G0-map6",
+    "order": 40,
+    "type": "map-region",
+    "target": {
+      "map": 6,
+      "category": "迷宫",
+      "name": "仙灵岛莲池机关",
+      "pixelsPerLogicalPixel": 3,
+      "planningOnly": true
+    },
+    "chapter": 1,
+    "refs": [
+      "resources/pal98-reference/map-6-composite-full.png",
+      "plan/queue/M1-maps.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "代表性整图定标单元，现状lowres、可见密度P10=1.19；开工时选≤512逻辑像素代表块，现有低密度先超分评估，不整图重画；用户确认前停review。"
+  },
+  {
+    "id": "G0-person-1",
+    "order": 50,
+    "type": "character-bible",
+    "target": {
+      "name": "李逍遥",
+      "mgo": [
+        2
+      ],
+      "rgm": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "mgoCandidates": [
+        3,
+        4,
+        7,
+        10,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        26,
+        31,
+        32,
+        49,
+        83,
+        90,
+        91,
+        105,
+        123,
+        135,
+        141,
+        143,
+        145,
+        147,
+        148,
+        152,
+        198,
+        206,
+        210,
+        212,
+        220,
+        229,
+        239,
+        244,
+        245,
+        251,
+        252,
+        338,
+        349,
+        350,
+        355,
+        358,
+        360,
+        365,
+        372,
+        375,
+        382,
+        384,
+        387,
+        393,
+        396,
+        400,
+        405,
+        423,
+        428,
+        438,
+        443,
+        445,
+        446,
+        447,
+        451,
+        476,
+        478,
+        492,
+        505,
+        506,
+        535,
+        553,
+        588
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "plan/queue/C1-bible.json#C1-person-01",
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "G0第1章样板风格定标；月如/阿奴为后续章节主角，提前定标，不代表第1章出场。用户确认前停review；冻结素材不改。",
+    "storyChapter": 1
+  },
+  {
+    "id": "G0-person-2",
+    "order": 60,
+    "type": "character-bible",
+    "target": {
+      "name": "赵灵儿",
+      "mgo": [
+        3
+      ],
+      "rgm": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        88,
+        89,
+        90,
+        91
+      ],
+      "mgoCandidates": [
+        3,
+        18,
+        105,
+        138,
+        148,
+        149,
+        210,
+        212,
+        220,
+        229,
+        239,
+        244,
+        365,
+        372,
+        393
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "plan/queue/C1-bible.json#C1-person-02",
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "G0第1章样板风格定标；月如/阿奴为后续章节主角，提前定标，不代表第1章出场。用户确认前停review；冻结素材不改。",
+    "storyChapter": 1
+  },
+  {
+    "id": "G0-person-3",
+    "order": 70,
+    "type": "character-bible",
+    "target": {
+      "name": "林月如",
+      "mgo": [
+        7
+      ],
+      "rgm": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "mgoCandidates": [
+        7,
+        19,
+        23,
+        51,
+        91,
+        145,
+        198,
+        220,
+        229,
+        245,
+        252,
+        349,
+        350,
+        382,
+        384,
+        387,
+        396,
+        400,
+        401,
+        428,
+        438,
+        441,
+        445,
+        446,
+        451,
+        476,
+        492,
+        505,
+        506
+      ],
+      "abc": [
+        82,
+        85
+      ],
+      "bossChapters": [
+        2,
+        2
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "plan/queue/C1-bible.json#C1-person-03",
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "G0第1章样板风格定标；月如/阿奴为后续章节主角，提前定标，不代表第1章出场。用户确认前停review；冻结素材不改。",
+    "storyChapter": 2
+  },
+  {
+    "id": "G0-person-4",
+    "order": 80,
+    "type": "character-bible",
+    "target": {
+      "name": "阿奴",
+      "mgo": [
+        5
+      ],
+      "rgm": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "mgoCandidates": [
+        26,
+        423,
+        478
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "plan/queue/C1-bible.json#C1-person-04",
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "G0第1章样板风格定标；月如/阿奴为后续章节主角，提前定标，不代表第1章出场。用户确认前停review；冻结素材不改。",
+    "storyChapter": 7
+  },
+  {
+    "id": "G0-person-5",
+    "order": 90,
+    "type": "character-bible",
+    "target": {
+      "name": "李大娘",
+      "mgo": [],
+      "rgm": [
+        54,
+        55
+      ],
+      "mgoCandidates": [
+        18,
+        21
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "plan/queue/C1-bible.json#C1-person-21",
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "G0第1章样板风格定标；月如/阿奴为后续章节主角，提前定标，不代表第1章出场。用户确认前停review；冻结素材不改。",
+    "storyChapter": 1
+  },
+  {
+    "id": "G0-person-6",
+    "order": 100,
+    "type": "character-bible",
+    "target": {
+      "name": "姥姥",
+      "mgo": [],
+      "rgm": [
+        77
+      ],
+      "mgoCandidates": [
+        212
+      ]
+    },
+    "chapter": 1,
+    "refs": [
+      "plan/queue/C1-bible.json#C1-person-42",
+      "resources/pal98-catalog/mgo/manifest.json",
+      "resources/pal98-catalog/rgm/manifest.json",
+      "plan/inventory/portrait-dialogue-evidence.json"
+    ],
+    "spec": "plan/美术规格-2.5D兼容.md",
+    "status": "todo",
+    "attempts": 0,
+    "outputs": [],
+    "checks": {},
+    "notes": "G0第1章样板风格定标；月如/阿奴为后续章节主角，提前定标，不代表第1章出场。用户确认前停review；冻结素材不改。",
+    "storyChapter": 1
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "id": 433,
+  "processingVersion": 2,
+  "sourceSha256": "08aab20b69818c850d593e60dfb2f2f280108b0c1a6636eaab032a3fd76e35c8",
+  "original": "original-sfx/433.wav",
+  "file": "sfx/433.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 19950,
+  "durationSeconds": 1.8095238095238095,
+  "peak": 0.953125,
+  "rms": 0.16955484836422172,
+  "dc": -0.0031911810776942356,
+  "clippedSamples": 0,
+  "gainDb": -2.681036420252461,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.7192713022232056,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-2.68104dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "5370243a1bf756c5225269a199b738aae0ed582c07f47fa97fd810c870f8e698",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

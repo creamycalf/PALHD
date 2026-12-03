@@ -1,0 +1,4334 @@
+{
+  "version": 1,
+  "assets": {
+    "f:0:0": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-0-2.png",
+      "sourceRect": [
+        143,
+        35,
+        404,
+        653
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        6,
+        2,
+        36,
+        54
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:1": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-0-2.png",
+      "sourceRect": [
+        848,
+        206,
+        445,
+        482
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        10,
+        23,
+        37,
+        42
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:2": {
+      "image": "battle-party/scene1-xiaoyao-defeat-v2.png",
+      "sourceRect": [
+        116,
+        85,
+        1034,
+        1073
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        0,
+        27,
+        37,
+        39
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "Original-facing/gesture audit and native candidate playback passed; final product record in evidence.",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-28-battle-pose-audit/handoff.md"
+    },
+    "f:0:3": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-3-6.png",
+      "sourceRect": [
+        132,
+        113,
+        372,
+        493
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        7,
+        1,
+        41,
+        55
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:4": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-3-6.png",
+      "sourceRect": [
+        761,
+        126,
+        315,
+        481
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        17,
+        3,
+        32,
+        55
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:5": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-3-6.png",
+      "sourceRect": [
+        207,
+        685,
+        214,
+        503
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        11,
+        1,
+        31,
+        54
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:6": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-3-6.png",
+      "sourceRect": [
+        664,
+        710,
+        423,
+        479
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        0,
+        2,
+        40,
+        53
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:7": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-7-10.png",
+      "sourceRect": [
+        197,
+        129,
+        319,
+        483
+      ],
+      "logicalSize": [
+        57,
+        66
+      ],
+      "spriteBounds": [
+        12,
+        0,
+        45,
+        54
+      ],
+      "anchor": [
+        28,
+        66
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:8": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-7-10.png",
+      "sourceRect": [
+        783,
+        69,
+        305,
+        553
+      ],
+      "logicalSize": [
+        75,
+        69
+      ],
+      "spriteBounds": [
+        35,
+        0,
+        40,
+        69
+      ],
+      "anchor": [
+        37,
+        69
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md",
+      "fitInsets": [
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    "f:0:9": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-7-10.png",
+      "sourceRect": [
+        79,
+        735,
+        418,
+        434
+      ],
+      "logicalSize": [
+        75,
+        69
+      ],
+      "spriteBounds": [
+        5,
+        12,
+        46,
+        47
+      ],
+      "anchor": [
+        37,
+        69
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:0:10": {
+      "image": "battle-party/xiaoyao-compact-v1/f0-7-10.png",
+      "sourceRect": [
+        674,
+        791,
+        484,
+        403
+      ],
+      "logicalSize": [
+        75,
+        69
+      ],
+      "spriteBounds": [
+        12,
+        24,
+        54,
+        45
+      ],
+      "anchor": [
+        37,
+        69
+      ],
+      "review": "compact-redraw-awaiting-user-review",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-20-xiaoyao-compact/review.md"
+    },
+    "f:1:0": {
+      "image": "battle-party/linger-f0-style-v4/standing-v3.png",
+      "sourceRect": [
+        75,
+        52,
+        1055,
+        1231
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        -5,
+        5.5,
+        45,
+        50.5
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:1": {
+      "image": "battle-party/linger-f0-style-v4/frames-1-3-v2.png",
+      "sourceRect": [
+        119,
+        364,
+        441,
+        323
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        0.05249999999999844,
+        30.315,
+        41.895,
+        30.685
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:2": {
+      "image": "battle-party/linger-f0-style-v4/frames-1-3-v2.png",
+      "sourceRect": [
+        830,
+        385,
+        375,
+        310
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        3.6875,
+        33.55,
+        35.625,
+        29.45
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:3": {
+      "image": "battle-party/linger-f0-style-v4/frames-1-3-v2.png",
+      "sourceRect": [
+        1580,
+        181,
+        433,
+        510
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        9.432500000000001,
+        9.549999999999997,
+        41.135,
+        48.45
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:4": {
+      "image": "battle-party/linger-f0-style-v4/frames-4-6-v3.png",
+      "sourceRect": [
+        168,
+        122,
+        379,
+        564
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        14.945,
+        10.240000000000002,
+        34.11,
+        50.76
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:5": {
+      "image": "battle-party/linger-f0-style-v4/frames-4-6-v3.png",
+      "sourceRect": [
+        836,
+        41,
+        423,
+        641
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        8.465,
+        -1.6899999999999977,
+        38.07,
+        57.69
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:6": {
+      "image": "battle-party/linger-f0-style-v4/frames-4-6-v3.png",
+      "sourceRect": [
+        1601,
+        117,
+        443,
+        569
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        8.565000000000001,
+        9.79,
+        39.87,
+        51.21
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:7": {
+      "image": "battle-party/linger-f0-style-v4/frames-7-9-v1.png",
+      "sourceRect": [
+        164,
+        161,
+        356,
+        492
+      ],
+      "logicalSize": [
+        56,
+        63
+      ],
+      "spriteBounds": [
+        4.666,
+        5.324000000000005,
+        36.668,
+        50.675999999999995
+      ],
+      "anchor": [
+        28,
+        63
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:8": {
+      "image": "battle-party/linger-f0-style-v4/frames-7-9-v1.png",
+      "sourceRect": [
+        947,
+        170,
+        370,
+        442
+      ],
+      "logicalSize": [
+        73,
+        74
+      ],
+      "spriteBounds": [
+        35.445,
+        13.474000000000004,
+        38.11,
+        45.525999999999996
+      ],
+      "anchor": [
+        36,
+        74
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:1:9": {
+      "image": "battle-party/linger-f0-style-v4/frames-7-9-v1.png",
+      "sourceRect": [
+        1624,
+        182,
+        404,
+        430
+      ],
+      "logicalSize": [
+        73,
+        74
+      ],
+      "spriteBounds": [
+        21.194000000000003,
+        14.71,
+        41.611999999999995,
+        44.29
+      ],
+      "anchor": [
+        36,
+        74
+      ],
+      "review": "F0-calibrated identity, original-pose comparison and isolated engine playback reviewed; user visual acceptance remains open",
+      "fit": "contain",
+      "reviewEvidence": "qa/character-fixes/2026-11-29-yuhang2-linger-f0-style/handoff.md"
+    },
+    "f:2:0": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        19,
+        3,
+        36,
+        50
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-stance-v3.png",
+      "sourceRect": [
+        90,
+        156,
+        886,
+        1275
+      ],
+      "fit": "contain",
+      "review": "single stance0 v3 head+28pct sample; root review before sequence; no new story testing",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:1": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        17,
+        20,
+        35,
+        32
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        65,
+        134,
+        316,
+        245
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:2": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        8,
+        34,
+        41,
+        27
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        455,
+        207,
+        330,
+        177
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:3": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        20,
+        9,
+        30,
+        46
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        949,
+        43,
+        233,
+        338
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:7": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        21,
+        2,
+        32,
+        51
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        95,
+        839,
+        256,
+        381
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:8": {
+      "logicalSize": [
+        75,
+        68
+      ],
+      "spriteBounds": [
+        27,
+        6,
+        48,
+        62
+      ],
+      "anchor": [
+        37,
+        68
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        481,
+        843,
+        338,
+        376
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:5:0": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        142,
+        37,
+        167,
+        232
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        5,
+        1,
+        51,
+        72
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:1": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        607,
+        67,
+        159,
+        202
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        5,
+        12,
+        51,
+        61
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:2": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        1036,
+        173,
+        184,
+        96
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        1,
+        46,
+        54,
+        27
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:3": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        150,
+        331,
+        162,
+        222
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        5,
+        6,
+        51,
+        67
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:4": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        610,
+        335,
+        160,
+        218
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        9,
+        10,
+        49,
+        64
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:5": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        1063,
+        319,
+        158,
+        234
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        5,
+        3,
+        51,
+        70
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:6": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        114,
+        602,
+        198,
+        234
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        56,
+        73
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:7": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        593,
+        617,
+        172,
+        219
+      ],
+      "logicalSize": [
+        58,
+        74
+      ],
+      "spriteBounds": [
+        1,
+        6,
+        55,
+        67
+      ],
+      "anchor": [
+        29,
+        74
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:8": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        1053,
+        580,
+        277,
+        220
+      ],
+      "logicalSize": [
+        141,
+        82
+      ],
+      "spriteBounds": [
+        52,
+        0,
+        89,
+        71
+      ],
+      "anchor": [
+        70,
+        82
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:5:9": {
+      "image": "battle-party/f-0005-v1.png",
+      "sourceRect": [
+        74,
+        870,
+        299,
+        245
+      ],
+      "logicalSize": [
+        141,
+        82
+      ],
+      "spriteBounds": [
+        19,
+        0,
+        108,
+        79
+      ],
+      "anchor": [
+        70,
+        82
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-5.png"
+    },
+    "f:6:0": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        97,
+        53,
+        198,
+        264
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        19,
+        3,
+        40,
+        58
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:1": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        456,
+        120,
+        194,
+        189
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        17,
+        20,
+        35,
+        32
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:2": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        813,
+        186,
+        257,
+        139
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        8,
+        34,
+        41,
+        27
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:3": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        95,
+        400,
+        174,
+        255
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        20,
+        9,
+        35,
+        49
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:4": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        455,
+        402,
+        203,
+        251
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        23,
+        10,
+        38,
+        50
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:5": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        852,
+        385,
+        207,
+        273
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        21,
+        2,
+        38,
+        59
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:6": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        58,
+        726,
+        230,
+        281
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        3,
+        2,
+        56,
+        59
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:7": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        444,
+        723,
+        214,
+        279
+      ],
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        11,
+        2,
+        48,
+        59
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:8": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        819,
+        723,
+        278,
+        290
+      ],
+      "logicalSize": [
+        75,
+        68
+      ],
+      "spriteBounds": [
+        26,
+        8,
+        49,
+        51
+      ],
+      "anchor": [
+        37,
+        68
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:6:9": {
+      "image": "battle-party/f-0006-v1.png",
+      "sourceRect": [
+        44,
+        1101,
+        248,
+        241
+      ],
+      "logicalSize": [
+        75,
+        68
+      ],
+      "spriteBounds": [
+        2,
+        11,
+        47,
+        42
+      ],
+      "anchor": [
+        37,
+        68
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-6.png"
+    },
+    "f:4:0": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        24,
+        25,
+        39,
+        53
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-v1-candidate.png",
+      "sourceRect": [
+        116,
+        23,
+        188,
+        327
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:1": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        8,
+        53,
+        65,
+        28
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-1-2-v3.png",
+      "sourceRect": [
+        98,
+        252,
+        819,
+        383
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:2": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        8,
+        49,
+        66,
+        37
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-1-2-v3.png",
+      "sourceRect": [
+        1169,
+        197,
+        852,
+        460
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:3": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        22,
+        25,
+        48,
+        49
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-v2-candidate.png",
+      "sourceRect": [
+        1223,
+        72,
+        334,
+        267
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:4": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        33,
+        28,
+        40,
+        48
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-4-9-v3.png",
+      "sourceRect": [
+        184,
+        108,
+        478,
+        649
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:5": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        20,
+        8,
+        41,
+        68
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-v1-candidate.png",
+      "sourceRect": [
+        74,
+        412,
+        323,
+        345
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:6": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        1,
+        28,
+        70,
+        47
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-v2-candidate.png",
+      "sourceRect": [
+        398,
+        496,
+        356,
+        246
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:7": {
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        0,
+        22,
+        50,
+        54
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "image": "battle-party/yuhang2/anu-battle-v2-candidate.png",
+      "sourceRect": [
+        829,
+        435,
+        260,
+        318
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:8": {
+      "logicalSize": [
+        64,
+        57
+      ],
+      "spriteBounds": [
+        16,
+        0,
+        48,
+        57
+      ],
+      "anchor": [
+        32,
+        57
+      ],
+      "image": "battle-party/yuhang2/anu-battle-v2-candidate.png",
+      "sourceRect": [
+        1296,
+        435,
+        221,
+        295
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:4:9": {
+      "logicalSize": [
+        64,
+        57
+      ],
+      "spriteBounds": [
+        0,
+        6,
+        52,
+        43
+      ],
+      "anchor": [
+        32,
+        57
+      ],
+      "image": "battle-party/yuhang2/anu-battle-4-9-v3.png",
+      "sourceRect": [
+        887,
+        161,
+        726,
+        592
+      ],
+      "fit": "contain",
+      "review": "yuhang2-static-reviewed-runtime-pending"
+    },
+    "f:7:0": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        103,
+        104,
+        141,
+        268
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        24,
+        25,
+        27,
+        50
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:1": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        373,
+        228,
+        251,
+        146
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        8,
+        53,
+        55,
+        28
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:2": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        711,
+        228,
+        296,
+        154
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        8,
+        55,
+        66,
+        31
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:3": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        90,
+        491,
+        177,
+        236
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        32,
+        26,
+        38,
+        48
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:4": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        440,
+        497,
+        142,
+        233
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        33,
+        28,
+        31,
+        48
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:5": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        788,
+        474,
+        123,
+        267
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        26,
+        24,
+        26,
+        52
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:6": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        54,
+        855,
+        209,
+        234
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        10,
+        30,
+        39,
+        47
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:7": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        407,
+        853,
+        159,
+        246
+      ],
+      "logicalSize": [
+        74,
+        86
+      ],
+      "spriteBounds": [
+        12,
+        26,
+        38,
+        50
+      ],
+      "anchor": [
+        37,
+        86
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:8": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        730,
+        860,
+        234,
+        243
+      ],
+      "logicalSize": [
+        64,
+        57
+      ],
+      "spriteBounds": [
+        12,
+        1,
+        50,
+        56
+      ],
+      "anchor": [
+        32,
+        57
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:7:9": {
+      "image": "battle-party/f-0007-v1.png",
+      "sourceRect": [
+        30,
+        1264,
+        258,
+        198
+      ],
+      "logicalSize": [
+        68,
+        43
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        46,
+        43
+      ],
+      "anchor": [
+        34,
+        43
+      ],
+      "review": "canvas-reviewed",
+      "reviewEvidence": "qa/atlas-f-7.png"
+    },
+    "f:3:0": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        161,
+        44,
+        113,
+        245
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        31,
+        12,
+        37,
+        64
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:1": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        561,
+        44,
+        161,
+        253
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        30,
+        13,
+        44,
+        67
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:2": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        895,
+        185,
+        259,
+        115
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        7,
+        52,
+        72,
+        34
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:3": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        80,
+        360,
+        250,
+        251
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        6,
+        4,
+        71,
+        71
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:4": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        581,
+        391,
+        123,
+        225
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        35,
+        15,
+        34,
+        63
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:5": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        963,
+        338,
+        113,
+        281
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        26,
+        0,
+        35,
+        76
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:6": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        61,
+        765,
+        265,
+        173
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        0,
+        22,
+        74,
+        56
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:7": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        561,
+        708,
+        136,
+        232
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        26,
+        14,
+        43,
+        62
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:8": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        960,
+        733,
+        223,
+        201
+      ],
+      "logicalSize": [
+        111,
+        65
+      ],
+      "spriteBounds": [
+        50,
+        0,
+        61,
+        65
+      ],
+      "anchor": [
+        55,
+        65
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:3:9": {
+      "image": "battle-party/f-0003-v1.png",
+      "sourceRect": [
+        21,
+        1088,
+        329,
+        155
+      ],
+      "logicalSize": [
+        111,
+        65
+      ],
+      "spriteBounds": [
+        0,
+        9,
+        97,
+        41
+      ],
+      "anchor": [
+        55,
+        65
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:8:0": {
+      "image": "battle-party/f-0008-frame00-v3.png",
+      "sourceRect": [
+        299,
+        90,
+        516,
+        1278
+      ],
+      "logicalSize": [
+        62,
+        69
+      ],
+      "spriteBounds": [
+        19,
+        3,
+        32,
+        62
+      ],
+      "anchor": [
+        31,
+        69
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:8:3": {
+      "image": "battle-party/f-0008-v2.png",
+      "sourceRect": [
+        636,
+        53,
+        231,
+        419
+      ],
+      "logicalSize": [
+        62,
+        69
+      ],
+      "spriteBounds": [
+        25,
+        6,
+        34,
+        59
+      ],
+      "anchor": [
+        31,
+        69
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:8:4": {
+      "image": "battle-party/f-0008-v2.png",
+      "sourceRect": [
+        1135,
+        74,
+        274,
+        396
+      ],
+      "logicalSize": [
+        62,
+        69
+      ],
+      "spriteBounds": [
+        25,
+        9,
+        37,
+        56
+      ],
+      "anchor": [
+        31,
+        69
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:8:5": {
+      "image": "battle-party/f-0008-v2.png",
+      "sourceRect": [
+        182,
+        545,
+        192,
+        454
+      ],
+      "logicalSize": [
+        62,
+        69
+      ],
+      "spriteBounds": [
+        20,
+        0,
+        38,
+        64
+      ],
+      "anchor": [
+        31,
+        69
+      ],
+      "review": "canvas-reviewed-original-geometry-verified",
+      "registrationNote": "Metadata-only cell boundary correction after actual Canvas review; PNG unchanged."
+    },
+    "f:8:6": {
+      "image": "battle-party/f-0008-v2.png",
+      "sourceRect": [
+        500,
+        591,
+        347,
+        383
+      ],
+      "logicalSize": [
+        62,
+        69
+      ],
+      "spriteBounds": [
+        0,
+        6,
+        52,
+        55
+      ],
+      "anchor": [
+        31,
+        69
+      ],
+      "review": "canvas-reviewed-original-geometry-verified",
+      "registrationNote": "Metadata-only cell boundary correction after actual Canvas review; PNG unchanged."
+    },
+    "f:9:0": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        154,
+        38,
+        120,
+        259
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        31,
+        12,
+        37,
+        64
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:1": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        554,
+        40,
+        165,
+        258
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        30,
+        13,
+        44,
+        67
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:2": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        876,
+        182,
+        275,
+        117
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        7,
+        52,
+        72,
+        34
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:3": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        79,
+        359,
+        256,
+        257
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        6,
+        4,
+        71,
+        71
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:4": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        571,
+        385,
+        131,
+        237
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        35,
+        15,
+        33,
+        63
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:5": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        956,
+        336,
+        117,
+        286
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        26,
+        0,
+        35,
+        76
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:6": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        46,
+        753,
+        289,
+        188
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        0,
+        22,
+        74,
+        56
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:7": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        553,
+        694,
+        148,
+        248
+      ],
+      "logicalSize": [
+        79,
+        87
+      ],
+      "spriteBounds": [
+        26,
+        14,
+        43,
+        62
+      ],
+      "anchor": [
+        39,
+        87
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:8": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        945,
+        723,
+        233,
+        220
+      ],
+      "logicalSize": [
+        111,
+        65
+      ],
+      "spriteBounds": [
+        50,
+        0,
+        61,
+        65
+      ],
+      "anchor": [
+        55,
+        65
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:9:9": {
+      "image": "battle-party/f-0009-v1.png",
+      "sourceRect": [
+        16,
+        1085,
+        347,
+        161
+      ],
+      "logicalSize": [
+        111,
+        65
+      ],
+      "spriteBounds": [
+        0,
+        8,
+        97,
+        42
+      ],
+      "anchor": [
+        55,
+        65
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:10:0": {
+      "image": "battle-party/f-0010-v1.png",
+      "sourceRect": [
+        241,
+        13,
+        446,
+        454
+      ],
+      "logicalSize": [
+        228,
+        132
+      ],
+      "spriteBounds": [
+        83,
+        0,
+        127,
+        131
+      ],
+      "anchor": [
+        114,
+        132
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:10:1": {
+      "image": "battle-party/f-0010-v1.png",
+      "sourceRect": [
+        980,
+        13,
+        453,
+        454
+      ],
+      "logicalSize": [
+        228,
+        132
+      ],
+      "spriteBounds": [
+        83,
+        0,
+        127,
+        131
+      ],
+      "anchor": [
+        114,
+        132
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:10:2": {
+      "image": "battle-party/f-0010-v1.png",
+      "sourceRect": [
+        239,
+        502,
+        463,
+        456
+      ],
+      "logicalSize": [
+        228,
+        132
+      ],
+      "spriteBounds": [
+        88,
+        8,
+        140,
+        124
+      ],
+      "anchor": [
+        114,
+        132
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:10:3": {
+      "image": "battle-party/f-0010-v1.png",
+      "sourceRect": [
+        805,
+        519,
+        610,
+        439
+      ],
+      "logicalSize": [
+        228,
+        132
+      ],
+      "spriteBounds": [
+        0,
+        9,
+        180,
+        123
+      ],
+      "anchor": [
+        114,
+        132
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:0": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        22,
+        25,
+        377,
+        208
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:1": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        474,
+        25,
+        377,
+        208
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        1,
+        0,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:2": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        926,
+        26,
+        377,
+        208
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        1,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:3": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        22,
+        319,
+        377,
+        207
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        2,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:4": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        474,
+        319,
+        378,
+        208
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        3,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:5": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        926,
+        320,
+        379,
+        207
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        4,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:6": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        22,
+        614,
+        378,
+        209
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        5,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:7": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        474,
+        614,
+        378,
+        209
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        6,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:8": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        926,
+        614,
+        379,
+        210
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        7,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:9": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        22,
+        911,
+        379,
+        211
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        8,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:10": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        474,
+        911,
+        379,
+        212
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        8,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:11:11": {
+      "image": "battle-party/f-0011-v1.png",
+      "sourceRect": [
+        926,
+        912,
+        379,
+        211
+      ],
+      "logicalSize": [
+        107,
+        63
+      ],
+      "spriteBounds": [
+        2,
+        8,
+        105,
+        55
+      ],
+      "anchor": [
+        53,
+        63
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:12:0": {
+      "image": "battle-party/f-0012-v1.png",
+      "sourceRect": [
+        168,
+        100,
+        649,
+        716
+      ],
+      "logicalSize": [
+        171,
+        157
+      ],
+      "spriteBounds": [
+        28,
+        13,
+        143,
+        144
+      ],
+      "anchor": [
+        85,
+        157
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:12:1": {
+      "image": "battle-party/f-0012-v1.png",
+      "sourceRect": [
+        948,
+        24,
+        736,
+        786
+      ],
+      "logicalSize": [
+        171,
+        157
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        154,
+        157
+      ],
+      "anchor": [
+        85,
+        157
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:13:0": {
+      "image": "battle-party/f-0013-v1.png",
+      "sourceRect": [
+        125,
+        39,
+        351,
+        439
+      ],
+      "logicalSize": [
+        191,
+        179
+      ],
+      "spriteBounds": [
+        46,
+        24,
+        145,
+        155
+      ],
+      "anchor": [
+        95,
+        179
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:13:1": {
+      "image": "battle-party/f-0013-v1.png",
+      "sourceRect": [
+        664,
+        58,
+        352,
+        420
+      ],
+      "logicalSize": [
+        191,
+        179
+      ],
+      "spriteBounds": [
+        46,
+        27,
+        144,
+        152
+      ],
+      "anchor": [
+        95,
+        179
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:13:2": {
+      "image": "battle-party/f-0013-v1.png",
+      "sourceRect": [
+        1146,
+        6,
+        399,
+        472
+      ],
+      "logicalSize": [
+        191,
+        179
+      ],
+      "spriteBounds": [
+        11,
+        0,
+        167,
+        179
+      ],
+      "anchor": [
+        95,
+        179
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:13:3": {
+      "image": "battle-party/f-0013-v1.png",
+      "sourceRect": [
+        38,
+        504,
+        433,
+        445
+      ],
+      "logicalSize": [
+        191,
+        179
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        178,
+        179
+      ],
+      "anchor": [
+        95,
+        179
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:13:4": {
+      "image": "battle-party/f-0013-v1.png",
+      "sourceRect": [
+        712,
+        573,
+        285,
+        376
+      ],
+      "logicalSize": [
+        191,
+        179
+      ],
+      "spriteBounds": [
+        47,
+        47,
+        131,
+        132
+      ],
+      "anchor": [
+        95,
+        179
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:13:5": {
+      "image": "battle-party/f-0013-v1.png",
+      "sourceRect": [
+        1221,
+        652,
+        325,
+        297
+      ],
+      "logicalSize": [
+        191,
+        179
+      ],
+      "spriteBounds": [
+        71,
+        75,
+        110,
+        104
+      ],
+      "anchor": [
+        95,
+        179
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:14:0": {
+      "image": "battle-party/f-0014-v1.png",
+      "sourceRect": [
+        345,
+        13,
+        624,
+        699
+      ],
+      "logicalSize": [
+        203,
+        138
+      ],
+      "spriteBounds": [
+        74,
+        0,
+        129,
+        138
+      ],
+      "anchor": [
+        101,
+        138
+      ],
+      "review": "canvas-reviewed-original-geometry-verified",
+      "registrationNote": "Metadata-only cell boundary correction after actual Canvas review; PNG unchanged."
+    },
+    "f:14:1": {
+      "image": "battle-party/f-0014-v1.png",
+      "sourceRect": [
+        1042,
+        69,
+        885,
+        628
+      ],
+      "logicalSize": [
+        203,
+        138
+      ],
+      "spriteBounds": [
+        0,
+        13,
+        175,
+        119
+      ],
+      "anchor": [
+        101,
+        138
+      ],
+      "review": "canvas-reviewed-original-geometry-verified",
+      "registrationNote": "Metadata-only cell boundary correction after actual Canvas review; PNG unchanged."
+    },
+    "f:15:0": {
+      "image": "battle-party/f-0015-v1.png",
+      "sourceRect": [
+        78,
+        52,
+        279,
+        456
+      ],
+      "logicalSize": [
+        120,
+        173
+      ],
+      "spriteBounds": [
+        18,
+        8,
+        86,
+        142
+      ],
+      "anchor": [
+        60,
+        173
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:15:1": {
+      "image": "battle-party/f-0015-v1.png",
+      "sourceRect": [
+        511,
+        44,
+        280,
+        465
+      ],
+      "logicalSize": [
+        120,
+        173
+      ],
+      "spriteBounds": [
+        20,
+        6,
+        84,
+        144
+      ],
+      "anchor": [
+        60,
+        173
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:15:2": {
+      "image": "battle-party/f-0015-v1.png",
+      "sourceRect": [
+        949,
+        22,
+        278,
+        488
+      ],
+      "logicalSize": [
+        120,
+        173
+      ],
+      "spriteBounds": [
+        21,
+        0,
+        83,
+        150
+      ],
+      "anchor": [
+        60,
+        173
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:15:3": {
+      "image": "battle-party/f-0015-v1.png",
+      "sourceRect": [
+        62,
+        833,
+        299,
+        272
+      ],
+      "logicalSize": [
+        120,
+        173
+      ],
+      "spriteBounds": [
+        17,
+        80,
+        87,
+        80
+      ],
+      "anchor": [
+        60,
+        173
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:15:4": {
+      "image": "battle-party/f-0015-v1.png",
+      "sourceRect": [
+        447,
+        833,
+        397,
+        308
+      ],
+      "logicalSize": [
+        120,
+        173
+      ],
+      "spriteBounds": [
+        0,
+        80,
+        120,
+        93
+      ],
+      "anchor": [
+        60,
+        173
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:16:0": {
+      "image": "battle-party/f-0016-v1.png",
+      "sourceRect": [
+        111,
+        102,
+        486,
+        541
+      ],
+      "logicalSize": [
+        131,
+        108
+      ],
+      "spriteBounds": [
+        17,
+        6,
+        101,
+        102
+      ],
+      "anchor": [
+        65,
+        108
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:16:1": {
+      "image": "battle-party/f-0016-v1.png",
+      "sourceRect": [
+        796,
+        103,
+        582,
+        539
+      ],
+      "logicalSize": [
+        131,
+        108
+      ],
+      "spriteBounds": [
+        13,
+        7,
+        118,
+        101
+      ],
+      "anchor": [
+        65,
+        108
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:16:2": {
+      "image": "battle-party/f-0016-v1.png",
+      "sourceRect": [
+        1454,
+        73,
+        518,
+        576
+      ],
+      "logicalSize": [
+        131,
+        108
+      ],
+      "spriteBounds": [
+        0,
+        0,
+        94,
+        106
+      ],
+      "anchor": [
+        65,
+        108
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:17:0": {
+      "image": "battle-party/f-0017-v1.png",
+      "sourceRect": [
+        123,
+        26,
+        357,
+        425
+      ],
+      "logicalSize": [
+        104,
+        98
+      ],
+      "spriteBounds": [
+        24,
+        0,
+        80,
+        98
+      ],
+      "anchor": [
+        52,
+        98
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:17:1": {
+      "image": "battle-party/f-0017-v1.png",
+      "sourceRect": [
+        627,
+        26,
+        351,
+        426
+      ],
+      "logicalSize": [
+        104,
+        98
+      ],
+      "spriteBounds": [
+        24,
+        0,
+        80,
+        98
+      ],
+      "anchor": [
+        52,
+        98
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:17:2": {
+      "image": "battle-party/f-0017-v1.png",
+      "sourceRect": [
+        1133,
+        26,
+        341,
+        425
+      ],
+      "logicalSize": [
+        104,
+        98
+      ],
+      "spriteBounds": [
+        24,
+        0,
+        80,
+        98
+      ],
+      "anchor": [
+        52,
+        98
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:17:3": {
+      "image": "battle-party/f-0017-v1.png",
+      "sourceRect": [
+        123,
+        538,
+        352,
+        426
+      ],
+      "logicalSize": [
+        104,
+        98
+      ],
+      "spriteBounds": [
+        24,
+        0,
+        80,
+        98
+      ],
+      "anchor": [
+        52,
+        98
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:17:4": {
+      "image": "battle-party/f-0017-v1.png",
+      "sourceRect": [
+        533,
+        553,
+        423,
+        414
+      ],
+      "logicalSize": [
+        104,
+        98
+      ],
+      "spriteBounds": [
+        0,
+        9,
+        101,
+        81
+      ],
+      "anchor": [
+        52,
+        98
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:18:0": {
+      "image": "battle-party/f-0018-v2.png",
+      "sourceRect": [
+        26,
+        11,
+        273,
+        429
+      ],
+      "logicalSize": [
+        86,
+        130
+      ],
+      "spriteBounds": [
+        0,
+        2,
+        80,
+        128
+      ],
+      "anchor": [
+        43,
+        130
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:18:1": {
+      "image": "battle-party/f-0018-frame01-v3.png",
+      "sourceRect": [
+        241,
+        318,
+        545,
+        841
+      ],
+      "logicalSize": [
+        86,
+        130
+      ],
+      "spriteBounds": [
+        6,
+        22,
+        64,
+        107
+      ],
+      "anchor": [
+        43,
+        130
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:18:2": {
+      "image": "battle-party/f-0018-v2.png",
+      "sourceRect": [
+        758,
+        84,
+        209,
+        321
+      ],
+      "logicalSize": [
+        86,
+        130
+      ],
+      "spriteBounds": [
+        6,
+        22,
+        64,
+        107
+      ],
+      "anchor": [
+        43,
+        130
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:18:3": {
+      "image": "battle-party/f-0018-v2.png",
+      "sourceRect": [
+        66,
+        557,
+        209,
+        323
+      ],
+      "logicalSize": [
+        86,
+        130
+      ],
+      "spriteBounds": [
+        6,
+        22,
+        64,
+        107
+      ],
+      "anchor": [
+        43,
+        130
+      ],
+      "review": "canvas-reviewed-original-geometry-verified",
+      "registrationNote": "Metadata-only row split adjustment at y940 preserves raised hands without neighboring frame contamination."
+    },
+    "f:18:4": {
+      "image": "battle-party/f-0018-v2.png",
+      "sourceRect": [
+        411,
+        558,
+        210,
+        321
+      ],
+      "logicalSize": [
+        86,
+        130
+      ],
+      "spriteBounds": [
+        6,
+        14,
+        64,
+        115
+      ],
+      "anchor": [
+        43,
+        130
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:18:5": {
+      "image": "battle-party/f-0018-v2.png",
+      "sourceRect": [
+        751,
+        555,
+        221,
+        323
+      ],
+      "logicalSize": [
+        86,
+        130
+      ],
+      "spriteBounds": [
+        6,
+        4,
+        64,
+        125
+      ],
+      "anchor": [
+        43,
+        130
+      ],
+      "review": "canvas-reviewed-original-geometry-verified"
+    },
+    "f:18:6": {
+      "image": "battle-party/f-0018-v2.png",
+      "sourceRect": [
+        14,
+        989,
+        307,
+        421
+      ],
+      "logicalSize": [
+        86,
+        130
+      ],
+      "spriteBounds": [
+        6,
+        0,
+        80,
+        130
+      ],
+      "anchor": [
+        43,
+        130
+      ],
+      "review": "canvas-reviewed-original-geometry-verified",
+      "registrationNote": "Metadata-only row split adjustment at y940 preserves raised hands without neighboring frame contamination."
+    },
+    "f:2:4": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        23,
+        10,
+        38,
+        47
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        95,
+        469,
+        289,
+        323
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:5": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        21,
+        2,
+        37,
+        51
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        521,
+        427,
+        278,
+        365
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:6": {
+      "logicalSize": [
+        61,
+        61
+      ],
+      "spriteBounds": [
+        3,
+        2,
+        45,
+        51
+      ],
+      "anchor": [
+        30,
+        61
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        849,
+        432,
+        326,
+        361
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    },
+    "f:2:9": {
+      "logicalSize": [
+        75,
+        68
+      ],
+      "spriteBounds": [
+        10,
+        0,
+        37,
+        53
+      ],
+      "anchor": [
+        37,
+        68
+      ],
+      "image": "battle-party/yuhang2/yueru-f0-style-actions-v3.png",
+      "sourceRect": [
+        889,
+        881,
+        284,
+        295
+      ],
+      "fit": "contain",
+      "review": "candidate v3 proportion approved stance, new actions; visual calibration only; story QA postponed",
+      "reviewEvidence": "qa/character-fixes/2026-11-30-yuhang2-yueru-f0-style/handoff.md"
+    }
+  },
+  "provenance": {
+    "battle-party/f-0000-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "0e8a67d48943658adecdeb98689e1da1468ae6002ec3439a028a29fec7507b80",
+      "size": [
+        1124,
+        1399
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.13560270554208775,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle sprite atlas F0 Li Xiaoyao. Image 1 is AUTHORITATIVE original 3 columns x 4 rows, ELEVEN ordered battle frames, twelfth bottom-right cell EMPTY transparent. Image 2 provides the established full-body Li Xiaoyao rendering/identity, image 3 provides face identity only. Draw the EXACT eleven DIFFERENT poses in image1, including standing, kneeling, prone collapsed, guarding, raised hands, and three sweeping sword attack stages. Preserve exact facing per frame, body joint positions, bent knees, torso twist, hands, scarf direction and weapon location. Important: his weapon is a LONG THIN straight silver Chinese jian, blade roughly torso-plus-head length, not a tiny broad dagger. Copy the original sword angle and reach in each frame where visible; never omit a visible sword, invent swords in empty hands, or replace sword with empty fist. Frame0 blade projects diagonally screen-left from waist; frame3 blade angled screen-left near shoulder; frame4 blade screen-left across torso; frame5 hands overhead; frame6 arm and weapon reach screen-left at chest height; frame7 blade points up-right; frame8 blade raised diagonally upper-left; frame9 sweeping blade low-left; frame10 low extended lunge with left-reaching hand and sword visible following original. Original pixels override approximations. Same cream scarf, dark vest, white sleeves/trousers, dark boots, white-tied black ponytail. Elevated isometric 3/4 battle camera, compact game sprite proportions, refined painted wuxia RPG detail, not portrait or walking poses. 3x4 exactly equal cells, figures centered in each corresponding cell with ample clear margins, never cross cell boundaries; empty last cell. True transparent RGBA background and gaps. No cast shadow, floor, text, labels, frame, glow. Match reference grid aspect ratio 273:340.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0001-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "09248069829af4cd861539223cf8ec7a0218cc1678f8383aefaef319d2054bf3",
+      "size": [
+        1080,
+        1456
+      ],
+      "reference": "f/0001.png",
+      "sourceChunkSHA256": "dd8730fbfb28304c240b43026065efd1e15c2f6e836c81c12abe1a9dd9a79160",
+      "alphaCoverage": 0.10397461334961335,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle animation atlas. Image1 is original losslessly repacked atlas and is authoritative for EVERY cell's action, facing, pose, outfit, weapon and animation stage. Redraw it at high detail in refined hand-painted Chinese wuxia RPG sprite style. EXACT 3 columns by 4 rows equal-cell grid, TEN different figures in row-major order; last row contains one figure at LEFT and two EMPTY transparent cells. Keep each figure centered within its cell with ample padding and never overlap. Preserve original compact full-body proportions and elevated isometric battle camera, not portrait. Row1: ready standing / weakened kneeling / collapsed on ground. Rows2-3: original distinct spell, guard, attack windup and attack frames, matching original limb positions and directions; last left cell is final attack follow-through. No repeated idle poses substituting action. True transparent RGBA background and gaps, no cast shadow, floor, glow, text, labels or grid lines. Original pixels override verbal interpretation. Subject Zhao Ling'er NORMAL HUMAN form, blue short outer bodice/tunic, white sleeves and pale leggings/trousers, black long twin ribbon hairstyle, original shoes and long narrow weapon where visible. Image2 canonical reference defines EXACT cute gentle feminine face, small rounded jaw, petite nose, brown eyes, and blue hair ribbons, but full-body outfit/pose comes from Image1. Do not dress her in a long skirt. Same identity all ten frames, preserve her long hair/ribbon motion, small worried collapsed poses and forceful attack stages.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0002-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "b3407366ae689877a6dc18cf4e70ea7539ec4ddd44f98cb743146585f09af3d0",
+      "size": [
+        1131,
+        1391
+      ],
+      "reference": "f/0002.png",
+      "sourceChunkSHA256": "2203f22be8262cafc2d0bd86261150bcd37588a2441f783c45eef7e542487694",
+      "alphaCoverage": 0.08179206862862878,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle animation atlas. Image1 is original losslessly repacked atlas and is authoritative for EVERY cell's action, facing, pose, outfit, weapon and animation stage. Redraw it at high detail in refined hand-painted Chinese wuxia RPG sprite style. EXACT 3 columns by 4 rows equal-cell grid, TEN different figures in row-major order; last row contains one figure at LEFT and two EMPTY transparent cells. Keep each figure centered within its cell with ample padding and never overlap. Preserve original compact full-body proportions and elevated isometric battle camera, not portrait. Row1: ready standing / weakened kneeling / collapsed on ground. Rows2-3: original distinct spell, guard, attack windup and attack frames, matching original limb positions and directions; last left cell is final attack follow-through. No repeated idle poses substituting action. True transparent RGBA background and gaps, no cast shadow, floor, glow, text, labels or grid lines. Original pixels override verbal interpretation. Subject Lin Yueru holding a LONG THIN STRAIGHT Chinese jian sword in exactly the hand and direction in Image1. Purple sleeveless tunic with white collar/shoulder panels, pale fitted trousers, purple/dark boots and purple trailing sash, original clothes unchanged. Image2 canonical defines the EXACT SAME FACE: feminine oval jaw, brown almond eyes, refined nose, lively elegant young aristocratic woman. Also use Image2's user-requested glossy black LOOSE SHOULDER-DRAPED long hair instead of original tied-up hair; hair flows naturally with every battle pose but no ponytail/topknot. The source is mainly back/side view; do NOT rotate all figures forward just to show the face. Preserve long sword full reach, exact diagonal blade directions, raised arm spell pose, collapsed frame2 on side, and both distinct jumping slash / low landing attack poses. Match Image1 cell-by-cell. Neither shorts nor skirt.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0000-v3.png": {
+      "tool": "builtin image_gen",
+      "sha256": "e9b08944d789bc92addb68e3a0dbab190c5f4bb099794139de3cf3a5580e00f8",
+      "size": [
+        1124,
+        1399
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.14180947753733603,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle sprite atlas F0 Li Xiaoyao. Image 1 is AUTHORITATIVE original 3 columns x 4 rows, ELEVEN ordered battle frames, twelfth bottom-right cell EMPTY transparent. Image 2 provides the established full-body Li Xiaoyao rendering/identity, image 3 provides face identity only. Draw the EXACT eleven DIFFERENT poses in image1, including standing, kneeling, prone collapsed, guarding, raised hands, and three sweeping sword attack stages. Preserve exact facing per frame, body joint positions, bent knees, torso twist, hands, scarf direction and weapon location. Important: his weapon is a LONG THIN straight silver Chinese jian, blade roughly torso-plus-head length, not a tiny broad dagger. Copy the original sword angle and reach in each frame where visible; never omit a visible sword, invent swords in empty hands, or replace sword with empty fist. Frame0 blade projects diagonally screen-left from waist; frame3 blade angled screen-left near shoulder; frame4 blade screen-left across torso; frame5 hands overhead; frame6 arm and weapon reach screen-left at chest height; frame7 blade points up-right; frame8 blade raised diagonally upper-left; frame9 sweeping blade low-left; frame10 low extended lunge with left-reaching hand and sword visible following original. Original pixels override approximations. Same cream scarf, dark vest, white sleeves/trousers, dark boots, white-tied black ponytail. Elevated isometric 3/4 battle camera, compact game sprite proportions, refined painted wuxia RPG detail, not portrait or walking poses. 3x4 exactly equal cells, figures centered in each corresponding cell with ample clear margins, never cross cell boundaries; empty last cell. True transparent RGBA background and gaps. No cast shadow, floor, text, labels, frame, glow. Match reference grid aspect ratio 273:340. CRITICAL CAMERA CORRECTION: render the character predominantly FROM BEHIND, exactly matching image1. His tan scarf BACK PANEL and BACK OF BLACK PONYTAIL dominate frame0,3,4,5,6,7,8,9,10. Do not turn his face or chest toward viewer. His head looks AWAY toward upper-left except frame7 toward upper-right; face is hidden or only tiny far-side cheek. This is a rear-three-quarter game battle atlas, never a presentation of frontal faces. Keep source silhouette, rear camera and shoulder orientation above aesthetics. Image2 walking atlas rear rows are style reference, not its front views.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0005-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "6c403b3d6ae7984727d41e993b00825164ff3272305b991dccfecf7d1cef738b",
+      "size": [
+        1375,
+        1144
+      ],
+      "reference": "f/0005.png",
+      "sourceChunkSHA256": "d0bfc605c7e5e0772c403263486e42d338446e177fb80abd5c21c1680f5c5a42",
+      "alphaCoverage": 0.09056389065479975,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle animation atlas. Image1 is original losslessly repacked atlas and is authoritative for EVERY cell's action, facing, pose, outfit, weapon and animation stage. Redraw it at high detail in refined hand-painted Chinese wuxia RPG sprite style. EXACT 3 columns by 4 rows equal-cell grid, TEN different figures in row-major order; last row contains one figure at LEFT and two EMPTY transparent cells. Keep each figure centered within its cell with ample padding and never overlap. Preserve original compact full-body proportions and elevated isometric battle camera, not portrait. Row1: serpent ready / serpent weakened with torso lowered / serpent collapsed curled low. Rows2-3: original distinct spell, guard, attack windup and attack frames, matching original limb positions and directions; last left cell is final attack follow-through. No repeated idle poses substituting action. True transparent RGBA background and gaps, no cast shadow, floor, glow, text, labels or grid lines. Original pixels override verbal interpretation. Subject Zhao Ling'er SERPENT FORM: same canonical gentle feminine facial identity as Image2, small rounded chin, delicate nose, brown eyes; retain source reddish swept-up hair/head ornament, original bare shoulder/back and modest original upper-body costume, long dark emerald-green and gold scaled SNAKE LOWER BODY, no human legs. Image2 only defines FACE, do not add human blue-white outfit or twin ponytails. All source frames are REAR THREE-QUARTER VIEW, predominantly see her BACK and snake coils; only side cheek visible if source does. Keep every distinct arm gesture, coiling position and dramatic final tail sweep. Nine figures occupy first 3 rows; last row LEFT contains the tenth curled tail-sweep pose including original thin gold motion arcs; middle/right empty. Frame8 upright extended sweeping tail, frame9 body bends dramatically with tail raised in loop. Do not repeat idle serpent pose, preserve source silhouette and direction.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0006-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "2f8a25e282d1decca583039dcc83062f3c62efecb4ba7ea4e1e69494a273c9a4",
+      "size": [
+        1131,
+        1391
+      ],
+      "reference": "f/0006.png",
+      "sourceChunkSHA256": "9e9df7e55c7dc0a7fb0c7c84433f0a05379b18ffa284db5035968c592ad91b9e",
+      "alphaCoverage": 0.12224283810094068,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle animation atlas. Image1 is original losslessly repacked atlas and is authoritative for EVERY cell's action, facing, pose, outfit, weapon and animation stage. Redraw it at high detail in refined hand-painted Chinese wuxia RPG sprite style. EXACT 3 columns by 4 rows equal-cell grid, TEN different figures in row-major order; last row contains one figure at LEFT and two EMPTY transparent cells. Keep each figure centered within its cell with ample padding and never overlap. Preserve original compact full-body proportions and elevated isometric battle camera, not portrait. Row1: ready standing / weakened kneeling / collapsed on ground. Rows2-3: original distinct spell, guard, attack windup and attack frames, matching original limb positions and directions; last left cell is final attack follow-through. No repeated idle poses substituting action. True transparent RGBA background and gaps, no cast shadow, floor, glow, text, labels or grid lines. Original pixels override verbal interpretation. Subject Lin Yueru wielding a LONG flexible brown/golden WHIP, not sword. Image1 F6 defines exact whip loop and swing shapes in every cell, preserve whip handle and full thin lash trajectory; NO swords anywhere. Image2 canonical portrait defines face and LOOSE SHOULDER-DRAPED BLACK HAIR with side fringe, no topknot or ponytail. Image3 accepted F2 battle atlas defines identical purple tunic, white collar/shoulder panels, pale trousers, purple boots and sash, hair rendering and rear-three-quarter camera. Recreate F6 exact cell poses with same body design as F2, replacing sword with original whip, preserving standing whip loop, injured kneeling, prone collapsed, spell gestures, backswing, large whip arc at frame8 and left-side loop in final frame9. Face stays same feminine oval face and brown eyes as canonical where visible, but mostly BACK view following original. Each frame anatomically distinct, no idle duplication.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0001-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "3d63c7a70723d45ba88100435aec566bf5a994d961d8785e188b046e9bd5defe",
+      "size": [
+        1080,
+        1456
+      ],
+      "reference": "f/0001.png",
+      "sourceChunkSHA256": "dd8730fbfb28304c240b43026065efd1e15c2f6e836c81c12abe1a9dd9a79160",
+      "alphaCoverage": 0.09966040903540904,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle animation atlas. Image1 is original losslessly repacked atlas and is authoritative for EVERY cell's action, facing, pose, outfit, weapon and animation stage. Redraw it at high detail in refined hand-painted Chinese wuxia RPG sprite style. EXACT 3 columns by 4 rows equal-cell grid, TEN different figures in row-major order; last row contains one figure at LEFT and two EMPTY transparent cells. Keep each figure centered within its cell with ample padding and never overlap. Preserve original compact full-body proportions and elevated isometric battle camera, not portrait. Row1: ready standing / weakened kneeling / collapsed on ground. Rows2-3: original distinct spell, guard, attack windup and attack frames, matching original limb positions and directions; last left cell is final attack follow-through. No repeated idle poses substituting action. True transparent RGBA background and gaps, no cast shadow, floor, glow, text, labels or grid lines. Original pixels override verbal interpretation. Subject Zhao Ling'er NORMAL HUMAN form, blue short outer bodice/tunic, white sleeves and pale leggings/trousers, black long twin ribbon hairstyle, original shoes and long narrow weapon where visible. Image2 canonical reference defines EXACT cute gentle feminine face, small rounded jaw, petite nose, brown eyes, and blue hair ribbons, but full-body outfit/pose comes from Image1. Do not dress her in a long skirt. Same identity all ten frames, preserve her long hair/ribbon motion, small worried collapsed poses and forceful attack stages. CRITICAL CAMERA: every figure predominantly from BEHIND in REAR THREE-QUARTER view, shoulder blades/back of blue tunic and back of black hair are visible as in image1. Do not turn face/chest toward viewer. She looks AWAY upper-left in most frames; faces upper-right in frame7. Reference2 is identity only, not pose; face normally hidden. Frame0 preserve the source long thin brown staff/rod extending horizontally behind her rather than adding a wide silver sword; COPY exact original weapon shape and brown/metal color from image1 wherever present. No broad daggers. Last two frames diagonal airborne attacks away to upper-left. White fitted long leggings and small shoes, blue short tunic, not wide baggy trousers. Faithful silhouette.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0004-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "5f75e3dc9df5cbafdbd07ee3ba006fbcc65619c051ac12d57c142c214d3040b4",
+      "size": [
+        1020,
+        1541
+      ],
+      "reference": "f/0004.png",
+      "sourceChunkSHA256": "33a23b59720eb3216d6a4d0a038efe4fa3eef5f6d132ca60d8b950846f5cfa05",
+      "alphaCoverage": 0.08556068761054064,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle animation atlas. Image1 is original losslessly repacked atlas and is authoritative for EVERY cell's action, facing, pose, outfit, weapon and animation stage. Redraw it at high detail in refined hand-painted Chinese wuxia RPG sprite style. EXACT 3 columns by 4 rows equal-cell grid, TEN different figures in row-major order; last row contains one figure at LEFT and two EMPTY transparent cells. Keep each figure centered within its cell with ample padding and never overlap. Preserve original compact full-body proportions and elevated isometric battle camera, not portrait. Row1: ready standing / weakened kneeling / collapsed on ground. Rows2-3: original distinct spell, guard, attack windup and attack frames, matching original limb positions and directions; last left cell is final attack follow-through. No repeated idle poses substituting action. True transparent RGBA background and gaps, no cast shadow, floor, glow, text, labels or grid lines. Original pixels override verbal interpretation. F4 original character is a petite young female tribal staff wielder, red decorated round headdress/band, dark braided or tied hair, short turquoise-green tunic with white trim, reddish-brown footwear and exposed lower legs, exactly original outfit. Copy her original long gold/brown staff with branching decorative top; keep full staff shaft and gold attack sweep arcs in final frames. REAR THREE-QUARTER VIEW as original: mostly back of head/headdress and back of tunic, not face turned toward viewer. Preserve the round red headdress dropped alongside weakened/collapsed frames1/2 exactly as original. Row2 staff lowered left / turning staff gesture / staff upright right. Row3 staff pointing left / diagonal branched staff ready / forceful sweep, final row left sweeping final attack with golden arcs. Keep compact 4-5-head sprite proportions and polished painted silk/metal/hair detail. No invented crown, armor, long skirt or high heels. Source references govern identity, no resemblance to Zhao or Lin.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0007-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "81989a172eac47ee4b5ec712881030b40b968a493c2602356d125024e593639f",
+      "size": [
+        1021,
+        1541
+      ],
+      "reference": "f/0007.png",
+      "sourceChunkSHA256": "d402620dba714d2a0f328304b2b973a6712c27748254dd8e4275c1d30d1508a3",
+      "alphaCoverage": 0.10425642938905948,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Production PAL98 battle animation atlas. Image1 is original losslessly repacked atlas and is authoritative for EVERY cell's action, facing, pose, outfit, weapon and animation stage. Redraw it at high detail in refined hand-painted Chinese wuxia RPG sprite style. EXACT 3 columns by 4 rows equal-cell grid, TEN different figures in row-major order; last row contains one figure at LEFT and two EMPTY transparent cells. Keep each figure centered within its cell with ample padding and never overlap. Preserve original compact full-body proportions and elevated isometric battle camera, not portrait. Row1: ready standing / weakened kneeling / collapsed on ground. Rows2-3: original distinct spell, guard, attack windup and attack frames, matching original limb positions and directions; last left cell is final attack follow-through. No repeated idle poses substituting action. True transparent RGBA background and gaps, no cast shadow, floor, glow, text, labels or grid lines. Original pixels override verbal interpretation. F7 is the same petite female tribal character as Image2 accepted F4 atlas, exact same red circular headdress, black braided hair, short turquoise-green tunic with white trim, reddish-brown footwear and bare lower legs. Use Image2 only for same character/outfit/rendering. Image1 F7 defines poses and DIFFERENT WEAPON: short curved silver saber/blade held in hand, not the long gold staff from F4. No staff anywhere. Preserve original curved silver blade direction and each distinct swing, original round headwear lying separately beside injured/collapsed figures, and every source hand position. Predominantly BACK VIEW, rear-three-quarter elevated camera exactly as original, no turning to face viewer. Frame8 side sweeping blade at upper-right, frame9 long low forward lunge with blade at lower-left. Preserve full original weapon trajectory. No invented large swords or gold polearms.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0001-v3.png": {
+      "tool": "builtin image_gen",
+      "sha256": "dc50579810fe636bb4e89dccbe3b125f72139aceeb21341b398c8ed945d59bb8",
+      "size": [
+        1080,
+        1456
+      ],
+      "reference": "f/0001.png",
+      "sourceChunkSHA256": "dd8730fbfb28304c240b43026065efd1e15c2f6e836c81c12abe1a9dd9a79160",
+      "alphaCoverage": 0.13853276353276353,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 Zhao Ling'er battle atlas Image1 in refined painted high-detail RPG sprite style, preserving every pose and weapon. Exact 3 columns x4 rows equal cells,10 frames row-major, last row LEFT occupied, two remaining cells empty transparent. CRITICAL WEAPONS: Zhao holds TWO SHORT STRAIGHT SILVER BLADES, one per hand, with small brown hilts. They are silver double short swords/daggers, NOT a staff or club. Frame0 one short silver blade points upper-left from near hand, other extends horizontally screen-right behind waist. Frame3 defensive short blade near eye-level points left. Frame4 one short blade points down-left beside bent hip. Frame7 short blade horizontal behind shoulder plus other points down-right. Frame8/9 keep both thin silver blades in exactly original hand positions while leaping. Do not omit visible blades or replace with bare hands. Frames1/2 weakened poses may hide blades as original; frames5/6 empty/hidden hands follow original. Image2 defines exact cute gentle feminine Zhao identity and blue ribbon hairstyle only. KEEP camera REAR THREE-QUARTER with back of blue tunic/back of black twin-bundle hair dominant, look AWAY upper-left or upper-right as original. Do not turn face toward viewer. Same blue short tunic, white sleeves, fitted white leggings, red shoe trim, flowing black hair and blue ribbons. Image1 original is authoritative, including standing, lowered injury, collapsed crouch, spell, guard and leaping attack action phases. Complete figures/swords within each cell, no overlap, no repeated idle poses, transparent alpha no shadow/floor/halo/labels/gridlines. 3x4 grid aspect as reference.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0000-frame06-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "6bbca285641a95717a64bb9dd8bcc1bdad720f417d9b3fe23790e4fc19f59e81",
+      "size": [
+        1183,
+        1329
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.2727128170781583,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Single PAL98 battle sprite Li Xiaoyao frame f:0:6. Image1 is the exact original pose and framing. Image2 approved battle atlas defines same character identity, costume, proportions and painting finish. Recreate ONLY Image1 as ONE isolated full-body sprite. REAR three-quarter view, character facing away toward screen-left, back of tan scarf and back of black white-tied ponytail visible. Leftward arm extended horizontally with EMPTY OPEN HAND, other arm bent near waist. IMPORTANT NO SWORD, NO WEAPON IN EITHER HAND, no blade, because original frame6 is an unarmed gesture. Pale trousers, white sleeves, dark vest and boots, feet planted in wide stance matching source. Elevated battle camera; do not turn face toward viewer. Polished hand-painted wuxia RPG sprite. Entire body visible and transparent margin around figure, genuine transparent alpha background without floor, shadow, halo, text or border. Match original pose exactly.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0003-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "61c62acc3954a6b91a563d8d63fafcc07952d79d2f5457f1a85634892fe4198c",
+      "size": [
+        1206,
+        1304
+      ],
+      "reference": "f/0003.png",
+      "sourceChunkSHA256": "f0a1e5ef63b78644f9766c306ac2f0e184762b6f99ec63ddcce8c2a8679fc24a",
+      "alphaCoverage": 0.09839796416689559,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x4 rows TEN frames row-major; final row only left cell occupied. Red-caped black-haired staff wielder, blue trousers and original gold branching staff, rear three-quarter view. Row1 standing back view / kneeling / collapsed forward. Row2 golden circular ward surrounding original defensive pose / bent forward / staff raised overhead. Row3 staff extended horizontally left / upright turned stance / lunging or airborne left with staff diagonal upper-right. Final row left forceful horizontal staff thrust left, red cape streams right, original golden motion streaks. Preserve all red cape silhouettes and gold staff shapes. Original identity and hairstyle unchanged.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0008-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "817f2cfda051830e4655dd9989c8622c6ed5ef1c5652cf02e97d5522a59b44e0",
+      "size": [
+        1536,
+        1024
+      ],
+      "reference": "f/0008.png",
+      "sourceChunkSHA256": "139e13175b5f87ce6b7decfe9adccbfab1c74239186097be87d328fbc63f15d3",
+      "alphaCoverage": 0.1454753875732422,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x2 rows FIVE figures row-major; bottom-right cell EMPTY. Original petite youthful Chinese character in RED long sleeveless robe over pale short sleeves, blue collar/sash and blue trousers/boots, black hair with red/gold headband. No weapons. Rear three-quarter camera looking screen-left as source. Top row: hands held together before chest / left arm raised forward defensively / leaning backward with one arm extending left and one bent back. Bottom row: both arms raised together above head / both hands pushing out toward screen-left, knees bent. Preserve exact source facial visibility, each arm silhouette, red robe and dark hair. Do not add capes, long staffs, swords, armor or effects.\nSecond builtin edit: remove haze/glow/background; preserve figures and layout; true alpha transparency.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0009-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "1825610de15ab5f884a6ae7f1d896df142ad4541ccebf7a53a5957609c5e9f8a",
+      "size": [
+        1206,
+        1304
+      ],
+      "reference": "f/0009.png",
+      "sourceChunkSHA256": "968e9d7e57a235705522b4889e44bcbf45c7efc25caa59fab4872aec277fd62e",
+      "alphaCoverage": 0.1177535126005962,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x4 rows TEN frames row-major; final row only left cell occupied. Red-caped black-haired staff wielder, blue trousers and original gold branching staff, rear three-quarter view. Row1 standing back view / kneeling / collapsed forward. Row2 golden circular ward surrounding original defensive pose / bent forward / staff raised overhead. Row3 staff extended horizontally left / upright turned stance / lunging or airborne left with staff diagonal upper-right. Final row left forceful horizontal staff thrust left, red cape streams right, original golden motion streaks. Preserve all red cape silhouettes and gold staff shapes. Original identity and hairstyle unchanged. IMPORTANT this is F9 variant: PALE WHITE trousers not blue trousers; black hair styled compactly as original. Image1 F9 original overrides reference2 F3. Image2 approved F3 sets only painterly finish, red cape details and staff identity. Reproduce F9 faithfully with PALE WHITE trousers and source exposed arms. Final cell after frame9 stays empty, not a figure.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0010-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "2f5b04823ca2cf8095d4120ed469d4ae64bcf50897de73f3bfd16329b359df91",
+      "size": [
+        1610,
+        977
+      ],
+      "reference": "f/0010.png",
+      "sourceChunkSHA256": "c69732edd3489d93bcdb91e67a46c24b9166feb8c32e20f150e6fa0a56e8e018",
+      "alphaCoverage": 0.17771540461674412,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 2 columns x2 rows FOUR figures row-major. Original summoned warrior, huge muscular bare brown arms, elaborate red/gold helmet and chest/waist armor, muted pale green trousers, bare feet, long fluttering pale helmet streamers, long wooden shaft guandao with silver crescent blade. Match exact original side/front three-quarter stance facing screen-left. Top two near-identical ready poses guandao diagonal up-left, only subtle streamer differences. Bottom-left guandao held raised horizontally overhead, blade at upper-right. Bottom-right diagonal low sweeping guandao pointing bottom-left and trailing streamers arcing above. Keep full thin shaft and silver blade, don't enlarge sword or switch weapon. No invented glow, no solid ground shadow.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0011-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "3e57a948ad39a633268619dcaf3b39d5b9c78515824e01f806d161d476e031fa",
+      "size": [
+        1355,
+        1160
+      ],
+      "reference": "f/0011.png",
+      "sourceChunkSHA256": "c8970c6180b0c1e6d333fe660568300254b183f7a3e4604f717c57d1537a0bbb",
+      "alphaCoverage": 0.12013869449039317,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x4 rows TWELVE SWORDS only, no people, row-major. Every cell is same straight double-edged Chinese jian diagonal blade pointing UPPER-LEFT, short grip lower-right, simple straight crossguard. Original progression MUST retained: frames0/1 entirely pale ivory luminous sword silhouette, frame2 pale ivory with faint metal detail, frames3-5 progressively clearer pale silver blade, frames6-8 increasingly blue-gray steel, frames9-11 darker blue-steel with original geometric metal engraving. SAME sword proportions, orientation and scale throughout, no extra blade wings, no fantasy oversized hilts, no particles or surrounding glow, actual transparency immediately outside silhouette. Faithfully redraw the reference progression, do not make all twelve swords identical brightness.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0012-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "3aa5c27ab989d88dc2d47a3d89009d9e9ffc1f24182a726c412a2d5de88cd185",
+      "size": [
+        1844,
+        853
+      ],
+      "reference": "f/0012.png",
+      "sourceChunkSHA256": "0d2decc7584970e6f1ca5422dc7a7d011a851ae3c1ecf913997d6a15889020b7",
+      "alphaCoverage": 0.28893683897333133,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 2 columns x1 row TWO figures side by side. Long pale-blue-haired summoned celestial figure in flowing cream white robes, muted olive green layers, blue sash trim, rear three-quarter facing upper-left with back of long blue-gray hair and robe dominant, source face almost entirely hidden. Original long white ribbon-sleeve drapes down around left figure's forward arm. Right figure lifts one pale sleeve high over head and back in arch exactly source; body otherwise same. Keep original blue hair, costume colors and thin trailing teal ribbons, elegant narrow silhouette and floor-length sleeve/robe train. No new staff, sword, wings, crown, aura or scene. Reference gives identity; do not turn face toward viewer.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0013-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "3378b55cc8fb8919a30959be36fbd627ad906a9dd9cfe35152eb980e17211ce1",
+      "size": [
+        1583,
+        994
+      ],
+      "reference": "f/0013.png",
+      "sourceChunkSHA256": "30cf87e962659a4c0bd08722ef9568a5e7adea1a7ffb5883a61d4b0083843994",
+      "alphaCoverage": 0.21926378231486202,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x2 rows SIX frames row-major. ORIGINAL muscular bald brown-skinned giant viewed FROM BEHIND, black studded armored skirt/greaves with gold trim, bare muscular back, gold wrist cuffs, wide squat stance. Row1 first TWO frames: holding huge jagged mountain boulder directly over head, mountain has source tiny yellow-red talisman on front, arms hidden partly behind rock. Top-right: hands extended upward, boulder just lifted upward partly cropped by original top edge. Bottom-left: arms still extended high, only tiny bottom edge of boulder at very top edge of frame as source. Bottom-middle: both arms extended up, rock completely gone. Bottom-right: arms lowered outward, no rock. Source rear camera, leg poses and precise raised-arm progression mandatory. No invented person on boulder. No wings, scenery or glow. Original grounded silhouette without added cast shadow.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0014-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "5aa3c671dd6ab7d62abf8a7a9b4a2085bd9ddf5d2ee3dae5d61d206c6c4a0f9d",
+      "size": [
+        2115,
+        744
+      ],
+      "reference": "f/0014.png",
+      "sourceChunkSHA256": "dbbb84d34db904d623247bdf21d437a0b23edb0d07df7e06734a3eb4dcd1294f",
+      "alphaCoverage": 0.22402450494420295,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 2 columns x1 row TWO figures. Original graceful floating Chinese celestial woman, long black flowing hair, delicate gold antler-like headdress, pale aqua-blue floor-length skirt with trailing curling hem, pale yellow-green/cream upper robe and long winding ribbons. She holds a HUGE GREEN FEATHER FAN. Left frame green fan extends diagonally UPPER-RIGHT from behind her upper body. Right frame fan sweeps broad HORIZONTALLY UPPER-LEFT above her shoulder. Both original faces visible turned to screen-left three-quarter. Preserve exact original arm positions, hair and ribbon curves, floating body and long flowing skirt. Same identity both frames, refined gentle face and painterly detailed fabric. No weapons, wings, background, new aura or floor shadow.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0008-frame00-v3.png": {
+      "tool": "builtin image_gen",
+      "sha256": "1afb7c4f06b17232fd53c4c4fefc12258d27838d843e0ae0c4ddf3ff6f4f1fb9",
+      "size": [
+        1082,
+        1454
+      ],
+      "reference": "f/0008.png",
+      "sourceChunkSHA256": "139e13175b5f87ce6b7decfe9adccbfab1c74239186097be87d328fbc63f15d3",
+      "alphaCoverage": 0.23897362620039816,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. One isolated original PAL98 F8 frame0 battle sprite. Image1 is the authoritative POSE: rear three-quarter view, red-robe young character facing away screen-left, left arm bent up at chest on screen-left; RIGHT ARM extends diagonally down and BACK toward screen-RIGHT with open hand, fingers visible beyond red robe at right waist. NOT both palms together. Image2 defines exact same red embroidered long sleeveless robe, pale sleeves, blue cuffs/sash/trousers/boots, red gold headband and black tied hair character design. Generate only ONE full body sprite reproducing image1 with separated arms, right palm behind at screen-right. No prayer pose. Preserve original feet and upright stance. Crisp hand-painted high detail RPG sprite, transparent RGBA background no shadow/haze/glow. Full silhouette and hand visible with generous margin.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0015-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "8f25c1bdd344e9e3b393373c930ab3dc216b90b69b9314c709d9b9ac636a4826",
+      "size": [
+        1303,
+        1207
+      ],
+      "reference": "f/0015.png",
+      "sourceChunkSHA256": "e86acc587db9f96e2b131183a42aaa18c86c75ae95b300cc9687c00e6b1718b8",
+      "alphaCoverage": 0.19842425961120885,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x2 rows FIVE frames row-major, bottom-right empty. Original bald stocky pot-bellied male martial character, bare chest and belly, open short white robe over shoulders, teal-blue loose trousers, white wrapped boots, wide low stance, facing viewer slightly left as source. He wields a HUGE TAN EARTHENWARE JAR with dark brown narrow neck. Top row first three frames BOTH ARMS hold jar ABOVE HIS HEAD tilted down-left; preserve subtly different raised positions. Bottom-left frame he has slammed jar onto ground between feet and crouches with hands on top of broken pot; visible pale tan dome/fragments under hands. Bottom-middle frame crouches same way but jar shattered into MANY brown/tan shards scattered across ground with hands at center, matching source spread. No invented staff, sword, lid, fire or alcohol liquid. Copy source shapes/size and three distinct overhead motion positions. True alpha immediately outside figure and pot/shards, no painted floor or cast shadow.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0016-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "1522cb6c6d23c878ad6dff4579c768567f1d70a704e7cef185cca309de1d4fe2",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "f/0016.png",
+      "sourceChunkSHA256": "53a248bd56184ca664c68023e94566e87157cf9f73652d4a43dc586a83ad11a3",
+      "alphaCoverage": 0.17303857228615324,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x1 row THREE figures. Original muscular bare-backed tan-skinned male thunder summon viewed from BEHIND rear three-quarter, black hair with long curving gold horn-like ornament or yellow headband tails as original, gold black waistguard, short blue skirt with white pleated edges, bare legs and feet, gold ankle cuffs. He wields short-handled GOLDEN CYLINDRICAL MALLET on screen-right. Frame0 wide stance, left arm cocked overhead behind head, right arm extended to right holding mallet horizontally. Frame1 wider stance right arm reaches further right with mallet, torso twists slightly. Frame2 both arms raised up by head, small pale blue lightning at head/raised mallet as source, stance pivots. Preserve exact raised hand and hammer positions source. NO wings, swords, horned monster face, armor covering back or unrelated scenery. No added cast shadow; retain only source small lightning in third frame.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0017-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "56c930bbd717e652eddac5aceb275351cb30bb2e6695dfec2b383d0dd5039699",
+      "size": [
+        1536,
+        1024
+      ],
+      "reference": "f/0017.png",
+      "sourceChunkSHA256": "37390ad56a77bf941a13b2d7c41149258b7a90df32e4d9ecf1f04f11b4d47257",
+      "alphaCoverage": 0.22475814819335938,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x2 rows FIVE frames row-major, last bottom-right empty. Original white-haired long-white-robed elderly human summoned figure, white loose robe draped completely around body down to feet, trailing white headcloth/hair ribbon toward screen-right, exposed forearm at left. Copy source identity, no weapons. All figures in SIDE/REAR three-quarter view facing SCREEN-LEFT. First FOUR frames essentially same calm stance with one bare hand extending down-left palm open, other arm inside robe, subtle source robe/headcloth variations only. FIFTH frame at bottom-middle BOTH arms extended together diagonally UP-LEFT, upper torso leans backward, white robe flares out dramatically toward right and widened lower hem. Preserve full white drapery silhouette and bare hand gestures, white-gray shadows only in fabric. Do not turn face toward viewer, add hat, hood, staff, beard extensions, lightning, scenery or halo. Exact source pose sequence, compact game sprite proportions.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0018-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "1c8c3e7b1d0652de906a5ae3155e9585cce67dd5c9cd8e7f755500b2a959f69f",
+      "size": [
+        1048,
+        1501
+      ],
+      "reference": "f/0018.png",
+      "sourceChunkSHA256": "0e33dc1478685851f0bf1049bbd2b65f9fd94e39458d2527fced481b54ba5cf3",
+      "alphaCoverage": 0.4121628837772274,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x3 rows SEVEN frames row-major, final row LEFT occupied, two final cells empty. Original lean muscular RED-HAIRED male fire demon summon, bare tan torso and long bare legs, simple short tan loincloth, pointed ears, long thin RED TAIL curled behind waist, wild tall swept flame-red hair. Facing SCREEN-LEFT in left three-quarter view, no wings or weapons. Frame0 upright with one knee bent, arms spread bent near shoulders, flame hair upright. Frames1 through5 HUNCHED forward with knees bent and BOTH HANDS cupped near chest/face cradling a luminous orb. Orb progression strictly: frame1 NO orb/dark hands; frame2 tiny pale light; frame3 small ivory light; frame4 larger white-gold orb; frame5 very bright large white-gold orb between hands. Frame6 final row left: both arms thrown high V overhead, legs extended wide like jump, torso stretches up, red tail streams to right; NO orb. Keep source exact facing, pose phases, small loincloth and slender tail. No extra costumes, halos, scenery, shadows, new flames or particles beyond original orb.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0018-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "1f163cbdfe538d3f91551b40b52015465040f181e9f1c282c283239dd5bed524",
+      "size": [
+        1048,
+        1501
+      ],
+      "reference": "f/0018.png",
+      "sourceChunkSHA256": "0e33dc1478685851f0bf1049bbd2b65f9fd94e39458d2527fced481b54ba5cf3",
+      "alphaCoverage": 0.14822433899029147,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. Redraw original PAL98 battle atlas as refined high-detail hand-painted Chinese wuxia RPG sprites. Image1 is authoritative for every frame pose, facing, silhouette, costume, weapon and animation stage. Preserve elevated battle camera and compact proportions. Each frame centered in equal grid cell, complete silhouette with ample transparent padding, no overlap or clipping. Genuine transparent RGBA background and gaps, no labels, text, grid lines, floor, added shadows or glow. Do not duplicate idle poses. EXACT 3 columns x3 rows SEVEN frames row-major, final row LEFT occupied, two final cells empty. Original lean muscular RED-HAIRED male fire demon summon, bare tan torso and long bare legs, simple short tan loincloth, pointed ears, long thin RED TAIL curled behind waist, wild tall swept flame-red hair. Facing SCREEN-LEFT in left three-quarter view, no wings or weapons. Frame0 upright with one knee bent, arms spread bent near shoulders, flame hair upright. Frames1 through5 HUNCHED forward with knees bent and BOTH HANDS cupped near chest/face cradling a luminous orb. Orb progression strictly: frame1 NO orb/dark hands; frame2 tiny pale light; frame3 small ivory light; frame4 larger white-gold orb; frame5 very bright large white-gold orb between hands. Frame6 final row left: both arms thrown high V overhead, legs extended wide like jump, torso stretches up, red tail streams to right; NO orb. Keep source exact facing, pose phases, small loincloth and slender tail. No extra costumes, halos, scenery, shadows, new flames or particles beyond original orb.\nCorrection edit: Edit this seven-frame game sprite atlas. REMOVE ALL WHITE BACKGROUND in the entire bottom third, all edge fog, all cast shadows, all background haze, all white horizontal stripes. Every pixel outside the seven red-haired figures and their original small hand-held light orbs must be truly TRANSPARENT alpha=0. Bottom-middle and bottom-right cells completely empty transparent. Retain seven figures in exact 3x3 grid, final row LEFT figure only. Preserve their poses, body, loincloth, hair and orb progression. Tail must be a THIN red tail matching original sprite, not a thick lizard tail. Last figure arms raised V, both hands and feet fully inside bottom-left cell with margins, no clipping by row boundary. Actual isolated cutout RGBA sprites, no opaque or semi-opaque white background and no floor. Do not add anything else.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0018-frame01-v3.png": {
+      "tool": "builtin image_gen",
+      "sha256": "62a56327c60a2358cbc5a286ee81739cbc64bcce824e24d829dfb1ad28d83270",
+      "size": [
+        1048,
+        1501
+      ],
+      "reference": "f/0018.png",
+      "sourceChunkSHA256": "0e33dc1478685851f0bf1049bbd2b65f9fd94e39458d2527fced481b54ba5cf3",
+      "alphaCoverage": 0.14067402901882206,
+      "registrationAlphaThreshold": 96,
+      "prompt": "Use case: style-transfer. ONE isolated PAL98 fire demon sprite F18 frame1. Image1 authoritative original pose and light effect. Image2 accepted atlas defines exact same lean muscular male, swept red hair, pointed ears, tan loincloth, bare legs and thin red tail. Recreate ONLY image1: three-quarter facing screen-left, hunched forward, hands cupped near face, bent knees and feet floating. CRITICAL original bright pale ivory small orb is already visible at chest between cupped forearms, below face and left of chest, about one fist diameter, not dark hands. Retain this glowing ivory orb and original tiny pale sparks only. Same overall pose as image2 top-middle figure, but add original visible small white orb. Full body visible centered with margins, transparent alpha background, no shadow or haze. One figure only, no grid or text.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/stage1-f0/f0-0-2-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "54f9ff0a433f2fe7e6ab42dedd77921165bdee36026375e2a6880a819395d824",
+      "size": [
+        2120,
+        742
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.11614453542185832,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Three slots, in this order: 0 idle facing upper-left in rear three-quarter view, sword held forward diagonally left, both boots planted; 1 weak kneeling with dark hair head lowered upper left, thighs and boots tucked behind lower-right, one hand braces and other arm drawn back with sword handle edge just visible; 2 fully collapsed on the back diagonally (head upper left partly obscured, chest and face angled upward, pale knees and dark boots pointing lower right), both knees bent and arms slack out at sides, no drawn sword visible. Frame 2's original torso opens up and does not remain face-down.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/stage1-f0/f0-3-5-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "2084507890348c9db349dbc97d6c507be112c991cf9e01ba2857fa8e836d04c4",
+      "size": [
+        2120,
+        742
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.10739269185780399,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Three slots, in this order: 3 guard with blade raised across face and pointing screen-left/slightly down, bent arms, feet split and planted, back seen from behind facing upper left; 4 struck and recoiling over back leg, head away from strike, sword point left at chest level, knees slightly bent, both feet planted, tan scarf trails left; 5 before casting, both hands up in front of brow with near forearm vertical and fingers upward, no drawn sword visible, feet split/firmly planted. Keep defense, struck, casting silhouettes distinct according to first reference.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/stage1-f0/f0-6-8-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "4b49cee04efb5743c5c333817eea305aade20667995126a8fe98b944b4e8ecb6",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.14186074906138396,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Three slots, in this order: 6 spell release, upper left facing, push EMPTY leading hand horizontally straight left, back hand rests near chest, legs staggered low and planted, NO sword at all; 7 attack recovery windup, back to camera aligned slightly upper right, feet planted and legs apart, sword held in right hand lower right with blade angled to UPPER RIGHT; 8 airborne winding strike, rear three-quarter, leftward, head lowered, sword raised overhead with blade pointing upper-left, left knee tucks under and right boot tails down-right, scarf streaming right, no ground shadow. Distinguish 6's empty hand from 7 and 8 swords.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/stage1-f0/f0-9-10-v4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "e37fcf4a4b4f136aaeb7c19d5c349dad073cfcd4ee59b7f2ea74f4a4fead6ded",
+      "size": [
+        1774,
+        887
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.14614200610344333,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Production PAL98 isometric 2D battle sprite atlas for Li Xiaoyao. The first reference is the authoritative nearest-neighbor original pose silhouette and frame order. The second reference identifies the exact in-game character; keep the same compact high dark tied topknot with white cloth band and loose center-part bangs where visible, narrow youthful face, ochre scarf lying across his shoulders, off-white sleeves/trousers, plain dark teal-black top with NO gold piping, beige cloth waist sash and dark brown boots. Painterly texture and compact four-head adult proportions identical to the second reference. Use rear three-quarter high-angle perspective prescribed by original. No front-facing eyes where original shows back of head. No added props, text, glow, outlines, flat shadows or terrain. One horizontal row of equally spaced full figures aligned by native baseline but leave real alpha margin all sides, do not overlap cells. All frames true transparent RGBA. Each original sword shown should be a simple straight silver blade, only if visible in the source. Exactly TWO slots: frame 9 from back, bent forward in the original low sword follow-through, leading sword and arm angled to lower-left, body leaning ahead and scarf tail flying right, right boot trails low. Frame 10 from rear, head slightly bowed and hips low, BOTH ARMS OPEN EMPTY with front hand extending left horizontally and rear hand raised toward the right, low backward-staggered crouch with right leg reaching bottom right. No visible sword on frame 10. Preserve frame10 literally with no extra prop.\n",
+      "geometryPolicy": "source rectangle normalized to unchanged original dimensions"
+    },
+    "battle-party/f-0004-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "53da22c3798512d99489ad1ba9dc878feab7ae4b333c70179e00abeef520b920",
+      "size": [
+        1021,
+        1541
+      ],
+      "reference": "f/0004.png",
+      "sourceChunkSHA256": "33a23b59720eb3216d6a4d0a038efe4fa3eef5f6d132ca60d8b950846f5cfa05",
+      "alphaCoverage": 0.10860317498654155,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 4,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "EDIT reference 1 as a production game sprite atlas using references 2 and 3 as the definitive clothing and age/identity reference, not the pose. Same EXACT 3 columns × 4 rows. Left-to-right then top-to-bottom has exactly 10 sprites, last row only first cell occupied. Keep every specific pose, viewing angle (often back three-quarter), staff position, direction, and action effect from the first reference, one-to-one. Generous transparent margins inside each cell; nothing may overlap a cell boundary. Art fully transparent alpha background, no shadow, no lettering, no backdrop. Update each frame to look like the same young Miao adventurer Anu from reference 2: natural fully articulated young teen anatomy (not an adult, not chibi; smaller head and longer natural proportions comparable to reference 2), black twin braids, teal long sleeve tunic and shorts, brown practical boots, small ivory shoulder capelet with red border above elbows, cream and red embroidered Miao hat with clearly visible ivory white feather tuft. In the fallen and sitting states (row 1 center and right), she is bareheaded, and that same cream-red hat with ivory feathers lies on the ground to her left as in pose reference. Keep her golden wooden forked staff single and intact (except a distinct golden motion arc in the last frame, already in pose reference), wielded diagonally or upright or horizontally as indicated. Row 1: rear idle staff to the right; then collapsed hat dropped; then seated hat dropped. Row 2: forward lunge arm pointing staff diagonally left; rear brace and staff diagonally right; standing rear staff held vertical high. Row 3: broad horizontal strike towards left, then advancing staff in diagonal cross-body guard, then airy jumping windup weapon extended right. Row 4, left only: broad landing follow-through with gold arc on left. Painterly game sprite shading matching reference 2. Whole limbs, head, feet, weapon and effect must be visible, nothing clipped.\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/xiaoyao-continuity-v1/f0-7-10-candidate-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "5e5b49dd995aa14e075526254cb67181c832955943309a898a76cd356e7aaf8e",
+      "size": [
+        1261,
+        1247
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.17150630188105695,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Create a NEW isolated PAL98 HD game sprite sheet of Li Xiaoyao, ONLY battle frames F0:7–10 as a continuous four-pose sequence. Exactly four full-body sprites arranged in a square atlas of two equal columns by two equal rows: top left F0:7, top right F0:8, bottom left F0:9, bottom right F0:10. No other sprites. Keep every pixel of each actor, the feet and blade inside its own quadrant with ample empty padding; use a consistent camera elevation, orthographic scale and foot contact plane. Do not normalize pose heights: the airborne pose is higher and the last pose sits lower.\nReference 1 (MGO2 v6 walk sheet) is the sole authority for body proportions, costume palette, scarf cut and topknot design. Reference 2 is the face identity: same lean youthful oval, short chin, dark brows and centre-part loose bangs where visible. From the back, show only the correct profile or back of head; do not turn him toward the viewer. Reference 3 is the actual pose authority, an eleven-frame strip indexed 0 to 10 left to right; copy only the rightmost four action silhouettes and their original orientation. Reference 4's center and right and Reference 5's left and right are helpful enlarged approximations of the four action silhouettes ONLY. Their oversized heads, squat bodies, heavily textured darker gold scarf and details are NOT costume or anatomy references. Do not use their proportions.\nIdentity across all four: one and the same slim young adult Li Xiaoyao as Reference 1, with a compact high dark bun held by a pale ivory cloth band with short trailing cloth ties, never a loose ponytail; pale ivory-beige linen scarf wrapped over shoulders with one draped trailing end; plain charcoal dark-teal sleeveless overlapping thigh-length short tunic with no gold piping, off-white gathered long sleeves and off-white loose trousers, pale beige cloth waist sash, plain dark-brown calf boots. Paint crisp silhouettes and refined matte hand-painted RPG cloth like Reference 1. In upright anatomy use the same small adult head, lean torso and long limbs as the walk sheet (around 6.5 head lengths excluding the bun); preserve that actual head scale across poses, and let the camera angle, knee bends and hip position alone shorten the projected figure. No chibi, enlarged bun, flattened torso or shortened legs.\nF0:7 top left: rear three-quarter battle wind-up, planted spread stance, angled slightly toward screen upper-right, only one plain silver straight sword, held at screen-right near hip height with the blade tip directed diagonally up-right. F0:8 top right: airborne rear-three-quarter winding pose toward the upper-left, lowered head, sword hand raised at screen-right by the head, same straight sword with blade diagonally up-left, leading knee tucked and trailing boot back and down-right, scarf trailing right. F0:9 bottom left: rear three-quarter low sword follow-through, body pitches toward upper-left, leading sword arm dips low and the blade points diagonally down-left, supporting leg reaches down-left and the trailing knee bends back toward screen-right; scarf sweeps right. F0:10 bottom right: low rear-facing crouch/lunge toward the upper-left, front knee bent to screen-left, trailing leg extends down-right, leading EMPTY hand reaches straight left, rear EMPTY hand raised on the right; NO sword or any other prop in F0:10. Never mirror poses or propagate one pose's weapon to another.\nTransparent RGBA with real alpha zero between and around all sprites. No stage, shadows, labels, dividers, text, effects, aura, glows, white haze, matte, vignette, checkerboard or extra objects. Render complete, sharp, natural-scale characters for later sprite extraction.\n\nReference image paths, in input order:\n1. resources/pal98-hd/actors/xiaoyao-walk-v6.png\n2. resources/pal98-hd/portraits/xiaoyao-01-v1.png\n3. resources/pal98-hd/battle-party/stage1-f0/f0-original-guide.png\n4. resources/pal98-hd/battle-party/stage1-f0/f0-6-8-v4.png\n5. resources/pal98-hd/battle-party/stage1-f0/f0-9-10-v4.png\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/yueru-continuity-v1/f-0002-candidate-a.png": {
+      "tool": "builtin image_gen",
+      "sha256": "94c880392379dd5c85237c52ac44fd8dcd2157862951439122911583bc73396f",
+      "size": [
+        1131,
+        1391
+      ],
+      "reference": "f/0002.png",
+      "sourceChunkSHA256": "2203f22be8262cafc2d0bd86261150bcd37588a2441f783c45eef7e542487694",
+      "alphaCoverage": 0.1273934177080016,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 4,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Tool: built-in image_gen; transparent_background=true.\nImage 1: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\resources\\pal98-hd\\battle-party\\f-0002-v1.png\nImage 2: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\resources\\pal98-hd\\battle-party\\references\\f-0002.png\nImage 3: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\resources\\pal98-hd\\actors\\npc\\mgo-0007-v4.png\nImage 4: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\resources\\pal98-hd\\characters\\lin-yueru-canonical-v2.png\n\nEdit Image 1 into a production PAL98 HD sprite sheet: the ten battle frames of Lin Yueru, now visibly the SAME woman as her current story/walking sprite. Image 1 is the editable HD atlas and placement template. Image 2 is the original F2 atlas, authoritative for pose sequence, facing, hands and sword vectors if they differ from Image 1. Image 3 is the actual current MGO7 walking atlas, authoritative for full-body build, silhouette, garments, boot and weapon design; do not use its walking poses. Image 4 is the canonical portrait, authoritative for face, part and loose hair. No background or typography from any reference.\n\nProduction layout: exactly THREE equal columns by FOUR equal rows with the same portrait aspect ratio, grid, cell centers and body scale as Image 1. Keep the ten distinct figures in their corresponding cells in strict row-major order. The last row is ONE figure in the left cell only, with middle and right entirely empty. Every sword tip, boot and hair tip strictly inside its own cell, with generous fully transparent gutters. Keep the relative screen positioning and support-foot height in each cell; preserve the low profiles of wounded/downed frames and the airborne phase, do not normalize their bounding boxes to full standing height. No shadows, floor, checkerboard baked into the image, effects, grid lines, labels or extra sprites. True RGBA transparency, including openings between limbs and fabric. Polished clean hair edges without colored speckles or fringes.\n\nIdentity across all ten: use Image 3's natural slender adult body with small natural-sized head, long human legs and consistent torso/limb lengths (~6.5–7 head lengths in neutral anatomy before posing or projection). Not chibi; do not vertically stretch the art or elongate just the waist. Same young Chinese swordswoman from Image 4, same soft oval jaw, almond-brown eyes, eyebrows, slim nose and side-swept fringe where visible; don't turn toward the viewer to expose her face. SAME loose dark wavy shoulder-draped hair down upper/mid back as Image 3, not a giant mane; NO hairpiece, headband, ornaments, ponytail, bun or braid. Same purple fitted sleeveless tunic, high pale collar with pale fastening, distinct white short pointed shoulder panels, pale piping along the long split purple coat panels down toward knees, full ivory trousers and matching knee-high purple boots. These are the two long fabric panels belonging to the tunic, NOT trailing decorative ribbons, a sash train or a separate skirt. Keep MGO7's subtle brown sword-harness strap as visible from the pose. Use a single slender straight silver Chinese jian with the restrained gold/brass fittings of the MGO7 weapon, drawn only where the source shows it. Do not show a duplicate sword or a second exposed hilt on the back, and do not add weapons to kneeling/down frames.\n\nPose locks, left-to-right: row 1 [0] rear three-quarter standing guard, sword hand at screen right with blade diagonal up-right; [1] wounded low kneel, head down toward left, legs folded to right, no drawn sword; [2] collapsed low onto left side with head left and legs extended right, no drawn sword. Row 2 [3] step/lunge toward screen left, raised sword up-left; [4] distinct reverse torso twist per pixel reference, long blade held low and horizontal to screen left and free hand raised; [5] rear-three-quarter stance, free hand lifted up-right, sword lowered at hand level but blade pointing up-right. Row 3 [6] free arm fully reaching to screen upper-left with sword in the lowered opposite hand, blade up-right; [7] rear-three-quarter close guard with the drawn sword diagonal up-right and held close; [8] airborne diagonally with arm stretched far right and sword tip up-right, legs tucked and extended as in reference. Row 4 [9] low forward landing/attack follow-through facing down-left with crossed low stance and blade nearly horizontal toward the right, hair and coat carrying momentum. Preserve original camera elevation, silhouette direction, foot order, limb placement and the one-to-one pose differences; upgrades are identity, clothes and anatomy only. Match Image 3's crisp, painterly wuxia sprite rendering and natural skin and fabric color, no photorealistic compositing.\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/yueru-continuity-v1/f-0002-04-08-candidate-b.png": {
+      "tool": "builtin image_gen",
+      "sha256": "8d374d0ec20d37f4bedc34797b658321bea372746984e2623ff7356986b9df9e",
+      "size": [
+        1774,
+        887
+      ],
+      "reference": "f/0002.png",
+      "sourceChunkSHA256": "2203f22be8262cafc2d0bd86261150bcd37588a2441f783c45eef7e542487694",
+      "alphaCoverage": 0.15532132048924144,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Tool: built-in image_gen; transparent_background=true.\nImage 1: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\qa\\atlas-f-2.png\nImage 2: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\resources\\pal98-hd\\battle-party\\yueru-continuity-v1\\f-0002-candidate-a.png\nImage 3: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\resources\\pal98-hd\\actors\\npc\\mgo-0007-v4.png\nImage 4: F:\\aiworkspace\\codexworkspace\\rea\\PAL\\resources\\pal98-hd\\characters\\lin-yueru-canonical-v2.png\n\nGenerate TWO transparent game sprite frames in a wide 2:1 atlas, one figure in each equal half, with generous blank clear margins. LEFT is F2 frame 4, RIGHT is F2 frame 8. Do not render any of the other frames, captions, numbers, guides, or background. Reconstruct these two difficult poses where the prior HD sprite drifted. Image 1 is a labeled original-vs-HD comparison ONLY; use the pixel-art sprite to the LEFT of its corresponding HD sprite in the blocks labeled f:2:4 (row 3 left) and f:2:8 (row 5 left) as the authority for silhouettes, anatomy projection, direction, action, where each arm and leg is placed and blade vector. Image 2 is the matching new HD battle atlas; match its painting and character but NOT the old poses in its center cell of row 2 and right cell of row 3. Image 3 is the story sprite defining exact build and wardrobe. Image 4 is the canonical portrait defining the same woman's face and hairstyle.\n\nLEFT CELL F2:4: reverse torso twist. The WOMAN'S HEAD AND CHEST TURN AND LEAN TOWARD SCREEN RIGHT, looking away from the screen-left blade. It's a contracted, coiled rear/side action, not a forward lunge toward the blade. Body weight threads from the screen-left extended low boot through the bent hips to the head at screen upper-right. Her sword hand is low beside her leftward hip on screen; only one long thin straight sword blade projects directly HORIZONTALLY to screen LEFT from her waist, opposite where her head is going. Free arm sharply bent up near shoulder with elbow left of head, never an arm stretched forward toward the blade. Two boots spaced diagonally, long screen-left leg extended and the other leg angled down-right and bearing weight. Match the f:2:4 pixel pose. Hair and coat follow the original twist, with the hair mass drawn back toward screen left, not covering the whole face and not streaming right.\n\nRIGHT CELL F2:8: sharply diagonal midair strike, no floor shadow. From a similar slightly elevated rear/side game camera, head upper-left, face toward screen left away from sword, torso and long extended leg cross down toward screen right. Free upper arm sticks visibly OUT LEFT in the source and its hand is on the screen-left side, never curled in front of the eyes; the other arm extends near-horizontal all the way to screen right. Sword continues diagonal up-right from that fully extended hand. Clearly read as two legs, one tightly tucked back bent at the knee and one extended diagonally down-right, not two nearly overlapping straight legs. Purple coat panels flow up-right, head and body silhouette stays compact and dynamic. Match the f:2:8 pixel pose; no second weapon. Do not draw a floor or ground contact for this airborne frame.\n\nBoth sprites: the same natural-sized head and slender long-limbed adult Lin Yueru as Image 3, clean painterly wuxia rendering and identical body scale, shoulder-draped loose dark wavy mid-back hair parted to the side, no hair ornaments, hat, tie, bun, or braids. Match Image 4's soft oval feminine Chinese face in the correct angle without turning toward the viewer. MGO7's sleeveless fitted purple tunic, white short shoulder panels and high collar, pale piping and two integral long split coat panels, full ivory trousers, knee-high purple boots, plain brown harness details only where visible, straight silver jian with gold fittings. No sash ribbons, giant mane, oversized head, or exaggerated short body. Exactly 2 full bodies and 2 total swords, one per cell. Leave full silhouettes uncropped, with clean alpha zero in background and gaps. Do not paint checkerboard, cast shadows, glow, or visual effects.\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/xiaoyao-continuity-v1/f0-0-2-candidate-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "e8f0488c3cde7cdd19ad55895986fec3f2e32680ced47306cbb5a4c4a3e7e06d",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.19500066135547348,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Create a NEW hand-painted HD battle sprite atlas for PAL98 Li Xiaoyao F0 frames 0,1,2 ONLY, exactly THREE isolated full-body figures in ONE horizontal row of THREE EQUAL SQUARE CELLS. Wide 3:1 canvas, ample transparent margins. No labels or dividers. Use same orthographic slightly elevated isometric camera and actual head size for all three. Leave the fallen actor horizontal/diagonal and near floor; never stretch it into the height of an upright actor.\nReference 1 MGO2 v6 walking sheet is authoritative for slim young adult anatomy and outfit. Reference 2 portrait establishes same youthful narrow oval face, short chin, dark eyebrows and centre-part wisps. Reference 3 previous F0:7-10 candidate establishes battle painting finish and outfit continuity. Reference 4 pixel strip is ONLY pose authority, with its left/middle/right sprites corresponding to frames 0/1/2. Match each original silhouette, orientation, limb configuration, hand placement and sword visibility exactly. Ignore the pixel strip's brown ground shadows.\nIdentity EVERY frame: compact black high topknot held by ivory cloth band and two short trailing cloth ties, no long ponytail; pale ivory beige linen scarf over neck and shoulders with one long end down the back; charcoal dark-teal plain thigh-length sleeveless short tunic, off-white loose long sleeves and loose off-white trousers; beige cloth waist sash; plain dark-brown calf boots. No added armor, gold trim, decorative motifs or cape. Natural slim human body, approximately 6.5 head lengths excluding bun, same head scale as walking sheet, long proportionate limbs. Do not copy any older four-head or oversized-head design. No costume or age changes.\nCell 1 F0:0: upright rear three-quarter facing upper-left, both boots planted with legs separated in a relaxed combat stance. Front arm at waist/chest height holds a simple straight silver sword projecting diagonally to screen upper-left, NOT upper-right. Upper-left profile only, not front-facing portrait.\nCell 2 F0:1: exhausted LOW KNEEL, head bowed toward upper-left, torso pitches forward and one hand braces down near floor. Knees folded under body and boots tucked trailing down-right, the other arm bent back with ONLY short sword hilt/sliver upright behind shoulder if visible in reference. Same adult lengths articulated into the kneel, never standing.\nCell 3 F0:2: defeated, FULLY LYING ON HIS BACK on the floor. Preserve original horizontal fall: head and shoulders on upper-left side, chest and youthful face angled upward, hips lower-right of shoulders, two bent knees project toward right, boots resting toward lower-right. Back and shoulders remain reclined close to ground, spine nearly horizontal in picture space and distinctly diagonal upper-left to lower-right, NOT a standing, kneeling, seated, crouched or face-down actor. Arms slack outward at sides following original silhouette. No sword visible. Scarf crumples under shoulders, headtop knot still same identity. Full long adult body arranged into the original collapsed silhouette, not a short child.\nReal transparent RGBA background alpha zero everywhere outside sprites. Opaque cloth and skin interiors. No ground, cast shadow, fog, particles, aura, glow, white matte, checkerboard, text or extra props. Keep all parts inside each equal cell with ample separation. Copy the three native poses faithfully while updating only the rendering, identity and adult anatomy.\n\nReference paths in input order:\nresources/pal98-hd/actors/xiaoyao-walk-v6.png\nresources/pal98-hd/portraits/xiaoyao-01-v1.png\nresources/pal98-hd/battle-party/xiaoyao-continuity-v1/f0-7-10-candidate-v1.png\nresources/pal98-hd/battle-party/stage1-f0/old-original-0-2.png\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/xiaoyao-continuity-v1/f0-3-6-candidate-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "2b24a8b42ff8800f23148a438e06b3af6d71955b843c22e642fe80d0bf74f41b",
+      "size": [
+        1247,
+        1261
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.16723784982451143,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Create a NEW hand-painted PAL98 HD Li Xiaoyao battle sprite atlas with exactly FOUR isolated full-body figures in TWO equal columns and TWO equal rows. Row-major order is F0:3, F0:4, F0:5, F0:6. Generous transparent padding inside every quadrant, whole bodies and swords never touch the boundaries. No labels, dividers or effects. Equal actor scale, consistent isometric orthographic elevated camera, feet on same contact plane within each cell.\nREFERENCE ROLES: Image 1 MGO2 v6 is authoritative natural young adult anatomy, costume cut and color. Image 2 is face identity. Image 3 F0:7-10 current candidate is battle-rendering finish and costume continuity. Image 4 is the original pixel poses 3,4,5 left to right and is authoritative for the exact guard/recoil/prepare-cast silhouettes. Image 5's LEFTMOST original sprite only is F0:6 release gesture. DO NOT DRAW its middle/right actors. Copy original limb gestures, direction and weapon visibility, while omitting original ground shadow. Do not invent your own defensive pose.\nAcross all four: same young slim man with narrow youthful oval face and short chin, centre-part wisps, compact high black bun tied with ivory cloth band and two short ivory cloth ties, never a long loose ponytail. Ivory beige linen scarf over shoulders with single trailing end diagonally down back; dark charcoal-teal plain sleeveless overlapping short tunic to upper/mid thigh, off-white loose long sleeves and off-white loose trousers; pale beige cloth waist sash; plain dark-brown calf boots. No gold piping, armor, new ornaments or cape. Match walking sheet small adult head and slim body, about 6.5 head lengths excluding bun, long articulated limbs, not chibi. Same head size in every frame. Crisp matte hand-painted RPG finish like previous cluster. Back three-quarter toward upper-left, only partial left profile where original shows it; never rotate to face viewer.\nTOP LEFT F0:3 GUARDED GESTURE: preserve original exact bent-arm guard. Body rear three-quarter upper-left, head tucked behind raised forearm; both elbows BENT, hands held tightly in front of face/brow at screen LEFT. One hand grips a short plain straight silver sword CROSSWISE across the face: blade extends screen LEFT and slightly DOWN from the hilt near brow; do not hold blade vertical or swing overhead. Other hand supports close to guard, not open palm stretched away. Feet split planted, leading knee bent with trailing leg down-right. Scarf lies diagonally down back.\nTOP RIGHT F0:4 HIT/RECOIL: still upper-left-facing from behind, lean torso BACK over trailing leg toward screen-right, head pulls away from incoming strike at upper-left, knees flexed, feet still planted and apart. Sword held low across chest with blade pointing LEFT and a little up as in original. One forearm crosses in front, the other pulled back. Scarf kicks toward left. Clearly different from guard, no sword pointing right, no airborne dodge.\nBOTTOM LEFT F0:5 CAST PREPARATION: upright with slight split stance, rear three-quarter upper-left, BOTH hands raised together CLOSE IN FRONT OF BROW. Near forearm vertical and fingers point upward in compact casting seal; arms NOT extended left. No drawn sword at all. Keep head looking toward hands/upper-left, planted boots.\nBOTTOM RIGHT F0:6 CAST RELEASE: rear three-quarter upper-left, leading EMPTY hand thrusts HORIZONTALLY STRAIGHT LEFT at shoulder height, arm visibly extended; rear EMPTY hand stays bent near chest. Low staggered stance with both feet planted, shoulders follow upper-left. NO sword or other prop. Distinguish this from F0:5's raised bent forearms.\nReal transparent RGBA with alpha zero outside sprites and opaque clothing/skin. No haze, gray matte, floor, cast shadows, motion streaks, magic, glow, text, checkerboard or extra objects. Preserve the native poses exactly and natural adult body proportions.\n\nReference paths in input order:\nresources/pal98-hd/actors/xiaoyao-walk-v6.png\nresources/pal98-hd/portraits/xiaoyao-01-v1.png\nresources/pal98-hd/battle-party/xiaoyao-continuity-v1/f0-7-10-candidate-v1.png\nresources/pal98-hd/battle-party/stage1-f0/old-original-3-5.png\nresources/pal98-hd/battle-party/stage1-f0/old-original-6-8.png\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/linger-continuity-v1/f1-base-atlas.png": {
+      "tool": "builtin image_gen",
+      "sha256": "a05cf484ca264abaaefc13fcf40e2f402cee498c734f3cfd0511468315693454",
+      "size": [
+        1086,
+        1448
+      ],
+      "reference": "f/0001.png",
+      "sourceChunkSHA256": "dd8730fbfb28304c240b43026065efd1e15c2f6e836c81c12abe1a9dd9a79160",
+      "alphaCoverage": 0.1433189106966617,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 4,
+      "columnBreaks": null,
+      "rowBreaks": [
+        0,
+        371,
+        741,
+        1092,
+        1448
+      ],
+      "prompt": "Edit Image 1 into a replacement PAL98 Zhao Ling’er F1 battle sprite atlas. Image 1 is the existing HD atlas to revise, NOT the costume reference. Image 2 is the original pixel-art F1 and is authoritative for action, precisely where she faces, weapon direction and silhouette in each numbered cell. Image 3 is the active MGO3 v4 field sprite and is authoritative for the character's body and clothing construction; the second row shows the correct upper-left-facing rear-three-quarter wardrobe. Image 4 is the canonical v2 facial/hair identity only; never substitute its front camera for the battle view.\n\nPreserve from the input atlas the INTERNAL POSES, camera, individual silhouette orientations, and motion direction of all ten cells. Replace ONLY the battle atlas's inconsistent anatomy and costume with the natural, slender, youthful body of Image 3, about seven head-lengths standing, small well-proportioned head, natural neck, shoulder width and torso length, properly articulated long limbs. Crouching frames bend the same body, they do not shrink limbs. Keep the same soft oval face, small nose, light warm skin and fine dark bangs as Image 4 when a cheek is visible but never change camera to show more of the face. Near-black twin side buns with TWO waist-length straight ponytails; soft pale periwinkle cloth bow at the base of each, same small bows in every cell, no additional ornaments. EXACT Image 3 costume, not Image 1 costume: white crossover short puff sleeve blouse with BLUE cuff bands, simple deep cobalt fitted sleeveless overbodice showing the SMALL white double-scroll only on the front, PLAIN blue back with NO embroidery or yoke, clearly visible narrow wrap of plain white fabric at the waist, simple rectangular flat blue front cloth panel and blue back tie tails (NOT a scalloped/flared peplum, NO silver or white skirt trim), full-length loose white trousers lightly gathered at the ankles, thin red crossed ankle ties, low white cloth shoes with visible DARK charcoal toe caps and flat dark soles. Use the same face, hair, bows, proportions, footwear and clothes in all poses. Crisp semi-realistic hand-painted JRPG figure shading consistent with the field sprite, not chibi or photorealistic.\n\nStrict invisible 3-column by 4-row contact sheet, equal box sizes like Images 1 and 2. Portrait canvas 3:4. Row 1 left to right frames 0 1 2, row 2 frames 3 4 5, row 3 frames 6 7 8, row 4 frame 9 only in LEFT box; remaining two boxes absolutely empty. Match the visible REAR and SIDE angles of the native frame rather than generic front-facing fighting poses. Screen-left is always the viewer’s left. For frames 0 through 9 her face is always pointed toward screen-left or upper-left, AWAY from the camera; some show a sliver of leftward cheek. Never show both eyes. In leftward movement, hair streams toward the screen-right, never in front of her face. Frame 0 upright ready stance, feet close, short narrow silver blade points upper-left in the front hand, other extends screen-right behind the waist. Frame 1 low hands-down kneeling slump, back folded forward left, legs tucked to the right. Frame 2 compact deep crouch facing left, near knee forward and hand low left. Frame 3 wide grounded lunge to the left with lead foot extended left and blade horizontal pointing left at brow height. Frame 4 bent-knee rear-diagonal pivot with a blade angled down-left. Frame 5 bare-handed upright wind-up, one hand raised over her head and the other bent in front; maintain back view and leftward head angle. Frame 6 folded knees, both empty palms forward toward screen-left. Frame 7 almost straight rear-left pose; one blade straight to the right from behind shoulder and one down-right in the low hand. Frame 8 original airborne pose leaning upper-left, trailing legs down-right, one heel tucked and the other leg extended, the visible sword trails toward screen-right. Frame 9 original longer diagonal lunge upper-left, near blade points diagonally down-left while far blade trails to the right, legs diagonally down-right. Match Image 2 for visible blades in every pose, no added weapons or scabbards, no floor shadows. Narrow straight short silver blades, not long swords. Do not mirror any pose. All figures whole, hands attached anatomically, feet and weapon tips fully visible, enough empty safety margin within each cell, no figure/hair/weapon crosses a cell boundary. Use real transparent PNG alpha for all negative space. No scene, checkerboard, haze, highlight aura, drop shadow, contact shadow, floor, textures in the background, borders, letters, labels, numbering, or guides.\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/linger-continuity-v1/f1-pivot-4.png": {
+      "tool": "builtin image_gen",
+      "sha256": "a00a3285173dc7d28104d7e9a65498dc7f9838aa334277232cf1fc72e5a469fa",
+      "size": [
+        1024,
+        1536
+      ],
+      "reference": "f/0001.png",
+      "sourceChunkSHA256": "dd8730fbfb28304c240b43026065efd1e15c2f6e836c81c12abe1a9dd9a79160",
+      "alphaCoverage": 0.22578875223795572,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 1,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Draw exactly ONE full-body transparent 2D game sprite: Zhao Ling’er from PAL98, F1 battle animation frame 4. Image 1 is the original enlarged native sheet; the center cell in the SECOND row is the ONLY pose reference. Do not draw a sheet or any other frame. Use Image 2 (especially the 3rd row rear-right-facing sprites) for body and clothes, and Image 3 for face identity and hair bows. This is a REAR-RIGHT three-quarter camera angle. Rotate her shoulders and head coherently together to face the VIEWER'S RIGHT. Show a single well-formed human head in clean RIGHT PROFILE with nose and chin on the right silhouette. Only one eye may be visible, on the rightward-facing cheek. The left side of the head is entirely hair; no ear or protruding facial features on the left outer contour. A normal petite back-of-head with two small dark tied side buns is not two heads. Do not combine opposing camera angles on the same face. Look slightly right and down. Her hips remain bent backward toward the viewer's left compared to her shoulders, as if she has recoiled and pivoted to look right. Both knees bent, ankles close, one heel off the ground. Her blade arm hangs low and diagonally left of her torso, FIST in the lower-left half holding a single slim silver short blade aimed down-left. The other arm is bent in front of her upper chest and mostly occluded by her torso, as in the original. Exactly two arms and two legs, repeat the original native leftward blade direction, never mirror the full sprite. The tight bent-knee stance is not a squat; use a natural slender youthful build, about 7 heads tall when unfolded, no large head or stubby legs. Semi-realistic finely painted sprite. Near-black twin side buns with pale periwinkle bows, two waist-length black ponytails hanging and trailing right as she turns; keep the source soft oval face and fine wispy bangs, no added jewels. Plain cobalt body panel over white short puff sleeves with blue cuffs, narrow white wrap belt and simple flat blue fabric panels on hips and tie tails behind, full-length loose white trousers gathered at the ankles, thin red crossed ankle ties, low white cloth shoes with charcoal toe caps and soles. No armor, embroidered back yoke, skirt, or scabbard. Framed to show the complete silhouette down to both shoes and blade tip, with generous padding. Real zero-alpha negative space. No background, ground plane or shadows, no labels, no outer glow or haze.\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/linger-continuity-v1/f1-airborne-8-9.png": {
+      "tool": "builtin image_gen",
+      "sha256": "51caca8f217896ac7635f099160ff9648c74ae225ccc5ad42ba06077eadc2f8c",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "f/0001.png",
+      "sourceChunkSHA256": "dd8730fbfb28304c240b43026065efd1e15c2f6e836c81c12abe1a9dd9a79160",
+      "alphaCoverage": 0.2045190928237844,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Generate only three replacement frames for PAL98 Zhao Ling’er F1 combat, in exactly one horizontal row of three equal invisible cells, landscape canvas. Left cell: frame 4; center: frame 8; right: frame 9. Whole-body separate small sprites with generous transparent padding and no overlap, empty at the four canvas edges. Image 1 is the original pixel sheet enlarged: row 2 middle is frame 4, row 3 right is frame 8, row 4 left is frame 9; use ONLY those three cells for their exact poses, gaze direction and weapons. Image 2 is a generated costume/scale/style matching reference; its poses 4, 8 and 9 must NOT be copied. Image 3 is the authoritative active field costume/anatomy. Image 4 is authoritative soft youthful oval face and hair identity, NOT camera. Match Image 2's crisp lightly painterly realistic game sprite rendering, match its human slender proportions (standing ~7 heads, do not shorten limbs), palette and identity; white short puff sleeves with blue cuff bands, plain fitted cobalt back bodice, narrow white wrap belt, flat rectangular blue tunic panels and two blue fabric tie ends, loose white trousers gathered at ankles, thin red crossed ankle ties and flat white cloth shoes with dark charcoal toe caps and soles. Near-black twin side buns, pale periwinkle ribbons at the buns and exactly two waist-length black ponytails, the ribbons must not be thick headbands. Keep face, body, proportions and costume consistent throughout.\n\nLEFT BOX frame 4 is a very specific counter-twist. Her lower body is slightly inclined left, both knees bent with the rear near heel lifted, but her shoulders twist and her head visibly turns to SCREEN-RIGHT (viewer's RIGHT) and slightly down, looking sharply over her right shoulder; on the right side of the head we see the small nose and cheek profile at the outer right edge of her head. No cheek on the left of this head. Keep it a rear/side view, not front-facing. Her lower hand stays down by her left hip on the viewer's LEFT, the single visible short silver blade pointing diagonally down-LEFT. Her other arm bends across the upper body with elbow visible on the left. The profile turns to the opposite side from that blade; don't mirror the whole pose, ONLY recreate the original twist of head and shoulders.\nCENTER BOX frame 8: REAR-LEFT and airborne toward upper-LEFT. Face looking screen-left and down a bit, profile partly hidden, torso much more upright (less horizontal) than the final attack. Torso and both arms echo the original: left/front forearm bent and extending visibly left of the torso, uncovered hand low in front with no visible blade; right/far arm held diagonally back-right, with short narrow silver blade pointing right from that hand, not out sideways at chest level. One leg tightly tucked forward under the hip, other long leg extending diagonally down-right with the foot away from the body. Ponytails trail toward the rear right and down. No flying effect.\nRIGHT BOX frame 9: different REAR-LEFT airborne frame, chin and face down-left, upper body pitched further forward to screen-left. Keep the right/far arm bent, elbow tucked and far hand held up near the level of the head behind the right shoulder, with a short narrow silver blade pointing straight RIGHT at head level. DO NOT extend that arm fully straight. Near arm reaches down to just in front of the thigh at the hip, holding the other short silver blade pointing diagonally DOWN-LEFT. Near knee is sharply tucked up, far leg extends diagonally down-right. Both black ponytails stream straight to the right. Do not reuse the frame 8 hand or torso positions. Sprite camera rear three-quarter, leftward travel for the two airborne frames only; no front view. No scabbard or long swords, no additional objects.\n\nIsolated art on genuinely transparent PNG alpha, zero-alpha gaps and corners, without any drop shadow, reflective floor, backdrop, lighting effect, white haze, typography, numbering, boxes or border. Keep all shoes, hands, ponytails and blades entirely within their own box. Space the sprites evenly side by side, around one common horizontal baseline, with no touching. Art should fit an in-game sprite sheet, not a concept-art illustration.\n",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/xiaoyao-compact-v1/f0-0-2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "9f4606c7cf34f30ba23902a46a2967299f1c35b53a8531be6e1dc9ab73cfb44e",
+      "size": [
+        2172,
+        724
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.2195973617003958,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: style-transfer. Edit the first user-created RPG battle cutout strip. Three separate poses in one row of 3 equal cells, same direction and pitch of limbs and weapons as the original strip, with compact illustration anatomy and warm color as the second reference and dark high tied hair with short pale twinned ribbon and clothes as the third reference. Match same adult face and short torso and legs with about 3.2 heads cranium-to-sole when standing, excluding bun; head physically same size in all 3. First rear three-quarter facing upper-left, right hand holds sword pointing upper-left at waist, both boots separated and planted. Second exhausted low kneel, head bowed upper-left, one hand braced on ground, knees and trailing boots folded down-right, only short hilt behind shoulder. Third fully lying on his back on the floor, leftmost head looking up, back and shoulders low, bent knees and feet right, arms slack, no sword. Retain pose orientation and apparent relative heights. Crisp painted RPG character, petrol vest, ivory trousers and sleeves, tan scarf, brown boots. Generous clear margins, whole blade and all limbs inside own cell. On genuine transparent background without floor, shadows, text, particles or effects.\n\nInput images in order\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/xiaoyao-continuity-v1/f0-0-2-candidate-v1.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/stage1-story/mgo-208-handoff-v2.png\nC:/Users/lxx/.codex/generated_images/01a1f854-05b0-78f0-954d-009bd9a4e7e8/exec-80d1c1b0-5116-4e64-b233-365e358c2ecf.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/xiaoyao-compact-v1/f0-3-6.png": {
+      "tool": "builtin image_gen",
+      "sha256": "be36ef028ecec88d5b7250cc08ac696c2aedec25dd1d90d0fc2ff525212fade7",
+      "size": [
+        1247,
+        1261
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.1752202112985519,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: style-transfer. Edit the first user-created RPG battle atlas. Exactly 4 isolated poses in 2 columns and 2 rows in unchanged order. Use the second reference compact illustration body proportion, head about 31% of upright crown-to-sole height excluding bun, shorter torso and legs, use third reference consistent adult face, bun, ivory ties and outfit. Preserve the existing rear three-quarter upper-left camera and each pose. Top left split stance guarding with blade across brow pointing to screen left and slightly down. Top right leaning back on trailing planted foot, short straight blade diagonally left across chest. Bottom left empty hands together vertically at brow, both boots down, no sword. Bottom right empty leading arm extended left at shoulder, trailing hand at chest, low staggered planted stance, no blade. Same-scale actual heads and limbs, matte painted shapes, warm muted cream scarf, white linen, dark petrol vest and brown boots. Each full figure including whole weapon safely isolated in quadrant with generous clear margins. Transparent background, no ground, shadows, text, blur, or effects.\n\nInput images in order\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/xiaoyao-continuity-v1/f0-3-6-candidate-v1.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/stage1-story/mgo-208-handoff-v2.png\nC:/Users/lxx/.codex/generated_images/01a1f854-05b0-78f0-954d-009bd9a4e7e8/exec-80d1c1b0-5116-4e64-b233-365e358c2ecf.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/xiaoyao-compact-v1/f0-7-10.png": {
+      "tool": "builtin image_gen",
+      "sha256": "8f8f900bc071d810cc3108b8be8363b8fdec765cfdac5a61475ccd4004f7f530",
+      "size": [
+        1261,
+        1247
+      ],
+      "reference": "f/0000.png",
+      "sourceChunkSHA256": "5d30f8e28293a2b8567b55966833c3a986671293673b617e33d014dd1e16cd36",
+      "alphaCoverage": 0.16851736793204564,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: style-transfer. Edit the first user-created RPG battle atlas. Exactly four full body cutouts in 2 equal columns and 2 equal rows, same poses and panel order. Retain adult face and clothes of third reference while redrawing anatomy in compact illustrated HD proportion of second reference: standing about 3.2 heads from cranium to sole excluding bun, compact torso and legs, same head size across poses. Top left rear view up-right, planted spread stance sword in right hand diagonally up-right. Top right airborne rear three-quarter towards upper-left, knee tucked and trailing boot down-right, scarf trailing right and blade from right hand above head pointing diagonally up-left. Bottom left low rear three-quarter sword follow-through upper-left, leading blade diagonally down-left, leading shoe planted and trailing knee bent. Bottom right empty-hand low lunge upper-left, forward empty hand reaches left, rear hand raised, no sword. Keep relative scale, no pose mirroring, draw all body parts and sword within each equal cell with big clear margins. Authentic alpha transparency, no ground, shadows, text, motion or effects.\n\nInput images in order\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/xiaoyao-continuity-v1/f0-7-10-candidate-v1.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/stage1-story/mgo-208-handoff-v2.png\nC:/Users/lxx/.codex/generated_images/01a1f854-05b0-78f0-954d-009bd9a4e7e8/exec-80d1c1b0-5116-4e64-b233-365e358c2ecf.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/f-0001-compact-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "0b247ced73b5c2591d1cf4f53a173789a92cbc1d3bf046a35f55f04d131abaa7",
+      "size": [
+        1086,
+        1448
+      ],
+      "reference": "f/0001.png",
+      "sourceChunkSHA256": "dd8730fbfb28304c240b43026065efd1e15c2f6e836c81c12abe1a9dd9a79160",
+      "alphaCoverage": 0.15096837703366808,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 4,
+      "columnBreaks": null,
+      "rowBreaks": [
+        0,
+        377,
+        727,
+        1095,
+        1448
+      ],
+      "prompt": "Use case: identity-preserve. Repaint user-provided original RPG battle pose sheet reference1 with exact full-body pose, orientation, hand use, weapon direction and limb bends in EACH numbered cell, while using reference2 compact character body and costume and reference3 face identity. Ten sprites only, 3 equal columns by 4 equal rows, row-major order 0-9; last two cells empty transparent. Same physical head size throughout, upright approximately 3.2 skull-to-chin heads tall excluding ornaments. Shorter legs and torso carefully articulated into original poses. Three-quarter elevated orthographic game perspective. Preserve source silhouette motion and weapon visibility of each cell. No cast ground shadow from pixel guide. Fully visible weapons and limbs inside each equal cell with 20px clear margin, real transparent RGBA. No labels, motion streaks, extra effects or floor. Dark warm matte painted shapes, source costume palette. Same gentle youthful woman, fringe, two side buns/blue ribbon bows and long dark tails, blue bodice white puff sleeves and trousers, black shoes and russet ankle ties. Two slender short swords, one per hand where reference shows. Pose0 upper-left back-three-quarter neutral two short swords low, left hand sword points up-left and rear blade right. Pose1 fatigued low kneel with hand on ground. Pose2 collapsed low crouch forward with hands near floor and bent knees tucked. Pose3 upper-left-facing lunge guard with short sword horizontal across brow and other down. Pose4 recoil/twist rear view, pelvis low, looking upper-right, one hand raised and one down with blades. Pose5 casting windup, empty leading arm bent at forehead, rear empty arm raised above back, no blades. Pose6 spell release both empty hands thrust upper-left in a low stance, no swords. Pose7 preparatory tall step, front arm across face and rear blade down-right. Pose8 airborne upper-left with one knee tucked and opposite leg stretched down-right, two arms spread diagonally. Pose9 upper-left leaning airborne followthrough short front blade low-left and rear blade up-right, legs as original.\n\nReference paths\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/references/f-0001.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0003-compact-v2.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/characters/zhao-linger-canonical-v2.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/f-0002-compact-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "a10a267b8e125474ca5885778a64338c8b89dbddb2ec56e0b4db80bbadf4417a",
+      "size": [
+        1086,
+        1448
+      ],
+      "reference": "f/0002.png",
+      "sourceChunkSHA256": "2203f22be8262cafc2d0bd86261150bcd37588a2441f783c45eef7e542487694",
+      "alphaCoverage": 0.16462473164229827,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 4,
+      "columnBreaks": null,
+      "rowBreaks": [
+        0,
+        359,
+        723,
+        1089,
+        1448
+      ],
+      "prompt": "Use case: identity-preserve. Repaint user-provided original RPG battle pose sheet reference1 with exact full-body pose, orientation, hand use, weapon direction and limb bends in EACH numbered cell, while using reference2 compact character body and costume and reference3 face identity. Ten sprites only, 3 equal columns by 4 equal rows, row-major order 0-9; last two cells empty transparent. Same physical head size throughout, upright approximately 3.2 skull-to-chin heads tall excluding ornaments. Shorter legs and torso carefully articulated into original poses. Three-quarter elevated orthographic game perspective. Preserve source silhouette motion and weapon visibility of each cell. No cast ground shadow from pixel guide. Fully visible weapons and limbs inside each equal cell with 20px clear margin, real transparent RGBA. No labels, motion streaks, extra effects or floor. Dark warm matte painted shapes, source costume palette. Same adult oval face, LOOSE long black hair over shoulders, ivory high collar and short pointed shoulder panels, violet split tunic/pale edge, pale gathered trousers and purple boots. ONE straight silver sword in own RIGHT hand throughout where shown, empty LEFT hand. No back sheath sword duplication. Pose0 back-three-quarter upper-right-facing, sword at hip pointing upper-right, empty left arm bent in front upper-left. Pose1 exhausted kneel towards upper-left, one hand on floor, knees folded and sword lowered beside. Pose2 fully fainted horizontal body on ground towards right, upper torso and head near left with arms slack and knees folded right, no bracing on hands. Pose3 guarded upper-left lunge, right sword hand raised with blade pointing steeply upper-left, LEFT EMPTY hand extended forward horizontally at waist/chest height. Pose4 rear view recoil with chest leaning back to screen right, sword lowered horizontally left, empty arm back-left, head twists to upper-right as native. Pose5 rear three-quarter back head upper-left, right sword hand at hip points upper-right, left EMPTY arm raised up-left bent elbow above shoulder. Pose6 same back view and stance but empty LEFT arm thrust straight screen LEFT horizontally, sword right hand at right hip pointing upper-right. Pose7 rear upper-right sword preparation with left forearm bent upper-left near chest, RIGHT sword pointing upper-right. Pose8 airborne head and body upper-left, LEFT EMPTY arm extended left, RIGHT sword arm reaches right with blade up-right, knees bent opposite directions matching native. Pose9 rear three-quarter low horizontal slash, right sword extended screen LEFT across waist, upper torso tilts upper-left, empty left arm rear-up near head, long hair flies above-right, knees as native. Do not clasp two hands on sword.\n\nReference paths\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/references/f-0002.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0007-compact-v1.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/characters/lin-yueru-canonical-v2.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/f-0004-compact-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "9fbd9dbdb2bd5e601c2a81300acfad1a43f5663c1ec300f134a9b793627291f8",
+      "size": [
+        1086,
+        1448
+      ],
+      "reference": "f/0004.png",
+      "sourceChunkSHA256": "33a23b59720eb3216d6a4d0a038efe4fa3eef5f6d132ca60d8b950846f5cfa05",
+      "alphaCoverage": 0.14023979223263433,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 4,
+      "columnBreaks": null,
+      "rowBreaks": [
+        0,
+        368,
+        732,
+        1086,
+        1448
+      ],
+      "prompt": "Use case: identity-preserve. Repaint user-provided original RPG battle pose sheet reference1 with exact full-body pose, orientation, hand use, weapon direction and limb bends in EACH numbered cell, while using reference2 compact character body and costume and reference3 face identity. Ten sprites only, 3 equal columns by 4 equal rows, row-major order 0-9; last two cells empty transparent. Same physical head size throughout, upright approximately 3.2 skull-to-chin heads tall excluding ornaments. Shorter legs and torso carefully articulated into original poses. Three-quarter elevated orthographic game perspective. Preserve source silhouette motion and weapon visibility of each cell. No cast ground shadow from pixel guide. Fully visible weapons and limbs inside each equal cell with 20px clear margin, real transparent RGBA. No labels, motion streaks, extra effects or floor. Dark warm matte painted shapes, source costume palette. Same young teen with red/ivory patterned cylindrical feather hat, white feathers, beads and two dark braids, ivory shoulder cape over jade/turquoise tunic, dark short trousers, bare lower legs and brown ankle boots. One straight brown staff with branched dull-gold head. Pose0 rear three-quarter upper-left standing staff upright on screen-right. Pose1 collapsed kneel forward facing left with one hand down, HAT FALLEN OFF on ground screen-left, visible dark hair and braids, staff lies behind. Pose2 sitting exhausted low facing left, knees bent front-left, HAT OFF on floor left and staff behind. Pose3 wide lunge upper-left, staff leading horizontally up-left and other arm extended right. Pose4 recoil lean backwards towards right, staff behind leaning up-right. Pose5 facing upper-left from behind, staff tall upright on right hand, free hand opened to left below shoulder. Pose6 low wide stance thrust staff horizontal LEFT both arms extended, body side/rear upper-left. Pose7 rear three-quarter backswing staff angled from left-up to right-down behind shoulder, one knee lifted. Pose8 airborne leftward, staff raised diagonally upper-left, leading knee tucked and trailing leg extends down-right. Pose9 landing low strike staff diagonal down-left with full branch head visible, no motion effect, head looks left, front knee bent, rear leg stretched right.\n\nReference paths\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/references/f-0004.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0005-compact-v1.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/portraits/rgm-0027-v1.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/f-0002-right-3-6-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "10fb02d00c562d26a0f5e25495cc0f97ba0aaf66ec3d4bf75028396fdb36f6ce",
+      "size": [
+        1283,
+        1226
+      ],
+      "reference": "f/0002.png",
+      "sourceChunkSHA256": "2203f22be8262cafc2d0bd86261150bcd37588a2441f783c45eef7e542487694",
+      "alphaCoverage": 0.18391209428350916,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 2,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": [
+        0,
+        620,
+        1226
+      ],
+      "prompt": "Use case: identity-preserve. Redraw these user-provided battle poses with STRICT RIGHT-HANDED sword anatomy. EXACTLY FOUR sprites in 2 columns 2 rows corresponding to original guide frames 3,4,5,6, in that order. Same adult woman as reference2, compact 3.2-head standing-equivalent anatomy, loose long black hair, white high collar/shoulder panels, purple split tunic and boots, ivory trousers. Original guide1 is pose authority.\nALL four are viewed from BEHIND, back of violet tunic and hair prominent. Her ANATOMICAL RIGHT SHOULDER is on the RIGHT side of her upper back in the image, RIGHT upper arm connected there, RIGHT elbow then forearm and RIGHT HAND gripping sword. Trace that connection visibly with an unobstructed elbow and sword hilt. Anatomical LEFT arm is on LEFT side of back and its hand is EMPTY. ONE sword only.\nTOP LEFT F2:3: back-three-quarter facing upper-left, right upper arm at screen RIGHT raised and bends ACROSS toward screen LEFT near the brow, sword held in RIGHT HAND with blade tip toward UPPER LEFT above eye line. Left EMPTY hand reaches toward screen LEFT below chest, its forearm is lower than right sword forearm. Wide grounded lunge.\nTOP RIGHT F2:4: back-three-quarter head twists upper-RIGHT while body recoils backwards, sword RIGHT HAND low at right waist, blade extends horizontally across waist to screen LEFT. EMPTY LEFT arm pulled back to left, clearly separate empty fingers.\nBOTTOM LEFT F2:5: back-three-quarter facing upper-left, RIGHT arm at screen RIGHT hip holds sword diagonally up-RIGHT, LEFT EMPTY elbow on screen LEFT raises forearm near head with open palm, planted spread boots.\nBOTTOM RIGHT F2:6: back-three-quarter facing upper-left, RIGHT ARM and sword remain at SCREEN RIGHT HIP, blade diagonally up-RIGHT. LEFT EMPTY ARM extends horizontally straight screen LEFT, open palm leading. Never put sword in extended left hand.\nSame head scale in all sprites. No scabbard or second blade, no facial look toward viewer, no hand swap, no labels, effects, ground, cast shadows or background. Separate whole sprites with generous safe transparent padding. Genuine transparent RGBA.\n\nReference paths\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/references/f-0002.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0007-compact-v1.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/f-0002-right-rest-v1.png": {
+      "tool": "builtin image_gen",
+      "sha256": "21578913633e7ad7d2f59fdbf107cfa2977c228a262f033609688c9684750d70",
+      "size": [
+        1536,
+        1024
+      ],
+      "reference": "f/0002.png",
+      "sourceChunkSHA256": "2203f22be8262cafc2d0bd86261150bcd37588a2441f783c45eef7e542487694",
+      "alphaCoverage": 0.20255470275878906,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 3,
+      "atlasRows": 2,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: identity-preserve. Six isolated compact adult female battle sprites in 3 columns and 2 rows. Follow original pose guide1 for poses 0,1,2,7,8,9 ONLY, in row-major order. Outfit identity reference2 and correct RIGHT-HAND sword anatomy of reference3. Same long loose black hair, ivory high collar/shoulder panels, violet split tunic pale trousers and purple boots, 3.2-head standing-equivalent proportions.\nSword always held by anatomical RIGHT arm, connected to RIGHT shoulder with elbow traceable. LEFT hand always empty. All combat sprites back/rear three-quarter, back of tunic/hair visible, anatomical RIGHT side of back on image RIGHT.\nTOP LEFT pose0 standing rear three-quarter faces upper-right: RIGHT sword hand on image RIGHT beside hip holds blade up-right, EMPTY left hand on image LEFT bent near waist.\nTOP MIDDLE pose1 exhausted kneel rear three-quarter upper-left: empty LEFT palm on floor at image LEFT under shoulder, knees folded beneath, RIGHT hand holds sword very low at image RIGHT beside knee, tip to screen left behind left arm. Head bowed, eyes weary.\nTOP RIGHT pose2 collapsed FULLY lying on her LEFT SIDE, head at screen LEFT, curled knees/boots screen RIGHT. LEFT arm under cheek near floor, RIGHT arm slack across belly, empty hand, sword dropped separately just beside right hip. Whole torso lies flat with NO hand bracing or sitting upright.\nBOTTOM LEFT pose7 standing sword preparation rear upper-right: RIGHT hand at image RIGHT holds blade up-right, EMPTY LEFT forearm at image LEFT bent in front of chest, as guide.\nBOTTOM MIDDLE pose8 airborne rear upper-left: RIGHT shoulder at image RIGHT and RIGHT arm extended image RIGHT holding sword tip up-right; LEFT arm image LEFT extends straight left with open empty palm. Head upper-left. Leading knee tucked toward left, trailing boot reaches down-right, long hair trailing right. No double sword.\nBOTTOM RIGHT pose9 low followthrough rear upper-left: RIGHT shoulder at screen RIGHT, RIGHT upper arm travels forward around torso toward LEFT, elbow and right forearm visibly connected across LEFT SIDE OF UPPER BODY; RIGHT hand extends toward screen LEFT gripping sword, blade stretches further horizontally LEFT. EMPTY LEFT arm bends back to screen RIGHT and raised hand open above shoulder. Torso twists strongly left while back remains visible. Front knee bent left, rear leg stretches right. No blade pointing to screen right. Hair flies up-right.\nGenerous transparent padding inside every cell, keep full weapons and boots within each equal cell. Real transparent RGBA, no backdrop, floor, shadow, text, labels, motion effects, sheaths or additional figures.\n\nReference paths\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/battle-party/references/f-0002.png\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0007-compact-v1.png\nC:/Users/lxx/.codex/generated_images/01a1f854-05b0-78f0-954d-009bd9a4e7e8/exec-70465129-aec0-4860-8c4a-0590e69a86b8.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/f-0002-right-9-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "377fb0b4ac578d137ff727ba934b67d7fc7e748427573630978842fd90d555a2",
+      "size": [
+        1317,
+        1194
+      ],
+      "reference": "f/0002.png",
+      "sourceChunkSHA256": "2203f22be8262cafc2d0bd86261150bcd37588a2441f783c45eef7e542487694",
+      "alphaCoverage": 0.16994616209368787,
+      "registrationAlphaThreshold": 96,
+      "atlasColumns": 1,
+      "atlasRows": 1,
+      "columnBreaks": null,
+      "rowBreaks": null,
+      "prompt": "Use case: style-transfer. Convert the second user-created action cutout into the EXACT compact body drawing proportions of the FIRST reference standing walk figures, while preserving the second image's sword handedness, right fist at image-left waist with blade horizontally pointing screen RIGHT, empty left arm raised screen right, front three-quarter chest toward screen left and full action limb angles. Same loose long black hair, facial identity, purple/ivory clothes and boots. Measure the head excluding hair and let it be one THIRD of normal upright anatomy. Short compact torso, short upper/lower legs, modest sturdy purple boots, shorten the extended arms proportionally. This means visibly DECREASING body, arms and leg LENGTH relative to physical head size to the proportions of FIRST image, not making the tiny head of the long-bodied second image. Keep head size same as a standing ref1 character, then arrange limbs into the action pose. Draw same knee bent-left, trailing boot up-right, high hair swing and right-hand grip. Overall action sprite is compact like ref1, actual skull-to-chin head is large enough to recognize at game scale. Whole sword and all boots comfortably inside generous clear padding on a real transparent RGBA background. No floor, shadows, aura, text, guides or additional people.\n\nReference paths\nF:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0007-compact-v2.png\nC:/Users/lxx/.codex/generated_images/01a1f854-05b0-78f0-954d-009bd9a4e7e8/exec-bce71465-d585-4c1b-9204-29076e17adaf.png",
+      "geometryPolicy": "uniform scale; bottom-center in unchanged original sprite bounds"
+    },
+    "battle-party/scene1-linger-q-battle-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "3cb3c474c287e9c39877948a4501a5f9067bf75ac1a0cf5bb19284c6b1180ec2",
+      "evidence": "qa/character-fixes/2026-11-28-scene1-linger/"
+    },
+    "battle-party/scene1-linger-q-battle-v3.png": {
+      "tool": "builtin image_gen",
+      "sha256": "c760d108cb0a79d69a376c5ff197e619b8f00af519a21c6e495e3cefceef3c14",
+      "prompt": "qa/character-fixes/2026-11-28-battle-pose-audit/linger-v3-prompt.txt",
+      "evidence": "qa/character-fixes/2026-11-28-battle-pose-audit/handoff.md"
+    },
+    "battle-party/scene1-xiaoyao-defeat-v2.png": {
+      "tool": "builtin image_gen",
+      "sha256": "45773c26ae631d6d933fdb381ad8e1b2193a560ee340eb693ebe4c6ba894980f",
+      "prompt": "qa/character-fixes/2026-11-28-battle-pose-audit/xiaoyao-defeat-v2-prompt.txt",
+      "evidence": "qa/character-fixes/2026-11-28-battle-pose-audit/handoff.md"
+    }
+  }
+}

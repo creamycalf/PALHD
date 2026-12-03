@@ -1,0 +1,15 @@
+{
+  "presentationOnly": true,
+  "source": "resources/pal98/msg_chs.txt and msg_cht.txt, matching message IDs",
+  "nativeGBKRoundtripVerified": true,
+  "aliases": [
+    {"code":"U+E47E","glyph":"对","message":7782,"traditionalEvidence":"如洗、家徒四壁，我也決對"},
+    {"code":"U+E4C7","glyph":"，","message":12726,"traditionalEvidence":"刀身寬而長，刃部鋒利，"},
+    {"code":"U+E4C9","glyph":"。","message":12861,"traditionalEvidence":"消除死者罪孽業障，使死者復活。"}
+  ],
+  "unidentified": [
+    {"code":"U+E16D","messages":[2171],"nativeFont":"blank","policy":"retain native; do not invent a heart or punctuation"},
+    {"code":"U+E010","messages":[2667,13215],"nativeFont":"blank","policy":"retain native; traditional counterpart differs between occurrences"}
+  ],
+  "gameDataChanges": false
+}

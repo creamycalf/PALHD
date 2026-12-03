@@ -1,0 +1,29 @@
+{
+  "id": 447,
+  "processingVersion": 2,
+  "sourceSha256": "82301fe25a3050b3ffda6b8f5b1c0261315a6850ad81d1953507d69485c1d64b",
+  "original": "original-sfx/447.wav",
+  "file": "sfx/447.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 6191,
+  "durationSeconds": 0.5615419501133787,
+  "peak": 0.6015625,
+  "rms": 0.21891054198248805,
+  "dc": -0.004029286464222258,
+  "clippedSamples": 0,
+  "gainDb": 1.316345689792866,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.8967350721359253,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=1.31635dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "1e5a0be3662814f7863b06c02694f42e7d75d7dc742bb9befac98b2067c60346",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

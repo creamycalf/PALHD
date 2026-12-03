@@ -1,0 +1,42 @@
+{
+  "referenceOnly": true,
+  "losslessOriginalCrops": true,
+  "tiles": [
+    {
+      "index": 0,
+      "x": 416,
+      "y": 128,
+      "width": 768,
+      "height": 768,
+      "worldX": 400,
+      "worldY": 96
+    },
+    {
+      "index": 1,
+      "x": 1120,
+      "y": 128,
+      "width": 768,
+      "height": 768,
+      "worldX": 1104,
+      "worldY": 96
+    },
+    {
+      "index": 2,
+      "x": 416,
+      "y": 832,
+      "width": 768,
+      "height": 768,
+      "worldX": 400,
+      "worldY": 800
+    },
+    {
+      "index": 3,
+      "x": 1120,
+      "y": 832,
+      "width": 768,
+      "height": 768,
+      "worldX": 1104,
+      "worldY": 800
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "referenceOnly": true,
+  "losslessRepack": true,
+  "source": "mgo/0034.png",
+  "sourceChunkSHA256": "358c8406e69f8a3a124414aac60364f29de77423ac90e0ead1f82672fbd5dec5",
+  "size": [
+    35,
+    64
+  ],
+  "columns": 1,
+  "rows": 1,
+  "cellSize": [
+    35,
+    64
+  ],
+  "frames": [
+    {
+      "id": "mgo:34:0",
+      "rect": [
+        8,
+        8,
+        19,
+        48
+      ],
+      "anchor": [
+        17,
+        56
+      ],
+      "rgbaSHA256": "caea3aca7d3c274505ae5d463d61e991fe39843f0660a758ac6e093106585b5e"
+    }
+  ]
+}

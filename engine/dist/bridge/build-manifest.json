@@ -1,0 +1,41 @@
+{
+  "emscripten": "4.0.23",
+  "sourceManifest": "../../source-manifest.json",
+  "sourceFilesVerified": 806,
+  "compileUnits": 78,
+  "logicModified": true,
+  "bridge": true,
+  "qaOnly": false,
+  "classicBattle": true,
+  "platformAdaptation": "generated adapter substitutes SDL_setenv for SDL3 SDL_setenv_unsafe",
+  "seconds": 8.4,
+  "artifacts": {
+    "sdlpal.js": {
+      "bytes": 251757,
+      "sha256": "458064f6009e0477e884b572d15a6808b30e67c60320a6cea7491cd6c2788bd6"
+    },
+    "sdlpal.wasm": {
+      "bytes": 4878875,
+      "sha256": "3672c27b0021d35ce0a5e9cfe50d88c0f485eb80ebbb913d566cbe8a8815fd2f"
+    }
+  },
+  "presentationPatch": {
+    "pal_item_menu_layout.patch": "fcb8d062ad8bafbde78ad88e01b663b6890acbd9f618887b036e3fbda45b6504",
+    "pal_item_menu_layout.h": "e303c859f582addaa870c52d38e7818693f2b3d059ca758d732a7ed185cbbb8f",
+    "rngplay_observed.c": "710e2d540e40c8370ac0a11031a8406fb93c74b9c2fff5fb58c944e9d8a2546e",
+    "patch-menu-observer.py": "5e6f00ac5f29aaaff77b1c603d1ccfa9af17782ebd01d521dc708e2dc98300d0",
+    "pal_menu_observer.c": "75c1ef455d627c4f8a239cedddf4e8fb5138afb38ca8d1901ad0b454a2eb81a9",
+    "pal_menu_observer.h": "fb10f5fad634cad35606b5974506367a240d41aa5e429854ea80210cba82464b",
+    "pal_battle_menu_observer.inc": "47c17612b5c1eb81d8fc8b8bd4cd9fb9207ac650b3a90650422c35527349026f",
+    "patch-dialog-observer.py": "1703611900ee478b39c1d07ac8d9d79a6fc1efe2e7cf13458ceb9e159dc4d02f",
+    "pal_dialog_observer.c": "e268441b8e9223e5970195b4a660debd46c3a94249388a4b72867493e424c3c4",
+    "pal_dialog_observer.h": "665297406713a9cd6f6fb848a4b9f972f9567f7d5b14cbec2cb6039dda664386",
+    "pal_hd_bridge.js": "fd6493136028828e3b73732879fc89ed241b71b1186a86de301c95d5462d6933"
+  },
+  "compatibilityPatch": {
+    "file": "bridge/pal_scene_edge.patch",
+    "sha256": "44632ad28f5dac34b39acb2653b8cc65b209d2a8c142ffc99303400ebd014f98",
+    "scope": "Allow valid native touch-trigger tiles through viewport-only edge guard; original MAP and event collision still apply",
+    "sourceSnapshotsUnchanged": true
+  }
+}

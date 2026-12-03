@@ -1,0 +1,1 @@
+Remove the white background from this image. Output a transparent PNG containing only the 12 woman figures, cut out cleanly. Preserve every figure's exact pose, facing, size, placement, colors and details. Make all white/gray background fully transparent, remove floor shadows. Keep original canvas and 3 columns x 4 rows. No other edits.

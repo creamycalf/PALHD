@@ -1,0 +1,34 @@
+--- a/scene.c
++++ b/scene.c
+@@ -563,7 +563,30 @@
+    if( fCheckRange )
+    if (x < blockX || x >= 2048/32 - blockX -1 || y < blockY || y >= 2048 - blockY -1 )
+    {
+-      return TRUE;
++      // The screen margin must not make an original scene touch trigger
++      // unreachable (PAL98 scene 19: x=1872, scene 17: x=1856).
++      // This is not a MAP collision bypass. Continue through the unchanged
++      // native tile and blocking-event checks after this viewport-only test.
++      BOOL nativeTriggerAtEdge = FALSE;
++      int eventIndex;
++      if (x >= 0 && x < 64 && y >= 0 && y < 128)
++      {
++         for (eventIndex = gpGlobals->g.rgScene[gpGlobals->wNumScene - 1].wEventObjectIndex;
++              eventIndex < gpGlobals->g.rgScene[gpGlobals->wNumScene].wEventObjectIndex;
++              eventIndex++)
++         {
++            LPEVENTOBJECT edgeEvent = &gpGlobals->g.lprgEventObject[eventIndex];
++            if (edgeEvent->sState > 0 && edgeEvent->sVanishTime == 0 &&
++                edgeEvent->wTriggerScript != 0 && edgeEvent->wTriggerMode >= kTriggerTouchNear &&
++                abs(PAL_X(pos) - edgeEvent->x) + abs(PAL_Y(pos) - edgeEvent->y) * 2 <
++                   (edgeEvent->wTriggerMode - kTriggerTouchNear) * 32 + 16)
++            {
++               nativeTriggerAtEdge = TRUE;
++               break;
++            }
++         }
++      }
++      if (!nativeTriggerAtEdge) return TRUE;
+    }
+ 
+    xr = PAL_X(pos) % 32;

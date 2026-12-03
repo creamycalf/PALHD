@@ -1,0 +1,206 @@
+{
+  "frameCount": 24,
+  "checks": [
+    {
+      "id": "abc:49:0",
+      "sourceRGBA_SHA256": "b4cbfa2ca942f817e1c8450a7e6111024605709b91e656ea521d83bfe773690d",
+      "sourceChunkSHA256": "33615457b02fd9dff35549610dfcd2121c7d8313ad88898171c88df8d04813e3",
+      "pngSHA256": "c338e49a29d41a825fb4b4e947daaa2c1eb6e9b809de112d16f25d7249407433",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-0c6b28a9-5a2a-4b90-a663-823f70ccd958.png"
+    },
+    {
+      "id": "abc:49:1",
+      "sourceRGBA_SHA256": "e97f1ba06fc476e56dbcd40e038787c02394f1c927accc6734cd7475fb8480f7",
+      "sourceChunkSHA256": "33615457b02fd9dff35549610dfcd2121c7d8313ad88898171c88df8d04813e3",
+      "pngSHA256": "c338e49a29d41a825fb4b4e947daaa2c1eb6e9b809de112d16f25d7249407433",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-0c6b28a9-5a2a-4b90-a663-823f70ccd958.png"
+    },
+    {
+      "id": "abc:49:2",
+      "sourceRGBA_SHA256": "efbbcde5b8866459b66b8a7efa90a6755d66150846e71d9e87979246622cba82",
+      "sourceChunkSHA256": "33615457b02fd9dff35549610dfcd2121c7d8313ad88898171c88df8d04813e3",
+      "pngSHA256": "c338e49a29d41a825fb4b4e947daaa2c1eb6e9b809de112d16f25d7249407433",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-0c6b28a9-5a2a-4b90-a663-823f70ccd958.png"
+    },
+    {
+      "id": "abc:50:0",
+      "sourceRGBA_SHA256": "9ac60be1281818b8295e0a15408357df8f1d2caab328b8ef5dfbf319dfa3c650",
+      "sourceChunkSHA256": "c595aa05ceb984a4e4e5c437a88513c6d1f4d87c92c5bc30417b9177e53f2378",
+      "pngSHA256": "af9a6a2455a3aff2a2d4ca40abc97959ee8e9981f84d05d787a42bf607cfd6ef",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-e4f095a2-3bcc-43d0-a9ed-d56fb491bc74.png"
+    },
+    {
+      "id": "abc:50:1",
+      "sourceRGBA_SHA256": "661060830d30b0a7fb4fd7bf9ffc78086913510ee27afbac067993b8fb099cc7",
+      "sourceChunkSHA256": "c595aa05ceb984a4e4e5c437a88513c6d1f4d87c92c5bc30417b9177e53f2378",
+      "pngSHA256": "af9a6a2455a3aff2a2d4ca40abc97959ee8e9981f84d05d787a42bf607cfd6ef",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-e4f095a2-3bcc-43d0-a9ed-d56fb491bc74.png"
+    },
+    {
+      "id": "abc:50:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "sourceChunkSHA256": "c595aa05ceb984a4e4e5c437a88513c6d1f4d87c92c5bc30417b9177e53f2378",
+      "pngSHA256": "af9a6a2455a3aff2a2d4ca40abc97959ee8e9981f84d05d787a42bf607cfd6ef",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-e4f095a2-3bcc-43d0-a9ed-d56fb491bc74.png"
+    },
+    {
+      "id": "abc:51:0",
+      "sourceRGBA_SHA256": "b0b04c658cf74bd02065466984040bc61cead19b6f47a311fd210ffc588428e6",
+      "sourceChunkSHA256": "e2dda951820cb6a9cb0d28ec4ad67e4b0356321528c8ec5ffedf3c895d0eaa21",
+      "pngSHA256": "7afdda8c36dcb1c704d3a91eb11e8c6336f81a74c7d040f22eb274c7c5385512",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-b4c784ec-0b17-4546-aad3-60bda2f8f364.png"
+    },
+    {
+      "id": "abc:51:1",
+      "sourceRGBA_SHA256": "67a5684d4ee150bff90077adde0d8048f9e3f1f50559e5467572260619aa978f",
+      "sourceChunkSHA256": "e2dda951820cb6a9cb0d28ec4ad67e4b0356321528c8ec5ffedf3c895d0eaa21",
+      "pngSHA256": "7afdda8c36dcb1c704d3a91eb11e8c6336f81a74c7d040f22eb274c7c5385512",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-b4c784ec-0b17-4546-aad3-60bda2f8f364.png"
+    },
+    {
+      "id": "abc:51:2",
+      "sourceRGBA_SHA256": "7dacdba41b6bd3f4a360f204f3d0fa6949b1b3bbfabb072789f508022b983a16",
+      "sourceChunkSHA256": "e2dda951820cb6a9cb0d28ec4ad67e4b0356321528c8ec5ffedf3c895d0eaa21",
+      "pngSHA256": "7afdda8c36dcb1c704d3a91eb11e8c6336f81a74c7d040f22eb274c7c5385512",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-b4c784ec-0b17-4546-aad3-60bda2f8f364.png"
+    },
+    {
+      "id": "abc:52:0",
+      "sourceRGBA_SHA256": "878c15abeeb17c9605870527e1bef68f8a47ae7cfb8299d49368104a6640cc16",
+      "sourceChunkSHA256": "7b4c0c040e6aab4cbd45b6c058795d32ede309852df634787bdc854be9169390",
+      "pngSHA256": "3a31cf0e158948697801e6e869e3ecdbde3fefc9d869f73b76550a8203bb54c6",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-09a5baa8-bfe4-4ea3-a86e-f8900d57c25a.png"
+    },
+    {
+      "id": "abc:52:1",
+      "sourceRGBA_SHA256": "40e854e3cfa4497c5a5f0d59ac0fac3a8ab84a15112fb47d6c4ad87b43c1d527",
+      "sourceChunkSHA256": "7b4c0c040e6aab4cbd45b6c058795d32ede309852df634787bdc854be9169390",
+      "pngSHA256": "3a31cf0e158948697801e6e869e3ecdbde3fefc9d869f73b76550a8203bb54c6",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-09a5baa8-bfe4-4ea3-a86e-f8900d57c25a.png"
+    },
+    {
+      "id": "abc:53:0",
+      "sourceRGBA_SHA256": "1ef646dffca91b49476d0f861dbb0fdedb5db0859603b702478c958f822697fe",
+      "sourceChunkSHA256": "ef569401245ba9f6aaaa4cae4ff57ccf6d5a004efd2e1e6bc685568cb432cecb",
+      "pngSHA256": "acaea9abe21835cc84eebec9c6114ac8e6f348989348553e5e792b2ea56cc64d",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-ea6d128b-6aa5-44f1-8536-2727c0c86e4b.png"
+    },
+    {
+      "id": "abc:53:1",
+      "sourceRGBA_SHA256": "7ead1485bf9d87d921c02fc328f21c982b5e575822a6ff6e47a7ab3e17ceda2d",
+      "sourceChunkSHA256": "ef569401245ba9f6aaaa4cae4ff57ccf6d5a004efd2e1e6bc685568cb432cecb",
+      "pngSHA256": "acaea9abe21835cc84eebec9c6114ac8e6f348989348553e5e792b2ea56cc64d",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-ea6d128b-6aa5-44f1-8536-2727c0c86e4b.png"
+    },
+    {
+      "id": "abc:54:0",
+      "sourceRGBA_SHA256": "774d5a915effd69771a8820fd9cdfd6216bd70aa5fa2527e39884ce6cae52208",
+      "sourceChunkSHA256": "dbb9d1c6effc879edb9a2e04f855a9dc6b689bad0f802caa7237a06e8598bcaf",
+      "pngSHA256": "6e42d0767b181d495e05d6c4bedb91be861f6a2df52dd60510a5bd68cbd8fdfd",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-39f748e6-6162-48e2-a10e-bb0f39a99e93.png"
+    },
+    {
+      "id": "abc:54:1",
+      "sourceRGBA_SHA256": "3fac079da5180755b5649871cda7ab03836f9cc00dd8b8cc0ec8546bce93034e",
+      "sourceChunkSHA256": "dbb9d1c6effc879edb9a2e04f855a9dc6b689bad0f802caa7237a06e8598bcaf",
+      "pngSHA256": "6e42d0767b181d495e05d6c4bedb91be861f6a2df52dd60510a5bd68cbd8fdfd",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-39f748e6-6162-48e2-a10e-bb0f39a99e93.png"
+    },
+    {
+      "id": "abc:55:0",
+      "sourceRGBA_SHA256": "3f6bf1888e5c46af585a4f7bed2bc5d13ff8ef940f41ccf34d00931070503b99",
+      "sourceChunkSHA256": "fc6e7ea50a391e1f206cc48fa5de930d769c33cdaa79254ccd720cb968d81fc7",
+      "pngSHA256": "a3951ed81f9bd7137fe3a6c3560cdac37480399cc06598002c7897d7de569de2",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-27763c31-e330-4ce5-871f-378b71bba1fe.png"
+    },
+    {
+      "id": "abc:55:1",
+      "sourceRGBA_SHA256": "3099808679cc5d03dae4f8eb0ece44615cf2925ac8ef35e2ca45d59396345b43",
+      "sourceChunkSHA256": "fc6e7ea50a391e1f206cc48fa5de930d769c33cdaa79254ccd720cb968d81fc7",
+      "pngSHA256": "a3951ed81f9bd7137fe3a6c3560cdac37480399cc06598002c7897d7de569de2",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-27763c31-e330-4ce5-871f-378b71bba1fe.png"
+    },
+    {
+      "id": "abc:56:0",
+      "sourceRGBA_SHA256": "f2e0576f171e895348c923d2e8db0e46693d792c09e56f18652897aef90c7f4f",
+      "sourceChunkSHA256": "387ebf6c11704534738ea5fb0a95c1e0e885e88f423c9dc8195d6739687e7957",
+      "pngSHA256": "4391774fe4719bb211a0cfc5b2c7a119cc8927094f0ab7debf249589350ccc14",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-2b1ec107-7cf3-40b4-8463-e1e7406a689f.png"
+    },
+    {
+      "id": "abc:56:2",
+      "sourceRGBA_SHA256": "cc2912f6feb9e4391a9513ef11bb05cb5c653fbaf82edacac5eee0a8c8908a93",
+      "sourceChunkSHA256": "387ebf6c11704534738ea5fb0a95c1e0e885e88f423c9dc8195d6739687e7957",
+      "pngSHA256": "4391774fe4719bb211a0cfc5b2c7a119cc8927094f0ab7debf249589350ccc14",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-2b1ec107-7cf3-40b4-8463-e1e7406a689f.png"
+    },
+    {
+      "id": "abc:52:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "sourceChunkSHA256": "7b4c0c040e6aab4cbd45b6c058795d32ede309852df634787bdc854be9169390",
+      "pngSHA256": "af9a6a2455a3aff2a2d4ca40abc97959ee8e9981f84d05d787a42bf607cfd6ef",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-e4f095a2-3bcc-43d0-a9ed-d56fb491bc74.png"
+    },
+    {
+      "id": "abc:53:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "sourceChunkSHA256": "ef569401245ba9f6aaaa4cae4ff57ccf6d5a004efd2e1e6bc685568cb432cecb",
+      "pngSHA256": "af9a6a2455a3aff2a2d4ca40abc97959ee8e9981f84d05d787a42bf607cfd6ef",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-e4f095a2-3bcc-43d0-a9ed-d56fb491bc74.png"
+    },
+    {
+      "id": "abc:54:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "sourceChunkSHA256": "dbb9d1c6effc879edb9a2e04f855a9dc6b689bad0f802caa7237a06e8598bcaf",
+      "pngSHA256": "af9a6a2455a3aff2a2d4ca40abc97959ee8e9981f84d05d787a42bf607cfd6ef",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-e4f095a2-3bcc-43d0-a9ed-d56fb491bc74.png"
+    },
+    {
+      "id": "abc:55:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "sourceChunkSHA256": "fc6e7ea50a391e1f206cc48fa5de930d769c33cdaa79254ccd720cb968d81fc7",
+      "pngSHA256": "af9a6a2455a3aff2a2d4ca40abc97959ee8e9981f84d05d787a42bf607cfd6ef",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1dcc6-44cd-7bc2-a695-d79853402bb3\\exec-e4f095a2-3bcc-43d0-a9ed-d56fb491bc74.png"
+    },
+    {
+      "id": "abc:56:1",
+      "sourceRGBA_SHA256": "f2e0576f171e895348c923d2e8db0e46693d792c09e56f18652897aef90c7f4f",
+      "sourceChunkSHA256": "387ebf6c11704534738ea5fb0a95c1e0e885e88f423c9dc8195d6739687e7957",
+      "pngSHA256": "4391774fe4719bb211a0cfc5b2c7a119cc8927094f0ab7debf249589350ccc14",
+      "raw": "C:\\Users\\lxx\\.codex\\generated_images\\01a1de7b-ccbe-73a0-9998-272073adb273\\exec-2b1ec107-7cf3-40b4-8463-e1e7406a689f.png"
+    }
+  ],
+  "reuse": [
+    {
+      "source": "abc:50:2",
+      "target": "abc:52:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "policy": "Exact original RGBA, sourceSize and anchor equality; preserve each native frame slot."
+    },
+    {
+      "source": "abc:50:2",
+      "target": "abc:53:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "policy": "Exact original RGBA, sourceSize and anchor equality; preserve each native frame slot."
+    },
+    {
+      "source": "abc:50:2",
+      "target": "abc:54:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "policy": "Exact original RGBA, sourceSize and anchor equality; preserve each native frame slot."
+    },
+    {
+      "source": "abc:50:2",
+      "target": "abc:55:2",
+      "sourceRGBA_SHA256": "b55747bb7fad2e7e00457c26dada9dd02e172a7e2d30b2170a0048a422f415bf",
+      "policy": "Exact original RGBA, sourceSize and anchor equality; preserve each native frame slot."
+    },
+    {
+      "source": "abc:56:0",
+      "target": "abc:56:1",
+      "sourceRGBA_SHA256": "f2e0576f171e895348c923d2e8db0e46693d792c09e56f18652897aef90c7f4f",
+      "policy": "Exact original RGBA, sourceSize and anchor equality; preserve each native frame slot."
+    }
+  ],
+  "errors": []
+}

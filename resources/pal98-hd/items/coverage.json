@@ -1,0 +1,25 @@
+{
+  "structuralSlots": 251,
+  "visibleSlots": 249,
+  "registeredVisibleSlots": 249,
+  "uniqueActiveGeneratedPNGs": 248,
+  "preservedTransparentChunks": [
+    248,
+    249
+  ],
+  "duplicateReuse": {
+    "chunks": [
+      22,
+      244
+    ],
+    "sourceSHA256": [
+      "688234cd9501c62becb059347d624c25ece992924dad55ef79aaa63eea7c7953",
+      "688234cd9501c62becb059347d624c25ece992924dad55ef79aaa63eea7c7953"
+    ],
+    "image": "items/ball-0022-v1.png"
+  },
+  "generation": "Built-in image_gen reference edits, each unique visible item separately generated; no interpolated substitute. Original generated PNG bytes preserved.",
+  "visualReview": "Every source and output inspected; browser comparisons at original logical size times four reviewed in sequential batches. Game-engine integration remains pending beyond the equipment checks performed by root.",
+  "activeManifest": "items/manifest.json",
+  "scope": "BALL inventory artwork only. ABC enemy animation not started."
+}

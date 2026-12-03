@@ -1,0 +1,1 @@
+Correct only the facing direction of this single full body Chinese man game sprite: he must face towards lower LEFT of the image, his nose pointing to the LEFT, matching original reference 2. Keep exactly same costume, hands held behind back, proportions, pose, style and TRUE transparent background. No other changes.

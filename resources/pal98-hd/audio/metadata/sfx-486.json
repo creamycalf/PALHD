@@ -1,0 +1,29 @@
+{
+  "id": 486,
+  "processingVersion": 2,
+  "sourceSha256": "bcea23013c6286eeca699097d529c76647a58e408430ca96a432df07d93012eb",
+  "original": "original-sfx/486.wav",
+  "file": "sfx/486.ogg",
+  "channels": 1,
+  "bits": 8,
+  "sampleRate": 11025,
+  "frames": 4838,
+  "durationSeconds": 0.43882086167800455,
+  "peak": 0.9296875,
+  "rms": 0.18141182322768074,
+  "dc": -0.003815820070276974,
+  "clippedSamples": 0,
+  "gainDb": -2.4647790346081115,
+  "codecSafetyGainDb": 0,
+  "decodedPeak": 0.8725565671920776,
+  "processing": [
+    "highpass=f=15",
+    "afftdn=nr=3:nf=-48:tn=0",
+    "aresample=48000",
+    "volume=-2.46478dB",
+    "alimiter=limit=0.85:level=0:latency=1",
+    "volume=0.00000dB"
+  ],
+  "outputSha256": "dcd29e1dcd0f57de4b225f5fadbd7afaea382f77276dbdf16e27e101e37313d9",
+  "qualityClaim": "Conservative restoration of original recording, not newly recorded high-definition audio"
+}

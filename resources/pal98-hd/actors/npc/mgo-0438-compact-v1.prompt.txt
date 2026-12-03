@@ -1,0 +1,6 @@
+Use case: style-transfer. Four full-body isolated sprites in 2 columns x2 rows. Repaint source user-created atlas1 to compact 3.2-head standing body shape of ref2, face and long LOOSE hair identity of ref3. Same full-length violet/ivory formal dress, high collar, pointed short shoulder panels, gold-cream piping, small purple shoes visible below hem. All four have HANDS FOLDED BEHIND lower back, shoulders upright relaxed. Top left front-downleft, top right rear-upperleft, bottom left rear-upperright, bottom right front-downright. Preserve each exact face/body direction; behind views show hands clasped at lower back, front views hands fully behind and elbows subtly visible. No sword. Same adult face and physical head size, shorten torso and dress to compact reference2 proportions, retain adult poise. Clean warm matte painterly shapes. Full hair/shoes within each cell, generous alpha-zero transparent margin. No floor, shadows, glow, text, labels, scenery or backdrop.
+
+Reference paths
+F:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0438-v2.png
+F:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/actors/npc/mgo-0007-compact-v2.png
+F:/aiworkspace/codexworkspace/rea/PAL/resources/pal98-hd/characters/lin-yueru-canonical-v2.png

@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-17",
+  "generator": "builtin image_gen",
+  "scope": "visual candidates and static proof only",
+  "content": [
+    {
+      "png": "frames-0-2-v1.png",
+      "sha256": "871114a0d4ec1d525958399171f77ea45e7447f1bed079729279e9f1558e8245",
+      "prompt": "frames-0-2-v1.prompt.txt",
+      "promptSHA256": "7e0ebe251d47dc137e5bb4852eaa63fa024a317c41fcfcdd4e81b5e0bb520674",
+      "references": [
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/original-0-2.png",
+          "sha256": "fc961ca7bcde80b048bc32f7d828290e9824b578de38ab38f8352312e01abb22"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "status": "full frame candidate, rod angle close, float and line positions differ; reject under exact prop criterion"
+    },
+    {
+      "png": "frames-3-5-body-v1.png",
+      "sha256": "89c2faffeffb5e74cef0de5d6270cd288803befb7df3d32419babe520cedc3d6",
+      "prompt": "frames-3-5-body-v1.prompt.txt",
+      "promptSHA256": "a11eaeb0fdc9bf05f2fb20d8a9232a6149615986942c41396cf207b5facc099d",
+      "references": [
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/original-body-3-5.png",
+          "sha256": "49450bf5e1356c0dca0b3f652bfc5654ad529d5eb5320864a4183fab329be8c3"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        }
+      ],
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "status": "actor-only, still seated with distinct near-hand positions, native props mask pending"
+    },
+    {
+      "png": "frames-6-8-body-v1.png",
+      "sha256": "1678c4959601b89be161db1641161fb6a29d51360a44d3ebc381e54d8db33052",
+      "prompt": "frames-6-8-body-v1.prompt.txt",
+      "promptSHA256": "9b4f41ae640a82fbc864b8a9f1f3c69159603d0be9e0b304f972325e28121aae",
+      "references": [
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/original-body-6-8.png",
+          "sha256": "af0bcfef071c0b198cd4d4015791c1a9b8599723862cb86f1a386497f09c74af"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        }
+      ],
+      "frames": [
+        6,
+        7,
+        8
+      ],
+      "status": "actor-only, cast and grip poses remain distinct, native props mask pending"
+    },
+    {
+      "png": "frames-9-18-body-v1.png",
+      "sha256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e",
+      "prompt": "frames-9-18-body-v1.prompt.txt",
+      "promptSHA256": "8e51ec74ffe9fa2e4172fea14647640c58f09e262581e723c487fa32cad90b53",
+      "references": [
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/original-9-18-body.png",
+          "sha256": "a0e79ccffe0d745ecdf3a0a355017a0ca60dc4b8c735b61936628ae574d899e4"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        }
+      ],
+      "frames": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "status": "same underlying original body pixel data proven across ten full-frame variants; static overlay QA verified"
+    },
+    {
+      "png": "frames-19-20-body-v1.png",
+      "sha256": "24aa6e1ff5affa7b282ab7ab7dc1f42555feefe3a0c23e8e0ff349136a2b8b33",
+      "prompt": "frames-19-20-body-v1.prompt.txt",
+      "promptSHA256": "1575791ecd305fef6c038bc8cc6c1e1f099b2fd86ede6d71a41009c8a2acad20",
+      "references": [
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/original-body-19-20.png",
+          "sha256": "703a3c9db5647dc141f35d192fc5ea71348ee54a6ba5e37e0fed908dade8207d"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/frames-9-18-body-v1.png",
+          "sha256": "b9ea34e7118188547e6d63e78f4761a5e23c5d8b6dbaf8d7a012b67205f6820e"
+        }
+      ],
+      "frames": [
+        19,
+        20
+      ],
+      "status": "actor-only identical fishing stance with distinct facial reactions, native props mask pending"
+    },
+    {
+      "png": "frames-21-23-body-v1.png",
+      "sha256": "17980b839fba369c6350789c903a640fe369edf6fb5092ab08f05c98a30f6991",
+      "prompt": "frames-21-23-body-v1.prompt.txt",
+      "promptSHA256": "4bca7b7131faaec0b9429c7c58ce85b22d68abbf379221fecb3b312d81f7d2b5",
+      "references": [
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/original-body-21-23.png",
+          "sha256": "45889251489740250d2efb2fd6c17d7416b80a7f1f7950897285d5798acfb3e1"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        }
+      ],
+      "frames": [
+        21,
+        22,
+        23
+      ],
+      "status": "actor-only, rod-arm raised through seated, kneeling, standing sequence; native props mask pending"
+    },
+    {
+      "png": "frames-24-26-body-v1.png",
+      "sha256": "8dc7b4b7e15dd362f4a1f9c3bfe73d5af4d0840b657fed92b9b2109e4e05f12a",
+      "prompt": "frames-24-26-body-v1.prompt.txt",
+      "promptSHA256": "225a0eb9748ab5fed16576db37fbadc36c41e5976d0d4c78f450c4f650f66b43",
+      "references": [
+        {
+          "path": "resources/pal98-hd/actors/stage1-fishing-259/original-body-24-26.png",
+          "sha256": "933a387c7609f48ef145821ecbf4e025045ba6beda39ab3c8b6727118bbe0441"
+        },
+        {
+          "path": "resources/pal98-hd/actors/stage1-walk-v4-candidate/walk-front-v5.png",
+          "sha256": "f3bfc96c3598b11c35e152cd2de81742151333ba07a406c1075debe4a82dd63c"
+        }
+      ],
+      "frames": [
+        24,
+        25,
+        26
+      ],
+      "status": "reject whole strip: poses 25 and 26 are walking but original planted; pose 24 separate part may be used for static QA"
+    }
+  ]
+}

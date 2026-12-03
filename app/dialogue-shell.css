@@ -1,0 +1,16 @@
+#dialogue-shell{position:absolute;z-index:12;left:2.5%;right:2.5%;bottom:3%;display:grid;grid-template-columns:clamp(90px,14vw,175px) minmax(0,1fr);align-items:end;gap:clamp(10px,2vw,28px);box-sizing:border-box;pointer-events:none;color:#f4eddc;font-family:PALHDSerif,"Microsoft YaHei",serif;filter:drop-shadow(0 7px 14px #0009)}
+#dialogue-shell[hidden]{display:none}
+.dialogue-portrait{width:100%;height:auto;max-height:clamp(140px,26vw,260px);object-fit:contain;object-position:bottom;align-self:end;filter:drop-shadow(0 2px 4px #0009)}
+.dialogue-content{position:relative;min-width:0;padding:18px 25px 49px;background:linear-gradient(108deg,#182d2bf2,#122523ee 70%,#203b33ed);border:1px solid #a39360b0;border-radius:3px;box-shadow:inset 0 0 0 3px #bba67514}
+.dialogue-content::before{content:"";position:absolute;left:24px;right:24px;top:0;height:1px;background:linear-gradient(90deg,transparent,#e1c68c88,transparent)}
+.dialogue-content h2{margin:0 0 9px;font:600 clamp(17px,1.7vw,23px)/1.3 PALHDSerif,serif;color:#e9ca87;letter-spacing:.1em}
+.dialogue-lines{min-height:1.5em;font-size:clamp(15px,1.65vw,22px);line-height:1.55;letter-spacing:.035em;text-shadow:0 1px 1px #0006}
+.dialogue-lines p{margin:0;min-height:1.55em;white-space:pre-wrap;overflow-wrap:anywhere}
+.dialogue-next{position:absolute;right:15px;bottom:8px;min-width:76px;min-height:36px;padding:5px 16px;border:1px solid #c7b17b88;border-radius:3px;background:#42614b55;color:#edddb8;font:500 14px PALHDSerif,serif;pointer-events:auto;touch-action:manipulation;cursor:pointer}
+.dialogue-next:hover,.dialogue-next:focus-visible{background:#587a5a88;outline:2px solid #dfc58c;outline-offset:2px}
+#dialogue-shell.without-portrait{grid-template-columns:minmax(0,1fr);left:8%;right:8%}
+.dialogue-lines span[data-color="26"],.dialogue-lines span[data-color="23"]{color:#efb39d}
+.dialogue-lines span[data-color="45"]{color:#e9cf8d}
+.dialogue-lines span[data-color="141"],.dialogue-lines span[data-color="140"]{color:#9cd6cc}
+@media(max-width:950px){#dialogue-shell{left:2%;right:2%;bottom:2%;grid-template-columns:95px minmax(0,1fr);gap:10px}.dialogue-content{padding:10px 15px 40px}.dialogue-content h2{font-size:16px;margin-bottom:5px}.dialogue-lines{font-size:14px;line-height:1.45}.dialogue-lines p{min-height:1.45em}.dialogue-next{bottom:3px;right:9px;min-height:36px;min-width:68px;font-size:13px}.dialogue-portrait{max-height:180px}}
+@media(pointer:coarse){.dialogue-next{min-height:44px;bottom:2px}.dialogue-content{padding-bottom:47px}}

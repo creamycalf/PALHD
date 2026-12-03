@@ -1,0 +1,10 @@
+{
+  "filesChecked": 1323,
+  "changed": [],
+  "coreTests": {
+    "command": "node --test tests/core.test.mjs",
+    "pass": 5,
+    "fail": 0
+  },
+  "archiveSHA256": "6fbdb25decb42a5fcf382e00cf3c3e86e6a2f85b2ed3369303d66c056d1a3b4f"
+}

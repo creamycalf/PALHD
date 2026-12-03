@@ -1,0 +1,97 @@
+{
+  "scene": 38,
+  "map": 33,
+  "enter": 36201,
+  "events": [
+    {
+      "id": 612,
+      "x": 1136,
+      "y": 472,
+      "trigger": 7657,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 5,
+      "sprite": 0
+    },
+    {
+      "id": 613,
+      "x": 960,
+      "y": 736,
+      "trigger": 7681,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 4,
+      "sprite": 0
+    },
+    {
+      "id": 614,
+      "x": 1120,
+      "y": 688,
+      "trigger": 0,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 0,
+      "sprite": 9
+    },
+    {
+      "id": 615,
+      "x": 928,
+      "y": 384,
+      "trigger": 0,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 0,
+      "sprite": 9
+    },
+    {
+      "id": 616,
+      "x": 800,
+      "y": 480,
+      "trigger": 0,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 0,
+      "sprite": 9
+    },
+    {
+      "id": 617,
+      "x": 1120,
+      "y": 688,
+      "trigger": 0,
+      "auto": 0,
+      "state": 1,
+      "triggerMode": 0,
+      "sprite": 245
+    },
+    {
+      "id": 618,
+      "x": 1328,
+      "y": 568,
+      "trigger": 0,
+      "auto": 9092,
+      "state": 0,
+      "triggerMode": 2,
+      "sprite": 248
+    },
+    {
+      "id": 619,
+      "x": 1200,
+      "y": 632,
+      "trigger": 0,
+      "auto": 9098,
+      "state": 0,
+      "triggerMode": 0,
+      "sprite": 353
+    },
+    {
+      "id": 620,
+      "x": 1216,
+      "y": 624,
+      "trigger": 0,
+      "auto": 9102,
+      "state": 0,
+      "triggerMode": 2,
+      "sprite": 148
+    }
+  ]
+}
