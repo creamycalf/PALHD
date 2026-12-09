@@ -178,6 +178,15 @@ VOID __real_AUDIO_DecreaseVolume(VOID);
 VOID __wrap_AUDIO_DecreaseVolume(VOID){__real_AUDIO_DecreaseVolume();hd_volume_changed();}
 /* Read-only QA state: no setters, no changes to game rules or scripts. */
 #include "battle.h"
+/* 2026-12-09 战斗指令面板放在轮到的人头顶：导出该人站位脚底中心 x 和立绘顶端 y（原画面坐标）。
+ * 帧查找照抄 PAL_SpriteGetFrame，不调用它（桥接版里它被 --wrap 接管）。只读。 */
+static int hd_actor_x(void){WORD i=g_Battle.UI.wCurPlayerIndex;return i<=gpGlobals->wMaxPartyMemberIndex?PAL_X(g_Battle.rgPlayer[i].posOriginal):-1;}
+static int hd_actor_top(void){
+  WORD i=g_Battle.UI.wCurPlayerIndex;if(i>gpGlobals->wMaxPartyMemberIndex)return -1;
+  const BATTLEPLAYER*p=&g_Battle.rgPlayer[i];int y=PAL_Y(p->posOriginal);LPCSPRITE s=p->lpSprite;if(!s)return y-64;
+  int n=s[0]|(s[1]<<8),f=p->wCurrentFrame;if(f<0||f>=n)f=0;int off=((s[f*2]|(s[f*2+1]<<8))<<1);if(off==0x18444)off=(WORD)off;
+  return y-PAL_RLEGetHeight(&s[off]);
+}
 /* Battle backgrounds use a direct indexed copy, then PAL_ApplyWave, rather
  * than SDL blitting. Observe that boundary before fighter/effect rendering. */
 VOID __real_PAL_ApplyWave(SDL_Surface*);
@@ -203,7 +212,7 @@ EMSCRIPTEN_KEEPALIVE void PAL_HD_ReadState(void){
   if(s&&gpGlobals->g.lprgEventObject)for(int i=s->wEventObjectIndex;i<gpGlobals->g.rgScene[scene].wEventObjectIndex;i++){
     EVENTOBJECT*e=&gpGlobals->g.lprgEventObject[i];EM_ASM({Module.palNativeState.events.push({id:$0,x:$1,y:$2,state:$3,layer:$4,sprite:$5,trigger:$6,auto:$7,mode:$8});},i+1,e->x,e->y,e->sState,e->sLayer,e->wSpriteNum,e->wTriggerScript,e->wAutoScript,e->wTriggerMode);
   }
-  if(gpGlobals->fInBattle){EM_ASM({Module.palNativeState.battle=({phase:$0,result:$1});},g_Battle.Phase,g_Battle.BattleResult);for(int i=0;i<=g_Battle.wMaxEnemyIndex&&i<MAX_ENEMIES_IN_TEAM;i++){BATTLEENEMY*e=&g_Battle.rgEnemy[i];EM_ASM({Module.palNativeState.enemies.push({id:$0,hp:$1,state:$2});},e->wObjectID,e->e.wHealth,e->state);}}
+  if(gpGlobals->fInBattle){EM_ASM({Module.palNativeState.battle=({phase:$0,result:$1,actor:$2,actorX:$3,actorTop:$4});},g_Battle.Phase,g_Battle.BattleResult,(int)g_Battle.UI.wCurPlayerIndex,hd_actor_x(),hd_actor_top());for(int i=0;i<=g_Battle.wMaxEnemyIndex&&i<MAX_ENEMIES_IN_TEAM;i++){BATTLEENEMY*e=&g_Battle.rgEnemy[i];EM_ASM({Module.palNativeState.enemies.push({id:$0,hp:$1,state:$2});},e->wObjectID,e->e.wHealth,e->state);}}
 }
 #include "map.h"
 VOID __real_PAL_MapBlitToSurface(LPCPALMAP,SDL_Surface*,const SDL_Rect*,BYTE);
@@ -225,6 +234,14 @@ void __wrap_free(void*p){
     EM_ASM({Module.palBridge?.forgetNative($0,$1);},begin,end);
   }__real_free(p);
 }
+/* 2026-12-06 read-only: who is acting and with what, so the presentation layer can tell a thrown sword
+ * from a coin dart (both use fire 31) and skip enemy casts. Packs enemy|coop|role|type|object; no state is written. */
+EMSCRIPTEN_KEEPALIVE int PAL_HD_BattleAct(void){
+  if(!gpGlobals||!gpGlobals->fInBattle)return -1;
+  int p=g_Battle.wMovingPlayerIndex;if(p<0||p>gpGlobals->wMaxPartyMemberIndex)p=0;
+  const BATTLEACTION*a=&g_Battle.rgPlayer[p].action;
+  return (g_Battle.fEnemyMoving?1<<30:0)|(g_Battle.fThisTurnCoop?1<<29:0)|((gpGlobals->rgParty[p].wPlayerRole&7)<<24)|((a->ActionType&15)<<16)|(a->wActionID&0xFFFF);
+}
 #ifdef PAL_HD_QA
 /* Separate QA artifact only. Never included in production bridge exports. */
 static int qa_battle_team=-1;
@@ -240,6 +257,16 @@ EMSCRIPTEN_KEEPALIVE int PAL_HD_QA_PrepareMagic(int object,int field){
   gpGlobals->g.PlayerRoles.rgwMagic[0][role]=object;
   gpGlobals->g.PlayerRoles.rgwMP[role]=gpGlobals->g.PlayerRoles.rgwMaxMP[role]=999;
   gpGlobals->wNumBattleField=field;return 1;
+}
+/* QA fixtures (2026-12-06): give one throwable item, cash for coin darts, extra party members for co-op magic. */
+EMSCRIPTEN_KEEPALIVE int PAL_HD_QA_AddItem(int object,int count){if(!gpGlobals||object<0x3D||object>=0x128)return 0;PAL_AddItemToInventory(object,count);return 1;}
+EMSCRIPTEN_KEEPALIVE int PAL_HD_QA_SetCash(int cash){if(!gpGlobals)return 0;gpGlobals->dwCash=cash;return 1;}
+EMSCRIPTEN_KEEPALIVE int PAL_HD_QA_AddMember(int role){
+  if(!gpGlobals||gpGlobals->fInBattle||role<0||role>=MAX_PLAYER_ROLES||gpGlobals->wMaxPartyMemberIndex>=MAX_PLAYERS_IN_PARTY-1)return 0;
+  for(int i=0;i<=gpGlobals->wMaxPartyMemberIndex;i++)if(gpGlobals->rgParty[i].wPlayerRole==role)return 0;
+  int n=++gpGlobals->wMaxPartyMemberIndex;gpGlobals->rgParty[n].wPlayerRole=role;
+  gpGlobals->g.PlayerRoles.rgwHP[role]=gpGlobals->g.PlayerRoles.rgwMaxHP[role]=999;
+  gpGlobals->g.PlayerRoles.rgwMP[role]=gpGlobals->g.PlayerRoles.rgwMaxMP[role]=999;return 1;
 }
 VOID __real_PAL_StartFrame(VOID);
 VOID __wrap_PAL_StartFrame(VOID){

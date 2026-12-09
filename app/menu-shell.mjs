@@ -54,7 +54,7 @@ export function createMenuShell({sendKey,assets,getMode}) {
   let partySignature='';
   async function showParty(){
     window.Module?._PAL_HD_ReadState?.();const party=window.Module?.palNativeState?.party||[];
-    const key=JSON.stringify(party);if(key===partySignature)return;partySignature=key;partyPanel.replaceChildren();
+    const key=JSON.stringify(party);if(key===partySignature)return;partySignature=key;partyPanel.replaceChildren();partyPanel.dataset.count=String(party.length);
     for(const member of party){
       const card=document.createElement('div');card.className='menu-member';
       const portrait=document.createElement('canvas');portrait.width=156;portrait.height=182;
@@ -94,6 +94,9 @@ export function createMenuShell({sendKey,assets,getMode}) {
         const label=document.createElement('span');label.textContent=item.text||'—';
         const amount=document.createElement('small');amount.textContent=item.amount===undefined?'›':'× '+item.amount;
         button.append(mark,label,amount);button.setAttribute('data-unavailable',String(item.enabled===false));
+        // 战斗主指令：用玉章图标，按方向键摆成十字（2026-12-09）
+        const medal={'攻击':0,'仙术':1,'合击':2,'其他':3}[item.text];
+        if(current.kind==='battle-actions'&&medal!==undefined){button.dataset.icon=String(medal);const icon=document.createElement('span');icon.className='battle-medal';button.prepend(icon);}
         if(current.kind==='target'&&item.hp!==undefined){const health=document.createElement('span');health.className='target-health';health.textContent='体力 '+item.hp+' / '+item.maxHp;button.append(health);}
         if(item.enabled===false)button.setAttribute('aria-description','可查看详情，当前无法执行');
         if(item.bitmap!==undefined){
@@ -139,7 +142,34 @@ export function createMenuShell({sendKey,assets,getMode}) {
   }
   confirm.onclick=async()=>{if(!busy&&active()&&!confirm.disabled)await pulse('Enter');};
   root.querySelector('.menu-back').onclick=async()=>{if(!active())return;if(busy)pendingCancel=current.id;else await pulse('Escape');};
-  const update=event=>{current=event.detail??window.Module?.palMenuState??null;revision++;render();};
+  const update=event=>{current=event.detail??window.Module?.palMenuState??null;revision++;render();placeBattleMenu();};
   addEventListener('pal-menu-state',update);
-  return {refresh:render,root,captureScene(packet){},dispose(){clearInterval(sceneTimer);removeEventListener('pal-menu-state',update);root.remove();}};
+  // 2026-12-09 用户定：战斗指令面板跟着轮到的人走（先放状态框上方，后改为人物头顶）（原画面 320 宽；状态框左边 4 人时 14、其余 91，间距 77，框宽约 76）
+  function placeBattleMenu(){
+    const desktop=matchMedia('(min-width:601px) and (min-height:501px)').matches;
+    if(!active()||current.kind!=='battle-actions'||!desktop||!root.offsetParent){for(const k of ['left','top','bottom'])root.style.removeProperty(k);return;}
+    window.Module?._PAL_HD_ReadState?.();const s=window.Module?.palNativeState||{},n=s.party?.length||1,actor=Math.min(Math.max(s.battle?.actor??0,0),n-1);
+    const W=root.offsetParent.clientWidth,H=root.offsetParent.clientHeight,w=root.offsetWidth,h=root.offsetHeight;
+    // 2026-12-09 用户改主意：放在战场上那个人物的头顶（引擎导出立绘顶端 actorTop）；拿不到坐标时退回状态框上方
+    const head=s.battle?.actorX>=0&&s.battle?.actorTop>=0,cx=(head?s.battle.actorX:(n>=4?14:91)+77*actor+38)/320*W;
+    root.style.left=Math.round(Math.max(W*.01,Math.min(W*.99-w,cx-w/2)))+'px';
+    if(head){root.style.top=Math.round(Math.max(H*.12,s.battle.actorTop/200*H-h-H*.035))+'px';root.style.bottom='auto';}
+    else{root.style.removeProperty('top');root.style.removeProperty('bottom');}
+  }
+  // 2026-12-09 用户定：战斗主指令四枚玉章排成四宫格（先是一排只用左右键，后改四宫格），方向键按格子走。
+  // 只转换真实键盘按键（自己发给引擎的模拟按键 isTrusted=false 不拦）；原版画面（面板隐藏）和手机布局不管。
+  const rowHeld=new Set(),ROW=['攻击','仙术','合击','其他'];
+  const rowNav=event=>{
+    if(!event.isTrusted||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key))return;
+    if(event.type==='keyup'){if(rowHeld.delete(event.key)){event.preventDefault();event.stopImmediatePropagation();}return;}
+    if(!active()||current.kind!=='battle-actions'||!matchMedia('(min-width:601px) and (min-height:501px)').matches)return;
+    const items=current.items||[];if(items.length!==4||!items.every(item=>ROW.includes(item.text)))return;
+    event.preventDefault();event.stopImmediatePropagation();rowHeld.add(event.key);
+    if(busy)return;
+    // 四宫格：0 攻击 1 仙术 / 2 合击 3 其他；左右换列、上下换行，目标格用不了就不动
+    const at=items.findIndex((item,i)=>(item.index??i)===current.selected),to=event.key==='ArrowLeft'||event.key==='ArrowRight'?at^1:at^2;
+    if(at>=0&&items[to]&&items[to].enabled!==false)void choose(items[to].index??to);
+  };
+  addEventListener('keydown',rowNav,true);addEventListener('keyup',rowNav,true);
+  return {refresh:render,root,captureScene(packet){},dispose(){clearInterval(sceneTimer);removeEventListener('pal-menu-state',update);removeEventListener('keydown',rowNav,true);removeEventListener('keyup',rowNav,true);root.remove();}};
 }

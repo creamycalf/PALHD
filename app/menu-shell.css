@@ -64,6 +64,10 @@
 #menu-shell[data-kind=main] .menu-party{display:flex;position:absolute;left:5%;top:28%;width:58%;flex-direction:column;gap:14px}
 .menu-member{display:flex;align-items:center;gap:20px;padding:16px 22px;background:linear-gradient(90deg,#112d26f2,#112d2680);border-left:2px solid #d2bd82;color:#f6e5ba;max-width:500px}
 .menu-member canvas{width:78px;height:91px;object-fit:contain}.menu-member h3{font:24px KaiTi,PALTitle,serif;margin:0 0 4px}.menu-member small{font-size:12px;color:#c3c9ad}.menu-member p{font-size:12px;margin:7px 0 2px}.menu-member meter{display:block;width:190px;height:6px;accent-color:#a3c599}
+/* 四人队伍（身法槽候选版四人战斗试玩，2026-12-08）：四张卡排成两列两行，否则第四张会超出画面 */
+#menu-shell[data-kind=main] .menu-party[data-count="4"]{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.menu-party[data-count="4"] .menu-member{padding:12px 14px;gap:12px}.menu-party[data-count="4"] .menu-member canvas{width:60px;height:70px}.menu-party[data-count="4"] .menu-member meter{width:100%;max-width:150px}
+@media(max-width:600px){#menu-shell[data-kind=main] .menu-party[data-count="4"]{gap:6px}.menu-party[data-count="4"] .menu-member{padding:6px 8px;gap:6px}.menu-party[data-count="4"] .menu-member canvas{width:42px;height:49px}.menu-party[data-count="4"] .menu-member h3{font-size:18px}}
 #menu-shell[data-kind=main] .menu-option{color:#f1e1b8}
 #menu-shell[data-kind=main] .menu-option.selected{color:#243b2f}
 @media(max-width:600px){#menu-shell[data-kind=main] .menu-party{left:7%;top:20%;width:86%}.menu-member{padding:12px;gap:12px}.menu-member meter{width:130px}#menu-shell[data-kind=main] .menu-body{margin-top:auto;align-self:stretch;width:auto}#menu-shell[data-kind=main] .menu-list{display:grid;grid-template-columns:1fr 1fr}#menu-shell[data-kind=main] .menu-option{font-size:22px;padding:10px;letter-spacing:0}.menu-member canvas{width:65px;height:76px}}
@@ -79,7 +83,7 @@
 #menu-shell[data-kind=inventory] .menu-option,#menu-shell[data-kind=shop-buy] .menu-option,#menu-shell[data-kind=shop-sell] .menu-option{display:grid;grid-template-columns:44px 1fr;gap:5px 10px;font-size:19px;padding:12px;min-height:100px}
 .menu-option:has(.menu-item-icon) .menu-option-mark{display:none}.menu-option:has(.menu-item-icon) small{grid-column:2;margin-left:0;font-size:12px}
 @media(max-width:600px){#menu-shell[data-kind=inventory] .menu-option,#menu-shell[data-kind=shop-buy] .menu-option,#menu-shell[data-kind=shop-sell] .menu-option{font-size:16px;padding:8px;gap:3px 6px;min-height:85px}}
-#menu-shell[data-kind=battle-actions],#menu-shell[data-kind=target]{position:absolute;inset:auto 2% 2%;padding:10px 16px;background:linear-gradient(125deg,#193c34f5,#0b2525f5);border:1px solid #b5a270;color:#eadbb8;max-height:50%;border-radius:3px}
+#menu-shell[data-kind=battle-actions],#menu-shell[data-kind=target]{position:absolute;inset:auto auto 18.5% 2%;width:fit-content;max-width:62%;padding:10px 16px;background:linear-gradient(125deg,#193c34f5,#0b2525f5);border:1px solid #b5a270;color:#eadbb8;max-height:50%;border-radius:3px}
 #menu-shell[data-kind=battle-actions] .menu-heading,#menu-shell[data-kind=target] .menu-heading{min-height:30px;padding:0;border:0}
 #menu-shell[data-kind=battle-actions] .menu-heading small,#menu-shell[data-kind=target] .menu-heading small,#menu-shell[data-kind=battle-actions] .menu-detail,#menu-shell[data-kind=target] .menu-detail,#menu-shell[data-kind=battle-actions] .menu-help,#menu-shell[data-kind=target] .menu-help{display:none}
 #menu-shell[data-kind=battle-actions] h2,#menu-shell[data-kind=target] h2{font-size:19px;color:#eadbb8;margin:0}
@@ -89,6 +93,32 @@
 #menu-shell[data-kind=battle-actions] .menu-option.selected,#menu-shell[data-kind=target] .menu-option.selected{background:#ddc795;color:#234134}
 #menu-shell[data-kind=battle-actions] .menu-option-mark,#menu-shell[data-kind=target] .menu-option-mark,#menu-shell[data-kind=battle-actions] .menu-option small,#menu-shell[data-kind=target] .menu-option small{display:none}
 #menu-shell[data-kind=battle-actions] .menu-back,#menu-shell[data-kind=target] .menu-back{min-height:32px;padding:4px 12px;min-width:65px;color:#eadbb8;background:#274639}
+/* 2026-12-09 战斗指令面板美化（只管桌面横屏；手机竖屏、矮屏横屏沿用下面原有规则） */
+@media(min-width:601px) and (min-height:501px){
+ #menu-shell[data-kind=battle-actions],#menu-shell[data-kind=target]{--m:clamp(54px,5.4vw,96px);padding:12px 14px 12px;background:linear-gradient(180deg,#0f2f28ec,#08201bec);border:1px solid #c9a95c80;border-radius:10px;box-shadow:0 6px 18px #0008,inset 0 0 0 3px #0b241f,inset 0 0 0 4px #c9a95c33}
+ #menu-shell[data-kind=battle-actions] .menu-heading,#menu-shell[data-kind=target] .menu-heading{position:absolute;top:-11px;right:10px;min-height:0;z-index:2}
+ #menu-shell[data-kind=battle-actions] .menu-heading h2,#menu-shell[data-kind=target] .menu-heading h2{display:none}
+ #menu-shell[data-kind=battle-actions] .menu-back,#menu-shell[data-kind=target] .menu-back{min-width:0;min-height:0;padding:2px 10px;font-size:12px;line-height:18px;border-radius:10px;border:1px solid #c9a95c99;background:#14382f;color:#e9d9ae}
+ #menu-shell[data-kind=battle-actions] .menu-body,#menu-shell[data-kind=target] .menu-body{padding:0}
+ #menu-shell[data-kind=battle-actions] .menu-list,#menu-shell[data-kind=target] .menu-list{gap:8px;overflow:visible}
+ #menu-shell[data-kind=battle-actions] .menu-option,#menu-shell[data-kind=target] .menu-option{min-width:74px;min-height:38px;padding:5px 16px;font-size:clamp(15px,1.25vw,20px);letter-spacing:.08em;border:1px solid #c9a95c88;border-radius:19px;background:linear-gradient(180deg,#245446,#12352c);color:#eadbb8;box-shadow:inset 0 1px 0 #ffffff1a;transition:transform .12s,box-shadow .12s}
+ #menu-shell[data-kind=battle-actions] .menu-option.selected,#menu-shell[data-kind=target] .menu-option.selected{background:linear-gradient(180deg,#f6e3a8,#c99f4b);color:#1d3529;border-color:#fff0bf;box-shadow:0 0 12px #f2cf7a99,inset 0 1px 0 #fff8}
+ #menu-shell[data-kind=battle-actions] .menu-option[data-unavailable=true],#menu-shell[data-kind=target] .menu-option[data-unavailable=true]{filter:grayscale(1) brightness(.6)}
+ /* 主指令：四枚玉章四宫格（用户 2026-12-09 定）：上排攻击、仙术，下排合击、其他；方向键按格子走 */
+ #menu-shell[data-kind=battle-actions]:has(.menu-option[data-icon]){--m:clamp(44px,4vw,70px);padding:4px 6px 4px;background:radial-gradient(closest-side,#061612c8,#06161200);border:0;box-shadow:none}
+ #menu-shell[data-kind=battle-actions] .menu-list:has(.menu-option[data-icon]){display:grid;grid-template-columns:repeat(2,var(--m));grid-auto-rows:calc(var(--m)*1.14);gap:0 calc(var(--m)*.24);padding:0 calc(var(--m)*.12)}
+ #menu-shell[data-kind=battle-actions] .menu-option[data-icon]{position:relative;display:block;min-width:0;min-height:0;width:var(--m);height:var(--m);padding:0;border:0;border-radius:50%;background:none;box-shadow:none;transition:transform .12s,filter .12s}
+ #menu-shell .battle-medal{position:absolute;inset:0;border-radius:50%;background:url('/resources/pal98-hd/ui/scene1/jade-battle-actions-v1.png') no-repeat;background-size:200% 200%;filter:drop-shadow(0 3px 4px #000a)}
+ #menu-shell [data-icon="1"] .battle-medal{background-position:100% 0}
+ #menu-shell [data-icon="2"] .battle-medal{background-position:0 100%}
+ #menu-shell [data-icon="3"] .battle-medal{background-position:100% 100%}
+ #menu-shell[data-kind=battle-actions] .menu-option[data-icon] > span:not(.battle-medal):not(.menu-option-mark){position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);padding:0 8px;font-size:calc(var(--m)*.22);line-height:1.45;letter-spacing:.1em;white-space:nowrap;color:#eadbb8;background:#0b241fe6;border:1px solid #c9a95c88;border-radius:8px}
+ #menu-shell[data-kind=battle-actions] .menu-option[data-icon].selected{background:none;box-shadow:none;transform:scale(1.14);z-index:1}
+ #menu-shell[data-kind=battle-actions] .menu-option[data-icon].selected .battle-medal{filter:drop-shadow(0 0 7px #ffd987) drop-shadow(0 0 2px #fff3c8)}
+ #menu-shell[data-kind=battle-actions] .menu-option[data-icon].selected > span:not(.battle-medal):not(.menu-option-mark){color:#1d3529;background:linear-gradient(180deg,#f6e3a8,#c99f4b);border-color:#fff0bf}
+ #menu-shell[data-kind=battle-actions] .menu-option[data-icon][data-unavailable=true]{filter:grayscale(1) brightness(.55)}
+ #menu-shell[data-kind=battle-actions]:has(.menu-option[data-icon]) .menu-heading{display:none}
+}
 @media(max-width:600px){#menu-shell[data-kind=battle-actions],#menu-shell[data-kind=target]{position:fixed;inset:auto 8px 20px;max-height:35%}#menu-shell[data-kind=battle-actions] .menu-option,#menu-shell[data-kind=target] .menu-option{font-size:18px;min-width:82px}}
 #menu-shell .menu-option:disabled{opacity:1}
 .menu-detail .menu-seal{display:none}

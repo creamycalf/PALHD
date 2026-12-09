@@ -15,6 +15,10 @@ const touchControls=document.querySelector('.touch-controls');
 let presenter,menuShell,dialogueShell,loaded=false,running=false,mode='hd',saveSync=Promise.resolve(),lifecycleTask=Promise.resolve();
 const diagnostics={errors:[],ready:false};
 const audioState={music:true,sound:true,last:null,musicVolume:.75,soundVolume:.85};
+// ?qa=1：演示/测试用，换 QA 构建（多出布置法术、开战的测试接口），存档只放内存，不碰玩家真存档
+// ?atb=1：身法槽战斗候选引擎（2026-12-08 战斗改造第一期，用户试玩用；不加参数时和原来完全一样）
+const qaMode=new URLSearchParams(location.search).has('qa'),atbMode=new URLSearchParams(location.search).has('atb');
+const engineDir=atbMode?(qaMode?'/engine/dist/atb-candidate-qa/':'/engine/dist/atb-candidate/'):(qaMode?'/engine/dist/qa/':'/engine/dist/bridge/');
 const archiveNames=['unknown','abc','ball','data','f','fbp','fire','gop','map','mgo','pat','rgm','rng','sss','mus','sounds'];
 const audio=createPalAudio({onMusicOwnership:owned=>window.Module?._PAL_HD_MusicOwned?.(owned?1:0),onError:error=>console.warn('Audio fallback:',error.message)});
 const focus=()=>{if(running)native.focus({preventScroll:true});};
@@ -56,7 +60,7 @@ $('save-import').onchange=async e=>{
   }catch(error){$('save-status').textContent='导入失败：'+error.message;}finally{e.target.value='';}
 };
 
-const keyCodes={ArrowUp:38,ArrowLeft:37,ArrowDown:40,ArrowRight:39,PageUp:33,PageDown:34,Escape:27,Enter:13};
+const keyCodes={ArrowUp:38,ArrowLeft:37,ArrowDown:40,ArrowRight:39,PageUp:33,PageDown:34,Escape:27,Enter:13,w:87,e:69};   // w 投掷、e 使用（2026-12-06 演示页用）
 function sendKey(key,down){if(down)focus();const code=keyCodes[key];native.dispatchEvent(new KeyboardEvent(down?'keydown':'keyup',{key,code:key,keyCode:code,which:code,bubbles:true,cancelable:true}));}
 const touchInput=attachTouchInput(touchControls.querySelectorAll('[data-key]'),sendKey);
 const landscape=attachLandscapePolicy({releaseInput:()=>touchInput.releaseAll()});
@@ -83,9 +87,10 @@ try {
   const ui=await new HDUI(assets).load();
   menuShell=createMenuShell({sendKey,assets,getMode:()=>mode});
   presenter=new PALHDPresenter(output,{assets,glyphs,maps,ui,palette:palettes[0],palettes,nightPalette,scale:4});
+  if(atbMode)presenter.atb=new (await import('./engine/atb-bar.mjs')).ATBBar(presenter);
   dialogueShell=createDialogueShell({sendKey,assets,getMode:()=>mode});presenter.dialogue=dialogueShell;
   await audio.init();
-  window.Module={canvas:native,locateFile:name=>'/engine/dist/bridge/'+name,
+  window.Module={canvas:native,locateFile:name=>engineDir+name,
     print:message=>console.debug(message),printErr:message=>console.warn(message),
     palHDFrame:packet=>{presenter.present(packet);menuShell?.captureScene(packet);},
     palHDNeedsChunk:(archive,chunk)=>assets.needsChunk(archiveNames[archive],chunk)||(archiveNames[archive]==='map'&&maps.needsMap(chunk)),
@@ -99,6 +104,7 @@ try {
     onRuntimeInitialized:async()=>{
       try{const FS=Module.FS;
         if(isPreSuzhouTrial){FS.mkdir('/trial-pre-suzhou');FS.mount(Module.IDBFS,{},'/trial-pre-suzhou');FS.symlink('/trial-pre-suzhou','/data');}
+        else if(qaMode)FS.mkdir('/data');
         else{FS.mkdir('/data');FS.mount(Module.IDBFS,{},'/data');}
         await new Promise((resolve,reject)=>FS.syncfs(true,e=>e?reject(e):resolve()));
         const response=await fetch('/resources/pal98-runtime.zip');if(!response.ok)throw Error('游戏资源读取失败');
@@ -109,15 +115,36 @@ try {
       }catch(error){fail(error);}
     }
   };
-  const script=document.createElement('script');script.src='/engine/dist/bridge/sdlpal.js';script.onerror=()=>fail(Error('引擎文件读取失败'));document.body.append(script);
+  const script=document.createElement('script');script.src=engineDir+'sdlpal.js';script.onerror=()=>fail(Error('引擎文件读取失败'));document.body.append(script);
   $('start').onclick=async()=>{if(running||!loaded)return;void landscape.request();await audio.unlock();running=true;$('welcome').hidden=true;focus();$('runtime-status').textContent='存档保存在本机';
     Module.cwrap('EMSCRIPTEN_main','number',['number','number'],{async:true})(0,0).catch(fail);
     setInterval(()=>{void syncSaves().catch(error=>console.warn('Save sync:',error));},5000);
+    if(atbMode&&new URLSearchParams(location.search).has('four'))startFourPartyTrial();
   };
 }catch(error){fail(error);}
 
+/** 四人战斗试玩（2026-12-08，用户要求“做好四人战斗，我直接试玩”）：?atb=1&four=1。
+ * 读档进入野外、不在战斗时调用一次引擎导出，把队伍补到李逍遥、赵灵儿、林月如 + 第四人（默认巫后，four=4 为阿奴）；之后每次读档再补一次。 */
+function startFourPartyTrial(){
+  let joined=false;
+  // four=1 或不写数值：第四人用巫后（阿奴战斗图待重画，2026-12-08 用户要求先换人）；four=4 用阿奴
+  const fourth=Number(new URLSearchParams(location.search).get('four'))===4?4:3;
+  const tip=document.createElement('div');
+  tip.style.cssText='position:fixed;left:50%;transform:translateX(-50%);top:22px;z-index:50;padding:6px 12px;border-radius:8px;background:rgba(10,12,18,.78);color:#f2d27a;font:bold 15px "Microsoft YaHei",sans-serif;pointer-events:none;transition:opacity .6s';
+  document.body.append(tip);
+  setInterval(()=>{
+    const M=window.Module;if(!M?._PAL_HD_ATB_JoinFour)return;
+    try{M._PAL_HD_ReadState();}catch{return;}
+    const s=M.palNativeState;if(!s?.inMainGame||s.inBattle){if(!s?.inMainGame)joined=false;return;}
+    if(joined||s.enteringScene)return;   //每次读档只补一次；剧情里换人、离队之后不再强行补回
+    const n=M._PAL_HD_ATB_JoinFour(fourth);joined=true;
+    tip.textContent=`试玩：四人队伍（${n} 人）· 请存到单独的存档位`;tip.style.opacity='1';
+    setTimeout(()=>{tip.style.opacity='0.35';},6000);
+  },700);
+}
+
 if(new URLSearchParams(location.search).has('test'))window.palFullTest={
   state:()=>({ready:diagnostics.ready,running,mode,errors:[...diagnostics.errors],stats:presenter?{...presenter.stats}:null,scene:presenter?.latest?.scene,viewport:presenter?.latest?.viewport,frame:presenter?.latest?.frame,inBattle:presenter?.latest?.inBattle,nativeHash:window.Module?._PAL_HD_ScreenHash?.()}),
-  get presenter(){return presenter;},get audio(){return audio;},setMode
+  get presenter(){return presenter;},get audio(){return audio;},setMode,sendKey
 };
 

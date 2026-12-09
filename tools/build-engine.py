@@ -6,7 +6,11 @@ import hashlib,json,os,subprocess,sys,concurrent.futures,shutil,time
 ROOT=Path(__file__).resolve().parents[1];ENGINE=ROOT/'engine';SRC=ENGINE/'sdlpal';SDK=ROOT/'vendor/emsdk-main';BUILD=ENGINE/'build';DIST=ENGINE/'dist'
 QA='--qa' in sys.argv
 BRIDGE='--bridge' in sys.argv or QA
+# --atb: user-requested ATB wait-mode battle (2026-12-04), separate build dir and candidate output; default builds unchanged.
+ATB='--atb' in sys.argv
+if ATB:BUILD=ENGINE/'build-atb'
 if BRIDGE:DIST=DIST/('qa' if QA else 'bridge')
+if ATB:DIST=ENGINE/'dist'/('atb-candidate-qa' if QA else 'atb-candidate' if BRIDGE else 'atb-candidate-plain')
 if '--output-dir' in sys.argv:DIST=(ROOT/sys.argv[sys.argv.index('--output-dir')+1]).resolve()
 PYTHON=sys.executable;EMCC=SDK/'upstream/emscripten/emcc.py';EMXX=SDK/'upstream/emscripten/em++.py'
 for d in [BUILD,DIST]:d.mkdir(parents=True,exist_ok=True)
@@ -81,6 +85,16 @@ if BRIDGE:
     dialog_patcher=ROOT/'tools/patch-dialog-observer.py'
     sources=runpy.run_path(str(dialog_patcher))['patch_dialog_sources'](sources,SRC,BUILD)
     sources.append(ENGINE/'bridge/pal_dialog_observer.c')
+# 逍遥神剑两段掉血（2026-12-06，用户要求）：构建目录里的 fight.c 副本，ATB 变体另有 fight.c 改动，暂不叠加
+if not ATB:
+    import runpy
+    sources=runpy.run_path(str(ROOT/'tools/patch-split-damage.py'))['patch_split_damage'](sources,SRC,BUILD)
+atb_digest=''
+if ATB:
+    import runpy
+    sources,atb_stage=runpy.run_path(str(ENGINE/'bridge/pal_atb_wait.py'))['patch_atb_sources'](sources,SRC,BUILD,ENGINE)
+    flags=['-I'+str(atb_stage)]+[f for f in flags if f!='-DPAL_CLASSIC=1']+['-DENABLE_REVISIED_BATTLE=1']
+    atb_digest=hashlib.sha256(b''.join(p.read_bytes() for p in sorted(atb_stage.glob('*.h')))).hexdigest()
 def compile_one(p):
     key=str(p.relative_to(ENGINE)).replace('\\','_').replace('/','_');obj=BUILD/(key+'.o');log=BUILD/(key+'.log');cpp=p.suffix=='.cpp'
     args=[PYTHON,EMXX if cpp else EMCC,*flags]
@@ -94,6 +108,7 @@ def compile_one(p):
         if BRIDGE:header_digest+=sha(ENGINE/'bridge/pal_menu_observer.h')+sha(ENGINE/'bridge/pal_battle_menu_observer.inc')
     if BRIDGE and (p.parent.name=='dialog-observer' or p.name=='pal_dialog_observer.c'):
         header_digest+=sha(ENGINE/'bridge/pal_dialog_observer.h')
+    header_digest+=atb_digest
     args+=['-c',p,'-o',obj]
     fingerprint=hashlib.sha256((sha(p)+header_digest+json.dumps([str(a) for a in args])+sha(SDK/'.emscripten')).encode()).hexdigest();fp=BUILD/(key+'.sha')
     if not(obj.exists() and fp.exists() and fp.read_text()==fingerprint):run(args,log);fp.write_text(fingerprint)
@@ -104,12 +119,18 @@ link=[PYTHON,EMXX,*flags,*objects,'-o',DIST/'sdlpal.js','--no-entry','-lidbfs.js
 if BRIDGE:
     names=['PAL_MKFReadChunk','PAL_MKFDecompressChunk','YJ1_Decompress','YJ2_Decompress','PAL_SpriteGetFrame','PAL_RLEBlitToSurface','PAL_RLEBlitToSurfaceWithShadow','PAL_RLEBlitWithColorShift','PAL_RLEBlitMonoColor','PAL_FBPBlitToSurface','PAL_DrawCharOnSurface','SDL_UpperBlit','SDL_FillRect','SDL_FreeSurface','VIDEO_SetPalette','VIDEO_UpdateScreen','PAL_MapBlitToSurface','free','AUDIO_PlayMusic','AUDIO_PlaySound','AUDIO_EnableMusic','AUDIO_MusicEnabled','AUDIO_EnableSound','AUDIO_IncreaseVolume','AUDIO_DecreaseVolume']
     names.extend(['PAL_ApplyWave','SDL_CreateRenderer','PAL_BattleFadeScene'])
-    link += ['--pre-js',ENGINE/'bridge/pal_hd_bridge.js',*[f'-Wl,--wrap={n}' for n in names],"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState']"]
-if QA:link += ['-Wl,--wrap=PAL_StartFrame',"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState','_PAL_HD_QA_QueueBattle','_PAL_HD_QA_PrepareMagic','_PAL_HD_QA_QueueRNG']"]
+    link += ['--pre-js',ENGINE/'bridge/pal_hd_bridge.js',*[f'-Wl,--wrap={n}' for n in names],"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState','_PAL_HD_BattleAct']"]
+if QA:link += ['-Wl,--wrap=PAL_StartFrame',"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState','_PAL_HD_QA_QueueBattle','_PAL_HD_QA_PrepareMagic','_PAL_HD_QA_QueueRNG','_PAL_HD_BattleAct','_PAL_HD_QA_AddItem','_PAL_HD_QA_SetCash','_PAL_HD_QA_AddMember']"]
+# 四人战斗试玩入口只在身法槽候选版导出（2026-12-08）
+if ATB and BRIDGE:link[-1]=link[-1].replace("'_PAL_HD_ReadState'","'_PAL_HD_ReadState','_PAL_HD_ATB_JoinFour'")
+# 补测用状态入口只在身法槽 QA 版导出（2026-12-09）
+if ATB and QA:link[-1]=link[-1].replace("'_PAL_HD_ReadState'","'_PAL_HD_ReadState','_PAL_HD_ATB_QA_Status'")
 run(link,BUILD/('link-qa.log' if QA else 'link-bridge.log' if BRIDGE else 'link.log'))
 shutil.copyfile(SRC/'emscripten/jszip.min.js',DIST/'jszip.min.js')
-record=dict(emscripten='4.0.23',sourceManifest='../../source-manifest.json' if BRIDGE else '../source-manifest.json',sourceFilesVerified=len(manifest),compileUnits=len(sources),logicModified=False,bridge=BRIDGE,qaOnly=QA,classicBattle=True,platformAdaptation='generated adapter substitutes SDL_setenv for SDL3 SDL_setenv_unsafe',seconds=round(time.time()-started,1),artifacts={p.name:dict(bytes=p.stat().st_size,sha256=sha(p)) for p in DIST.glob('sdlpal.*') if p.suffix in ['.js','.wasm']})
+record=dict(emscripten='4.0.23',sourceManifest='../../source-manifest.json' if BRIDGE else '../source-manifest.json',sourceFilesVerified=len(manifest),compileUnits=len(sources),logicModified=False,bridge=BRIDGE,qaOnly=QA,classicBattle=not ATB,platformAdaptation='generated adapter substitutes SDL_setenv for SDL3 SDL_setenv_unsafe',seconds=round(time.time()-started,1),artifacts={p.name:dict(bytes=p.stat().st_size,sha256=sha(p)) for p in DIST.glob('sdlpal.*') if p.suffix in ['.js','.wasm']})
 if BRIDGE:record['presentationPatch']={p.name:sha(p) for p in [layout_patch,layout_header,rng_source,menu_patcher,ENGINE/'bridge/pal_menu_observer.c',ENGINE/'bridge/pal_menu_observer.h',ENGINE/'bridge/pal_battle_menu_observer.inc',dialog_patcher,ENGINE/'bridge/pal_dialog_observer.c',ENGINE/'bridge/pal_dialog_observer.h',ENGINE/'bridge/pal_hd_bridge.js']}
 record['logicModified']=True
 record['compatibilityPatch']={'file':'bridge/pal_scene_edge.patch','sha256':sha(edge_patch),'scope':'Allow valid native touch-trigger tiles through viewport-only edge guard; original MAP and event collision still apply','sourceSnapshotsUnchanged':True}
+if not ATB:record['splitDamagePatch']=dict(file='tools/patch-split-damage.py',sha256=sha(ROOT/'tools/patch-split-damage.py'),scope='User-requested 2026-12-06: object 347 (逍遥神剑) attack-all damage shown in two drops (40% then 60%); total unchanged; other magic untouched')
+if ATB:record['atbWaitPatch']=dict(file='bridge/pal_atb_wait.py',sha256=sha(ENGINE/'bridge/pal_atb_wait.py'),scope='User-requested ATB wait-mode battle; classic status/equipment/coop/collect rules restored; see pal-25d/docs/DESIGN_身法槽战斗与招式编排提效_2026-12-04.md')
 (DIST/'build-manifest.json').write_text(json.dumps(record,indent=2));print(json.dumps(record,indent=2),flush=True)

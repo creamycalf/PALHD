@@ -8,15 +8,15 @@
   "qaOnly": false,
   "classicBattle": true,
   "platformAdaptation": "generated adapter substitutes SDL_setenv for SDL3 SDL_setenv_unsafe",
-  "seconds": 8.4,
+  "seconds": 8.9,
   "artifacts": {
     "sdlpal.js": {
-      "bytes": 251757,
-      "sha256": "458064f6009e0477e884b572d15a6808b30e67c60320a6cea7491cd6c2788bd6"
+      "bytes": 251893,
+      "sha256": "1a8025a4b6a8f7fde6dc0323f3d65b783f4f778588758e2a76f0265f47a1a276"
     },
     "sdlpal.wasm": {
-      "bytes": 4878875,
-      "sha256": "3672c27b0021d35ce0a5e9cfe50d88c0f485eb80ebbb913d566cbe8a8815fd2f"
+      "bytes": 4880049,
+      "sha256": "7bf2eea42a258931be80df96663d09f6f1427edb7fc49195e4ea8d522c32caf0"
     }
   },
   "presentationPatch": {
@@ -37,5 +37,10 @@
     "sha256": "44632ad28f5dac34b39acb2653b8cc65b209d2a8c142ffc99303400ebd014f98",
     "scope": "Allow valid native touch-trigger tiles through viewport-only edge guard; original MAP and event collision still apply",
     "sourceSnapshotsUnchanged": true
+  },
+  "splitDamagePatch": {
+    "file": "tools/patch-split-damage.py",
+    "sha256": "0aa130630413ad60d33eeb5b37bf911fc7f7d47f2a25e5fb7d009d88e1944795",
+    "scope": "User-requested 2026-12-06: object 347 (\u900d\u9065\u795e\u5251) attack-all damage shown in two drops (40% then 60%); total unchanged; other magic untouched"
   }
 }

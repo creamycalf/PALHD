@@ -1,6 +1,7 @@
 import {paintIndexed,surfacePixels,rgbaPixels,differingSpans} from './graphics.mjs';
 import {battleWaveOffsets} from './battle-background.mjs';
 import {nightPaletteGains} from './night-palette.mjs';
+import {BattleFX} from './battle-fx.mjs';
 
 const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;};
 const clipObject=r=>r?{x:r[0],y:r[1],width:r[2],height:r[3]}:null;
@@ -17,6 +18,8 @@ export class PALHDPresenter {
     this.surfaces=new Map();this.scratch=canvas(1,1);this.enabled=true;
     this.stats={frames:0,replacements:0,glyphs:0,unobservedPixels:0,overflows:0,presentMs:0,maxPresentMs:0,battleBackgrounds:0,battleWaves:0,waveFallbacks:0,sceneWaves:0,sceneWaveFallbacks:0};
     this.tileCache=new Map();this.tileCacheBytes=0;this.coverage=new Map();this.lastCorrections=[];
+    // 战斗演出（只改画面层）；地址栏加 ?fx=0 关闭
+    this.fx=new BattleFX(this,{enabled:!/[?&]fx=0(&|$)/.test(globalThis.location?.search??'')});
   }
   make(snapshot) {
     if(snapshot.depth!==8)return null;
@@ -83,6 +86,7 @@ export class PALHDPresenter {
       n.pixels.set(data.subarray(at,at+width),(top+row)*n.width+left);
       state.basis.set(basis.subarray(at,at+width),(top+row)*n.width+left);
     }
+    if(this.enabled&&this.fx.sceneBlit(state,source,{left,top,width,height,originX,originY}))return;
     state.context.drawImage(source.high,originX*this.scale,originY*this.scale,width*this.scale,height*this.scale,left,top,width,height);
   }
   battleFadeEvent(state,e){
@@ -101,7 +105,9 @@ export class PALHDPresenter {
     const ctx=state.context;
     ctx.save();ctx.setTransform(1,0,0,1,0,0);
     ctx.globalCompositeOperation='copy';ctx.drawImage(fade.before,0,0);
-    ctx.globalCompositeOperation='source-over';ctx.globalAlpha=Math.min(1,(e.step+1)/72);
+    // 原版 72 次刷新里颜色逐格逼近，前半段就基本换完；线性 72 步会让死去的敌人多留约 1 秒（2026-12-08 用户反馈“人物消失的慢”）
+    const p=Math.min(1,(e.step+1)/40);
+    ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1-(1-p)*(1-p);
     ctx.drawImage(target.high,0,0);ctx.restore();
     state.basis.set(target.basis);
   }
@@ -134,7 +140,7 @@ export class PALHDPresenter {
   }
   battleBackground(state,e){
     const source=this.surfaces.get(e.source);if(!source)return;
-    this.stats.battleBackgrounds++;if(e.wave)this.stats.battleWaves++;
+    this.stats.battleBackgrounds++;if(e.wave)this.stats.battleWaves++;this.fx.sceneStart(state.id);
     this.reconcile(source,e.sourceSnapshot);
     const actual=surfacePixels(e.snapshot),wave=battleWaveOffsets(source.native,actual,e.colorShift,e.wave,this.nextWavePhase??0);
     if(e.wave)this.nextWavePhase=(wave.phase+1)%32;
@@ -146,6 +152,7 @@ export class PALHDPresenter {
     else if(wave.matched)this.drawWaveRows(state,source.high,source.basis,wave.offsets);
     else{ctx.filter='none';this.bitmap(ctx,actual,0,0);state.basis.fill(0);this.stats.waveFallbacks++;}
     ctx.restore();state.native=actual;
+    this.fx.groundLayer?.(state);   // 地面破坏（裂缝、坑、焦痕、霜）：画在背景上、人物下面
   }
   draw(state,e) {
     const bitmap={width:e.width,height:e.height,pixels:e.pixels,alpha:e.alpha};
@@ -156,6 +163,9 @@ export class PALHDPresenter {
     paintIndexed(state.native,bitmap,e.x,e.y,{shadow:e.shadow,colorShift:e.colorShift,mono:e.mono?e.color:null});
     if(!e.shadow)this.paintBasis(state,bitmap,e.x,e.y);
     if(this.enabled&&this.dialogue?.enabled()&&(e.dialoguePortrait||e.dialogueAdornment))return;
+    // 原版四个圆形指令图标（攻击/仙术/合击/其他）：高清版用状态框上方的“战斗指令”面板代替（2026-12-09）。
+    // 面板挪到状态框上方后只盖住图标一半，露出的半截很乱；四人时图标还压在第一个状态框上。原版画面不变。
+    if(this.enabled&&e.archive==='data'&&e.chunk===9&&e.frame>=40&&e.frame<=43)return;
     if(this.enabled&&this.ui?.draw(state.context,e)){this.stats.replacements++;return;}
     if(this.enabled&&e.archive==='gop'&&!state.mapDrawing&&this.maps?.cover(state,e,(context=state.context)=>this.bitmap(context,bitmap,e.x,e.y,tileKey)))return;
     if(e.shadow) {
@@ -168,11 +178,13 @@ export class PALHDPresenter {
       this.scratch.getContext('2d').putImageData(new ImageData(data,e.width,e.height),0,0);
       ctx.drawImage(this.scratch,e.x,e.y);ctx.restore();return;
     }
+    if(this.enabled&&!e.mono&&this.fx.observe(state,e))return;
     if(this.enabled&&!e.mono&&this.assets?.has(e.archive,e.chunk,e.frame)) {
       state.context.save();
       if(e.colorShift)state.context.filter=`brightness(${Math.max(0,1+e.colorShift/15)})`;
       const drawn=this.assets.draw(state.context,e.archive,e.chunk,e.frame,e.x,e.y,e.width,e.height);
-      state.context.restore();if(drawn){this.paintBasis(state,bitmap,e.x,e.y,this.assets.paletteBasis(e.archive,e.chunk,e.frame));this.stats.replacements++;return;}
+      state.context.restore();if(drawn){this.paintBasis(state,bitmap,e.x,e.y,this.assets.paletteBasis(e.archive,e.chunk,e.frame));this.stats.replacements++;
+        this.fx.afterSprite(state,e,g=>this.assets.draw(g,e.archive,e.chunk,e.frame,0,0,e.width,e.height));return;}
     }
     if(e.colorShift||e.mono) {
       const shifted={...bitmap,pixels:new Uint8Array(bitmap.pixels.length)};
@@ -199,7 +211,7 @@ export class PALHDPresenter {
   present(packet) {
     const started=performance.now();
     this.stats.frames++;if(packet.overflow)this.stats.overflows++;
-    this.lastCorrections=[];
+    this.lastCorrections=[];this.fx.begin(packet);
     for(const snapshot of packet.surfaces)if(snapshot.initial&&!this.surfaces.has(snapshot.id))this.make(snapshot);
     for(const e of packet.events) {
       if(e.archive&&e.archive!=='gop')this.coverage.set(`${e.archive}:${e.chunk}:${e.frame}`,{archive:e.archive,chunk:e.chunk,frame:e.frame,width:e.width,height:e.height});
@@ -227,14 +239,17 @@ export class PALHDPresenter {
       if(this.assets?.draw(state.context,e.archive,e.chunk,e.frame,e.x,e.y,e.width,e.height))return;
       if(e.pixels)this.bitmap(state.context,e,e.x,e.y);
     });
+    this.fx.endPacket();
     if(this.output.width!==state.high.width||this.output.height!==state.high.height){this.output.width=state.high.width;this.output.height=state.high.height;}
     this.context.drawImage(state.high,0,0);
-    this.applyPalette(state);
+    const tinted=this.applyPalette(state);
+    this.fx.present(this.context,tinted);
+    this.atb?.draw(this.context);   // 身法条（只在 ?atb=1 时挂载，见 atb-bar.mjs）
     this.latest=packet;
     const elapsed=performance.now()-started;this.stats.presentMs+=elapsed;this.stats.maxPresentMs=Math.max(this.stats.maxPresentMs,elapsed);
   }
   applyPalette(state) {
-    const p=this.palette;if(!p)return;
+    const p=this.palette;if(!p)return false;
     const nightGains=this.enabled?nightPaletteGains(this.reference,this.nightPalette,p):null;
     const bases=new Set(state.basis),tables=new Map();let changes=false;
     for(const basis of bases){const r=this.references[basis]??this.reference;
@@ -245,7 +260,7 @@ export class PALHDPresenter {
       for(let i=0;i<256;i++){const at=i*4,oldPeak=Math.max(r[at],r[at+1],r[at+2]),gain=oldPeak?Math.max(p[at],p[at+1],p[at+2])/oldPeak:globalGain;table[at]=gain;for(let c=0;c<3;c++)table[at+1+c]=p[at+c]-r[at+c]*gain;}
       tables.set(basis,table);
     }
-    if(!changes)return;
+    if(!changes)return false;
     const image=this.context.getImageData(0,0,this.output.width,this.output.height),rgba=image.data;
     const sc=this.scale,sw=state.native.width,dw=this.output.width;
     for(let y=0;y<state.native.height;y++)for(let x=0;x<sw;x++) {
@@ -258,6 +273,6 @@ export class PALHDPresenter {
         for(let c=0;c<3;c++)rgba[at+c]=hdNight?rgba[at+c]*nightGains[c]:rgba[at+c]*gain+table[index+c+1];
       }
     }
-    this.context.putImageData(image,0,0);
+    this.context.putImageData(image,0,0);return true;
   }
 }
