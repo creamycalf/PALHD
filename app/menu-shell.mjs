@@ -1,9 +1,41 @@
 /** Accessible HD menu surface; transactions and focus remain in PAL. */
+import {createCheatPanel} from './cheat-panel.mjs';
 export function createMenuShell({sendKey,assets,getMode}) {
   const root=document.createElement('section');root.id='menu-shell';root.hidden=true;
   root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');
   root.innerHTML='<header class="menu-heading"><div><small>仙剑奇侠传 · 故梦新绘</small><h2></h2></div><button class="menu-back" type="button">返回</button></header><div class="menu-body"><nav class="menu-list" aria-label="菜单选项"></nav><aside class="menu-detail"><span class="menu-seal">仙</span><h3></h3><p class="menu-description"></p><p class="menu-meta"></p><button class="menu-confirm" type="button">确认</button></aside></div><footer class="menu-help">点选查看 · 确认执行　｜　方向键选择 · 回车确认 · Esc 返回</footer>';
   document.querySelector('#stage').append(root);
+  // 2026-12-16 用户定菜单换成"水墨叠在游戏上"（方案 I，见 pal-25d/docs/DESIGN_水墨菜单落地_2026-12-16.md）；?menu=old 或 localStorage pal-menu-style=old 回到旧样式
+  const inkStyle=new URLSearchParams(location.search).get('menu')!=='old'&&localStorage.getItem('pal-menu-style')!=='old';
+  document.body.classList.toggle('menu-ink',inkStyle);
+  let cheatFocus=false;
+  const cheat=createCheatPanel();
+  const cheatEntry=document.createElement('button');cheatEntry.type='button';cheatEntry.className='menu-option menu-cheat';
+  cheatEntry.innerHTML='<span>金手指<span class="menu-sub">银两、回满、无敌等，默认全关</span></span>';
+  cheatEntry.onclick=()=>{cheatFocus=true;render();openCheat();};
+  function openCheat(){document.querySelector('#cheat-panel')?.style.setProperty('--menu-scene',root.style.getPropertyValue('--menu-scene'));cheat.open(()=>{render();});}
+  // 主菜单在「系统」上再按下键 → 落到「金手指」；上键回去；回车打开。只拦真实键盘（模拟按键不拦）
+  addEventListener('keydown',e=>{
+    if(!e.isTrusted||!inkStyle||cheat.isOpen||!current||current.kind!=='main'||root.hidden)return;
+    const last=(current.items?.length||1)-1;
+    if(!cheatFocus&&e.key==='ArrowDown'&&current.selected===last){e.preventDefault();e.stopImmediatePropagation();cheatFocus=true;render();return;}
+    if(!cheatFocus)return;
+    if(e.key==='ArrowUp'||e.key==='ArrowDown'){e.preventDefault();e.stopImmediatePropagation();if(e.key==='ArrowUp'){cheatFocus=false;render();}return;}
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopImmediatePropagation();openCheat();return;}
+    if(e.key==='Escape')cheatFocus=false;
+  },true);
+  // 存档栏：直接读存档文件头（布局见 engine/sdlpal/global.c SAVEDGAME_COMMON），列出第几次存档、同行、修行、银两、存档时间
+  const ROLE_NAMES=['李逍遥','赵灵儿','林月如','巫后','阿奴','—'];
+  function readSlot(n){
+    try{const FS=window.Module?.FS;if(!FS)return null;const path='/data/'+n+'.rpg';const b=FS.readFile(path);if(!b||b.length<700)return null;
+      const dv=new DataView(b.buffer,b.byteOffset,b.byteLength),w=o=>dv.getUint16(o,true);
+      const times=w(0),count=Math.min(w(6),4)+1,cash=dv.getUint32(40,true),people=[];
+      for(let i=0;i<count;i++){const r=w(44+i*10);if(r>5)continue;people.push(ROLE_NAMES[r]+' 修行'+w(580+r*2));}
+      let when='';try{const t=FS.stat(path).mtime;const d=new Date(t);if(d.getFullYear()>2000)when=(d.getMonth()+1)+'月'+d.getDate()+'日 '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');}catch{}
+      return {line:people.map(p=>p.split(' ')[0]).join('、')+'　'+people[0]?.split(' ')[1],detail:'同行：'+people.join('，')+'\n银两：'+cash.toLocaleString()+'\n第 '+times+' 次存档'+(when?'\n存于 '+when:'')};
+    }catch{return null;}
+  }
+  const mainSubs={状态:'查看同伴的修行、数值与装备',仙术:'施展仙术，疗伤或驱邪',物品:'使用、装备物品',系统:'存档、读档与设置'};
   const list=root.querySelector('.menu-list'),confirm=root.querySelector('.menu-confirm');
   const preview=document.createElement('canvas');preview.className='menu-preview';preview.width=192;preview.height=192;preview.hidden=true;root.querySelector('.menu-seal').after(preview);
   let previewKey=null;
@@ -24,7 +56,7 @@ export function createMenuShell({sendKey,assets,getMode}) {
     const member=current?.items?.[current.selected];if(!member)return;
     const key=JSON.stringify(member);if(statusSignature===key)return;statusSignature=key;statusCard.replaceChildren();
     const heading=document.createElement('div');heading.className='status-identity';
-    const portrait=document.createElement('canvas');portrait.width=234;portrait.height=273;
+    const portrait=document.createElement('canvas');portrait.width=312;portrait.height=364;
     const title=document.createElement('div'),name=document.createElement('h2');name.textContent=member.text;
     const level=document.createElement('p');level.textContent='修行 '+member.level;title.append(name,level);
     if(member.exp!==undefined){const exp=document.createElement('p');exp.textContent='历练 '+member.exp+' / '+member.nextExp;title.append(exp);}
@@ -43,7 +75,7 @@ export function createMenuShell({sendKey,assets,getMode}) {
       label.textContent=slots[item.slot]||'装备';name.textContent=item.text||'未装备';card.append(label,icon,name);equipment.append(card);
       if(item.object)void assets.preloadChunk('ball',item.bitmap).then(()=>{const ctx=icon.getContext('2d');ctx.scale(2,2);assets.draw(ctx,'ball',item.bitmap,0,0,0,48,48);}).catch(()=>{});
     }statusCard.append(equipment);
-    try{await assets.preloadChunk('rgm',member.avatar);const ctx=portrait.getContext('2d');ctx.scale(3,3);assets.draw(ctx,'rgm',member.avatar,0,0,0,78,91);}catch{}
+    try{await assets.preloadChunk('rgm',member.avatar);const ctx=portrait.getContext('2d');ctx.scale(4,4);assets.draw(ctx,'rgm',member.avatar,0,0,0,78,91);}catch{}
   }
   let sceneImage='';
   const sceneTimer=setInterval(()=>{
@@ -57,7 +89,7 @@ export function createMenuShell({sendKey,assets,getMode}) {
     const key=JSON.stringify(party);if(key===partySignature)return;partySignature=key;partyPanel.replaceChildren();partyPanel.dataset.count=String(party.length);
     for(const member of party){
       const card=document.createElement('div');card.className='menu-member';
-      const portrait=document.createElement('canvas');portrait.width=156;portrait.height=182;
+      const portrait=document.createElement('canvas');portrait.width=312;portrait.height=364;
       const info=document.createElement('div'),name=document.createElement('h3');name.textContent=member.name||'队员';info.append(name);
       const level=document.createElement('small');level.textContent='修行 '+member.level;info.append(level);
       for(const [label,value,max] of [['体力',member.hp,member.maxHp],['真气',member.mp,member.maxMp]]){
@@ -65,23 +97,25 @@ export function createMenuShell({sendKey,assets,getMode}) {
         const bar=document.createElement('meter');bar.min=0;bar.max=Math.max(1,max);bar.value=value;bar.setAttribute('aria-label',label);info.append(row,bar);
       }
       card.append(portrait,info);partyPanel.append(card);
-      const chunk=member.avatar;portrait.dataset.avatar=String(chunk);if(Number.isInteger(chunk))try{await assets.preloadChunk('rgm',chunk);const ctx=portrait.getContext('2d');ctx.scale(2,2);assets.draw(ctx,'rgm',chunk,0,0,0,78,91);}catch{}
+      const chunk=member.avatar;portrait.dataset.avatar=String(chunk);if(Number.isInteger(chunk))try{await assets.preloadChunk('rgm',chunk);const ctx=portrait.getContext('2d');ctx.scale(4,4);assets.draw(ctx,'rgm',chunk,0,0,0,78,91);}catch{}
     }
   }
   const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   const pulse=async key=>{sendKey(key,true);try{await delay(85);}finally{sendKey(key,false);}await delay(120);};
-  const titles={menu:'江湖行囊',start:'故梦新绘',main:'行走江湖',inventory:'物品',magic:'仙术','shop-buy':'购买物品','shop-sell':'出售物品','save-slots':'存档',confirm:'请确认',system:'系统','battle-actions':'战斗指令',target:'选择目标'};
+  const titles={menu:'江湖行囊',start:'故梦新绘',main:'行走江湖',inventory:'物品',magic:'仙术','shop-buy':'购买物品','shop-sell':'出售物品','save-slots':'存档',confirm:'请确认',system:'系统','battle-actions':'战斗指令',target:'选择目标','gu-note':'炼蛊笔记'};
   const active=()=>current&&!root.hidden;
   function render(){
     root.hidden=!current||getMode()!=='hd';document.body.classList.toggle('hd-menu-open',!root.hidden);
     if(root.hidden)return;
     root.dataset.kind=current.kind;
+    window.Module?._PAL_HD_ReadState?.();root.dataset.battle=String(!!window.Module?.palNativeState?.inBattle);
+    root.dataset.cheatFocus=String(cheatFocus&&current.kind==='main');
     if(current.kind==='main'&&sceneImage)root.style.setProperty('--menu-scene',`url("${sceneImage}")`);
     if(current.kind==='main')void showParty();
     if(current.kind==='status')void showStatus();
     if(current.kind==='status'){statusControls.children[0].disabled=current.selected<=0;statusControls.children[1].disabled=current.selected>=current.items.length-1;}
     root.querySelector('.menu-help').textContent=['start','main'].includes(current.kind)?'点选进入 · 方向键选择 · 回车确认 · Esc 返回':'点选查看 · 确认执行　｜　方向键选择 · 回车确认 · Esc 返回';
-    root.querySelector('h2').textContent=current.title||titles[current.kind]||'江湖行囊';
+    root.querySelector('h2').textContent=current.title||(current.kind==='save-slots'&&slotMode==='load'?'读档':null)||titles[current.kind]||'江湖行囊';
     root.setAttribute('aria-label',root.querySelector('h2').textContent);
     const items=current.items||[];
     if(current.kind==='menu')root.querySelector('h2').textContent=items.some(i=>i.text.includes('装备'))?'物品':'请选择';
@@ -92,8 +126,9 @@ export function createMenuShell({sendKey,assets,getMode}) {
         const button=document.createElement('button');button.type='button';button.className='menu-option';button.dataset.index=item.index??i;
         const mark=document.createElement('span');mark.className='menu-option-mark';mark.textContent=String(i+1).padStart(2,'0');
         const label=document.createElement('span');label.textContent=item.text||'—';
-        const amount=document.createElement('small');amount.textContent=item.amount===undefined?'›':'× '+item.amount;
-        button.append(mark,label,amount);button.setAttribute('data-unavailable',String(item.enabled===false));
+        const amount=document.createElement('small');amount.textContent=item.amount!==undefined?'× '+item.amount:(inkStyle&&item.price!==undefined?item.price+' 两':(inkStyle?'':'›'));
+        button.append(mark,label,amount);
+        if(current.kind==='main'&&mainSubs[item.text]){const sub=document.createElement('span');sub.className='menu-sub';sub.textContent=mainSubs[item.text];label.append(sub);}button.setAttribute('data-unavailable',String(item.enabled===false));
         // 战斗主指令：用玉章图标，按方向键摆成十字（2026-12-09）
         const medal={'攻击':0,'仙术':1,'合击':2,'其他':3}[item.text];
         if(current.kind==='battle-actions'&&medal!==undefined){button.dataset.icon=String(medal);const icon=document.createElement('span');icon.className='battle-medal';button.prepend(icon);}
@@ -103,16 +138,19 @@ export function createMenuShell({sendKey,assets,getMode}) {
           const icon=document.createElement('canvas');icon.className='menu-item-icon';icon.width=96;icon.height=96;button.prepend(icon);
           void assets.preloadChunk('ball',item.bitmap).then(()=>{const ctx=icon.getContext('2d');ctx.scale(2,2);assets.draw(ctx,'ball',item.bitmap,0,0,0,48,48);}).catch(()=>{});
         }
+        if(current.kind==='save-slots'&&inkStyle){const info=readSlot(i+1);const line=document.createElement('span');line.className='slot-info';line.textContent=info?info.line:'空';button.append(line);if(info)button.dataset.slotDetail=info.detail;}
         button.onclick=async()=>{const id=current?.id;await choose(item.index??i);if(current?.id===id&&['main','start','menu','confirm','battle-actions','target'].includes(current?.kind)&&current.selected===(item.index??i)&&item.enabled!==false&&!busy)await pulse('Enter');};list.append(button);
       });
     }
-    for(const button of list.children){const selected=Number(button.dataset.index)===current.selected;button.classList.toggle('selected',selected);button.setAttribute('aria-current',String(selected));button.disabled=busy;}
+    if(inkStyle&&current.kind==='main'){if(cheatEntry.parentNode!==list)list.append(cheatEntry);cheatEntry.classList.toggle('selected',cheatFocus);const n=cheat.count();cheatEntry.querySelector('.menu-sub').textContent=n?'已开 '+n+' 项':'银两、回满、无敌等，默认全关';}
+    for(const button of list.children){if(button===cheatEntry)continue;const selected=!cheatFocus&&Number(button.dataset.index)===current.selected;button.classList.toggle('selected',selected);button.setAttribute('aria-current',String(selected));button.disabled=busy;}
     const focusKey=current.id+':'+current.selected;if(focusKey!==lastFocus){lastFocus=focusKey;list.querySelector('.selected')?.scrollIntoView({block:'nearest'});}
     const selected=items.find((item,i)=>(item.index??i)===current.selected);
     void showPreview(selected?.bitmap);
     root.querySelector('.menu-detail h3').textContent=selected?.text||'请选择';
     const descriptions={状态:'查看修行与身体状况，检视随身装备。',仙术:'选择仙术，调息疗伤。',物品:'整理行囊，使用物品或更换装备。',系统:'保存旅程、读取回忆，调整游戏设置。'};
-    root.querySelector('.menu-description').textContent=selected?.description||descriptions[selected?.text]||((selected?.enabled===false)?'当前无法使用此项。':'选择后点击确认，继续旅程。');
+    const slotButton=current.kind==='save-slots'?list.querySelector('.selected'):null;
+    root.querySelector('.menu-description').textContent=(slotButton?.dataset.slotDetail)||(current.empty&&!items.length?current.empty:'')||selected?.description||descriptions[selected?.text]||((selected?.enabled===false)?'当前无法使用此项。':(inkStyle&&selected?.bitmap!==undefined?'':'选择后点击确认，继续旅程。'));
     root.querySelector('.menu-meta').textContent=[selected?.amount!==undefined?'持有 '+selected.amount:null,selected?.mp!==undefined?'真气 '+selected.mp:null,selected?.price!==undefined?'价格 '+selected.price:null,current.cash!==undefined?'银两 '+current.cash:null].filter(Boolean).join('　');
     confirm.disabled=busy||!selected||selected.enabled===false;
     root.setAttribute('aria-busy',String(busy));
@@ -142,7 +180,13 @@ export function createMenuShell({sendKey,assets,getMode}) {
   }
   confirm.onclick=async()=>{if(!busy&&active()&&!confirm.disabled)await pulse('Enter');};
   root.querySelector('.menu-back').onclick=async()=>{if(!active())return;if(busy)pendingCancel=current.id;else await pulse('Escape');};
-  const update=event=>{current=event.detail??window.Module?.palMenuState??null;revision++;render();placeBattleMenu();};
+  // 读档和存档用的是同一种菜单，看上一层选的是哪项来定标题（2026-12-16）
+  let slotMode='save',lastPick='';
+  const update=event=>{const next=event.detail??window.Module?.palMenuState??null;
+    if(current&&current.kind!=='save-slots')lastPick=current.items?.find((it,i)=>(it.index??i)===current.selected)?.text||'';
+    if(next?.kind==='save-slots'&&current?.kind!=='save-slots')slotMode=/读取|回忆|读档/.test(lastPick)?'load':'save';
+    if(next?.kind!=='main')cheatFocus=false;
+    current=next;revision++;render();placeBattleMenu();};
   addEventListener('pal-menu-state',update);
   // 2026-12-09 用户定：战斗指令面板跟着轮到的人走（先放状态框上方，后改为人物头顶）（原画面 320 宽；状态框左边 4 人时 14、其余 91，间距 77，框宽约 76）
   function placeBattleMenu(){

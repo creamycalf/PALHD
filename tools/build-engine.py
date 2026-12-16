@@ -85,6 +85,8 @@ if BRIDGE:
     dialog_patcher=ROOT/'tools/patch-dialog-observer.py'
     sources=runpy.run_path(str(dialog_patcher))['patch_dialog_sources'](sources,SRC,BUILD)
     sources.append(ENGINE/'bridge/pal_dialog_observer.c')
+    # 剧情补丁层（2026-12-10，用户要求新增剧情）：新脚本与对话追加到原版之后，挂钩在原版事件点；原版数据文件不改
+    sources=runpy.run_path(str(ROOT/'tools/patch-story.py'))['patch_story_sources'](sources,SRC,BUILD,ENGINE)
 # 逍遥神剑两段掉血（2026-12-06，用户要求）：构建目录里的 fight.c 副本，ATB 变体另有 fight.c 改动，暂不叠加
 if not ATB:
     import runpy
@@ -98,7 +100,7 @@ if ATB:
 def compile_one(p):
     key=str(p.relative_to(ENGINE)).replace('\\','_').replace('/','_');obj=BUILD/(key+'.o');log=BUILD/(key+'.log');cpp=p.suffix=='.cpp'
     args=[PYTHON,EMXX if cpp else EMCC,*flags]
-    if QA and p.name=='pal_hd_bridge.c':args+=['-DPAL_HD_QA=1']
+    if QA and p.name in ('pal_hd_bridge.c','pal_story_patch.c'):args+=['-DPAL_HD_QA=1']
     if cpp:args+=['-std=c++11']
     else:args+=['-Dfopen=EMSCRIPTEN_fopen','-Dfclose=EMSCRIPTEN_fclose','-Dmain=EMSCRIPTEN_main']
     header_digest=''
@@ -119,8 +121,8 @@ link=[PYTHON,EMXX,*flags,*objects,'-o',DIST/'sdlpal.js','--no-entry','-lidbfs.js
 if BRIDGE:
     names=['PAL_MKFReadChunk','PAL_MKFDecompressChunk','YJ1_Decompress','YJ2_Decompress','PAL_SpriteGetFrame','PAL_RLEBlitToSurface','PAL_RLEBlitToSurfaceWithShadow','PAL_RLEBlitWithColorShift','PAL_RLEBlitMonoColor','PAL_FBPBlitToSurface','PAL_DrawCharOnSurface','SDL_UpperBlit','SDL_FillRect','SDL_FreeSurface','VIDEO_SetPalette','VIDEO_UpdateScreen','PAL_MapBlitToSurface','free','AUDIO_PlayMusic','AUDIO_PlaySound','AUDIO_EnableMusic','AUDIO_MusicEnabled','AUDIO_EnableSound','AUDIO_IncreaseVolume','AUDIO_DecreaseVolume']
     names.extend(['PAL_ApplyWave','SDL_CreateRenderer','PAL_BattleFadeScene'])
-    link += ['--pre-js',ENGINE/'bridge/pal_hd_bridge.js',*[f'-Wl,--wrap={n}' for n in names],"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState','_PAL_HD_BattleAct']"]
-if QA:link += ['-Wl,--wrap=PAL_StartFrame',"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState','_PAL_HD_QA_QueueBattle','_PAL_HD_QA_PrepareMagic','_PAL_HD_QA_QueueRNG','_PAL_HD_BattleAct','_PAL_HD_QA_AddItem','_PAL_HD_QA_SetCash','_PAL_HD_QA_AddMember']"]
+    link += ['--pre-js',ENGINE/'bridge/pal_hd_bridge.js',*[f'-Wl,--wrap={n}' for n in names],"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState','_PAL_HD_BattleAct','_PAL_HD_Cheat','_PAL_HD_CheatTick']"]
+if QA:link += ['-Wl,--wrap=PAL_StartFrame',"-sEXPORTED_FUNCTIONS=['_EMSCRIPTEN_main','_malloc','_free','_PAL_HD_Enable','_PAL_HD_MusicOwned','_PAL_HD_ScreenHash','_PAL_HD_ReadState','_PAL_HD_QA_QueueBattle','_PAL_HD_QA_PrepareMagic','_PAL_HD_QA_QueueRNG','_PAL_HD_BattleAct','_PAL_HD_Cheat','_PAL_HD_CheatTick','_PAL_HD_QA_AddItem','_PAL_HD_QA_SetCash','_PAL_HD_QA_AddMember','_PAL_HD_QA_RunScript','_PAL_StoryBossHP']"]
 # 四人战斗试玩入口只在身法槽候选版导出（2026-12-08）
 if ATB and BRIDGE:link[-1]=link[-1].replace("'_PAL_HD_ReadState'","'_PAL_HD_ReadState','_PAL_HD_ATB_JoinFour'")
 # 补测用状态入口只在身法槽 QA 版导出（2026-12-09）

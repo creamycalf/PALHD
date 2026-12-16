@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>主角战斗演出 · 真实游戏演示</title>
+<style>
+  body{margin:0;background:#12100d;color:#eadfc8;font:15px/1.5 "Microsoft YaHei",sans-serif;display:flex;flex-direction:column;height:100vh}
+  header{display:flex;gap:10px;align-items:center;padding:10px 14px;flex-wrap:wrap;border-bottom:1px solid #3a3226}
+  h1{font-size:16px;margin:0 12px 0 0;font-weight:600}
+  button{background:#2a241b;color:#eadfc8;border:1px solid #6b5a3d;border-radius:6px;padding:7px 16px;font:inherit;cursor:pointer}
+  button:hover{background:#3a3124}button.on{background:#8a6a30;border-color:#d0a85a;color:#fff}
+  button:disabled{opacity:.45;cursor:default}
+  label{display:flex;gap:6px;align-items:center;margin-left:8px}
+  .grp{display:flex;gap:4px;align-items:center;flex-wrap:wrap}.grp b{margin:0 4px 0 8px;color:#d0a85a}.grp button{padding:4px 9px}
+  #status{margin-left:auto;color:#c8b48a}
+  main{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:8px}
+  iframe{border:0;background:#000;aspect-ratio:16/10;max-width:100%;max-height:100%;width:100%}
+</style>
+<header>
+  <h1>主角战斗演出（真实游戏，均由李逍遥施放）</h1>
+  <span class="grp"><b>李逍遥</b><button data-spell="349">天师符法</button><button data-spell="346">万剑诀</button><button data-spell="348">天剑</button><button data-spell="347">逍遥神剑（新）</button><button data-spell="363">剑神</button><button data-spell="345">御剑术</button><button data-spell="384">灵葫咒</button></span>
+  <span class="grp"><b>赵灵儿</b><button data-spell="313">旋风咒</button><button data-spell="322">玄冰咒</button><button data-spell="333">飞岩术</button><button data-spell="317">五雷咒</button><button data-spell="328">三昧真火</button><button data-spell="314">风卷残云</button><button data-spell="323">风雪冰天</button><button data-spell="334">地裂天崩</button><button data-spell="318">天雷破</button><button data-spell="335">泰山压顶</button><button data-spell="319">狂雷</button><button data-spell="330">炼狱真火</button><button data-spell="351">武神</button><button data-spell="312">风咒</button><button data-spell="316">雷咒</button><button data-spell="321">冰咒</button><button data-spell="327">炎咒</button><button data-spell="332">土咒</button><button data-spell="389">火神</button></span>
+  <span class="grp"><b>林月如</b><button data-spell="340">一阳指</button><button data-spell="344">铜钱镖</button><button data-spell="341">七诀剑气</button><button data-spell="394">乾坤一掷</button><button data-spell="342">斩龙诀</button><button data-spell="337">气剑指</button></span>
+  <span class="grp"><b>阿奴</b><button data-spell="354">万蚁蚀象</button><button data-spell="374">爆炸蛊</button><button data-spell="353">御蜂术</button><button data-spell="304">夺魂</button><button data-spell="352">三尸咒</button><button data-spell="372">万蛊蚀天</button><button data-spell="329">炎杀咒</button></span>
+  <span class="grp"><b>召唤神</b><button data-spell="320">雷神</button><button data-spell="336">山神</button><button data-spell="315">风神</button><button data-spell="325">雪妖</button><button data-spell="370" data-mode="item:86">酒神</button></span>
+  <span class="grp"><b>灵符</b><button data-spell="344" data-mode="throw:66">天师符</button><button data-spell="344" data-mode="throw:67">风灵符</button><button data-spell="344" data-mode="throw:68">雷灵符</button><button data-spell="344" data-mode="throw:69">水灵符</button><button data-spell="344" data-mode="throw:70">火灵符</button><button data-spell="344" data-mode="throw:71">土灵符</button></span>
+  <span class="grp"><b>投掷</b><button data-spell="344" data-mode="throw:168">铁剑</button><button data-spell="344" data-mode="throw:169">大刀</button><button data-spell="344" data-mode="throw:187">玄冥宝刀</button><button data-spell="344" data-mode="throw:191">无尘剑</button><button data-spell="344" data-mode="throw:193">鬼头杖</button><button data-spell="344" data-mode="throw:165">金蛇鞭</button><button data-spell="344" data-mode="throw:146">爆烈蛊</button><button data-spell="344" data-mode="throw:156">雷火珠</button><button data-spell="344" data-mode="throw:157">毒龙砂</button><button data-spell="344" data-mode="throw:115">蜂巢</button></span>
+  <span class="grp"><b>合击</b><button data-spell="344" data-mode="coop:1">逍遥+灵儿</button><button data-spell="344" data-mode="coop:1,2">三人合击</button></span>
+  <button data-spell="0">普通攻击</button>
+  <label><input type="checkbox" id="orig">原版对比（关闭演出）</label>
+  <button id="again" disabled>再放一次</button>
+  <span id="status">点上面的招式开始（每次约 15 秒自动进入战斗）</span>
+</header>
+<main><iframe id="game" title="游戏"></iframe></main>
+<script type="module">
+// 真实游戏 + QA 构建：开场存档（只在内存里）→ 给李逍遥布置一个法术 → 开一场三只蜜蜂的战斗 → 自动下指令。
+// 原引擎的规则、伤害、时长一律不动；演出只在画面层（app/engine/battle-fx.mjs）。
+const $=s=>document.querySelector(s),frame=$('#game'),status=$('#status');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let run=0,last=null;
+async function until(fn,ms=60000,step=100){const t=performance.now();for(;;){try{if(fn())return;}catch{}if(performance.now()-t>ms)throw Error('等待超时');await sleep(step);}}
+async function play(btn){
+  const spell=+btn.dataset.spell,mode=btn.dataset.mode??'';
+  const id=++run,alive=()=>id===run;last=btn;
+  document.querySelectorAll('[data-spell]').forEach(b=>b.classList.toggle('on',b===btn));$('#again').disabled=true;
+  const name=btn.textContent;
+  status.textContent=`载入游戏…（${name}）`;
+  frame.src=`/app/full-game.html?test=1&qa=1${$('#orig').checked?'&fx=0':''}&r=${Date.now()}`;
+  await new Promise(r=>frame.onload=r);const w=frame.contentWindow;
+  await until(()=>w.palFullTest?.state().ready,90000);if(!alive())return;
+  const save=new Uint8Array(await (await fetch('/engine/dist/qa/qa-opening-save.rpg')).arrayBuffer());
+  w.Module.FS.writeFile('/data/1.rpg',save);
+  w.document.getElementById('start').click();
+  const key=async k=>{w.palFullTest.sendKey(k,true);await sleep(130);w.palFullTest.sendKey(k,false);await sleep(400);};
+  const cov=k=>w.palFullTest.presenter.coverage.has(k);
+  status.textContent='读取存档…';
+  await until(()=>cov('fbp:4:0'));await sleep(1000);await key('Enter');
+  await until(()=>cov('fbp:2:0'));await sleep(3000);
+  for(const k of ['ArrowDown','Enter','Enter'])await key(k);
+  await until(()=>{w.Module._PAL_HD_ReadState();return w.Module.palNativeState.scene===2&&w.Module.palNativeState.inMainGame;},30000);if(!alive())return;
+  w.Module._PAL_HD_QA_SetCash?.(99999);   // 铜钱镖、乾坤一掷要钱
+  if(mode.startsWith('throw:'))w.Module._PAL_HD_QA_AddItem(+mode.slice(6),3);
+  if(mode.startsWith('coop:'))for(const r of mode.slice(5).split(','))w.Module._PAL_HD_QA_AddMember(+r);
+  if(mode.startsWith('item:'))w.Module._PAL_HD_QA_AddItem(+mode.slice(5),3);   // 酒神每次喝掉一份酒（道具 86）
+  const ok=spell?w.Module._PAL_HD_QA_PrepareMagic(spell,6)&&w.Module._PAL_HD_QA_QueueBattle(6):w.Module._PAL_HD_QA_QueueBattle(6);
+  if(!ok)throw Error('开战失败');
+  status.textContent='进入战斗…';
+  await until(()=>{w.Module._PAL_HD_ReadState();return w.Module.palNativeState.inBattle;},30000);await sleep(1800);if(!alive())return;
+  if(mode.startsWith('throw:')){await key('w');await key('Enter');await key('Enter');await key('Enter');}
+  else if(mode.startsWith('coop:')){await key('ArrowRight');await key('Enter');await key('Enter');await key('Enter');}
+  else if(spell){await key('ArrowLeft');await key('Enter');await key('Enter');await key('Enter');}
+  else{await key('Enter');await key('Enter');}
+  status.textContent=`${name}：看画面。战斗里可以继续用方向键和回车手动操作。`;$('#again').disabled=false;
+  frame.focus();
+}
+document.querySelectorAll('[data-spell]').forEach(b=>b.onclick=()=>play(b).catch(e=>{status.textContent='出错：'+e.message;$('#again').disabled=false;}));
+$('#again').onclick=()=>last&&play(last).catch(e=>status.textContent='出错：'+e.message);
+</script>
+</html>

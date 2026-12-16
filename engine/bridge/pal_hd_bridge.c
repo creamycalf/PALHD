@@ -268,9 +268,11 @@ EMSCRIPTEN_KEEPALIVE int PAL_HD_QA_AddMember(int role){
   gpGlobals->g.PlayerRoles.rgwHP[role]=gpGlobals->g.PlayerRoles.rgwMaxHP[role]=999;
   gpGlobals->g.PlayerRoles.rgwMP[role]=gpGlobals->g.PlayerRoles.rgwMaxMP[role]=999;return 1;
 }
+void PAL_Story_QAFrame(void);
 VOID __real_PAL_StartFrame(VOID);
 VOID __wrap_PAL_StartFrame(VOID){
   __real_PAL_StartFrame();
+  PAL_Story_QAFrame();
   if(qa_rng>=0){int chunk=qa_rng;qa_rng=-1;PAL_RNGPlay(chunk,0,999,16);EM_ASM({Module.palQARNGDone=true;});}
   if(qa_battle_team>=0&&!gpGlobals->fInBattle){int team=qa_battle_team;qa_battle_team=-1;int result=PAL_StartBattle(team,FALSE);EM_ASM({Module.palQAResult=$0;},result);}
 }
@@ -279,3 +281,43 @@ INT __real_YJ1_Decompress(LPCVOID,LPVOID,INT);
 INT __wrap_YJ1_Decompress(LPCVOID src,LPVOID dst,INT n){HDResource a=identify(src);int r=__real_YJ1_Decompress(src,dst,n);if(r>0&&a.archive)register_resource(dst,r,a.archive,a.chunk,0);return r;}
 INT __real_YJ2_Decompress(LPCVOID,LPVOID,INT);
 INT __wrap_YJ2_Decompress(LPCVOID src,LPVOID dst,INT n){HDResource a=identify(src);int r=__real_YJ2_Decompress(src,dst,n);if(r>0&&a.archive)register_resource(dst,r,a.archive,a.chunk,0);return r;}
+
+/* ===================== 金手指（用户 2026-12-15："加一个金手指功能吧……你看着来吧"；2026-12-16"都弄吧"） =====================
+   只在网页上用户自己打开时生效，开关存在浏览器本地，不写进存档。不做穿墙、瞬移、改剧情进度、学全仙术。
+   PAL_HD_Cheat(op,arg)：一次性的几项；PAL_HD_CheatTick(flags)：网页每 100ms 调一次，处理持续生效的开关。 */
+extern void PAL_Story_CheatGu(void);
+EMSCRIPTEN_KEEPALIVE int PAL_HD_Cheat(int op,int arg){
+ if(!gpGlobals)return 0;
+ int n=gpGlobals->wMaxPartyMemberIndex;
+ switch(op){
+  case 1: gpGlobals->dwCash+=arg>0?arg:10000; return 1;                       /* 银两 */
+  case 2: for(int i=0;i<=n;i++){WORD r=gpGlobals->rgParty[i].wPlayerRole;      /* 全队回满、解除异常和毒 */
+            gpGlobals->g.PlayerRoles.rgwHP[r]=gpGlobals->g.PlayerRoles.rgwMaxHP[r];gpGlobals->g.PlayerRoles.rgwMP[r]=gpGlobals->g.PlayerRoles.rgwMaxMP[r];
+            PAL_CurePoisonByLevel(r,99);for(int j=0;j<kStatusAll;j++)gpGlobals->rgPlayerStatus[r][j]=0;}
+          return 1;
+  case 3: for(int i=0;i<=n;i++){WORD r=gpGlobals->rgParty[i].wPlayerRole;      /* 全队升级（原版升级函数，数值按原版规则长） */
+            if(gpGlobals->g.PlayerRoles.rgwLevel[r]<99){PAL_PlayerLevelUp(r,arg>0?arg:1);
+             gpGlobals->g.PlayerRoles.rgwHP[r]=gpGlobals->g.PlayerRoles.rgwMaxHP[r];gpGlobals->g.PlayerRoles.rgwMP[r]=gpGlobals->g.PlayerRoles.rgwMaxMP[r];}}
+          return 1;
+  case 4: { static const WORD med[]={0x65,0x5F,0x6B,0x69,0x6C,0x68,0x66};     /* 常用药各 ×10：金创药 还魂香 灵山仙芝 还神丹 雪莲子 鼠儿果 蟠果 */
+            for(unsigned i=0;i<sizeof(med)/sizeof(med[0]);i++)PAL_AddItemToInventory(med[i],10);return 1; }
+  case 5: PAL_Story_CheatGu(); return 1;                                         /* 炼蛊材料各 ×10 */
+  case 9: { extern int cheat_last_gained; return cheat_last_gained; }           /* 只读，测试用：上一仗（或这一仗到现在）得到的经验 */
+  case 10: return gpGlobals->wChaseRange;                                        /* 只读，测试用：怪物追人范围 */
+ }
+ return 0;
+}
+static int cheat_exp_seen=-1;int cheat_last_gained=0;
+EMSCRIPTEN_KEEPALIVE void PAL_HD_CheatTick(int flags){
+ if(!gpGlobals)return;
+ if(flags&4){gpGlobals->wChaseRange=0;gpGlobals->wChasespeedChangeCycles=1;}   /* 怪物不追人（同驱魔香） */
+ if(!gpGlobals->fInBattle){cheat_exp_seen=-1;return;}
+ int n=gpGlobals->wMaxPartyMemberIndex;
+ if(flags&1)for(int i=0;i<=n;i++){WORD r=gpGlobals->rgParty[i].wPlayerRole;     /* 战斗无敌：我方体力一直满 */
+   if(gpGlobals->g.PlayerRoles.rgwHP[r]>0)gpGlobals->g.PlayerRoles.rgwHP[r]=gpGlobals->g.PlayerRoles.rgwMaxHP[r];}
+ if((flags&2)&&!g_Battle.fIsBoss)for(int i=0;i<=g_Battle.wMaxEnemyIndex;i++)     /* 一击必杀：只管普通战斗，Boss 和剧情战（原版标成 Boss 的）不动 */
+   if(g_Battle.rgEnemy[i].wObjectID&&(SHORT)g_Battle.rgEnemy[i].e.wHealth>1)g_Battle.rgEnemy[i].e.wHealth=1;   /* 原版扣血后按有符号判死（fight.c 748），负数＝已死，不能再拉回 1 */
+ if(flags&8){if(cheat_exp_seen<0)cheat_exp_seen=g_Battle.iExpGained;           /* 经验 ×2：这一仗新得的经验再加一份 */
+   if(g_Battle.iExpGained>cheat_exp_seen){int d=g_Battle.iExpGained-cheat_exp_seen;g_Battle.iExpGained+=d;cheat_exp_seen=g_Battle.iExpGained;}}
+ cheat_last_gained=g_Battle.iExpGained;
+}

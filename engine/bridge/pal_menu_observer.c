@@ -12,7 +12,24 @@ int PAL_HD_MenuBegin(const char *kind){
 void PAL_HD_MenuReset(int id,int selected,int columns,int pageSize,int flags,int mp){
  EM_ASM({const s=Module.palMenuStack?.find(s=>s.id===$0);if(s){s.selected=$1;s.columns=$2;s.pageSize=$3;s.flags=$4;s.playerMP=$5;s.cash=$6;s.items=[];}},id,selected,columns,pageSize,flags,mp,gpGlobals?gpGlobals->dwCash:0);
 }
+/* 2026-12-16 物品／仙术说明：本运行包没有 desc.dat，原版说明写在对象的说明脚本里（0xFFFF 印字），这里只读脚本把字拼出来，不执行脚本 */
+static const WCHAR *desc_from_script(WORD obj,int magic){
+ static WCHAR buf[512];int n=0,guard=0;
+ if(!gpGlobals||!gpGlobals->g.lprgScriptEntry||obj>=MAX_OBJECTS)return NULL;
+ WORD sc=gpGlobals->g.rgObject[obj].item.wScriptDesc;(void)magic;   /* 原版 magicmenu.c 仙术也读 item.wScriptDesc */
+ buf[0]=0;
+ while(sc&&sc<gpGlobals->g.nScriptEntry&&gpGlobals->g.lprgScriptEntry[sc].wOperation!=0&&guard++<16){
+  if(gpGlobals->g.lprgScriptEntry[sc].wOperation==0xFFFF){LPCWSTR m=PAL_GetMsg(gpGlobals->g.lprgScriptEntry[sc].rgwOperand[0]);
+   if(m)for(int i=0;m[i]&&n<510;i++)buf[n++]=m[i];buf[n]=0;}
+  sc++;
+ }
+ return n?buf:NULL;
+}
+extern const WCHAR *PAL_Story_GuPreview(WORD v);
+extern const WCHAR *PAL_Story_GuHint(void);
 void PAL_HD_MenuRow(int id,int index,int value,int word,int enabled,int x,int y,int amount,int bitmap,int mp,int price,const WCHAR *description){
+ if(!description&&bitmap>=0)description=desc_from_script((WORD)value,0);
+ else if(!description&&mp>=0)description=desc_from_script((WORD)value,1);
  const WCHAR *text=PAL_GetWord(word);
  EM_ASM({const s=Module.palMenuStack?.find(s=>s.id===$0);if(!s)return;const wide=p=>{if(!p)return '';let a=[];for(let i=0;i<4096;i++){const c=HEAPU32[(p>>2)+i];if(!c)break;a.push(c);}return String.fromCodePoint(...a);};
  const row=({index:$1,value:$2,word:$3,text:wide($12),enabled:!!$4});if($5>=0){row.x=$5;row.y=$6;}if($7>=0)row.amount=$7;if($8>=0)row.bitmap=$8;if($9>=0)row.mp=$9;if($10>=0)row.price=$10;if($13)row.description=wide($13).split('*').join(String.fromCharCode(10));s.items.push(row);
@@ -39,8 +56,11 @@ void PAL_HD_MenuInventory(int id,int count,int selected,int flags,int columns,in
  for(int i=0;i<count&&i<MAX_INVENTORY;i++){WORD v=gpGlobals->rgInventory[i].wItem;int amount=gpGlobals->rgInventory[i].nAmount;
   int enabled=(gpGlobals->g.rgObject[v].item.wFlags&flags)&&((SHORT)amount>(SHORT)gpGlobals->rgInventory[i].nAmountInUse);
   const WCHAR *d=gpGlobals->lpObjectDesc?PAL_GetObjectDesc(gpGlobals->lpObjectDesc,v):NULL;
+  { const WCHAR *g=PAL_Story_GuPreview(v); if(g)d=g; }   /* 炼蛊挑料时：说明区改成"炼过会得到什么"（用户 2026-12-15 同意，失败配方不记 2026-12-16） */
   PAL_HD_MenuRow(id,i,v,v,enabled,-1,-1,amount,gpGlobals->g.rgObject[v].item.wBitmap,-1,gpGlobals->g.rgObject[v].item.wPrice/(flags==kItemFlagSellable?2:1),d);
- }PAL_HD_MenuPublish(id);
+ }
+ { const WCHAR *h=PAL_Story_GuHint(); if(h)EM_ASM({const s=Module.palMenuStack?.find(s=>s.id===$0);if(s){let a=[];for(let i=0;i<64;i++){const c=HEAPU32[($1>>2)+i];if(!c)break;a.push(c);}s.title=String.fromCodePoint(...a);s.gu=1;}},id,h); }
+ PAL_HD_MenuPublish(id);
 }
 void PAL_HD_MenuStatus(int id,int selected){
  int count=gpGlobals->wMaxPartyMemberIndex+1;

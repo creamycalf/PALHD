@@ -11,6 +11,8 @@ import {attachLandscapePolicy} from './landscape-policy.mjs';
 import {isPreSuzhouTrial,prepareTrial} from './pre-suzhou-trial.mjs';
 
 const $=id=>document.getElementById(id),native=$('canvas'),output=$('hd-screen');
+// 2026-12-16 水墨菜单回退开关要在进游戏前就生效（首页「进入江湖」也换了水墨样式）
+if(new URLSearchParams(location.search).get('menu')==='old'||localStorage.getItem('pal-menu-style')==='old')document.documentElement.classList.add('menu-old');
 const touchControls=document.querySelector('.touch-controls');
 let presenter,menuShell,dialogueShell,loaded=false,running=false,mode='hd',saveSync=Promise.resolve(),lifecycleTask=Promise.resolve();
 const diagnostics={errors:[],ready:false};
@@ -111,6 +113,9 @@ try {
         const zip=await JSZip.loadAsync(await response.arrayBuffer());
         for(const entry of Object.values(zip.files)){if(entry.dir)continue;const name=entry.name.toLowerCase();if(name.split('/').some(p=>p==='..'))throw Error('无效资源路径');const target='/data/'+name;FS.mkdirTree(target.slice(0,target.lastIndexOf('/')));FS.writeFile(target,await entry.async('uint8array'));}
         if(isPreSuzhouTrial)await prepareTrial(FS);
+        // ?qa=1&preview=<名字>：剧情预览。QA 模式存档只在内存，把 engine/dist/qa/preview-<名字>.rpg 放进全部五个栏位，不碰玩家真存档。
+        const previewName=new URLSearchParams(location.search).get('preview');
+        if(qaMode&&previewName&&/^[a-z0-9-]+$/.test(previewName)){const r=await fetch(engineDir+'preview-'+previewName+'.rpg',{cache:'no-store'});if(r.ok){const bytes=new Uint8Array(await r.arrayBuffer());for(let i=1;i<=5;i++)FS.writeFile('/data/'+i+'.rpg',bytes);}}
         loaded=true;await syncSaves();diagnostics.ready=true;$('status').textContent=isPreSuzhouTrial?'余杭 · 十里坡 · 仙灵岛：苏州前剧情试玩':'江湖已备，静候故人。';$('start').disabled=false;$('compare').disabled=false;$('save-export').disabled=false;$('runtime-status').textContent='已就绪';
       }catch(error){fail(error);}
     }

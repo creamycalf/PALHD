@@ -1,0 +1,248 @@
+/* 2026-12-16 水墨菜单（方案 I：墨色叠在游戏画面上）。只在 body.menu-ink 下生效；?menu=old 回旧样式。
+   设计：pal-25d/docs/DESIGN_水墨菜单落地_2026-12-16.md；样稿：pal-25d/qa/menu-2026-12-15/mockups/D-不用书.html?v=I
+   不管：开始画面、战斗指令、选目标、状态页（电脑上由引擎画高清原图）。 */
+.menu-sub{display:none}
+body.menu-ink #menu-shell:not([data-kind=battle-actions]):not([data-kind=target]){container-type:size}
+body.menu-ink{--ink:rgba(10,8,6,.9);--gold:#f0c070;--paper:#e9dcc0;--dimtext:#a8987a;--cinnabar:#8c281e;--kai:KaiTi,STKaiti,"Kaiti SC",PALTitle,serif}
+
+/* ---------- 刚打开菜单（main） ---------- */
+body.menu-ink #menu-shell[data-kind=main]{padding:0;display:block;color:var(--paper);
+ background:linear-gradient(90deg,rgba(10,8,6,.93) 0,rgba(10,8,6,.86) 24%,rgba(10,8,6,0) 38%),linear-gradient(rgba(6,4,2,.28),rgba(6,4,2,.28)),var(--menu-scene,url('/resources/pal98-hd/scenes/mainmenu-v1.png')) center/cover}
+body.menu-ink #menu-shell[data-kind=main] .menu-heading{position:absolute;left:3.2%;top:3.5%;right:2%;min-height:0;padding:0;border:0;display:flex;justify-content:space-between;align-items:flex-start}
+body.menu-ink #menu-shell[data-kind=main] .menu-heading small{display:none}
+body.menu-ink #menu-shell[data-kind=main] .menu-heading h2{font:min(3.4cqh,2.1cqw) var(--kai);letter-spacing:.5em;color:var(--gold);margin:0}
+body.menu-ink #menu-shell .menu-back{background:rgba(10,8,6,.75)!important;color:var(--paper)!important;border:1px solid rgba(240,192,112,.45)!important;border-radius:2px;font:min(2.2cqh,1.4cqw) var(--kai);letter-spacing:.3em;min-height:40px;padding:4px 18px}
+body.menu-ink #menu-shell[data-kind=main] .menu-body{position:absolute;left:3.2%;top:13%;width:27%;margin:0;padding:0;display:block}
+body.menu-ink #menu-shell[data-kind=main] .menu-list{display:flex;flex-direction:column;gap:min(3.2cqh,2cqw);overflow:visible;padding:0}
+body.menu-ink #menu-shell[data-kind=main] .menu-option{position:relative;display:block;height:auto;min-height:0;padding:min(1cqh,.6cqw) 0 min(1cqh,.6cqw) min(1.4cqw,2cqh);background:none;border:0;box-shadow:none;border-radius:0;
+ font:min(7cqh,4.2cqw)/1.1 var(--kai);letter-spacing:.35em;color:#cbbd9e;text-align:left;z-index:0}
+body.menu-ink #menu-shell[data-kind=main] .menu-option .menu-sub{display:block;font:min(1.9cqh,1.15cqw) "Microsoft YaHei",sans-serif;letter-spacing:.08em;color:#8a7a5a;margin-top:.5cqh}
+body.menu-ink #menu-shell[data-kind=main] .menu-option.selected{color:#fff;background:none;box-shadow:none}
+body.menu-ink #menu-shell[data-kind=main] .menu-option.selected .menu-sub{color:#f0d9b8}
+body.menu-ink #menu-shell[data-kind=main] .menu-option.selected::before{content:'';position:absolute;left:-1.6cqw;right:-.6cqw;top:-.4cqh;bottom:-.2cqh;z-index:-1;
+ background:linear-gradient(90deg,rgba(140,40,30,0),#8c281e 16%,#a8382a 72%,rgba(140,40,30,0));clip-path:polygon(0 30%,4% 6%,30% 0,96% 8%,100% 50%,97% 92%,60% 100%,6% 94%)}
+body.menu-ink #menu-shell[data-kind=main] .menu-option-mark,body.menu-ink #menu-shell[data-kind=main] .menu-option small{display:none}
+body.menu-ink #menu-shell[data-kind=main] .menu-option[data-unavailable=true]{color:#5f5444;background:none}
+body.menu-ink #menu-shell[data-kind=main] .menu-help{position:absolute;left:3.2%;bottom:3%;width:28%;margin:0;padding:0;font:min(1.8cqh,1.1cqw) "Microsoft YaHei",sans-serif;color:#8a7a5a}
+/* 右下角半身像 */
+body.menu-ink #menu-shell[data-kind=main] .menu-party,body.menu-ink #menu-shell[data-kind=main] .menu-party[data-count="4"]{display:flex;position:absolute;left:auto;top:auto;right:1.5%;bottom:0;width:auto;max-width:64%;flex-direction:row;align-items:flex-end;gap:0;grid-template-columns:none}
+body.menu-ink #menu-shell[data-kind=main] .menu-member{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0;background:none;border:0;max-width:none;width:min(15.5cqw,30cqh)}
+body.menu-ink #menu-shell[data-kind=main] .menu-member canvas{display:block;width:100%;height:auto;aspect-ratio:78/91;object-fit:contain;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent);margin-bottom:-2.5cqh}
+body.menu-ink #menu-shell[data-kind=main] .menu-member>div{position:relative;margin:0 .4cqw .8cqh;padding:.5cqh .7cqw .8cqh;background:rgba(10,8,6,.86);border-top:2px solid #8a6a3a}
+body.menu-ink #menu-shell[data-kind=main] .menu-member h3{display:inline;font:min(2.9cqh,1.75cqw) var(--kai);letter-spacing:.12em;color:#f0e2c4;margin:0}
+body.menu-ink #menu-shell[data-kind=main] .menu-member small{font:min(1.6cqh,1cqw) "Microsoft YaHei",sans-serif;color:#b39a70;margin-left:.5cqw}
+body.menu-ink #menu-shell[data-kind=main] .menu-member p{margin:.3cqh 0 0;font:min(1.5cqh,.95cqw) "Microsoft YaHei",sans-serif;color:#cbbd9e}
+body.menu-ink #menu-shell[data-kind=main] .menu-member meter{display:block;width:100%;max-width:none;height:min(.8cqh,.5cqw);margin:.2cqh 0 0;-webkit-appearance:none;appearance:none;background:rgba(255,255,255,.15);border-radius:4px}
+body.menu-ink #menu-shell .menu-member meter::-webkit-meter-bar{background:rgba(255,255,255,.15);border:0;border-radius:4px;height:100%}
+body.menu-ink #menu-shell .menu-member meter:nth-of-type(1)::-webkit-meter-optimum-value,body.menu-ink #menu-shell .menu-member meter:nth-of-type(1)::-webkit-meter-suboptimum-value{background:linear-gradient(90deg,#a3342a,#e0664a);border-radius:4px}
+body.menu-ink #menu-shell .menu-member meter:nth-of-type(2)::-webkit-meter-optimum-value,body.menu-ink #menu-shell .menu-member meter:nth-of-type(2)::-webkit-meter-suboptimum-value{background:linear-gradient(90deg,#2f6f8f,#5aa6c8);border-radius:4px}
+
+/* ---------- 二级页：物品 / 仙术 / 系统 / 存档 / 商店（墨色面板压在游戏画面上） ---------- */
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]){
+ padding:3.5% 5% 3%;color:var(--paper);justify-content:flex-start;align-items:stretch;
+ background:linear-gradient(rgba(6,4,2,.55),rgba(6,4,2,.55)),var(--menu-scene,url('/resources/pal98-hd/scenes/mainmenu-v1.png')) center/cover}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-heading{border-bottom:1px solid rgba(240,192,112,.35);min-height:0;padding:0 0 1.2cqh}
+body.menu-ink #menu-shell .menu-heading small{color:#8a7a5a}
+body.menu-ink #menu-shell:not([data-kind=start]):not([data-kind=battle-actions]):not([data-kind=target]) .menu-heading h2{font-family:var(--kai);color:var(--gold);letter-spacing:.4em}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-body{background:var(--ink);border:1px solid rgba(240,192,112,.3);padding:1.6cqh 1.4cqw;margin-top:1.6cqh;gap:1.6cqw}
+body.menu-ink #menu-shell .menu-list{scrollbar-color:#8a6a3a rgba(0,0,0,.3)}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-option{
+ background:none;border:0;border-bottom:1px solid rgba(240,192,112,.12);border-radius:0;box-shadow:none;color:var(--paper);font-family:var(--kai);letter-spacing:.1em}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-option.selected{
+ background:linear-gradient(90deg,#8c281e,rgba(140,40,30,.25));color:#fff;border-color:transparent;box-shadow:none}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-option[data-unavailable=true]{color:#6a5e4c;background:none}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-option[data-unavailable=true].selected{background:linear-gradient(90deg,rgba(140,40,30,.5),rgba(140,40,30,.1));color:#b8a888}
+body.menu-ink #menu-shell .menu-option small{color:#7ab0cc}
+body.menu-ink #menu-shell .menu-option.selected small{color:#f0d9b8}
+body.menu-ink #menu-shell .menu-option-mark{color:#6a5a44}
+body.menu-ink #menu-shell .menu-option.selected .menu-option-mark{color:#f0d9b8}
+body.menu-ink #menu-shell .menu-detail{background:none;border:0;border-left:1px solid rgba(240,192,112,.3);border-radius:0}
+body.menu-ink #menu-shell .menu-detail h3{font-family:var(--kai);color:var(--gold);font-weight:normal;letter-spacing:.2em}
+body.menu-ink #menu-shell .menu-description{color:#cbbd9e;font-family:var(--kai);font-size:min(2.6cqh,1.6cqw)}
+body.menu-ink #menu-shell .menu-meta{color:#7ab0cc}
+body.menu-ink #menu-shell .menu-preview{background:rgba(240,192,112,.08);border:1px solid rgba(240,192,112,.25)}
+body.menu-ink #menu-shell .menu-confirm{background:linear-gradient(90deg,#8c281e,#a8382a)!important;border:1px solid var(--gold)!important;color:#fff6e4!important;font-family:var(--kai)!important;letter-spacing:.4em}
+body.menu-ink #menu-shell .menu-confirm:disabled{background:#3a3028!important;border-color:#5a4a38!important;color:#8a7a5a!important}
+body.menu-ink #menu-shell:not([data-kind=start]) .menu-help{color:#8a7a5a}
+body.menu-ink #menu-shell .menu-item-icon{background:rgba(240,192,112,.06);border-radius:50%}
+
+/* ---------- 小选择框：物品里的"使用/装备"、确认框等 ---------- */
+body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]){color:var(--paper);
+ background:linear-gradient(rgba(6,4,2,.6),rgba(6,4,2,.6)),var(--menu-scene,url('/resources/pal98-hd/scenes/mainmenu-v1.png')) center/cover}
+body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-body{background:var(--ink);border:1px solid rgba(240,192,112,.4);padding:1.4cqh 1.2cqw}
+body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-option{background:none;border:0;border-bottom:1px solid rgba(240,192,112,.15);border-radius:0;color:var(--paper);font-family:var(--kai);letter-spacing:.3em;justify-content:center}
+body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-option.selected{background:linear-gradient(90deg,rgba(140,40,30,.2),#8c281e 30%,#8c281e 70%,rgba(140,40,30,.2));color:#fff}
+body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-option-mark,body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-option small{display:none}
+
+/* ---------- 手机横屏 / 矮屏 ---------- */
+@media(max-height:500px) and (min-width:601px){
+ body.menu-ink #menu-shell[data-kind=main]{position:fixed;inset:46px env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);padding:0}
+ body.menu-ink #menu-shell[data-kind=main] .menu-heading{top:2%}
+ body.menu-ink #menu-shell[data-kind=main] .menu-heading h2{font-size:15px}
+ body.menu-ink #menu-shell .menu-back{min-height:34px;font-size:13px;padding:2px 12px}
+ body.menu-ink #menu-shell[data-kind=main] .menu-body{top:13%;width:30%}
+ body.menu-ink #menu-shell[data-kind=main] .menu-list{gap:3.2cqh}
+ body.menu-ink #menu-shell[data-kind=main] .menu-option{min-height:0!important;font-size:min(8.5cqh,4.2cqw)!important;padding:.6cqh 0 .6cqh 1.4cqw}
+ body.menu-ink #menu-shell[data-kind=main] .menu-option .menu-sub{font-size:11px}
+ body.menu-ink #menu-shell[data-kind=main] .menu-help{display:block!important;font-size:10px;bottom:2%}
+ body.menu-ink #menu-shell[data-kind=main] .menu-member{width:min(15cqw,34cqh)}
+ body.menu-ink #menu-shell[data-kind=main] .menu-member h3{font-size:14px}
+ body.menu-ink #menu-shell[data-kind=main] .menu-member small{font-size:10px}
+ body.menu-ink #menu-shell[data-kind=main] .menu-member p{display:none}
+ body.menu-ink #menu-shell[data-kind=main] .menu-member meter{height:4px}
+ body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]){padding:8px 16px}
+ body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=magic],[data-kind=system],[data-kind=save-slots],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-body{margin-top:6px;padding:8px 10px}
+ body.menu-ink #menu-shell .menu-description{font-size:14px}
+}
+@media(max-width:600px){
+ body.menu-ink #menu-shell[data-kind=main] .menu-body{width:46%;top:12%}
+ body.menu-ink #menu-shell[data-kind=main] .menu-option{font-size:32px!important}
+ body.menu-ink #menu-shell[data-kind=main] .menu-option .menu-sub{font-size:11px}
+ body.menu-ink #menu-shell[data-kind=main] .menu-party{max-width:96%;right:2%}
+ body.menu-ink #menu-shell[data-kind=main] .menu-member{width:23cqw}
+ body.menu-ink #menu-shell[data-kind=main] .menu-help{width:90%}
+}
+
+/* 实测修正 2026-12-16：小选择框被 flex:0 压扁；列表去掉 01/02 编号 */
+body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-body{flex:none;max-height:70%}
+body.menu-ink #menu-shell:is([data-kind=menu],[data-kind=confirm]) .menu-option{min-height:54px;font-size:min(4cqh,2.4cqw)}
+body.menu-ink #menu-shell:not([data-kind=battle-actions]):not([data-kind=target]) .menu-option-mark{display:none}
+/* 2026-12-16 三人补测后：物品格文字放大（原来 19px 在大屏上显小） */
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-option{font-size:min(3cqh,1.8cqw);grid-template-columns:min(6.4cqh,3.8cqw) 1fr;min-height:min(11cqh,6.6cqw);align-items:center}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-item-icon{width:min(6.4cqh,3.8cqw);height:min(6.4cqh,3.8cqw);grid-row:1/3}
+body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-option small{font-size:min(2.1cqh,1.25cqw)}
+body.menu-ink #menu-shell .menu-meta{font-size:min(2.3cqh,1.4cqw)}
+@media(max-height:500px) and (min-width:601px){body.menu-ink #menu-shell:is([data-kind=inventory],[data-kind=shop-buy],[data-kind=shop-sell],[data-kind=gu-note]) .menu-option{min-height:44px!important;font-size:15px!important;padding:4px 8px}}
+
+/* ================= 2026-12-16 第二批：金手指、存档栏、炼蛊笔记、战斗、状态页、开始画面 ================= */
+/* 主菜单第五项：金手指（字比四大项小一号） */
+body.menu-ink #menu-shell[data-kind=main] .menu-list{gap:min(2.4cqh,1.5cqw)}
+body.menu-ink #menu-shell[data-kind=main] .menu-option.menu-cheat{font-size:min(4.6cqh,2.8cqw);color:#b39a70;margin-top:min(1cqh,.6cqw)}
+body.menu-ink #menu-shell[data-kind=main] .menu-option.menu-cheat.selected{color:#fff}
+.menu-cheat{display:none}body.menu-ink #menu-shell[data-kind=main] .menu-cheat{display:block}
+/* 存档栏：每栏下面一行同行和修行 */
+.slot-info{display:none}
+body.menu-ink #menu-shell[data-kind=save-slots] .menu-option{flex-wrap:wrap;row-gap:2px}
+body.menu-ink #menu-shell[data-kind=save-slots] .slot-info{display:block;flex-basis:100%;font:min(1.9cqh,1.15cqw) "Microsoft YaHei",sans-serif;color:#a8987a;letter-spacing:0}
+body.menu-ink #menu-shell[data-kind=save-slots] .menu-option.selected .slot-info{color:#f0d9b8}
+body.menu-ink #menu-shell .menu-description{white-space:pre-line}
+/* 炼蛊笔记：一列，长条 */
+body.menu-ink #menu-shell[data-kind=gu-note] .menu-option{font-size:min(3cqh,1.8cqw)}
+body.menu-ink #menu-shell[data-kind=gu-note] .menu-item-icon{width:min(5cqh,3cqw);height:min(5cqh,3cqw)}
+/* 炼蛊挑料：标题是"选择主料""主料＋？"，说明区是"炼过：……"，用金色 */
+body.menu-ink #menu-shell[data-kind=inventory] .menu-description{color:#cbbd9e}
+
+/* ---------- 金手指面板 ---------- */
+#cheat-panel{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;padding:3.5% 5% 3%;container-type:size;color:#e9dcc0;font-family:KaiTi,STKaiti,"Kaiti SC",PALTitle,serif;
+ background:linear-gradient(rgba(6,4,2,.6),rgba(6,4,2,.6)),var(--menu-scene,url('/resources/pal98-hd/scenes/mainmenu-v1.png')) center/cover}
+#cheat-panel[hidden]{display:none}
+#cheat-panel header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(240,192,112,.35);padding-bottom:1.2cqh}
+#cheat-panel h2{margin:0;font:min(4.4cqh,2.7cqw) KaiTi,STKaiti,PALTitle,serif;color:#f0c070;letter-spacing:.4em}
+#cheat-panel .cheat-close{background:rgba(10,8,6,.75);color:#e9dcc0;border:1px solid rgba(240,192,112,.45);font:min(2.2cqh,1.4cqw) KaiTi,serif;letter-spacing:.3em;min-height:40px;padding:4px 18px}
+#cheat-panel .cheat-body{flex:1;min-height:0;display:grid;grid-template-columns:1.2fr 1fr;gap:1.6cqw;margin-top:1.6cqh;background:rgba(10,8,6,.9);border:1px solid rgba(240,192,112,.3);padding:1.6cqh 1.4cqw}
+#cheat-panel .cheat-list{display:flex;flex-direction:column;overflow:auto;min-height:0}
+#cheat-panel .cheat-item{display:flex;justify-content:space-between;align-items:baseline;background:none;border:0;border-bottom:1px solid rgba(240,192,112,.12);color:#e9dcc0;font:min(3.2cqh,1.95cqw) KaiTi,STKaiti,PALTitle,serif;letter-spacing:.12em;padding:.9cqh 1cqw;text-align:left;min-height:44px;cursor:pointer}
+#cheat-panel .cheat-item small{font:min(1.9cqh,1.15cqw) "Microsoft YaHei",sans-serif;color:#7a6a52;letter-spacing:0}
+#cheat-panel .cheat-item.on small{color:#f0c070}
+#cheat-panel .cheat-item.first-toggle{margin-top:1.4cqh;border-top:1px solid rgba(240,192,112,.3)}
+#cheat-panel .cheat-item.selected{background:linear-gradient(90deg,#8c281e,rgba(140,40,30,.25));color:#fff}
+#cheat-panel .cheat-item.selected small{color:#f0d9b8}
+#cheat-panel .cheat-detail{border-left:1px solid rgba(240,192,112,.3);padding:1cqh 1.4cqw;display:flex;flex-direction:column}
+#cheat-panel h3{margin:0 0 2cqh;font:min(4cqh,2.4cqw) KaiTi,serif;color:#f0c070;letter-spacing:.2em;font-weight:normal}
+#cheat-panel .cheat-desc{font-size:min(2.6cqh,1.6cqw);line-height:1.8;color:#cbbd9e;margin:0}
+#cheat-panel .cheat-state{font:min(2.2cqh,1.35cqw) "Microsoft YaHei",sans-serif;color:#7ab0cc;margin:2cqh 0}
+#cheat-panel .cheat-do{margin-top:auto;min-height:48px;background:linear-gradient(90deg,#8c281e,#a8382a);border:1px solid #f0c070;color:#fff6e4;font:min(2.8cqh,1.7cqw) KaiTi,serif;letter-spacing:.4em;cursor:pointer}
+#cheat-panel footer{margin-top:1cqh;font:min(1.8cqh,1.1cqw) "Microsoft YaHei",sans-serif;color:#8a7a5a}
+@media(max-height:500px) and (min-width:601px){#cheat-panel{position:fixed;inset:46px env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);padding:8px 16px}
+ #cheat-panel .cheat-item{min-height:34px;font-size:15px;padding:4px 8px}#cheat-panel .cheat-item small{font-size:11px}#cheat-panel h2{font-size:18px}#cheat-panel .cheat-close{min-height:32px;font-size:13px}
+ #cheat-panel .cheat-desc{font-size:14px}#cheat-panel .cheat-state{font-size:12px}#cheat-panel .cheat-do{min-height:40px;font-size:16px}#cheat-panel footer{font-size:10px}}
+
+/* ---------- 战斗：指令和选目标换成墨底金边；战斗里的仙术、物品列表靠右，不挡战场 ---------- */
+body.menu-ink #menu-shell:is([data-kind=battle-actions],[data-kind=target]){background:rgba(10,8,6,.88);border:1px solid rgba(240,192,112,.5);color:#e9dcc0;border-radius:3px}
+body.menu-ink #menu-shell:is([data-kind=battle-actions],[data-kind=target]) .menu-option{background:rgba(255,255,255,.04);border:1px solid rgba(240,192,112,.3);color:#e9dcc0;font-family:KaiTi,STKaiti,PALTitle,serif;border-radius:2px;box-shadow:none}
+body.menu-ink #menu-shell:is([data-kind=battle-actions],[data-kind=target]) .menu-option.selected{background:linear-gradient(90deg,#8c281e,#a8382a);color:#fff;border-color:#f0c070;box-shadow:0 0 10px rgba(240,160,80,.45)}
+body.menu-ink #menu-shell:is([data-kind=battle-actions],[data-kind=target]) .menu-back{background:rgba(10,8,6,.85)!important;color:#e9dcc0!important;border-color:rgba(240,192,112,.5)!important}
+@media(min-width:601px) and (min-height:501px){
+ body.menu-ink #menu-shell:is([data-kind=battle-actions],[data-kind=target]){background:linear-gradient(180deg,rgba(14,10,8,.92),rgba(8,6,4,.92));border:1px solid rgba(240,192,112,.55);box-shadow:0 6px 18px #0008,inset 0 0 0 3px rgba(0,0,0,.4)}
+ body.menu-ink #menu-shell:is([data-kind=battle-actions],[data-kind=target]) .menu-option{border-radius:2px;background:linear-gradient(180deg,#2a1f16,#17110c);color:#e9dcc0;border-color:rgba(240,192,112,.45)}
+ body.menu-ink #menu-shell:is([data-kind=battle-actions],[data-kind=target]) .menu-option.selected{background:linear-gradient(180deg,#b8473a,#8c281e);color:#fff6e4;border-color:#f0c070;box-shadow:0 0 12px rgba(240,160,80,.6)}
+ body.menu-ink #menu-shell[data-kind=battle-actions]:has(.menu-option[data-icon]){background:radial-gradient(closest-side,rgba(8,6,4,.78),rgba(8,6,4,0));border:0;box-shadow:none}
+ body.menu-ink #menu-shell[data-kind=battle-actions] .menu-option[data-icon]{background:none;border:0;box-shadow:none}
+ body.menu-ink #menu-shell[data-kind=battle-actions] .menu-option[data-icon] > span:not(.battle-medal):not(.menu-option-mark){color:#e9dcc0;background:rgba(10,8,6,.9);border:1px solid rgba(240,192,112,.5);border-radius:2px;font-family:KaiTi,STKaiti,PALTitle,serif}
+ body.menu-ink #menu-shell[data-kind=battle-actions] .menu-option[data-icon].selected > span:not(.battle-medal):not(.menu-option-mark){color:#fff6e4;background:linear-gradient(90deg,#8c281e,#a8382a);border-color:#f0c070}
+}
+/* 战斗里的仙术、物品：整屏压暗（原版战斗的绿框会在底下透出来，压暗后看不到），面板同平时 */
+body.menu-ink #menu-shell[data-battle=true]:is([data-kind=inventory],[data-kind=magic],[data-kind=menu],[data-kind=confirm]){background:rgba(6,4,2,.86)}
+
+/* ---------- 状态页：所有屏幕都用水墨卡片（原来电脑上是引擎画的原图） ---------- */
+body.menu-ink #menu-shell[data-kind=status]{position:absolute;inset:0;pointer-events:auto;padding:3.5% 5% 9%;color:#e9dcc0;
+ background:linear-gradient(90deg,rgba(10,8,6,.94) 0,rgba(10,8,6,.88) 55%,rgba(10,8,6,.7)),var(--menu-scene,url('/resources/pal98-hd/scenes/mainmenu-v1.png')) center/cover}
+body.menu-ink #menu-shell[data-kind=status] .status-card{display:grid!important;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:auto minmax(0,1fr);gap:2cqh 3cqw;height:100%;overflow:auto;color:#e9dcc0}
+body.menu-ink #menu-shell[data-kind=status] .status-identity{grid-column:1;grid-row:1/3;display:flex;flex-direction:column;align-items:flex-start;gap:1cqh;border:0;padding:0}
+body.menu-ink #menu-shell[data-kind=status] .status-identity canvas{width:min(46cqh,26cqw);height:auto;aspect-ratio:78/91;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
+body.menu-ink #menu-shell[data-kind=status] .status-identity h2{font:min(5.6cqh,3.4cqw) KaiTi,STKaiti,PALTitle,serif;letter-spacing:.3em;color:#f0e2c4;margin:0}
+body.menu-ink #menu-shell[data-kind=status] .status-identity p{font:min(2.2cqh,1.35cqw) "Microsoft YaHei",sans-serif;color:#cbbd9e;margin:.4cqh 0 0}
+body.menu-ink #menu-shell[data-kind=status] .status-identity meter{display:block;width:min(46cqh,26cqw);height:min(1cqh,.6cqw);-webkit-appearance:none;appearance:none;background:rgba(255,255,255,.15)}
+body.menu-ink #menu-shell[data-kind=status] meter::-webkit-meter-bar{background:rgba(255,255,255,.15);border:0;border-radius:4px}
+body.menu-ink #menu-shell[data-kind=status] meter:nth-of-type(1)::-webkit-meter-optimum-value,body.menu-ink #menu-shell[data-kind=status] meter:nth-of-type(1)::-webkit-meter-suboptimum-value{background:linear-gradient(90deg,#a3342a,#e0664a);border-radius:4px}
+body.menu-ink #menu-shell[data-kind=status] meter:nth-of-type(2)::-webkit-meter-optimum-value,body.menu-ink #menu-shell[data-kind=status] meter:nth-of-type(2)::-webkit-meter-suboptimum-value{background:linear-gradient(90deg,#2f6f8f,#5aa6c8);border-radius:4px}
+body.menu-ink #menu-shell[data-kind=status] .status-statistics{grid-column:2;grid-row:1;display:grid;grid-template-columns:repeat(5,1fr);gap:.6cqh 1.4cqw;background:none;border:0;border-bottom:1px solid rgba(240,192,112,.3);padding:0 0 1.6cqh;margin:0;align-content:start}
+body.menu-ink #menu-shell[data-kind=status] .status-statistics dt{font:min(2.2cqh,1.35cqw) KaiTi,serif;color:#a8987a;letter-spacing:.2em;grid-row:1}
+body.menu-ink #menu-shell[data-kind=status] .status-statistics dd{font:min(4cqh,2.4cqw) KaiTi,serif;color:#f0c070;margin:0;text-align:left;grid-row:2}
+body.menu-ink #menu-shell[data-kind=status] .status-equipment{grid-column:2;grid-row:2;display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:min-content;gap:1.2cqh 1.4cqw;padding:0;align-content:start}
+body.menu-ink #menu-shell[data-kind=status] .status-equipment section{display:grid;grid-template-columns:min(7cqh,4.2cqw) 1fr;grid-template-rows:auto auto;align-items:center;column-gap:1cqw;background:rgba(255,255,255,.03);border:0;border-left:2px solid rgba(140,40,30,.8);padding:.8cqh .8cqw}
+body.menu-ink #menu-shell[data-kind=status] .status-equipment canvas{grid-column:1;grid-row:1/3;width:min(7cqh,4.2cqw);height:min(7cqh,4.2cqw)}
+body.menu-ink #menu-shell[data-kind=status] .status-equipment small{grid-column:2;font:min(1.8cqh,1.1cqw) "Microsoft YaHei",sans-serif;color:#8a7a5a}
+body.menu-ink #menu-shell[data-kind=status] .status-equipment p{grid-column:2;font:min(2.8cqh,1.7cqw) KaiTi,STKaiti,PALTitle,serif;color:#e9dcc0;margin:0}
+body.menu-ink #menu-shell[data-kind=status] .status-controls{bottom:2.5%;gap:1.2cqw}
+body.menu-ink #menu-shell[data-kind=status] .status-controls button{background:rgba(10,8,6,.85);color:#e9dcc0;border:1px solid rgba(240,192,112,.45);font:min(2.4cqh,1.45cqw) KaiTi,serif;letter-spacing:.3em;min-height:44px;padding:4px 22px;border-radius:2px}
+body.menu-ink #menu-shell[data-kind=status] .status-controls button:disabled{opacity:.35}
+@media(max-height:500px) and (min-width:601px),(any-pointer:coarse) and (orientation:landscape){
+ body.menu-ink #menu-shell[data-kind=status]{position:fixed;inset:46px env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);padding:10px 18px 52px}
+ body.menu-ink #menu-shell[data-kind=status] .status-identity canvas{width:min(40cqh,24cqw)}
+ body.menu-ink #menu-shell[data-kind=status] .status-identity meter{width:min(40cqh,24cqw)}
+ body.menu-ink #menu-shell[data-kind=status] .status-controls button{min-height:36px;font-size:13px;padding:2px 14px}}
+
+/* ---------- 开始画面：选项换成楷体大字＋红墨 ---------- */
+body.menu-ink #menu-shell[data-kind=start] .menu-option{font-family:KaiTi,STKaiti,"Kaiti SC",PALTitle,serif;background:none;border:0;border-radius:0;color:#e6dcc4;text-shadow:0 2px 8px #000c;position:relative;z-index:0}
+body.menu-ink #menu-shell[data-kind=start] .menu-option.selected{color:#fff;background:none;box-shadow:none}
+body.menu-ink #menu-shell[data-kind=start] .menu-option.selected::before{content:'';position:absolute;left:0;right:0;top:4px;bottom:2px;z-index:-1;
+ background:linear-gradient(90deg,rgba(140,40,30,0),#8c281e 16%,#a8382a 70%,rgba(140,40,30,0));clip-path:polygon(0 30%,4% 6%,30% 0,96% 8%,100% 50%,97% 92%,60% 100%,6% 94%)}
+body.menu-ink #menu-shell[data-kind=start] .menu-option-mark{display:none}
+/* 手机横屏状态页：容器矮，按容器算的字太小，改成固定字号 */
+@media(max-height:500px) and (min-width:601px),(any-pointer:coarse) and (orientation:landscape){
+ body.menu-ink #menu-shell[data-kind=status] .status-identity h2{font-size:22px}
+ body.menu-ink #menu-shell[data-kind=status] .status-identity p{font-size:11px}
+ body.menu-ink #menu-shell[data-kind=status] .status-statistics dt{font-size:11px}
+ body.menu-ink #menu-shell[data-kind=status] .status-statistics dd{font-size:18px}
+ body.menu-ink #menu-shell[data-kind=status] .status-equipment section{grid-template-columns:30px 1fr;padding:4px 6px}
+ body.menu-ink #menu-shell[data-kind=status] .status-equipment canvas{width:30px;height:30px}
+ body.menu-ink #menu-shell[data-kind=status] .status-equipment small{font-size:10px}
+ body.menu-ink #menu-shell[data-kind=status] .status-equipment p{font-size:15px}
+}
+
+/* ================= 2026-12-16 首页改成水墨（用户："首页这个图去掉吧，很难看，还不如原版了，你不行设计一个"） =================
+   2026-12-16 后来用户改主意："你别管了，不改了，你就把旧的回忆，选进度那改了即可，剩下背景都用原版的"——首页背景改回原版标题图 mainmenu-v1.png，ink-title-bg.svg 不再使用（文件保留）。 */
+@keyframes ink-mist{0%{transform:translateX(-6%)}50%{transform:translateX(4%)}100%{transform:translateX(-6%)}}
+html:not(.menu-old) #welcome{justify-content:flex-start!important;padding-top:7%!important;background:url('/resources/pal98-hd/scenes/mainmenu-v1.png') center/100% 100%,#000!important;align-items:flex-start!important;justify-content:center;padding:0 0 0 9%!important;text-align:left!important;overflow:hidden}
+html:not(.menu-old) #welcome.ink-mist-off::before{content:'';position:absolute;inset:-10% -20%;pointer-events:none;z-index:0;
+ background:radial-gradient(ellipse 40% 9% at 30% 62%,rgba(216,204,176,.10),transparent 70%),radial-gradient(ellipse 50% 7% at 70% 70%,rgba(216,204,176,.08),transparent 70%),radial-gradient(ellipse 35% 6% at 50% 54%,rgba(216,204,176,.06),transparent 70%);
+ animation:ink-mist 40s ease-in-out infinite}
+html:not(.menu-old) #welcome>*{position:relative;z-index:1}
+html:not(.menu-old) #welcome .seal{display:none!important}
+html:not(.menu-old) #welcome .eyebrow{color:#a8987a!important;letter-spacing:.5em;font-family:KaiTi,STKaiti,"Kaiti SC",serif;font-size:clamp(13px,1.3vw,18px)}
+html:not(.menu-old) #welcome h1{font:clamp(40px,6.5vw,96px) KaiTi,STKaiti,"Kaiti SC",PALTitle,serif!important;color:#efe3c8!important;letter-spacing:.16em;text-shadow:0 0 30px rgba(0,0,0,.9)!important;margin:12px 0 22px}
+html:not(.menu-old) #welcome #status{color:#a8987a!important}
+html:not(.menu-old) #welcome #start{background:linear-gradient(90deg,rgba(140,40,30,.0),#8c281e 14%,#a8382a 80%,rgba(140,40,30,0))!important;color:#fff6e4!important;border:0!important;box-shadow:none!important;
+ font:clamp(18px,1.8vw,26px) KaiTi,STKaiti,"Kaiti SC",serif;letter-spacing:.5em;padding:12px 56px 12px 48px;margin:10px 0 0 -20px;clip-path:polygon(0 30%,4% 6%,30% 0,96% 8%,100% 50%,97% 92%,60% 100%,6% 94%)}
+html:not(.menu-old) #welcome .hint{color:#7a6c54!important}
+
+body.menu-ink #menu-shell[data-kind=start]{background:url('/resources/pal98-hd/scenes/mainmenu-v1.png') center/100% 100%,#000;padding:0;overflow:hidden}
+body.menu-ink #menu-shell[data-kind=start]>*{z-index:1}
+/* 2026-12-16 用户："你别管了，不改了……剩下背景都用原版的"：开始画面用原版标题图（葫芦、剑、竹简），不加标题字和印；只把两个选项放在原版菜单框的位置 */
+body.menu-ink #menu-shell[data-kind=start] .menu-heading{display:none}
+body.menu-ink #menu-shell[data-kind=start] .menu-body{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:auto;min-width:0;margin:0;padding:2cqh 3cqw;background:rgba(10,8,6,.72);border:1px solid rgba(240,192,112,.45)}
+body.menu-ink #menu-shell[data-kind=start] .menu-list{gap:1.6cqh}
+body.menu-ink #menu-shell[data-kind=start] .menu-option{font-size:min(5cqh,3cqw)!important;letter-spacing:.4em;min-height:0!important;padding:.8cqh 2.4cqw;color:#cbbd9e}
+body.menu-ink #menu-shell[data-kind=start] .menu-help{position:absolute;left:8%;bottom:5%;margin:0;color:#6e6250;font-size:min(1.8cqh,1.1cqw)}
+@media(max-height:500px) and (min-width:601px){body.menu-ink #menu-shell[data-kind=save-slots] .slot-info{font-size:11px}}
