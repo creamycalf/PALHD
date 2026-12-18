@@ -27,6 +27,7 @@ export class ATBBar {
     this.pos.set(key, v); return v;
   }
   draw(ctx) {
+    { const d = globalThis.document?.getElementById('dialogue-shell'); if (d && !d.hidden) return; }   // 2026-12-16 对白时不画（用户：看着乱）
     const s = this.read(); if (!s) return;
     this.t++;
     const W = ctx.canvas.width, H = ctx.canvas.height, u = H / 800;      // 以 800 高为基准缩放
@@ -34,15 +35,18 @@ export class ATBBar {
     const bw = Math.min(W * 0.30, 380 * u), x0 = W - bw - 36 * u, y = 38 * u, th = 6 * u;
     ctx.save();
     // 槽
-    ctx.globalAlpha = 0.85; ctx.fillStyle = 'rgba(10,12,18,0.72)';
-    round(ctx, x0 - 22 * u, y - 30 * u, bw + 34 * u, 58 * u, 10 * u); ctx.fill();
-    ctx.globalAlpha = 1;
+    // 2026-12-17 对齐水墨菜单：墨底、上金线下淡金线、左侧朱砂竖条（同对话框）
+    { const px = x0 - 22 * u, py = y - 30 * u, pw = bw + 34 * u, ph = 58 * u;
+      const bg = ctx.createLinearGradient(px, 0, px + pw, 0); bg.addColorStop(0, 'rgba(12,9,6,0.62)'); bg.addColorStop(0.3, 'rgba(12,9,6,0.86)'); bg.addColorStop(1, 'rgba(12,9,6,0.9)');
+      ctx.fillStyle = bg; ctx.fillRect(px, py, pw, ph);
+      ctx.fillStyle = 'rgba(240,192,112,0.6)'; ctx.fillRect(px, py, pw, 1 * u); ctx.fillStyle = 'rgba(240,192,112,0.25)'; ctx.fillRect(px, py + ph - 1 * u, pw, 1 * u);
+      ctx.fillStyle = '#a8382a'; ctx.fillRect(px, py + ph * 0.18, 3 * u, ph * 0.64); }
     const g = ctx.createLinearGradient(x0, 0, x0 + bw, 0);
-    g.addColorStop(0, '#3a4a66'); g.addColorStop(0.85, '#8fa8d8'); g.addColorStop(1, '#f2d27a');
+    g.addColorStop(0, '#3a2a1c'); g.addColorStop(0.85, '#b08a52'); g.addColorStop(1, '#f0c070');
     ctx.fillStyle = g; round(ctx, x0, y - th / 2, bw, th, th / 2); ctx.fill();
-    ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 1 * u; ctx.stroke();
+    ctx.strokeStyle = 'rgba(240,192,112,0.4)'; ctx.lineWidth = 1 * u; ctx.stroke();
     // 终点
-    ctx.fillStyle = '#f2d27a'; ctx.font = `bold ${10 * u}px "Microsoft YaHei", sans-serif`; ctx.textAlign = 'center';
+    ctx.fillStyle = '#f2d27a'; ctx.font = `${11 * u}px KaiTi, STKaiti, serif`; ctx.textAlign = 'center';
     ctx.fillText('行动', x0 + bw, y + 22 * u);
     ctx.beginPath(); ctx.moveTo(x0 + bw, y - 9 * u); ctx.lineTo(x0 + bw, y + 9 * u); ctx.strokeStyle = '#f2d27a'; ctx.lineWidth = 2 * u; ctx.stroke();
     // 敌方（槽下方）：怪物小图（abc 第 0 帧），没有高清图时用红色编号圆点；挨得近的左右错开，小三角仍指真实位置
@@ -78,14 +82,14 @@ export class ATBBar {
       const dx = ax ?? x, ready = p.state === 1, acting = p.state === 2;
       const r = (ready ? 16 : 13) * u, cy = y - 15 * u - (ready ? 3 * u : 0);
       ctx.beginPath(); ctx.moveTo(x, y - 4 * u); ctx.lineTo(dx - 4 * u, cy + r - 2 * u); ctx.lineTo(dx + 4 * u, cy + r - 2 * u); ctx.closePath();
-      ctx.fillStyle = ready ? '#f2d27a' : '#c9d4ea'; ctx.fill();
+      ctx.fillStyle = ready ? '#f2d27a' : '#d9c9a4'; ctx.fill();
       if (ready || acting) { ctx.shadowColor = ready ? '#ffd76a' : '#ffffff'; ctx.shadowBlur = (ready ? 10 + 4 * Math.sin(this.t / 6) : 12) * u; }
-      ctx.beginPath(); ctx.arc(dx, cy, r, 0, Math.PI * 2); ctx.fillStyle = '#1b2233'; ctx.fill(); ctx.shadowBlur = 0;
+      ctx.beginPath(); ctx.arc(dx, cy, r, 0, Math.PI * 2); ctx.fillStyle = '#1a130d'; ctx.fill(); ctx.shadowBlur = 0;
       ctx.save(); ctx.beginPath(); ctx.arc(dx, cy, r - 2 * u, 0, Math.PI * 2); ctx.clip();
       if (dead) ctx.filter = 'grayscale(1) brightness(0.6)';
       if (!this.face(ctx, m.avatar, dx, cy, r)) { ctx.fillStyle = '#56627a'; ctx.fillRect(dx - r, cy - r, 2 * r, 2 * r); ctx.fillStyle = '#fff'; ctx.font = `${11 * u}px "Microsoft YaHei"`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText((m.name || '?').slice(0, 1), dx, cy); ctx.textBaseline = 'alphabetic'; }
       ctx.restore();
-      ctx.beginPath(); ctx.arc(dx, cy, r, 0, Math.PI * 2); ctx.strokeStyle = ready ? '#f2d27a' : acting ? '#ffffff' : '#8fa8d8'; ctx.lineWidth = (ready ? 2 : 1.5) * u; ctx.stroke();
+      ctx.beginPath(); ctx.arc(dx, cy, r, 0, Math.PI * 2); ctx.strokeStyle = ready ? '#f2d27a' : acting ? '#ffffff' : '#b0925e'; ctx.lineWidth = (ready ? 2 : 1.5) * u; ctx.stroke();
     }
     ctx.restore();
   }

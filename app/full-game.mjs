@@ -26,7 +26,7 @@ const audio=createPalAudio({onMusicOwnership:owned=>window.Module?._PAL_HD_Music
 const focus=()=>{if(running)native.focus({preventScroll:true});};
 function fail(error){diagnostics.errors.push(String(error));console.error(error);$('status').textContent='载入失败：'+(error?.message||String(error));$('runtime-status').textContent='载入失败';$('welcome').hidden=false;$('start').disabled=false;$('start').textContent='重新载入';$('start').onclick=()=>location.reload();}
 function syncSaves(){if(!loaded)return Promise.resolve();saveSync=saveSync.catch(()=>{}).then(()=>new Promise((resolve,reject)=>Module.FS.syncfs(false,e=>e?reject(e):resolve())));return saveSync;}
-function setMode(value){mode=value;document.body.classList.toggle('original',mode==='original');$('compare').textContent=mode==='hd'?'原版画面':'高清画面';$('visual-mode').value=mode;menuShell?.refresh();dialogueShell?.refresh();focus();}
+function setMode(value){mode=value;if(window.Module)window.Module.palHideBoxMeter=value==='hd';document.body.classList.toggle('original',mode==='original');$('compare').textContent=mode==='hd'?'原版画面':'高清画面';$('visual-mode').value=mode;menuShell?.refresh();dialogueShell?.refresh();focus();}
 function settings(open){
   $('settings').hidden=!open;
   $('settings-toggle').setAttribute('aria-expanded',String(open));
@@ -90,9 +90,11 @@ try {
   menuShell=createMenuShell({sendKey,assets,getMode:()=>mode});
   presenter=new PALHDPresenter(output,{assets,glyphs,maps,ui,palette:palettes[0],palettes,nightPalette,scale:4});
   if(atbMode)presenter.atb=new (await import('./engine/atb-bar.mjs')).ATBBar(presenter);
+  if(window.Module)window.Module.palHideBoxMeter=mode==='hd';   // 2026-12-16 身法槽版：高清画面不画状态框里的小身法槽（引擎载入后在 PAL_HD_HideBoxMeter 里读）
+  {const {EnemyHP}=await import('./engine/enemy-hp.mjs');presenter.enemyHp=new EnemyHP(presenter);const t=$('enemy-hp-toggle');if(t){t.checked=presenter.enemyHp.on;t.onchange=e=>presenter.enemyHp.setEnabled(e.target.checked);}}   // 有的入口页（如根目录 index）没有这个勾选框   // 2026-12-16 敌人血量显示
   dialogueShell=createDialogueShell({sendKey,assets,getMode:()=>mode});presenter.dialogue=dialogueShell;
   await audio.init();
-  window.Module={canvas:native,locateFile:name=>engineDir+name,
+  window.Module={palHideBoxMeter:mode==='hd',canvas:native,locateFile:name=>engineDir+name,
     print:message=>console.debug(message),printErr:message=>console.warn(message),
     palHDFrame:packet=>{presenter.present(packet);menuShell?.captureScene(packet);},
     palHDNeedsChunk:(archive,chunk)=>assets.needsChunk(archiveNames[archive],chunk)||(archiveNames[archive]==='map'&&maps.needsMap(chunk)),

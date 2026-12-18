@@ -56,6 +56,32 @@ def tracked_changes():
     return out
 
 
+def lfs_unchanged(paths):
+    """去掉 LFS 规则后，原来以 LFS 指针提交的文件会全部显示为已修改。内容哈希与指针 oid 相同的，其实没有改动。"""
+    if not paths: return set()
+    sizes = {}
+    for line in git('-c', 'core.quotepath=false', 'ls-tree', '-r', '-l', '-z', 'HEAD', '--', *[]).decode('utf-8').split('\0'):
+        if '\t' not in line: continue
+        meta, p = line.split('\t', 1); parts = meta.split()
+        if len(parts) >= 4 and parts[3].isdigit(): sizes[p] = int(parts[3])
+    cand = [p for p in paths if sizes.get(p, 10**9) < 300 and (ROOT / p).is_file()]
+    if not cand: return set()
+    out = git('cat-file', '--batch', inp=''.join(f'HEAD:{p}\n' for p in cand).encode('utf-8'))
+    same, pos = set(), 0
+    import hashlib
+    for p in cand:
+        nl = out.index(b'\n', pos); hdr = out[pos:nl].split(); pos = nl + 1
+        if len(hdr) < 3: continue
+        n = int(hdr[2]); body = out[pos:pos + n].decode('utf-8', 'replace'); pos += n + 1
+        if not body.startswith('version https://git-lfs'): continue
+        oid = next((l.split(':', 1)[1].strip() for l in body.splitlines() if l.startswith('oid sha256:')), None)
+        h = hashlib.sha256()
+        with open(ROOT / p, 'rb') as f:
+            for chunk in iter(lambda: f.read(1 << 20), b''): h.update(chunk)
+        if oid and h.hexdigest() == oid: same.add(p)
+    return same
+
+
 def referenced_hd():
     refs = set()
     def walk(o, key=None):
@@ -84,7 +110,10 @@ def main():
     a = ap.parse_args()
 
     forbidden, claude_skip, upd = [], [], []
-    for st, p in tracked_changes():
+    changes = tracked_changes()
+    same = lfs_unchanged([p for st, p in changes if st == 'M'])
+    for st, p in changes:
+        if p in same: continue
         if p.startswith(FORBIDDEN): forbidden.append((st, p))
         elif p.startswith(CLAUDE) and not p.startswith(CODEX_IN_CLAUDE) and not a.baseline: claude_skip.append(p)
         else: upd.append((st, p))
@@ -104,7 +133,8 @@ def main():
     total = sum(sizes.values())
     dels = [p for st, p in upd if 'D' in st]
 
-    print(f'已跟踪文件改动：暂存 {len(upd)} 个（其中删除 {len(dels)} 个）；Claude 区跳过 {len(claude_skip)} 个')
+    print(f'已跟踪文件改动：暂存 {len(upd)} 个（其中删除 {len(dels)} 个）；Claude 区跳过 {len(claude_skip)} 个；'
+          f'LFS 规则移除造成的“假改动”（内容哈希不变）忽略 {len(same)} 个')
     print(f'未跟踪新文件：收 {len(new)} 个（plan/ 等）＋ 已登记高清图 {len(forced)} 个；合计新增 {total / 2**20:.1f} MB')
     print(f'不收的未跟踪文件 {other} 个（qa 截图、未登记候选、参考图、引擎产物等，正常）')
     for p in dels[:10]: print(f'  删除：{p}')

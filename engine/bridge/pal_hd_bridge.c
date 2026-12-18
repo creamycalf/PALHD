@@ -33,6 +33,8 @@ static void prepare_visual(int archive,int chunk){
 }
 
 EMSCRIPTEN_KEEPALIVE void PAL_HD_Enable(int value) { enabled=value; }
+/* 2026-12-16 身法槽版：高清画面时不画状态框里的小身法槽（右上角已有身法条），网页按画面模式设 Module.palHideBoxMeter */
+int PAL_HD_HideBoxMeter(void){return EM_ASM_INT({return Module.palHideBoxMeter?1:0;});}
 void PAL_HD_RegisterFile(FILE *fp,const char *name) {
   static const char *names[]={"unknown","abc","ball","data","f","fbp","fire","gop","map","mgo","pat","rgm","rng","sss","mus","sounds"};
   const char *base=name;int a=0,i;for(const char *p=name;*p;p++)if(*p=='/'||*p=='\\')base=p+1;
@@ -212,7 +214,11 @@ EMSCRIPTEN_KEEPALIVE void PAL_HD_ReadState(void){
   if(s&&gpGlobals->g.lprgEventObject)for(int i=s->wEventObjectIndex;i<gpGlobals->g.rgScene[scene].wEventObjectIndex;i++){
     EVENTOBJECT*e=&gpGlobals->g.lprgEventObject[i];EM_ASM({Module.palNativeState.events.push({id:$0,x:$1,y:$2,state:$3,layer:$4,sprite:$5,trigger:$6,auto:$7,mode:$8});},i+1,e->x,e->y,e->sState,e->sLayer,e->wSpriteNum,e->wTriggerScript,e->wAutoScript,e->wTriggerMode);
   }
-  if(gpGlobals->fInBattle){EM_ASM({Module.palNativeState.battle=({phase:$0,result:$1,actor:$2,actorX:$3,actorTop:$4});},g_Battle.Phase,g_Battle.BattleResult,(int)g_Battle.UI.wCurPlayerIndex,hd_actor_x(),hd_actor_top());for(int i=0;i<=g_Battle.wMaxEnemyIndex&&i<MAX_ENEMIES_IN_TEAM;i++){BATTLEENEMY*e=&g_Battle.rgEnemy[i];EM_ASM({Module.palNativeState.enemies.push({id:$0,hp:$1,state:$2});},e->wObjectID,e->e.wHealth,e->state);}}
+  if(gpGlobals->fInBattle){EM_ASM({Module.palNativeState.battle=({phase:$0,result:$1,actor:$2,actorX:$3,actorTop:$4});},g_Battle.Phase,g_Battle.BattleResult,(int)g_Battle.UI.wCurPlayerIndex,hd_actor_x(),hd_actor_top());for(int i=0;i<=g_Battle.wMaxEnemyIndex&&i<MAX_ENEMIES_IN_TEAM;i++){BATTLEENEMY*e=&g_Battle.rgEnemy[i];
+    /* 2026-12-16 敌人血量显示：多报最大血量（开战时从原版敌人表复制的初始值）、站位（脚底中心）、名字；只读 */
+    int maxHp=0;const WCHAR*nm=NULL;if(e->wObjectID){WORD eid=gpGlobals->g.rgObject[e->wObjectID].enemy.wEnemyID;if(gpGlobals->g.lprgEnemy&&eid<gpGlobals->g.nEnemy)maxHp=gpGlobals->g.lprgEnemy[eid].wHealth;nm=PAL_GetWord(e->wObjectID);}
+    EM_ASM({let a=[];if($6)for(let i=0;i<64;i++){const c=HEAPU32[($6>>2)+i];if(!c)break;a.push(c);}Module.palNativeState.enemies.push({index:$7,id:$0,hp:$1,state:$2,maxHp:$3,x:$4,y:$5,name:String.fromCodePoint(...a)});},e->wObjectID,e->e.wHealth,e->state,maxHp,PAL_X(e->pos),PAL_Y(e->pos),nm,i);}
+  EM_ASM({if(Module.palNativeState.battle)Module.palNativeState.battle.boss=!!$0;},g_Battle.fIsBoss);}
 }
 #include "map.h"
 VOID __real_PAL_MapBlitToSurface(LPCPALMAP,SDL_Surface*,const SDL_Rect*,BYTE);

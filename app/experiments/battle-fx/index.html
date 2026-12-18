@@ -26,7 +26,7 @@
   <span class="grp"><b>投掷</b><button data-spell="344" data-mode="throw:168">铁剑</button><button data-spell="344" data-mode="throw:169">大刀</button><button data-spell="344" data-mode="throw:187">玄冥宝刀</button><button data-spell="344" data-mode="throw:191">无尘剑</button><button data-spell="344" data-mode="throw:193">鬼头杖</button><button data-spell="344" data-mode="throw:165">金蛇鞭</button><button data-spell="344" data-mode="throw:146">爆烈蛊</button><button data-spell="344" data-mode="throw:156">雷火珠</button><button data-spell="344" data-mode="throw:157">毒龙砂</button><button data-spell="344" data-mode="throw:115">蜂巢</button></span>
   <span class="grp"><b>合击</b><button data-spell="344" data-mode="coop:1">逍遥+灵儿</button><button data-spell="344" data-mode="coop:1,2">三人合击</button></span>
   <button data-spell="0">普通攻击</button>
-  <label><input type="checkbox" id="orig">原版对比（关闭演出）</label>
+  <label><input type="checkbox" id="orig">原版对比（关闭演出）</label><label><input type="checkbox" id="noplus">关闭原版加强（辉光）</label>
   <button id="again" disabled>再放一次</button>
   <span id="status">点上面的招式开始（每次约 15 秒自动进入战斗）</span>
 </header>
@@ -44,7 +44,7 @@ async function play(btn){
   document.querySelectorAll('[data-spell]').forEach(b=>b.classList.toggle('on',b===btn));$('#again').disabled=true;
   const name=btn.textContent;
   status.textContent=`载入游戏…（${name}）`;
-  frame.src=`/app/full-game.html?test=1&qa=1${$('#orig').checked?'&fx=0':''}&r=${Date.now()}`;
+  frame.src=`/app/full-game.html?test=1&qa=1${$('#orig').checked?'&fx=0':''}${$('#noplus').checked?'&fxplus=0':''}&r=${Date.now()}`;
   await new Promise(r=>frame.onload=r);const w=frame.contentWindow;
   await until(()=>w.palFullTest?.state().ready,90000);if(!alive())return;
   const save=new Uint8Array(await (await fetch('/engine/dist/qa/qa-opening-save.rpg')).arrayBuffer());

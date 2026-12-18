@@ -108,7 +108,12 @@ FOUR_PATCHES = {
          'WORD     rgwCoopPos[4][2] = {{208, 157}, {234, 170}, {260, 183}, {182, 170}};'),
     ],
     'uibattle.c': [
-        ('extern WORD g_rgPlayerPos[3][3][2];', 'extern WORD g_rgPlayerPos[4][4][2];'),
+        ('extern WORD g_rgPlayerPos[3][3][2];', 'extern WORD g_rgPlayerPos[4][4][2];\nint PAL_HD_HideBoxMeter(void);'),
+        # 2026-12-16 用户："主角框里面的身法条，按理说应该隐藏的"——高清画面右上角已有身法条，状态框里这条不画；原版画面照画
+        ('   //\n   // Draw a border for the Time Meter\n   //\n', '   if (!PAL_HD_HideBoxMeter()) {   /* 2026-12-16 高清画面连槽框一起不画 */\n   //\n   // Draw a border for the Time Meter\n   //\n'),
+        ('   rect.y += 7;\n   SDL_FillRect(gpScreen, &rect, 0xBD);\n', '   rect.y += 7;\n   SDL_FillRect(gpScreen, &rect, 0xBD);\n   }\n'),
+        ('   if (iTimeMeter >= 100)\n   {\n      rect.x = PAL_X(pos) + 33;', '   if (!PAL_HD_HideBoxMeter() && iTimeMeter >= 100)\n   {\n      rect.x = PAL_X(pos) + 33;'),
+        ('   else if (iTimeMeter > 0)\n   {\n      rect.x = PAL_X(pos) + 33;', '   else if (!PAL_HD_HideBoxMeter() && iTimeMeter > 0)\n   {\n      rect.x = PAL_X(pos) + 33;'),
         ('PAL_PlayerInfoBox(PAL_XY(91 + 77 * i, 165), wPlayerRole,',
          'PAL_PlayerInfoBox(PAL_XY(((gpGlobals->wMaxPartyMemberIndex >= 3) ? 14 : 91) + 77 * i, 165), wPlayerRole,'),
     ],
@@ -210,8 +215,9 @@ def patch_atb_sources(sources, src, build, engine):
         t = _once(t, 'Module.palNativeState.battle=({phase:$0,result:$1,actor:$2,actorX:$3,actorTop:$4});},g_Battle.Phase,g_Battle.BattleResult,(int)g_Battle.UI.wCurPlayerIndex,hd_actor_x(),hd_actor_top());',
                   'Module.palNativeState.battle=({phase:-1,atb:true,result:$1,actor:$2,actorX:$3,actorTop:$4,players:[]});},0,g_Battle.BattleResult,(int)g_Battle.UI.wCurPlayerIndex,hd_actor_x(),hd_actor_top());'
                   'for(int i=0;i<=gpGlobals->wMaxPartyMemberIndex;i++)EM_ASM({Module.palNativeState.battle.players.push({meter:$0,state:$1});},(int)g_Battle.rgPlayer[i].flTimeMeter,g_Battle.rgPlayer[i].state);', 'pal_hd_bridge.c')
-        t = _once(t, 'Module.palNativeState.enemies.push({id:$0,hp:$1,state:$2});},e->wObjectID,e->e.wHealth,e->state);',
-                  'Module.palNativeState.enemies.push({id:$0,hp:$1,state:$2,meter:$3,sprite:$4});},e->wObjectID,e->e.wHealth,e->state,(int)e->flTimeMeter,e->wObjectID?(int)gpGlobals->g.rgObject[e->wObjectID].enemy.wEnemyID:-1);', 'pal_hd_bridge.c')  # sprite＝abc.mkf 块号，身法条画怪物小图（2026-12-09）
+        # 2026-12-16 敌人血量显示：桥接层这行多报了 index/maxHp/x/y/name（见 DESIGN_敌人血量显示），身法槽版在后面再加 meter、sprite
+        t = _once(t, 'name:String.fromCodePoint(...a)});},e->wObjectID,e->e.wHealth,e->state,maxHp,PAL_X(e->pos),PAL_Y(e->pos),nm,i);',
+                  'name:String.fromCodePoint(...a),meter:$8,sprite:$9});},e->wObjectID,e->e.wHealth,e->state,maxHp,PAL_X(e->pos),PAL_Y(e->pos),nm,i,(int)e->flTimeMeter,e->wObjectID?(int)gpGlobals->g.rgObject[e->wObjectID].enemy.wEnemyID:-1);', 'pal_hd_bridge.c')  # sprite＝abc.mkf 块号，身法条画怪物小图（2026-12-09）  # sprite＝abc.mkf 块号，身法条画怪物小图（2026-12-09）
         # 2026-12-06 起桥接层导出“当前是否合击”用的是经典版才有的 fThisTurnCoop；时间充能版改看当前动作类型。
         t = _once(t, '(g_Battle.fThisTurnCoop?1<<29:0)', '(a->ActionType==kBattleActionCoopMagic?1<<29:0)', 'pal_hd_bridge.c')
         t += JOIN_FOUR

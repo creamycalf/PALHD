@@ -48,6 +48,13 @@ export class HDUI {
     const sh=row===1?image.height-edge*2:edge;
     ctx.drawImage(image,sx,sy,sw,sh,0,0,w,h);
   }
+  get ink(){return !globalThis.document?.documentElement.classList.contains('menu-old');}   // 2026-12-17 水墨菜单开着时，画布里的框也用水墨
+  inkBox(ctx,w,h,lines=true){   // 墨底，上金线、下淡金线，左侧朱砂竖条——与对话框、身法条同一套
+    const g=ctx.createLinearGradient(0,0,w,h);g.addColorStop(0,'rgba(22,16,11,.94)');g.addColorStop(1,'rgba(10,7,5,.94)');ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+    if(!lines)return;
+    ctx.fillStyle='rgba(240,192,112,.7)';ctx.fillRect(0,0,w,.6);ctx.fillStyle='rgba(240,192,112,.3)';ctx.fillRect(0,h-.6,w,.6);ctx.fillRect(0,0,.4,h);ctx.fillRect(w-.4,0,.4,h);
+    ctx.fillStyle='#a8382a';ctx.fillRect(1.2,h*.2,1.3,h*.6);
+  }
   draw(ctx,e){
     if(e.archive==='fbp'&&e.chunk===2)return this.startBackground(ctx,e);
     if(e.archive==='fbp'&&(e.chunk===0||e.chunk===1))return this.background(ctx,e);
@@ -72,6 +79,12 @@ export class HDUI {
     }else if(f<18){
       const index=f%9,row=Math.floor(index/3),col=index%3,style=Math.floor(f/9);
       const right=style===0&&col===2?23:w;
+      if(!e.shadow&&this.ink){   // 九宫格框：整体墨底，外缘一条金线
+        const g=ctx.createLinearGradient(0,0,0,h);g.addColorStop(0,'rgba(22,16,11,.94)');g.addColorStop(1,'rgba(10,7,5,.94)');ctx.fillStyle=g;ctx.fillRect(0,0,right,h);
+        ctx.fillStyle=row===0?'rgba(240,192,112,.7)':'rgba(240,192,112,.3)';if(row===0)ctx.fillRect(0,0,right,.6);if(row===2)ctx.fillRect(0,h-.6,right,.6);
+        ctx.fillStyle='rgba(240,192,112,.3)';if(col===0)ctx.fillRect(0,0,.4,h);if(col===2)ctx.fillRect(right-.4,0,.4,h);
+        if(col===0&&row===1){ctx.fillStyle='#a8382a';ctx.fillRect(1.2,0,1.3,h);}
+        ctx.restore();return true;}
       ctx.fillStyle=e.shadow?'#0008':jade;ctx.fillRect(0,0,right,h);
       if(!e.shadow){
         this.panelTile(ctx,row,col,right,h);
@@ -85,6 +98,7 @@ export class HDUI {
       }
     }else if(f===18||f===70||f>=44&&f<=46){
       const singleLine=f>=44&&f<=46;
+      if(!e.shadow&&this.ink&&(f===18||f===70)){this.inkBox(ctx,w,h);ctx.restore();return true;}   // 战斗状态框等
       ctx.fillStyle=e.shadow?'#0008':singleLine?'#bac2a9':jade;ctx.fillRect(0,0,w,h);
       if(!e.shadow){ctx.strokeStyle=gold;ctx.lineWidth=.7;
         if(f===18||f===70){this.panelRect(ctx,w,h);ctx.strokeRect(.7,.7,w-1.4,h-1.4);ctx.strokeStyle='#758267';ctx.lineWidth=.3;ctx.strokeRect(2,2,w-4,h-4);}
@@ -93,7 +107,7 @@ export class HDUI {
     }else if(f>=19&&f<=39||f>=56&&f<=65){
       const digit=f===39?'/':String(f>=56?f-56:f>=29?f-29:f-19);
       ctx.font='700 8px PALHDSerif';ctx.textBaseline='alphabetic';ctx.textAlign='center';
-      let ink=f>=56?'#7fd8b6':f>=29&&f<39?'#99c4ff':light;
+      let ink=f>=56?(this.ink?'#c9a870':'#7fd8b6'):f>=29&&f<39?'#99c4ff':light;
       // Cash/current-quantity labels are black in the original engine, so
       // their single-line panels remain pale; adapt numerals to that panel.
       const transform=ctx.getTransform(),point=new DOMPoint(w/2,h/2).matrixTransform(transform);

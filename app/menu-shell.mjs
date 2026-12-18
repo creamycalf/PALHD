@@ -108,6 +108,7 @@ export function createMenuShell({sendKey,assets,getMode}) {
     root.hidden=!current||getMode()!=='hd';document.body.classList.toggle('hd-menu-open',!root.hidden);
     if(root.hidden)return;
     root.dataset.kind=current.kind;
+    root.dataset.enemyTarget=String(current.kind==='target'&&(current.items||[]).some(it=>it.x!==undefined));   // 2026-12-17 选敌人：高清版不列名字，照原版让敌人闪烁
     window.Module?._PAL_HD_ReadState?.();root.dataset.battle=String(!!window.Module?.palNativeState?.inBattle);
     root.dataset.cheatFocus=String(cheatFocus&&current.kind==='main');
     if(current.kind==='main'&&sceneImage)root.style.setProperty('--menu-scene',`url("${sceneImage}")`);
@@ -215,5 +216,24 @@ export function createMenuShell({sendKey,assets,getMode}) {
     if(at>=0&&items[to]&&items[to].enabled!==false)void choose(items[to].index??to);
   };
   addEventListener('keydown',rowNav,true);addEventListener('keyup',rowNav,true);
+  // 2026-12-17 用户："攻击最好还是还原原版那种，人闪烁…手机版最好加上可以直接点人的攻击"
+  // 点战场上的敌人：选目标时＝选中并确认；指令阶段＝直接"攻击"这个敌人（先点攻击，等目标菜单出来再点人）。电脑上鼠标点也一样。
+  const screen=document.getElementById('hd-screen');
+  const toNative=e=>{const r=screen.getBoundingClientRect();return [(e.clientX-r.left)/r.width*320,(e.clientY-r.top)/r.height*200];};
+  const pickNear=(items,[x,y])=>{let best=null,bd=1e9;for(const it of items){if(it.x===undefined||it.enabled===false)continue;
+    const d=Math.hypot((x-it.x)/34,(y-(it.y-22))/40);if(d<bd){bd=d;best=it;}}return bd<=1.15?best:null;};   // 以敌人身体中部为心、约 68×80 的椭圆
+  const waitKind=async(kind,ms=1500)=>{const end=performance.now()+ms;while(performance.now()<end){if(active()&&current.kind===kind&&!busy)return true;await delay(20);}return false;};
+  const hit=async pt=>{
+    if(busy||!active()||getMode()!=='hd')return false;
+    if(current.kind==='target'){const it=pickNear(current.items||[],pt);if(!it)return false;const id=current.id;await choose(it.index);if(current?.id===id&&current.selected===it.index&&!busy)await pulse('Enter');return true;}
+    if(current.kind==='battle-actions'){
+      window.Module?._PAL_HD_ReadState?.();const foes=(window.Module?.palNativeState?.enemies||[]).filter(e=>e.id&&e.hp>0).map(e=>({x:e.x,y:e.y}));
+      if(!pickNear(foes,pt))return false;
+      const atk=(current.items||[]).find(it=>it.text==='攻击');if(!atk||atk.enabled===false)return false;
+      const id=current.id;await choose(atk.index??0);if(current?.id!==id||current.selected!==(atk.index??0))return true;
+      await pulse('Enter');if(!await waitKind('target'))return true;
+      const it=pickNear(current.items||[],pt);if(!it)return true;const tid=current.id;await choose(it.index);if(current?.id===tid&&current.selected===it.index&&!busy)await pulse('Enter');return true;}
+    return false;};
+  screen?.addEventListener('pointerup',e=>{if(e.button>0)return;const pt=toNative(e);if(pt[0]<0||pt[0]>320||pt[1]<0||pt[1]>200)return;void hit(pt);});
   return {refresh:render,root,captureScene(packet){},dispose(){clearInterval(sceneTimer);removeEventListener('pal-menu-state',update);removeEventListener('keydown',rowNav,true);removeEventListener('keyup',rowNav,true);root.remove();}};
 }

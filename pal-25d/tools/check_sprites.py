@@ -8,6 +8,9 @@
   facing  高清轮廓与“左右翻转的原版”更像（差值 > 0.15）                  （朝向反了）
 输出：pal-25d/data/sprites/mgo-{chunk}.json、mgo-{chunk}.jpg（上排原版 ×4，下排高清，异常帧红框+标签）、summary.json
 用法：py -3.11 pal-25d/tools/check_sprites.py --chunk 2 13 19    或    --all
+      --kind f   查主角战斗帧（f:*，F0=李逍遥、F1=灵儿、F2=月如…）；--kind abc 查小怪/Boss 战斗帧。默认 mgo（地图/剧情帧）。
+      战斗帧：动作姿势本来就高低不一，不查 jitter；主角战斗组仍查 color（同一人配色一致）。
+      输出文件名 <kind>-<chunk>.json/.jpg（mgo 沿用 mgo-<chunk>）。
 """
 from pathlib import Path
 import json, argparse
@@ -28,8 +31,8 @@ def load_assets():
     return m['assets']
 
 
-def load_orig():
-    m = json.loads((CAT / 'mgo/manifest.json').read_text(encoding='utf-8'))
+def load_orig(kind='mgo'):
+    m = json.loads((CAT / f'{kind}/manifest.json').read_text(encoding='utf-8'))
     frames = {}
     for slot in m['assets']:
         frames[slot['chunk']] = (slot['atlas'], slot['frames'])
@@ -84,8 +87,8 @@ def corr(a, b):
     a = a - a.mean(); b = b - b.mean(); d = np.sqrt((a * a).sum() * (b * b).sum()); return float((a * b).sum() / d) if d else 0.0
 
 
-def check_chunk(chunk, assets, orig):
-    keys = sorted([k for k in assets if k.startswith(f'mgo:{chunk}:')], key=lambda k: int(k.split(':')[2]))
+def check_chunk(chunk, assets, orig, kind='mgo'):
+    keys = sorted([k for k in assets if k.startswith(f'{kind}:{chunk}:')], key=lambda k: int(k.split(':')[2]))
     if not keys or chunk not in orig: return None
     atlas, oframes = orig[chunk]; atl = image(CAT / atlas); ofmap = {f['frame']: f for f in oframes}
     rows = []
@@ -109,13 +112,14 @@ def check_chunk(chunk, assets, orig):
     if not good: return dict(chunk=chunk, frames=len(rows), flagged=[], errors=[r for r in rows if 'error' in r])
     medH = float(np.median([r['hdH'] for r in good])); medC = np.median([r['color'] for r in good], axis=0)
     # 只有人形行走组才检查帧间跳变/配色（门、宝箱、特效等物件动画本来就会忽大忽小）
-    humanoid = len(good) in (12, 16) and 36 <= float(np.median([r['origH'] for r in good])) <= 60
+    humanoid = kind == 'mgo' and len(good) in (12, 16) and 36 <= float(np.median([r['origH'] for r in good])) <= 60
+    same_person = humanoid or kind == 'f'   # 主角战斗组：同一人，查配色
     for r in good:
         f = []
         if abs(r['heightRatio'] - 1) > 0.15: f.append('height')
         if abs(r['footDelta']) > 2: f.append('foot')
         if humanoid and abs(r['hdH'] / medH - 1) > 0.10: f.append('jitter')
-        if humanoid and float(np.linalg.norm(np.array(r['color']) - medC)) > 0.14: f.append('color')
+        if same_person and float(np.linalg.norm(np.array(r['color']) - medC)) > 0.14: f.append('color')
         if r['facingFlipped'] - r['facingSame'] > 0.15: f.append('facing')
         r['flags'] = f
     # 联系表
@@ -132,28 +136,28 @@ def check_chunk(chunk, assets, orig):
             d.text((x, 26 + ch * 2), ','.join(r['flags'])[:14], fill=(255, 120, 120))
         d.text((x, 4), str(r['frame']), fill=(220, 220, 220))
     OUT.mkdir(parents=True, exist_ok=True)
-    sheet.save(OUT / f'mgo-{chunk}.jpg', quality=88)
+    sheet.save(OUT / f'{kind}-{chunk}.jpg', quality=88)
     for r in good: r.pop('_big'); r.pop('_orig')
     flagged = [r for r in good if r['flags']]
-    res = dict(chunk=chunk, humanoid=humanoid, frames=len(good), medianHeight=round(medH, 1), flagged=flagged, sheet=f'pal-25d/data/sprites/mgo-{chunk}.jpg',
+    res = dict(kind=kind, chunk=chunk, humanoid=humanoid, frames=len(good), medianHeight=round(medH, 1), flagged=flagged, sheet=f'pal-25d/data/sprites/{kind}-{chunk}.jpg',
                errors=[r for r in rows if 'error' in r])
-    (OUT / f'mgo-{chunk}.json').write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
+    (OUT / f'{kind}-{chunk}.json').write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
     return res
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('--chunk', type=int, nargs='*', default=[]); ap.add_argument('--all', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--chunk', type=int, nargs='*', default=[]); ap.add_argument('--all', action='store_true'); ap.add_argument('--kind', choices=['mgo', 'f', 'abc'], default='mgo')
     a = ap.parse_args()
-    assets, orig = load_assets(), load_orig()
-    chunks = sorted({int(k.split(':')[1]) for k in assets if k.startswith('mgo:')}) if a.all else a.chunk
+    assets, orig = load_assets(), load_orig(a.kind)
+    chunks = sorted({int(k.split(':')[1]) for k in assets if k.startswith(a.kind + ':')}) if a.all else a.chunk
     summary = []
     for c in chunks:
-        r = check_chunk(c, assets, orig)
+        r = check_chunk(c, assets, orig, a.kind)
         if not r: continue
         kinds = {}
         for f in r['flagged']:
             for t in f['flags']: kinds[t] = kinds.get(t, 0) + 1
         summary.append(dict(chunk=c, frames=r['frames'], flaggedFrames=len(r['flagged']), kinds=kinds, sheet=r.get('sheet')))
-        print(f"mgo {c:>4}: {r['frames']:>3} 帧，异常 {len(r['flagged']):>3}  {kinds}")
+        print(f"{a.kind} {c:>4}: {r['frames']:>3} 帧，异常 {len(r['flagged']):>3}  {kinds}")
     if a.all:
-        (OUT / 'summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding='utf-8')
+        (OUT / ('summary.json' if a.kind == 'mgo' else f'summary-{a.kind}.json')).write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding='utf-8')

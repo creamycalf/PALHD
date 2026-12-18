@@ -181,7 +181,8 @@ export class PALHDPresenter {
     if(this.enabled&&!e.mono&&this.fx.observe(state,e))return;
     if(this.enabled&&!e.mono&&this.assets?.has(e.archive,e.chunk,e.frame)) {
       state.context.save();
-      if(e.colorShift)state.context.filter=`brightness(${Math.max(0,1+e.colorShift/15)})`;
+      // 2026-12-17 选目标闪烁：原版调色板 +7 让暗部亮很多，高清图按 1.47 倍只亮两成看不出闪；+7 及以上改成 2 倍
+      if(e.colorShift)state.context.filter=`brightness(${e.colorShift>=7?2:Math.max(0,1+e.colorShift/15)})`;
       const drawn=this.assets.draw(state.context,e.archive,e.chunk,e.frame,e.x,e.y,e.width,e.height);
       state.context.restore();if(drawn){this.paintBasis(state,bitmap,e.x,e.y,this.assets.paletteBasis(e.archive,e.chunk,e.frame));this.stats.replacements++;
         this.fx.afterSprite(state,e,g=>this.assets.draw(g,e.archive,e.chunk,e.frame,0,0,e.width,e.height));return;}
@@ -191,6 +192,7 @@ export class PALHDPresenter {
       paintIndexed(shifted,bitmap,0,0,{colorShift:e.colorShift,mono:e.mono?e.color:null});
       this.bitmap(state.context,shifted,e.x,e.y);
     }else this.bitmap(state.context,bitmap,e.x,e.y,tileKey);
+    if(this.enabled&&!e.mono)this.fx.afterRaw?.(state,e);   // 2026-12-16 没有高清图的原版特效也要加元素粒子（如地裂天崩 fire:20）
   }
   glyph(state,e) {
     if(e.patch?.depth===8){paintIndexed(state.native,e.patch,e.patch.x,e.patch.y);this.paintBasis(state,e.patch,e.patch.x,e.patch.y);}
@@ -245,6 +247,7 @@ export class PALHDPresenter {
     const tinted=this.applyPalette(state);
     this.fx.present(this.context,tinted);
     this.atb?.draw(this.context);   // 身法条（只在 ?atb=1 时挂载，见 atb-bar.mjs）
+    this.enemyHp?.draw(this.context);   // 2026-12-16 敌人血量（enemy-hp.mjs）
     this.latest=packet;
     const elapsed=performance.now()-started;this.stats.presentMs+=elapsed;this.stats.maxPresentMs=Math.max(this.stats.maxPresentMs,elapsed);
   }

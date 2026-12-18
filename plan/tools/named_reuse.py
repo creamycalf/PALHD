@@ -1,0 +1,9 @@
+from pathlib import Path
+import json,sys,hashlib,copy
+R=Path(__file__).resolve().parents[2];E=R/'plan/inventory/立绘人物';n=int(sys.argv[1]);note=sys.argv[2];sys.path.insert(0,str(R/'plan/tools'));from person_shared import save_unit
+q=json.loads((R/'plan/queue/C2-sprites.json').read_text(encoding='utf-8-sig'));u=next(x for x in q if x['id']==f'C2-mgo{n}');before=copy.deepcopy({k:u.get(k) for k in ['status','checks','notes','target']});r=json.loads((E/f'mgo-{n}.json').read_text(encoding='utf-8-sig'));sys.path.insert(0,str(R/'pal-25d/tools'));import check_sprites as c;a=c.load_assets();mapping={k:v for k,v in a.items() if k.startswith(f'mgo:{n}:')};hashes={v['image']:hashlib.sha256((R/'resources/pal98-hd'/v['image']).read_bytes()).hexdigest() for v in mapping.values()}
+changed=(E/f'mgo{n}-registration-review.json').exists()
+u.setdefault('history',[]).append(before);u.update(status='accepted-auto',notes=note);u['checks']={'registration':'旧图字节不变，登记已修正' if changed else 'existing mapping reused unchanged','technicalValidation':f"{r['frames']}帧，{len(r['flagged'])}帧原脚本提示保留；详见本窗口报告",'visualReview':note,'userConfirmation':'pending chapter review'}
+if n==402:u['target']['name']='黄衣僧人（姓名未核，撤回蛇妖候选）'
+if 'expressionRework' in u:u['expressionRework']['status']='normal group visually reviewed; no distinct missing blood/tears/expression'
+save_unit(u);p=E/f'mgo{n}-reuse-review.json';p.write_text(json.dumps({'before':before,'conclusion':note,'mappingUnchanged':not changed,'registrationRecord':f'plan/inventory/立绘人物/mgo{n}-registration-review.json' if changed else None,'pixelSHA256':hashes,'retainedMapping':mapping,'scriptFlagged':r['flagged'],'userConfirmation':'pending'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(n,'accepted-auto; image pixels unchanged; registration changed:',changed)

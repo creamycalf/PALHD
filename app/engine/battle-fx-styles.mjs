@@ -494,7 +494,7 @@ export function laserShots(c){
 }
 function sweepPath(c){
   const A=aimsOf(c),xs=A.map(f=>f[0]),ys=A.map(f=>body(f)[1]);
-  const p0=[Math.min(...xs)-36,Math.min(...ys)-26],p1=[Math.max(...xs)+24,Math.max(...ys)+18];
+  const p0=[Math.min(...xs)-36,Math.max(...ys)+18],p1=[Math.max(...xs)+24,Math.min(...ys)-26];   // 2026-12-16：改成左下→右上，和原版斩龙诀印在地上的那道斩痕同方向（用户：落地接不上）
   return {at:u=>[lerp(p0[0],p1[0],u),lerp(p0[1],p1[1],u)],frac:f=>clamp01((f[0]-p0[0])/(p1[0]-p0[0]||1))};
 }
 // 地里冲出的激光（第三轮：顺着招式在地面的方向）：from 给出时，先有一道光从 from 沿地面窜到 (x,y)（RUN ms），

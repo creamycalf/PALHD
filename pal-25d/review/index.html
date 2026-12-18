@@ -62,11 +62,13 @@ async function load() {
     for (const r of d.regions) items.push({kind: 'region', id: `map${d.map}-${r.id}`, map: d.map, title: `地图 ${d.map} · ${r.id}`, flag: r.verdict, flagged: r.verdict === 'fail' || r.verdict === 'warn', sheet: r.sheet, source: f,
       meta: `结论 <b>${r.verdict}</b>；可判块 ${r.judged}，错位块 ${r.badTiles}（${Math.round(r.badRatio * 100)}%），最大位移 ${r.maxShift} 逻辑像素，中位 ${r.medianShift}；最上层可见 ${Math.round((r.visibleRatio ?? 1) * 100)}%。<br>联系表：原版 | 高清 | 边缘叠加（红=原版、绿=高清、黄=重合）。红框+黄箭头是错位块和位移方向。`});
   }
-  idx.sprites.sort((a, b) => +a.match(/mgo-([0-9]+)/)[1] - +b.match(/mgo-([0-9]+)/)[1]);
+  const sk = f => { const m = f.match(/(mgo|f|abc)-([0-9]+)/); return ({mgo: 0, f: 1e6, abc: 2e6}[m[1]]) + +m[2]; };
+  idx.sprites.sort((a, b) => sk(a) - sk(b));
   for (const f of idx.sprites) {
     const d = await fetch('/' + f).then(r => r.json());
     const flags = {}; for (const r of d.flagged) flags[r.frame] = r.flags;
-    items.push({kind: 'sprite', id: `mgo${d.chunk}`, chunk: d.chunk, title: `精灵 mgo ${d.chunk}`, flag: d.flagged.length ? `${d.flagged.length} 帧` : '', flagged: d.flagged.length > 0, sheet: d.sheet, source: f,
+    const sk2 = d.kind || 'mgo', label = {mgo: '剧情/地图', f: '主角战斗', abc: '小怪/Boss 战斗'}[sk2];
+    items.push({kind: 'sprite', id: `${sk2}${d.chunk}`, chunk: d.chunk, title: `${label} ${sk2} ${d.chunk}`, flag: d.flagged.length ? `${d.flagged.length} 帧` : '', flagged: d.flagged.length > 0, sheet: d.sheet, source: f,
       frames: d.frames, frameFlags: flags,
       meta: `共 ${d.frames} 帧，自动标出 ${d.flagged.length} 帧${d.humanoid ? '（人形行走组）' : '（物件/特殊组：不查跳变和配色）'}。上排原版（已按锚点放大），下排高清。<br>height=比例走样 foot=脚底错位 jitter=帧间大小跳变 color=配色不一致 facing=疑似朝向反了。自动标记只是提示，请以眼睛判断为准。`});
   }

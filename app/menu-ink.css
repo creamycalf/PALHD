@@ -246,3 +246,33 @@ body.menu-ink #menu-shell[data-kind=start] .menu-list{gap:1.6cqh}
 body.menu-ink #menu-shell[data-kind=start] .menu-option{font-size:min(5cqh,3cqw)!important;letter-spacing:.4em;min-height:0!important;padding:.8cqh 2.4cqw;color:#cbbd9e}
 body.menu-ink #menu-shell[data-kind=start] .menu-help{position:absolute;left:8%;bottom:5%;margin:0;color:#6e6250;font-size:min(1.8cqh,1.1cqw)}
 @media(max-height:500px) and (min-width:601px){body.menu-ink #menu-shell[data-kind=save-slots] .slot-info{font-size:11px}}
+
+/* ================= 2026-12-16 对话框改水墨（用户："对话的显示，你也看看改改，目前也是比较难看"） =================
+   和水墨菜单一套：墨色半透明底、上下金色细线、左侧一道朱砂、楷体正文、金色人名；"继续"按钮变轻。?menu=old 回旧样式。 */
+html:not(.menu-old) #dialogue-shell .dialogue-content{background:linear-gradient(90deg,rgba(12,9,6,.93) 0,rgba(12,9,6,.88) 65%,rgba(12,9,6,.8));border:0;border-top:1px solid rgba(240,192,112,.6);border-bottom:1px solid rgba(240,192,112,.25);border-radius:0;box-shadow:0 8px 26px rgba(0,0,0,.55);padding:20px 34px 42px 38px}
+html:not(.menu-old) #dialogue-shell .dialogue-content::before{left:0;right:auto;top:16%;bottom:16%;height:auto;width:3px;background:linear-gradient(#8c281e,#c0392b,#8c281e)}
+html:not(.menu-old) #dialogue-shell .dialogue-content h2{font:clamp(18px,1.8vw,24px)/1.3 KaiTi,STKaiti,"Kaiti SC",serif;color:#f0c070;letter-spacing:.25em}
+html:not(.menu-old) #dialogue-shell .dialogue-lines{font-family:KaiTi,STKaiti,"Kaiti SC",PALHDSerif,serif;font-size:clamp(17px,1.85vw,25px);line-height:1.62;letter-spacing:.06em;color:#efe3c8;text-shadow:0 1px 2px rgba(0,0,0,.8)}
+html:not(.menu-old) #dialogue-shell .dialogue-next{border:0;background:none;color:#c9a870;font:clamp(13px,1.2vw,16px) KaiTi,STKaiti,serif;letter-spacing:.3em;min-width:0;right:18px;bottom:6px}
+html:not(.menu-old) #dialogue-shell .dialogue-next::after{content:' ▾';animation:ink-nudge 1.2s ease-in-out infinite;display:inline-block}
+html:not(.menu-old) #dialogue-shell .dialogue-next:hover,html:not(.menu-old) #dialogue-shell .dialogue-next:focus-visible{background:rgba(140,40,30,.35);outline:1px solid rgba(240,192,112,.6);outline-offset:0}
+@keyframes ink-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+html:not(.menu-old) #dialogue-shell .dialogue-portrait{filter:drop-shadow(0 4px 10px rgba(0,0,0,.75))}
+@media(max-width:950px){html:not(.menu-old) #dialogue-shell .dialogue-content{padding:12px 18px 38px 22px}html:not(.menu-old) #dialogue-shell .dialogue-lines{font-size:15px;line-height:1.5}}
+
+/* 2026-12-17 战斗指令章对齐水墨菜单：墨色圆盘＋金线环＋金线图标（原玉石贴图在 menu-old 下照旧） */
+html:not(.menu-old) #menu-shell .battle-medal{background:radial-gradient(circle at 50% 42%,#2c2117 0,#15100b 62%,#0a0705 100%)!important;border:1.5px solid rgba(240,192,112,.75);box-shadow:inset 0 0 0 3px rgba(0,0,0,.55),inset 0 0 0 4px rgba(240,192,112,.22),0 3px 8px #000a;filter:none!important}
+html:not(.menu-old) #menu-shell .battle-medal::after{content:'';position:absolute;inset:18%;background-repeat:no-repeat;background-position:center;background-size:contain}
+html:not(.menu-old) #menu-shell [data-icon="0"] .battle-medal::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24' fill='none' stroke='%23f0c070' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='rotate%2845%29'%3E%3Cpath d='M0-9 1.4-6 1.4 4.5h-2.8V-6z' fill='%23f0c070' fill-opacity='.25'/%3E%3Cpath d='M-3.5 4.5h7M0 4.5v4'/%3E%3C/g%3E%3C/svg%3E")}
+html:not(.menu-old) #menu-shell [data-icon="1"] .battle-medal::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24' fill='none' stroke='%23f0c070' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle r='8'/%3E%3Cpath d='M0-8a4 4 0 0 1 0 8a4 4 0 0 0 0 8' /%3E%3Ccircle cy='-4' r='1.1' fill='%23f0c070'/%3E%3Ccircle cy='4' r='1.1'/%3E%3C/svg%3E")}
+html:not(.menu-old) #menu-shell [data-icon="2"] .battle-medal::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24' fill='none' stroke='%23f0c070' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M-7 7 5-6M5-6l2-2M7 7-5-6M-5-6l-2-2M-8 4l4 4M8 4l-4 4'/%3E%3C/svg%3E")}
+html:not(.menu-old) #menu-shell [data-icon="3"] .battle-medal::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24' fill='none' stroke='%23f0c070' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='-6' y='-4' width='12' height='10' rx='1'/%3E%3Cpath d='M-6 0h12M-2.5-4v-3h5v3'/%3E%3C/svg%3E")}
+html:not(.menu-old) #menu-shell[data-kind=battle-actions] .menu-option[data-icon].selected .battle-medal{background:radial-gradient(circle at 50% 42%,#c4503f 0,#8c281e 62%,#5a160f 100%)!important;border-color:#f6d68e;box-shadow:inset 0 0 0 3px rgba(0,0,0,.3),0 0 10px rgba(240,192,112,.65),0 3px 8px #000a}
+html:not(.menu-old) #menu-shell[data-kind=battle-actions] .menu-option[data-icon].selected .battle-medal::after{filter:brightness(1.35)}
+/* 2026-12-17 选目标时“返回”压住第三个目标名：面板顶部留出按钮的位置（只管桌面横屏） */
+@media(min-width:601px) and (min-height:501px){html:not(.menu-old) #menu-shell[data-kind=target]{padding-top:24px}html:not(.menu-old) #menu-shell[data-kind=target] .menu-heading{top:2px}}
+/* 2026-12-17 选敌人照原版：不列敌人名字，只靠敌人闪烁（引擎原样），面板只留一个小“返回”；点敌人即可选中攻击（menu-shell.mjs） */
+html:not(.menu-old) #menu-shell[data-kind=target][data-enemy-target=true]{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;min-width:0!important;width:auto!important}
+html:not(.menu-old) #menu-shell[data-kind=target][data-enemy-target=true] :is(.menu-body,.menu-party,.menu-list,.menu-detail,.menu-help,.menu-heading small,h2){display:none!important}
+html:not(.menu-old) #menu-shell[data-kind=target][data-enemy-target=true] .menu-heading{position:static!important;display:block!important}
+html:not(.menu-old) #menu-shell[data-kind=target][data-enemy-target=true] .menu-back{position:static!important;padding:4px 14px!important;font:14px KaiTi,STKaiti,serif!important;letter-spacing:.3em;background:rgba(10,8,6,.86)!important;color:#e9dcc0!important;border:1px solid rgba(240,192,112,.55)!important;border-radius:2px!important}

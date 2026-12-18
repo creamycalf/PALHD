@@ -22,7 +22,7 @@ http.createServer(async (req, res) => {
     // 审图：列出可审的检查结果和已有审图记录
     if (req.method === 'GET' && url.pathname === '/review-index') {
       const [regions, sprites, reviews] = await Promise.all([
-        listJson('pal-25d/data/check/', /^map\d+-regions\.json$/), listJson('pal-25d/data/sprites/', /^mgo-\d+\.json$/), listJson('plan/review/', /\.json$/)]);
+        listJson('pal-25d/data/check/', /^map\d+-regions\.json$/), listJson('pal-25d/data/sprites/', /^(mgo|f|abc)-\d+\.json$/), listJson('plan/review/', /\.json$/)]);
       return send(res, 200, JSON.stringify({regions, sprites, reviews}));
     }
     // 审图：保存结果（只允许写 plan/review/<kind>-<id>.json）
@@ -38,6 +38,21 @@ http.createServer(async (req, res) => {
       if (!file.startsWith(reviewDir + path.sep)) return send(res, 400, '{"error":"bad path"}');
       await fs.writeFile(file, JSON.stringify(rec, null, 1), 'utf8');
       return send(res, 200, JSON.stringify({ok: true, file: 'plan/review/' + path.basename(file)}));
+    }
+    // 用户决定页（2026-12-07）：整份保存到 plan/review/decisions-<日期>.json，读回用于恢复已选项
+    if (url.pathname === '/decision') {
+      const name = url.searchParams.get('file') || '';
+      if (!/^decisions-\d{4}-\d{2}-\d{2}$/.test(name)) return send(res, 400, '{"error":"bad name"}');
+      const file = path.join(reviewDir, name + '.json');
+      if (req.method === 'GET') { try { return send(res, 200, await fs.readFile(file, 'utf8')); } catch { return send(res, 200, '{"items":{}}'); } }
+      if (req.method === 'POST') {
+        let body = ''; for await (const c of req) { body += c; if (body.length > 300000) throw Error('too large'); }
+        const d = JSON.parse(body), items = {};
+        for (const [k, v] of Object.entries(d.items || {})) if (/^[\w.\-]{1,80}$/.test(k)) items[k] = {choice: String(v.choice || '').slice(0, 40), note: String(v.note || '').slice(0, 2000), label: String(v.label || '').slice(0, 200), at: String(v.at || '').slice(0, 40)};
+        await fs.mkdir(reviewDir, {recursive: true});
+        await fs.writeFile(file, JSON.stringify({savedAt: new Date().toISOString(), items}, null, 1), 'utf8');
+        return send(res, 200, JSON.stringify({ok: true, n: Object.keys(items).length}));
+      }
     }
     if (req.method !== 'GET') return send(res, 405, '{}');
     const rel = decodeURIComponent(url.pathname).replace(/^\/+/, '') || 'pal-25d/proto/index.html';

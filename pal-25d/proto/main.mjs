@@ -23,9 +23,16 @@ SCENES.harbor = {map: 2, title: '余杭码头', indoor: false, start: [1040, 136
   lights: [[[930, 1330, 40, 150], [1.0, 0.6, 0.3, 1]], [[1090, 1400, 40, 150], [1.0, 0.6, 0.3, 1]], [[760, 1500, 40, 150], [1.0, 0.6, 0.3, 1]], [[1000, 1300, 90, 320], [0.30, 0.38, 0.62, 0]]]};
 SCENES.cliff = {map: 7, title: '仙灵岛·瀑布演示', indoor: false, start: [1232, 1232], npcs: [], sunT: 0.6, zoom: 1.4, water: {flow: [4, 6]},
   waterfall: [1182, 1204, 1094, 1200], lights: [[[1250, 1240, 30, 150], [1.0, 0.6, 0.3, 1]], [[1200, 1200, 90, 320], [0.30, 0.38, 0.62, 0]]]};
+// 迷宫路面对比（2026-12-05）：同一张地图四个版本切换（原版 / 高清原稿 / 掰正 / 掰正+补路），人物按原版碰撞走
+SCENES.maze40 = {map: 40, title: '隐龙窟·路面对比', indoor: true, start: [1880, 1880], npcs: [], sunT: 0.5, zoom: 1.4,
+  variants: ['orig', 'drafts', 'aligned', 'fixed', 'locked', 'sr', 'sr2'], lights: [[[1500, 1500, 120, 700], [0.45, 0.42, 0.38, 0]]]};
+// 正式数据核对（2026-12-05）：直接按 manifest 里启用的超分块载入，和游戏一样
+SCENES.maze40m = {map: 40, title: '隐龙窟·正式超分块', indoor: true, start: [1392, 1520], npcs: [], sunT: 0.5, zoom: 1.4, free: true, lights: [[[1500, 1500, 120, 700], [0.45, 0.42, 0.38, 0]]]};
+SCENES.maze76m = {map: 76, title: '血池迷宫·正式超分块', indoor: true, start: [1024, 1024], npcs: [], sunT: 0.5, zoom: 1.4, free: true, lights: [[[1024, 1024, 120, 900], [0.6, 0.35, 0.3, 0]]]};
 const sceneId = SCENES[new URLSearchParams(location.search).get('scene')] ? new URLSearchParams(location.search).get('scene') : 'town';
 const SC = SCENES[sceneId];
 const MAP_ID = SC.map, SCALE = 2, STEP_MS = 100, NPC_STEP_MS = 190;
+const WALK = [1, 0, 2, 0];   // 原引擎 scene.c:663 的步态：迈左脚、站、迈右脚、站（不是 0,1,2 循环）
 const MAXS = 8, SLOT_W = 40, SLOT_H = 64, HS = 3;
 const $ = s => document.querySelector(s);
 const canvas = $('#view');
@@ -41,11 +48,21 @@ function mapCell(wx, wy) {
   return [x, y, h];
 }
 let collision;
-const walkable = (x, y) => { const [cx, cy, ch] = mapCell(x, y); return cx >= 0 && cy >= 0 && cx < 64 && cy < 128 && !collision[cy * 2 + ch][cx]; };
+// 原引擎 scene.c PAL_CheckObstacleWithRange：离地图边 5 列（左右）、7 行（上）以内不可走（下边界原代码写成 2048，等于不限）
+const inRange = (x, y) => { const bx = Math.floor(x / 32), by = Math.floor(y / 16); return !(bx < 5 || bx >= 64 - 5 - 1 || by < 7 || by >= 2048 - 7 - 1); };
+const walkable = (x, y) => { if (!inRange(x, y)) return false; const [cx, cy, ch] = mapCell(x, y); return cx >= 0 && cy >= 0 && cx < 64 && cy < 128 && !collision[cy * 2 + ch][cx]; };
 
 // ---------- 载入 ----------
 const loadImage = src => new Promise((ok, bad) => { const im = new Image(); im.onload = () => ok(im); im.onerror = () => bad(Error('载入失败 ' + src)); im.src = src; });
+async function variantCanvas(v) {
+  const c = document.createElement('canvas'); c.width = c.height = 2048 * SCALE;
+  const g = c.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, c.width, c.height);
+  if (v === 'orig') { const im = await loadImage(`/resources/pal98-reference/map-${MAP_ID}-composite-full.png`); g.imageSmoothingEnabled = false; g.drawImage(im, 16, 32, 2048, 2048, 0, 0, c.width, c.height); }
+  else g.drawImage(await loadImage(`../data/maze/map${MAP_ID}-${v}.jpg`), 0, 0, c.width, c.height);
+  return c;
+}
 async function composeColor() {
+  if (SC.variants) return {canvas: await variantCanvas('drafts'), regions: []};
   const man = await fetch('/resources/pal98-hd/scenes/manifest.json').then(r => r.json());
   const regions = man.segments.filter(r => r.map === MAP_ID && r.active !== false);
   const c = document.createElement('canvas'); c.width = c.height = 2048 * SCALE;
@@ -133,7 +150,8 @@ function program() {
 
 // ---------- 状态 ----------
 const state = {mode: 1, zoom: SC.zoom, sunT: SC.sunT, dof: true, sway: !SC.indoor, clouds: !SC.indoor, npc: true, fx: true, lantern: false, collision: false, perf: false};
-const hero = {chunk: 2, slot: 0, pos: [...SC.start], prev: [...SC.start], dir: 0, phase: 0, stepAt: 0};
+// ?hero=3 灵儿、?hero=7 月如（默认 2 李逍遥），用于实走核对主角新帧
+const hero = {chunk: +(new URLSearchParams(location.search).get('hero') || 2), slot: 0, pos: [...SC.start], prev: [...SC.start], dir: 0, phase: 0, stepAt: 0};
 const npcs = [];
 let held = null, cam = null, blockedSteps = 0, steps = 0, depthData = null, bounds = [0, 0, 2048, 2048];
 // 原版楼梯：事件脚本（inn-stairs.json，SSS.MKF 事件 47/48 已验证）。触发 |dx|+2|dy|<16，锁输入逐步位移，不查碰撞
@@ -182,7 +200,7 @@ function npcTick(n, now) {
   n.stepAt = now;
   const far = Math.hypot(nx - n.home[0], (ny - n.home[1]) * 2) > (SC.indoor ? 160 : 220);
   if (!walkable(nx, ny) || onProp(nx, ny) || occupiedBy(nx, ny, n) || far) { n.run = 0; n.phase = 0; return; }
-  n.pos = [nx, ny]; n.phase = (n.phase + 1) % 3; n.run--;
+  n.pos = [nx, ny]; n.phase = n.phase % 4 + 1; n.run--;
 }
 
 async function main() {
@@ -208,6 +226,14 @@ async function main() {
   const loc = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
 
   const texColor = texture(colorCanvas);
+  if (SC.variants) {   // 版本切换：重新上传颜色贴图（深度、碰撞都来自原版，不变）
+    const box = $('#variants'); box.hidden = false; const cache = {drafts: colorCanvas};
+    const pick = async v => { cache[v] ??= await variantCanvas(v); gl.bindTexture(gl.TEXTURE_2D, texColor); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, cache[v]); state.variant = v; box.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); };
+    box.querySelectorAll('button').forEach(b => b.onclick = () => pick(b.dataset.v));
+    addEventListener('keydown', e => { const i = '1234567'.indexOf(e.key); if (i >= 0) pick(SC.variants[i]); });
+    state.pickVariant = pick; pick('sr');
+  }
   const texDepth = texture(depthImg, {nearest: true});
   const texDepthS = texture(depthSImg, {nearest: true});
   const texFol = rawTexture(1024, 1024, foliageMask(depthData, colorCanvas), false);
@@ -223,7 +249,7 @@ async function main() {
   const texSpr = texture(atlas, {premul: true});
   const slotKey = [];
   function drawSlot(o) {
-    const frame = o.dir * 3 + o.phase, key = o.chunk + ':' + frame;
+    let frame = o.dir * 3 + (o.phase ? WALK[(o.phase - 1) % 4] : 0); const key = o.chunk + ':' + frame;
     if (slotKey[o.slot] === key) return false;
     const a = assets.frames.get(`mgo:${o.chunk}:${frame}`); if (!a) return false;
     const [lw, lh] = a.logicalSize, [ax, ay] = a.anchor ?? [lw / 2, lh];
@@ -243,7 +269,7 @@ async function main() {
       if (now - hero.stepAt < STEP_MS) return true;
       const st = stairRun.stair.steps[stairRun.i++];
       hero.prev = [...hero.pos]; hero.stepAt = now; hero.dir = stairRun.dir;
-      hero.pos = [hero.pos[0] + st.dx, hero.pos[1] + st.dy]; hero.phase = (hero.phase + 1) % 3;
+      hero.pos = [hero.pos[0] + st.dx, hero.pos[1] + st.dy]; hero.phase = hero.phase % 4 + 1;
       if (stairRun.i >= stairRun.stair.steps.length) { stairRun = null; stairArmed = false; stairUses++; }
       return true;
     }
@@ -259,7 +285,7 @@ async function main() {
     if (held === null || now - hero.stepAt < STEP_MS) return;
     hero.dir = held; const [dx, dy] = DIRS[held], nx = hero.pos[0] + dx, ny = hero.pos[1] + dy;
     hero.prev = [...hero.pos]; hero.stepAt = now;
-    if (walkable(nx, ny) && !occupiedBy(nx, ny, hero)) { hero.pos = [nx, ny]; hero.phase = (hero.phase + 1) % 3; steps++; } else { blockedSteps++; hero.phase = 0; }
+    if (walkable(nx, ny) && !occupiedBy(nx, ny, hero)) { hero.pos = [nx, ny]; hero.phase = hero.phase % 4 + 1; steps++; } else { blockedSteps++; hero.phase = 0; }
   }
   setInterval(() => { const now = performance.now(); heroStep(now); if (held === null && now - hero.stepAt > STEP_MS * 1.5) { hero.phase = 0; hero.prev = [...hero.pos]; } if (state.npc) npcs.forEach(n => npcTick(n, now)); }, 16);
 
@@ -283,7 +309,8 @@ async function main() {
     const viewW = viewH * aspect;
     const target = [rp[0] - viewW / 2, rp[1] - 25 - viewH / 2];
     cam = cam ? [cam[0] + (target[0] - cam[0]) * 0.15, cam[1] + (target[1] - cam[1]) * 0.15] : target;
-    cam = [Math.max(bounds[0], Math.min(bounds[2] - viewW, cam[0])), Math.max(bounds[1], Math.min(bounds[3] - viewH, cam[1]))];
+    // 迷宫对比：和原版一样，人物始终在画面中间（地图边上露黑边），不夹住镜头
+    if (!SC.variants && !SC.free) cam = [Math.max(bounds[0], Math.min(bounds[2] - viewW, cam[0])), Math.max(bounds[1], Math.min(bounds[3] - viewH, cam[1]))];
 
     gl.viewport(0, 0, canvas.width, canvas.height);
     [[texColor, 'uColor'], [texDepth, 'uDepth'], [texSpr, 'uSprTex'], [texColl, 'uColl'], [texDepthS, 'uDepthS'], [texFol, 'uFol'], [texWater, 'uWater']].forEach(([t, n], i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(U[n], i); });

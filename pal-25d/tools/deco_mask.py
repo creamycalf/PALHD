@@ -9,9 +9,17 @@
 为什么要限高：后加的植物在原地图里属于“地面”，渲染层不会让它们挡住人物。若在可行走区北侧画高植物，
 人物走到它后面会被画在植物前面（穿模）。因此植物高度 ≤ 它到北边最近可行走像素的距离 - 4。
 
+植被分三层（2026-12-03 v2，用户反馈“人过不去的地方要多种花草”，旧版只算第 3 层，导致可走的大片草地和树林全被判为禁止）：
+  1. 地面平铺点缀（ground）：走得到的**天然草地/土地**上，可画贴地的小花、三叶草、草丛色块、落花、小石子等，高度 ≤ 3 逻辑像素，
+     属于地面纹理，不会挡人。排除：道路（偏黄褐的路面）、事件点（门口、出口、NPC、宝箱）周围 24px、物件、墙、水、黑区。
+  2. 树冠丰富（canopy）：原版已有的树林/树冠（物件且偏绿，或暗绿的树林地面纹理）范围内，可换成多品种、多层次的树冠（深浅不同的绿、少量开花树），
+     **轮廓、边界和高度不变**，不新增树干，也不越出原轮廓。
+  3. 高植被（tall）：人去不到的地方，可画灌木/树丛，高度按“到北边最近可走处距离-4”限制（原规则）。
 输出（世界坐标 2048x2048）：
-  data/deco/map{N}-deco.png          L 通道 = 允许植物高度（逻辑像素，0 = 禁止，上限 96）
-  data/deco/map{N}-deco-preview.png  叠加在原版合成图上的可视化：红=禁止，黄=只许低矮花草(≤12)，绿=可画灌木/树丛
+  data/deco/map{N}-deco.png          L 通道 = 第 3 层允许高度（逻辑像素，0 = 禁止，上限 96），与旧版兼容
+  data/deco/map{N}-deco-zones.png    RGB：R = 第 3 层允许高度，G = 255 表示第 1 层可铺地面点缀，B = 255 表示第 2 层可丰富树冠
+  data/deco/map{N}-deco-preview.png  叠加在原版上的可视化：绿=可种高植被，黄=可铺贴地花草，青=可丰富树冠，红=禁止（路、门口、建筑、水）
+  预览图只给人和 AI 自审看，**不要当作参考图喂给生图模型**（模型会把颜色画进去）；生图时用文字描述各区域。
 用法：py -3.11 pal-25d/tools/deco_mask.py --map 1   （需先跑 bake_depth.py 生成 map{N}-depth.png）
 """
 from pathlib import Path
@@ -140,6 +148,20 @@ def build(index, starts=None, place='auto'):
     allowed = np.maximum(m, 6)
     allowed[walk | obj | under | black | water] = 0
     if indoor: allowed[:] = 0
+    # 第 1 层：可走的天然草地/土地（偏绿，非偏黄褐的路面），离事件点 24px 以外
+    # 原版草地/树林是暗色抖点画法，逐像素判断不可靠：按 15x15 区域平均色判断
+    from PIL import ImageFilter
+    avg = np.array(Image.fromarray(rgb.astype(np.uint8)).filter(ImageFilter.BoxBlur(7))).astype(np.int32)
+    r_, g_, b_ = avg[..., 0], avg[..., 1], avg[..., 2]
+    natural = (g_ >= r_ - 2) & (g_ > b_ + 10) & (avg.sum(axis=2) > 40)
+    darkleaf = natural & (avg.sum(axis=2) < 150)   # 暗绿 = 树林/树冠纹理（原版镇外大片树林是可走的地面纹理）
+    near_ev = np.zeros((H, W), bool)
+    for ex, ey in event_points(index)[0]:
+        near_ev[max(0, ey - 24):ey + 24, max(0, ex - 24):ex + 24] = True
+    ground = walk & natural & ~darkleaf & ~(obj | under | black | water | near_ev)
+    # 第 2 层：原版树冠（物件且偏绿），以及暗绿的树林地面纹理
+    canopy = (obj & natural | darkleaf & ~obj & ~under) & ~(water | near_ev)
+    if indoor: ground[:] = False; canopy[:] = False
     # 去掉零碎小块（墙角、檐下、房屋内部的封闭小格等误判）
     cand = allowed > 0; seen = np.zeros_like(cand); ys, xs = np.nonzero(cand); dropped = 0
     from collections import deque
@@ -158,14 +180,17 @@ def build(index, starts=None, place='auto'):
     Image.fromarray(allowed.astype(np.uint8), 'L').save(png)
     vis = rgb.astype(np.float64) * 0.55
     col = np.zeros_like(vis)
-    col[allowed == 0] = (200, 40, 30)
-    col[(allowed > 0) & (allowed <= LOWH)] = (230, 200, 40)
-    col[allowed > LOWH] = (40, 190, 60)
-    keep = walk | obj | under | black  # 可走/已有物件/正面墙/黑区只淡淡标红，便于看清原图
-    vis = np.where(keep[..., None], rgb * 0.75 + col * 0.25, vis + col * 0.45)
+    col[:] = (200, 40, 30)
+    col[ground] = (235, 205, 40)
+    col[canopy] = (40, 200, 210)
+    col[allowed > 0] = (40, 190, 60)
+    vis = rgb * 0.55 + col * 0.45
+    zones = np.stack([allowed.astype(np.uint8), (ground * 255).astype(np.uint8), (canopy * 255).astype(np.uint8)], -1)
+    Image.fromarray(zones, 'RGB').save(out / f'map{index}-deco-zones.png')
     Image.fromarray(vis.clip(0, 255).astype(np.uint8)).save(out / f'map{index}-deco-preview.png')
     stats = dict(map=index, place='indoor' if indoor else 'outdoor', blackRatio=float(black.mean()), seeds=confirmed, droppedSmallPixels=dropped, waterNote='水面按原版合成图偏蓝色近似识别，可能遗漏', reachablePositions=npos, reachableRatio=float(walk.mean()), encoding='L = 允许植物高度(逻辑像素)，0 禁止，上限 96', forbiddenRatio=float((allowed == 0).mean()),
                  lowOnlyRatio=float(((allowed > 0) & (allowed <= LOWH)).mean()), tallRatio=float((allowed > LOWH).mean()),
+                 groundDecoRatio=float(ground.mean()), canopyRatio=float(canopy.mean()),
                  rule='高度 ≤ 到北侧最近可行走像素距离-4；横向±6px取最小，贴路至少6；可走/已有物体/正面墙与檐下/纯黑/水面=0；面积<900的零碎块作废',
                  outputSHA256=hashlib.sha256(png.read_bytes()).hexdigest())
     (out / f'map{index}-deco.json').write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding='utf-8')

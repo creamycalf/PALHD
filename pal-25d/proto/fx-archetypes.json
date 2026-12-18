@@ -1,0 +1,2168 @@
+{
+ "generated": "2026-12-04",
+ "source": "原版 data.mkf/sss.mkf + 高清 fire 帧逐帧分析（亮度重心、覆盖、主色）",
+ "note": "archetype 为自动归类，用户在验收页可改；tier A=手工编排，B=模板自动",
+ "entries": [
+  {
+   "magic": 0,
+   "names": [
+    "风咒",
+    "火龙",
+    "投掷"
+   ],
+   "learnedBy": [],
+   "fire": 0,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 8,
+   "rgb": [
+    166,
+    190,
+    201
+   ],
+   "size": "50x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 1,
+   "names": [
+    "雷咒"
+   ],
+   "learnedBy": [],
+   "fire": 1,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 7,
+   "rgb": [
+    175,
+    196,
+    203
+   ],
+   "size": "31x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 2,
+   "names": [
+    "冰咒"
+   ],
+   "learnedBy": [],
+   "fire": 2,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 16,
+   "rgb": [
+    214,
+    201,
+    162
+   ],
+   "size": "96x142",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 3,
+   "names": [
+    "火术"
+   ],
+   "learnedBy": [],
+   "fire": 3,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 8,
+   "rgb": [
+    226,
+    102,
+    58
+   ],
+   "size": "83x61",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 4,
+   "names": [
+    "土咒"
+   ],
+   "learnedBy": [],
+   "fire": 4,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 5,
+   "rgb": [
+    106,
+    57,
+    27
+   ],
+   "size": "81x156",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 5,
+   "names": [
+    "旋风咒"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 36,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 20,
+   "rgb": [
+    123,
+    118,
+    103
+   ],
+   "size": "133x172",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 6,
+   "names": [
+    "五雷咒"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 1,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 7,
+   "rgb": [
+    175,
+    196,
+    203
+   ],
+   "size": "31x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 7,
+   "names": [
+    "玄冰咒"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 2,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 16,
+   "rgb": [
+    214,
+    201,
+    162
+   ],
+   "size": "96x142",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 8,
+   "names": [
+    "炎咒"
+   ],
+   "learnedBy": [],
+   "fire": 7,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 16,
+   "rgb": [
+    218,
+    178,
+    122
+   ],
+   "size": "107x160",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 9,
+   "names": [
+    "飞岩术"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 4,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 5,
+   "rgb": [
+    106,
+    57,
+    27
+   ],
+   "size": "81x156",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 10,
+   "names": [
+    "御剑术"
+   ],
+   "learnedBy": [],
+   "fire": 5,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 26,
+   "rgb": [
+    169,
+    179,
+    179
+   ],
+   "size": "149x123",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 11,
+   "names": [
+    "剑气"
+   ],
+   "learnedBy": [],
+   "fire": 6,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 12,
+   "rgb": [
+    175,
+    157,
+    154
+   ],
+   "size": "218x50",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 12,
+   "names": [
+    "一阳指"
+   ],
+   "learnedBy": [
+    "林月如"
+   ],
+   "fire": 8,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 13,
+   "rgb": [
+    217,
+    192,
+    153
+   ],
+   "size": "129x32",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 13,
+   "names": [
+    "七诀剑气"
+   ],
+   "learnedBy": [
+    "林月如"
+   ],
+   "fire": 8,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 13,
+   "rgb": [
+    217,
+    192,
+    153
+   ],
+   "size": "129x32",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 14,
+   "names": [
+    "炎杀咒"
+   ],
+   "learnedBy": [],
+   "fire": 9,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 6,
+   "rgb": [
+    226,
+    191,
+    133
+   ],
+   "size": "228x168",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 15,
+   "names": [
+    "弦月斩"
+   ],
+   "learnedBy": [],
+   "fire": 10,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 10,
+   "rgb": [
+    216,
+    201,
+    173
+   ],
+   "size": "149x102",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 16,
+   "names": [
+    "斩龙诀",
+    "横扫千军"
+   ],
+   "learnedBy": [
+    "林月如"
+   ],
+   "fire": 11,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 14,
+   "rgb": [
+    169,
+    157,
+    132
+   ],
+   "size": "227x148",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 17,
+   "names": [
+    "炼狱真火"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 12,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 15,
+   "rgb": [
+    238,
+    202,
+    131
+   ],
+   "size": "95x88",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 18,
+   "names": [
+    "斩魔刀"
+   ],
+   "learnedBy": [],
+   "fire": 13,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 8,
+   "rgb": [
+    183,
+    164,
+    128
+   ],
+   "size": "306x157",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 19,
+   "names": [
+    "武神"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 18,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": 12,
+   "rgb": [
+    148,
+    165,
+    193
+   ],
+   "size": "320x200",
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 20,
+   "names": [
+    "心剑合一"
+   ],
+   "learnedBy": [],
+   "fire": 14,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 8,
+   "rgb": [
+    131,
+    146,
+    151
+   ],
+   "size": "309x163",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 21,
+   "names": [
+    "天剑"
+   ],
+   "learnedBy": [
+    "李逍遥"
+   ],
+   "fire": 20,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": 6,
+   "rgb": [
+    202,
+    199,
+    193
+   ],
+   "size": "157x171",
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 22,
+   "names": [
+    "雪妖"
+   ],
+   "learnedBy": [],
+   "fire": 23,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": 22,
+   "rgb": [
+    181,
+    57,
+    47
+   ],
+   "size": "272x155",
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 23,
+   "names": [
+    "风雪冰天"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 15,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 16,
+   "rgb": [
+    54,
+    53,
+    51
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 24,
+   "names": [
+    "御蜂术"
+   ],
+   "learnedBy": [],
+   "fire": 16,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 8,
+   "rgb": [
+    186,
+    151,
+    90
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 25,
+   "names": [
+    "山神"
+   ],
+   "learnedBy": [],
+   "fire": 26,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": 31,
+   "rgb": [
+    171,
+    168,
+    158
+   ],
+   "size": "320x200",
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 26,
+   "names": [
+    "泰山压顶"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 17,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 13,
+   "rgb": [
+    99,
+    95,
+    59
+   ],
+   "size": "220x153",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 27,
+   "names": [
+    "天女散花"
+   ],
+   "learnedBy": [],
+   "fire": 18,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 12,
+   "rgb": [
+    148,
+    165,
+    193
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 28,
+   "names": [
+    "鞭击"
+   ],
+   "learnedBy": [],
+   "fire": 19,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 3,
+   "rgb": [
+    202,
+    209,
+    211
+   ],
+   "size": "110x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 29,
+   "names": [
+    "地裂天崩"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 20,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 6,
+   "rgb": [
+    202,
+    199,
+    193
+   ],
+   "size": "157x171",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 30,
+   "names": [
+    "万剑诀"
+   ],
+   "learnedBy": [
+    "李逍遥"
+   ],
+   "fire": 21,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 13,
+   "rgb": [
+    160,
+    156,
+    149
+   ],
+   "size": "256x168",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 31,
+   "names": [
+    "冰心诀"
+   ],
+   "learnedBy": [],
+   "fire": 28,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 32,
+   "names": [],
+   "learnedBy": [],
+   "fire": 0,
+   "type": 6,
+   "typeName": "特殊",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 8,
+   "rgb": [
+    166,
+    190,
+    201
+   ],
+   "size": "50x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 33,
+   "names": [
+    "气疗术"
+   ],
+   "learnedBy": [],
+   "fire": 27,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 20,
+   "rgb": [
+    174,
+    151,
+    124
+   ],
+   "size": "61x69",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 34,
+   "names": [
+    "凝神归元"
+   ],
+   "learnedBy": [
+    "李逍遥"
+   ],
+   "fire": 29,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    184,
+    171,
+    152
+   ],
+   "size": "79x79",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 35,
+   "names": [
+    "观音咒"
+   ],
+   "learnedBy": [],
+   "fire": 28,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 36,
+   "names": [
+    "还魂咒"
+   ],
+   "learnedBy": [],
+   "fire": 28,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 37,
+   "names": [
+    "赎魂"
+   ],
+   "learnedBy": [],
+   "fire": 30,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 36,
+   "rgb": [
+    187,
+    219,
+    214
+   ],
+   "size": "84x96",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 38,
+   "names": [
+    "净衣咒"
+   ],
+   "learnedBy": [],
+   "fire": 28,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 39,
+   "names": [
+    "金刚咒"
+   ],
+   "learnedBy": [],
+   "fire": 28,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 40,
+   "names": [
+    "真元护体"
+   ],
+   "learnedBy": [
+    "李逍遥"
+   ],
+   "fire": 29,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    184,
+    171,
+    152
+   ],
+   "size": "79x79",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 41,
+   "names": [
+    "天罡战气"
+   ],
+   "learnedBy": [
+    "李逍遥"
+   ],
+   "fire": 29,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    184,
+    171,
+    152
+   ],
+   "size": "79x79",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 42,
+   "names": [
+    "三昧真火"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 7,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 16,
+   "rgb": [
+    218,
+    178,
+    122
+   ],
+   "size": "107x160",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 43,
+   "names": [
+    "气剑指"
+   ],
+   "learnedBy": [],
+   "fire": 6,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 12,
+   "rgb": [
+    175,
+    157,
+    154
+   ],
+   "size": "218x50",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 44,
+   "names": [
+    "炼狱爪"
+   ],
+   "learnedBy": [],
+   "fire": 22,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 11,
+   "rgb": [
+    149,
+    114,
+    81
+   ],
+   "size": "183x125",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 45,
+   "names": [
+    "血魔神功"
+   ],
+   "learnedBy": [],
+   "fire": 23,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 22,
+   "rgb": [
+    181,
+    57,
+    47
+   ],
+   "size": "272x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 46,
+   "names": [
+    "五气朝元"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 28,
+   "type": 5,
+   "typeName": "我方全体",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 48,
+   "names": [
+    "三尸咒"
+   ],
+   "learnedBy": [],
+   "fire": 25,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 20,
+   "rgb": [
+    79,
+    168,
+    136
+   ],
+   "size": "77x59",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 49,
+   "names": [
+    "暗器"
+   ],
+   "learnedBy": [],
+   "fire": 24,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 7,
+   "rgb": [
+    146,
+    84,
+    28
+   ],
+   "size": "68x74",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 50,
+   "names": [
+    "狂风术"
+   ],
+   "learnedBy": [],
+   "fire": 26,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 31,
+   "rgb": [
+    171,
+    168,
+    158
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 51,
+   "names": [
+    "元灵归心术"
+   ],
+   "learnedBy": [
+    "李逍遥",
+    "林月如"
+   ],
+   "fire": 29,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    184,
+    171,
+    152
+   ],
+   "size": "79x79",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 52,
+   "names": [
+    "灵血咒"
+   ],
+   "learnedBy": [],
+   "fire": 28,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 53,
+   "names": [
+    "铜钱镖"
+   ],
+   "learnedBy": [
+    "林月如"
+   ],
+   "fire": 31,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 8,
+   "rgb": [
+    185,
+    161,
+    111
+   ],
+   "size": "162x82",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 54,
+   "names": [
+    "天师符法"
+   ],
+   "learnedBy": [
+    "李逍遥"
+   ],
+   "fire": 32,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 16,
+   "rgb": [
+    212,
+    176,
+    113
+   ],
+   "size": "125x125",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 55,
+   "names": [
+    "御剑伏魔"
+   ],
+   "learnedBy": [],
+   "fire": 33,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 38,
+   "rgb": [
+    186,
+    182,
+    172
+   ],
+   "size": "219x186",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 56,
+   "names": [
+    "风灵符法"
+   ],
+   "learnedBy": [],
+   "fire": 0,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 8,
+   "rgb": [
+    166,
+    190,
+    201
+   ],
+   "size": "50x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 57,
+   "names": [
+    "雷灵符法"
+   ],
+   "learnedBy": [],
+   "fire": 1,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 7,
+   "rgb": [
+    175,
+    196,
+    203
+   ],
+   "size": "31x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 58,
+   "names": [
+    "水灵符法"
+   ],
+   "learnedBy": [],
+   "fire": 15,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 16,
+   "rgb": [
+    54,
+    53,
+    51
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 59,
+   "names": [
+    "火灵符法"
+   ],
+   "learnedBy": [],
+   "fire": 7,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 16,
+   "rgb": [
+    218,
+    178,
+    122
+   ],
+   "size": "107x160",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 60,
+   "names": [
+    "土灵符法"
+   ],
+   "learnedBy": [],
+   "fire": 17,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 13,
+   "rgb": [
+    99,
+    95,
+    59
+   ],
+   "size": "220x153",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 61,
+   "names": [
+    "气吞天下"
+   ],
+   "learnedBy": [],
+   "fire": 34,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 11,
+   "rgb": [
+    161,
+    152,
+    132
+   ],
+   "size": "320x120",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 62,
+   "names": [
+    "瘴气"
+   ],
+   "learnedBy": [],
+   "fire": 25,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 20,
+   "rgb": [
+    79,
+    168,
+    136
+   ],
+   "size": "77x59",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 63,
+   "names": [
+    "万蛊蚀天"
+   ],
+   "learnedBy": [
+    "阿奴"
+   ],
+   "fire": 25,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 20,
+   "rgb": [
+    79,
+    168,
+    136
+   ],
+   "size": "77x59",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 64,
+   "names": [
+    "天雷破"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 35,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 15,
+   "rgb": [
+    150,
+    171,
+    184
+   ],
+   "size": "147x174",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 65,
+   "names": [
+    "爆炸蛊"
+   ],
+   "learnedBy": [
+    "阿奴"
+   ],
+   "fire": 37,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 25,
+   "rgb": [
+    244,
+    212,
+    134
+   ],
+   "size": "96x89",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 66,
+   "names": [
+    "回梦"
+   ],
+   "learnedBy": [],
+   "fire": 40,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 17,
+   "rgb": [
+    132,
+    138,
+    148
+   ],
+   "size": "93x93",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 67,
+   "names": [
+    "夺魂"
+   ],
+   "learnedBy": [],
+   "fire": 39,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 40,
+   "rgb": [
+    231,
+    177,
+    150
+   ],
+   "size": "54x127",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 68,
+   "names": [
+    "鬼降"
+   ],
+   "learnedBy": [],
+   "fire": 41,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 24,
+   "rgb": [
+    211,
+    64,
+    29
+   ],
+   "size": "96x111",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 69,
+   "names": [
+    "镇天鼎"
+   ],
+   "learnedBy": [],
+   "fire": 38,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 9,
+   "rgb": [
+    117,
+    81,
+    48
+   ],
+   "size": "169x178",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 70,
+   "names": [
+    "咒蛇"
+   ],
+   "learnedBy": [],
+   "fire": 42,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 38,
+   "rgb": [
+    199,
+    189,
+    167
+   ],
+   "size": "228x93",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 71,
+   "names": [
+    "万蚁蚀象"
+   ],
+   "learnedBy": [
+    "阿奴"
+   ],
+   "fire": 43,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 6,
+   "rgb": [
+    116,
+    90,
+    62
+   ],
+   "size": "168x152",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 72,
+   "names": [
+    "风卷残云"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 44,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 16,
+   "rgb": [
+    170,
+    73,
+    44
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 73,
+   "names": [
+    "风神"
+   ],
+   "learnedBy": [],
+   "fire": 72,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": null,
+   "rgb": null,
+   "size": null,
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 74,
+   "names": [
+    "气魔焰"
+   ],
+   "learnedBy": [],
+   "fire": 45,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 7,
+   "rgb": [
+    219,
+    188,
+    124
+   ],
+   "size": "220x110",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 75,
+   "names": [
+    "酒神"
+   ],
+   "learnedBy": [],
+   "fire": 61,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": null,
+   "rgb": null,
+   "size": null,
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 76,
+   "names": [
+    "雷神"
+   ],
+   "learnedBy": [],
+   "fire": 77,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": null,
+   "rgb": null,
+   "size": null,
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 77,
+   "names": [
+    "狂雷"
+   ],
+   "learnedBy": [
+    "赵灵儿"
+   ],
+   "fire": 46,
+   "type": 2,
+   "typeName": "全场攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 10,
+   "rgb": [
+    191,
+    204,
+    209
+   ],
+   "size": "192x170",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 78,
+   "names": [
+    "灭绝一击"
+   ],
+   "learnedBy": [],
+   "fire": 47,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 10,
+   "rgb": [
+    198,
+    175,
+    138
+   ],
+   "size": "197x135",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 79,
+   "names": [
+    "爆炸"
+   ],
+   "learnedBy": [],
+   "fire": 12,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 15,
+   "rgb": [
+    238,
+    202,
+    131
+   ],
+   "size": "95x88",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 80,
+   "names": [],
+   "learnedBy": [],
+   "fire": 0,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 8,
+   "rgb": [
+    166,
+    190,
+    201
+   ],
+   "size": "50x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 81,
+   "names": [],
+   "learnedBy": [],
+   "fire": 0,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 8,
+   "rgb": [
+    166,
+    190,
+    201
+   ],
+   "size": "50x155",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 82,
+   "names": [
+    "魔掌天下"
+   ],
+   "learnedBy": [],
+   "fire": 48,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 9,
+   "rgb": [
+    154,
+    134,
+    103
+   ],
+   "size": "227x138",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 83,
+   "names": [
+    "佛法无边"
+   ],
+   "learnedBy": [],
+   "fire": 49,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "projectile",
+   "archetypeZh": "单体飞行",
+   "frames": 8,
+   "rgb": [
+    131,
+    86,
+    50
+   ],
+   "size": "154x59",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 84,
+   "names": [
+    "灵葫咒"
+   ],
+   "learnedBy": [],
+   "fire": 39,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "pillar",
+   "archetypeZh": "地面升起",
+   "frames": 40,
+   "rgb": [
+    231,
+    177,
+    150
+   ],
+   "size": "54x127",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 85,
+   "names": [
+    "火龙掌"
+   ],
+   "learnedBy": [],
+   "fire": 45,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 7,
+   "rgb": [
+    219,
+    188,
+    124
+   ],
+   "size": "220x110",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 86,
+   "names": [
+    "合体气功"
+   ],
+   "learnedBy": [],
+   "fire": 50,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 7,
+   "rgb": [
+    181,
+    177,
+    172
+   ],
+   "size": "143x82",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 87,
+   "names": [
+    "气功"
+   ],
+   "learnedBy": [],
+   "fire": 51,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 6,
+   "rgb": [
+    197,
+    191,
+    181
+   ],
+   "size": "143x95",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 88,
+   "names": [
+    "弦月斩1"
+   ],
+   "learnedBy": [],
+   "fire": 10,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 10,
+   "rgb": [
+    216,
+    201,
+    173
+   ],
+   "size": "149x102",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 89,
+   "names": [
+    "御剑伏魔1"
+   ],
+   "learnedBy": [],
+   "fire": 52,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 8,
+   "rgb": [
+    170,
+    163,
+    142
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 90,
+   "names": [
+    "剑神"
+   ],
+   "learnedBy": [
+    "李逍遥"
+   ],
+   "fire": 89,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": null,
+   "rgb": null,
+   "size": null,
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 91,
+   "names": [
+    "毒吞天下"
+   ],
+   "learnedBy": [],
+   "fire": 25,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 20,
+   "rgb": [
+    79,
+    168,
+    136
+   ],
+   "size": "77x59",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 92,
+   "names": [
+    "风雪冰天1"
+   ],
+   "learnedBy": [],
+   "fire": 53,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 16,
+   "rgb": [
+    156,
+    153,
+    146
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 93,
+   "names": [
+    "剑气斩"
+   ],
+   "learnedBy": [],
+   "fire": 47,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 10,
+   "rgb": [
+    198,
+    175,
+    138
+   ],
+   "size": "197x135",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 94,
+   "names": [
+    "火神"
+   ],
+   "learnedBy": [],
+   "fire": 17,
+   "type": 9,
+   "typeName": "召唤",
+   "archetype": "summon",
+   "archetypeZh": "召唤",
+   "frames": 13,
+   "rgb": [
+    99,
+    95,
+    59
+   ],
+   "size": "220x153",
+   "tier": "A",
+   "review": null
+  },
+  {
+   "magic": 95,
+   "names": [
+    "醉仙望月步"
+   ],
+   "learnedBy": [],
+   "fire": 28,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    204,
+    190,
+    168
+   ],
+   "size": "44x66",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 96,
+   "names": [],
+   "learnedBy": [],
+   "fire": 24,
+   "type": 0,
+   "typeName": "单体攻击",
+   "archetype": "burst",
+   "archetypeZh": "原地爆开",
+   "frames": 7,
+   "rgb": [
+    146,
+    84,
+    28
+   ],
+   "size": "68x74",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 97,
+   "names": [
+    "仙风云体术"
+   ],
+   "learnedBy": [],
+   "fire": 29,
+   "type": 4,
+   "typeName": "我方单人",
+   "archetype": "buff",
+   "archetypeZh": "自身增益/治疗",
+   "frames": 24,
+   "rgb": [
+    184,
+    171,
+    152
+   ],
+   "size": "79x79",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 100,
+   "names": [
+    "乾坤一掷"
+   ],
+   "learnedBy": [
+    "林月如"
+   ],
+   "fire": 31,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 8,
+   "rgb": [
+    185,
+    161,
+    111
+   ],
+   "size": "162x82",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 101,
+   "names": [
+    "大咒蛇"
+   ],
+   "learnedBy": [],
+   "fire": 42,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "beam",
+   "archetypeZh": "光束横扫",
+   "frames": 38,
+   "rgb": [
+    199,
+    189,
+    167
+   ],
+   "size": "228x93",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 102,
+   "names": [
+    "腥风血雨"
+   ],
+   "learnedBy": [],
+   "fire": 54,
+   "type": 3,
+   "typeName": "全场攻击2",
+   "archetype": "field",
+   "archetypeZh": "全屏覆盖",
+   "frames": 15,
+   "rgb": [
+    126,
+    57,
+    20
+   ],
+   "size": "320x200",
+   "tier": "B",
+   "review": null
+  },
+  {
+   "magic": 103,
+   "names": [
+    "群魔乱舞"
+   ],
+   "learnedBy": [],
+   "fire": 48,
+   "type": 1,
+   "typeName": "全体攻击",
+   "archetype": "rain",
+   "archetypeZh": "天降",
+   "frames": 9,
+   "rgb": [
+    154,
+    134,
+    103
+   ],
+   "size": "227x138",
+   "tier": "B",
+   "review": null
+  }
+ ]
+}
