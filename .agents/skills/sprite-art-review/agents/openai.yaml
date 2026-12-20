@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏美术审图"
+  short_description: "并排对比原版和新图，找出问题，写好返修的话"
+  default_prompt: "使用 $sprite-art-review，看下这批新图对不对，和原版并排给我看，再写好返修的话。"
